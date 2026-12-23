@@ -1,0 +1,729 @@
+{
+ "team": "LAR",
+ "last_updated_ct": "Dec 23, 2026 11:48 AM CT",
+ "source_1976_1979": "DraftHistory.com (drafthistory.com/index.php/years/1976..1979), cross-checked against Wikipedia (1976\u20131979 NFL draft) and FootballGM/PFR-derived historical draft classes",
+ "source_1980_2026": "nflverse draft_picks.parquet (github.com/nflverse/nflverse-data)",
+ "added_1976_1979_count": 56,
+ "added_multi_source": 39,
+ "added_single_source": 17,
+ "total_picks_1976_2026": 512,
+ "note": "Teams founded after 1979 (BAL 1996, CAR 1995, HOU 2002, JAX 1995) have 0 picks in 1976\u20131979.",
+ "picks_1976_1979": [
+  {
+   "year": 1976,
+   "round": 1,
+   "pick": 26,
+   "player": "Kevin McLain",
+   "pos": "LB",
+   "college": "Colorado State",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1976 NFL draft)",
+    "FootballGM/PFR-derived draft class"
+   ]
+  },
+  {
+   "year": 1976,
+   "round": 2,
+   "pick": 39,
+   "player": "Pat Thomas",
+   "pos": "DB",
+   "college": "Texas A&M",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1976 NFL draft)"
+   ]
+  },
+  {
+   "year": 1976,
+   "round": 2,
+   "pick": 53,
+   "player": "Ron McCartney",
+   "pos": "LB",
+   "college": "Tennessee",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1976 NFL draft)"
+   ]
+  },
+  {
+   "year": 1976,
+   "round": 3,
+   "pick": 86,
+   "player": "Jackie Slater",
+   "pos": "T",
+   "college": "Jackson State",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1976 NFL draft)"
+   ]
+  },
+  {
+   "year": 1976,
+   "round": 4,
+   "pick": 94,
+   "player": "Gerald Taylor",
+   "pos": "WR",
+   "college": "Texas A&I",
+   "verification": "single_source_drafthistory",
+   "sources": [
+    "DraftHistory.com"
+   ]
+  },
+  {
+   "year": 1976,
+   "round": 5,
+   "pick": 128,
+   "player": "Carl Ekern",
+   "pos": "LB",
+   "college": "San Jose State",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1976 NFL draft)"
+   ]
+  },
+  {
+   "year": 1976,
+   "round": 5,
+   "pick": 150,
+   "player": "Ken Bordelon",
+   "pos": "DE",
+   "college": "Louisiana State",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1976 NFL draft)"
+   ]
+  },
+  {
+   "year": 1976,
+   "round": 5,
+   "pick": 155,
+   "player": "Dwight Sacles",
+   "pos": "WR",
+   "college": "Grambling State",
+   "verification": "single_source_drafthistory",
+   "sources": [
+    "DraftHistory.com"
+   ]
+  },
+  {
+   "year": 1976,
+   "round": 7,
+   "pick": 207,
+   "player": "Larry Buie",
+   "pos": "DB",
+   "college": "Mississippi State",
+   "verification": "single_source_drafthistory",
+   "sources": [
+    "DraftHistory.com"
+   ]
+  },
+  {
+   "year": 1976,
+   "round": 9,
+   "pick": 263,
+   "player": "Jeb Church",
+   "pos": "DB",
+   "college": "Stanford",
+   "verification": "single_source_drafthistory",
+   "sources": [
+    "DraftHistory.com"
+   ]
+  },
+  {
+   "year": 1976,
+   "round": 10,
+   "pick": 288,
+   "player": "Freeman Johns",
+   "pos": "WR",
+   "college": "Southern Methodist",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1976 NFL draft)"
+   ]
+  },
+  {
+   "year": 1976,
+   "round": 11,
+   "pick": 317,
+   "player": "Brian Nemeth",
+   "pos": "TE",
+   "college": "South Carolina",
+   "verification": "single_source_drafthistory",
+   "sources": [
+    "DraftHistory.com"
+   ]
+  },
+  {
+   "year": 1976,
+   "round": 12,
+   "pick": 344,
+   "player": "Jom Jodat",
+   "pos": "RB",
+   "college": "Carthage",
+   "verification": "single_source_drafthistory",
+   "sources": [
+    "DraftHistory.com"
+   ]
+  },
+  {
+   "year": 1976,
+   "round": 13,
+   "pick": 373,
+   "player": "Steve Hamilton",
+   "pos": "QB",
+   "college": "Emporia State",
+   "verification": "single_source_drafthistory",
+   "sources": [
+    "DraftHistory.com"
+   ]
+  },
+  {
+   "year": 1976,
+   "round": 14,
+   "pick": 400,
+   "player": "Al Burleson",
+   "pos": "DB",
+   "college": "Washington",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1976 NFL draft)"
+   ]
+  },
+  {
+   "year": 1976,
+   "round": 15,
+   "pick": 429,
+   "player": "Malcolm Campbell",
+   "pos": "WR",
+   "college": "Cal State-Los Angeles",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1976 NFL draft)"
+   ]
+  },
+  {
+   "year": 1976,
+   "round": 16,
+   "pick": 456,
+   "player": "Rick Gage",
+   "pos": "WR",
+   "college": "Arkansas Tech",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1976 NFL draft)"
+   ]
+  },
+  {
+   "year": 1976,
+   "round": 17,
+   "pick": 485,
+   "player": "Gary Shaw",
+   "pos": "DB",
+   "college": "Brigham Young",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1976 NFL draft)"
+   ]
+  },
+  {
+   "year": 1977,
+   "round": 1,
+   "pick": 23,
+   "player": "Bob Brudzinski",
+   "pos": "LB",
+   "college": "Ohio State",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1977 NFL draft)",
+    "FootballGM/PFR-derived draft class"
+   ]
+  },
+  {
+   "year": 1977,
+   "round": 2,
+   "pick": 31,
+   "player": "Nolan Cromwell",
+   "pos": "DB",
+   "college": "Kansas",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1977 NFL draft)"
+   ]
+  },
+  {
+   "year": 1977,
+   "round": 2,
+   "pick": 50,
+   "player": "Billy Waddy",
+   "pos": "RB",
+   "college": "Colorado",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1977 NFL draft)"
+   ]
+  },
+  {
+   "year": 1977,
+   "round": 3,
+   "pick": 68,
+   "player": "Ed Fulton",
+   "pos": "G",
+   "college": "Maryland",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1977 NFL draft)"
+   ]
+  },
+  {
+   "year": 1977,
+   "round": 3,
+   "pick": 79,
+   "player": "Wendell Tyler",
+   "pos": "RB",
+   "college": "UCLA",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1977 NFL draft)"
+   ]
+  },
+  {
+   "year": 1977,
+   "round": 4,
+   "pick": 91,
+   "player": "Vince Ferragamo",
+   "pos": "QB",
+   "college": "Nebraska",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1977 NFL draft)"
+   ]
+  },
+  {
+   "year": 1977,
+   "round": 4,
+   "pick": 107,
+   "player": "Earl Jones",
+   "pos": "DE",
+   "college": "Memphis State",
+   "verification": "single_source_drafthistory",
+   "sources": [
+    "DraftHistory.com"
+   ]
+  },
+  {
+   "year": 1977,
+   "round": 5,
+   "pick": 130,
+   "player": "Donnie Hickman",
+   "pos": "G",
+   "college": "USC",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1977 NFL draft)"
+   ]
+  },
+  {
+   "year": 1977,
+   "round": 5,
+   "pick": 134,
+   "player": "Jeff Williams",
+   "pos": "G",
+   "college": "Rhode Island",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1977 NFL draft)"
+   ]
+  },
+  {
+   "year": 1977,
+   "round": 6,
+   "pick": 156,
+   "player": "Art Best",
+   "pos": "RB",
+   "college": "Kent State",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1977 NFL draft)"
+   ]
+  },
+  {
+   "year": 1977,
+   "round": 8,
+   "pick": 218,
+   "player": "Rod Bockwoldt",
+   "pos": "DB",
+   "college": "Weber State",
+   "verification": "single_source_drafthistory",
+   "sources": [
+    "DraftHistory.com"
+   ]
+  },
+  {
+   "year": 1977,
+   "round": 10,
+   "pick": 274,
+   "player": "Don Petersen",
+   "pos": "TE",
+   "college": "Boston College",
+   "verification": "single_source_drafthistory",
+   "sources": [
+    "DraftHistory.com"
+   ]
+  },
+  {
+   "year": 1977,
+   "round": 11,
+   "pick": 302,
+   "player": "Carson Long",
+   "pos": "K",
+   "college": "Pittsburgh",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1977 NFL draft)"
+   ]
+  },
+  {
+   "year": 1977,
+   "round": 12,
+   "pick": 330,
+   "player": "Barry Caudill",
+   "pos": "C",
+   "college": "Southern Mississippi",
+   "verification": "single_source_drafthistory",
+   "sources": [
+    "DraftHistory.com"
+   ]
+  },
+  {
+   "year": 1978,
+   "round": 1,
+   "pick": 20,
+   "player": "Elvis Peacock",
+   "pos": "RB",
+   "college": "Oklahoma",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1978 NFL draft)",
+    "FootballGM/PFR-derived draft class"
+   ]
+  },
+  {
+   "year": 1978,
+   "round": 2,
+   "pick": 46,
+   "player": "Stan Johnson",
+   "pos": "DT",
+   "college": "Tennessee State",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1978 NFL draft)"
+   ]
+  },
+  {
+   "year": 1978,
+   "round": 2,
+   "pick": 53,
+   "player": "Ronnie Smith",
+   "pos": "WR",
+   "college": "San Diego State",
+   "verification": "single_source_drafthistory",
+   "sources": [
+    "DraftHistory.com"
+   ]
+  },
+  {
+   "year": 1978,
+   "round": 3,
+   "pick": 78,
+   "player": "Frank Corral",
+   "pos": "K",
+   "college": "UCLA",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1978 NFL draft)"
+   ]
+  },
+  {
+   "year": 1978,
+   "round": 3,
+   "pick": 80,
+   "player": "Leon White",
+   "pos": "C",
+   "college": "Colorado",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1978 NFL draft)"
+   ]
+  },
+  {
+   "year": 1978,
+   "round": 4,
+   "pick": 105,
+   "player": "Mark Manges",
+   "pos": "QB",
+   "college": "Maryland",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1978 NFL draft)"
+   ]
+  },
+  {
+   "year": 1978,
+   "round": 7,
+   "pick": 189,
+   "player": "Reggie Doss",
+   "pos": "DE",
+   "college": "Hampton",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1978 NFL draft)"
+   ]
+  },
+  {
+   "year": 1978,
+   "round": 9,
+   "pick": 246,
+   "player": "Andre Anderson",
+   "pos": "DE",
+   "college": "New Mexico State",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1978 NFL draft)"
+   ]
+  },
+  {
+   "year": 1978,
+   "round": 10,
+   "pick": 273,
+   "player": "Charles Peal",
+   "pos": "T",
+   "college": "Indiana",
+   "verification": "single_source_drafthistory",
+   "sources": [
+    "DraftHistory.com"
+   ]
+  },
+  {
+   "year": 1978,
+   "round": 11,
+   "pick": 303,
+   "player": "Ron Hostetler",
+   "pos": "LB",
+   "college": "Penn State",
+   "verification": "single_source_drafthistory",
+   "sources": [
+    "DraftHistory.com"
+   ]
+  },
+  {
+   "year": 1978,
+   "round": 12,
+   "pick": 330,
+   "player": "Gus Coppens",
+   "pos": "T",
+   "college": "UCLA",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1978 NFL draft)"
+   ]
+  },
+  {
+   "year": 1979,
+   "round": 1,
+   "pick": 19,
+   "player": "George Andrews",
+   "pos": "LB",
+   "college": "Nebraska",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1979 NFL draft)",
+    "FootballGM/PFR-derived draft class"
+   ]
+  },
+  {
+   "year": 1979,
+   "round": 1,
+   "pick": 26,
+   "player": "Kent Hill",
+   "pos": "T",
+   "college": "Georgia Tech",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1979 NFL draft)",
+    "FootballGM/PFR-derived draft class"
+   ]
+  },
+  {
+   "year": 1979,
+   "round": 2,
+   "pick": 54,
+   "player": "Eddie Hill",
+   "pos": "RB",
+   "college": "Memphis State",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1979 NFL draft)"
+   ]
+  },
+  {
+   "year": 1979,
+   "round": 3,
+   "pick": 58,
+   "player": "Jeff Moore",
+   "pos": "WR",
+   "college": "Tennessee",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1979 NFL draft)"
+   ]
+  },
+  {
+   "year": 1979,
+   "round": 3,
+   "pick": 81,
+   "player": "Mike Wellman",
+   "pos": "C",
+   "college": "Kansas",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1979 NFL draft)"
+   ]
+  },
+  {
+   "year": 1979,
+   "round": 4,
+   "pick": 99,
+   "player": "Derwin Tucker",
+   "pos": "DB",
+   "college": "Illinois",
+   "verification": "single_source_drafthistory",
+   "sources": [
+    "DraftHistory.com"
+   ]
+  },
+  {
+   "year": 1979,
+   "round": 4,
+   "pick": 108,
+   "player": "Jerry Wilkinson",
+   "pos": "DT",
+   "college": "Oregon State",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1979 NFL draft)"
+   ]
+  },
+  {
+   "year": 1979,
+   "round": 5,
+   "pick": 122,
+   "player": "Victor Hicks",
+   "pos": "TE",
+   "college": "Oklahoma",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1979 NFL draft)"
+   ]
+  },
+  {
+   "year": 1979,
+   "round": 7,
+   "pick": 190,
+   "player": "Jeff Delaney",
+   "pos": "DB",
+   "college": "Pittsburgh",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1979 NFL draft)"
+   ]
+  },
+  {
+   "year": 1979,
+   "round": 9,
+   "pick": 246,
+   "player": "Jeff Rutledge",
+   "pos": "QB",
+   "college": "Alabama",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1979 NFL draft)"
+   ]
+  },
+  {
+   "year": 1979,
+   "round": 10,
+   "pick": 273,
+   "player": "Grady Ebensberger",
+   "pos": "DT",
+   "college": "Houston",
+   "verification": "single_source_drafthistory",
+   "sources": [
+    "DraftHistory.com"
+   ]
+  },
+  {
+   "year": 1979,
+   "round": 11,
+   "pick": 301,
+   "player": "Jesse Deremus",
+   "pos": "DT",
+   "college": "Tennessee State",
+   "verification": "single_source_drafthistory",
+   "sources": [
+    "DraftHistory.com"
+   ]
+  },
+  {
+   "year": 1979,
+   "round": 12,
+   "pick": 328,
+   "player": "Drew Hill",
+   "pos": "WR",
+   "college": "Georgia Tech",
+   "verification": "verified_multi_source",
+   "sources": [
+    "DraftHistory.com",
+    "Wikipedia (1979 NFL draft)"
+   ]
+  }
+ ]
+}

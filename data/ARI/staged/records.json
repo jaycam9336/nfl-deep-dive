@@ -1,0 +1,2120 @@
+{
+ "source": "Franchise record book compiled from StatMuse, cross-checked against The Football Database (footballdb.com career/season leader tables) and nflverse stats_player_week (1999–2026, regular season, playoffs, single games and streaks); team streaks/records computed from FiveThirtyEight, Spreadspoke and nflverse game results and checked against Wikipedia season records. Each record is tagged verified_multi_source or single_source_statmuse.",
+ "last_updated_ct": "Dec 23, 2026 12:56 PM CT",
+ "franchise_note": "Unified franchise: Chicago Cardinals (1920–59), St. Louis Cardinals (1960–87), Phoenix Cardinals (1988–93), Arizona Cardinals (1994–present).",
+ "text_format": "Record text reformatted to 'Label: Player, value (season/date)' without changing any numbers. Original StatMuse sentence kept in 'statmuse_text'.",
+ "verification_summary": {
+  "total_records": 74,
+  "verified_multi_source": 57,
+  "single_source_statmuse": 17,
+  "upgraded_in_this_pass": 27,
+  "disagreements": 0
+ },
+ "disagreements": [],
+ "records": [
+  {
+   "section": "Passing",
+   "text": "Most passing yards, career: Jim Hart, 34,639",
+   "statmuse_text": "Jim Hart has the most career passing yards for the St. Louis Cardinals, with 34,639 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passing leaders (footballdb.com/teams/nfl/.../leaders/career-passing-yards)"
+   ],
+   "holders": [
+    "Jim Hart"
+   ],
+   "value": 34639,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jim Hart"
+     ],
+     "value": 34639.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, career: Jim Hart, 209",
+   "statmuse_text": "Jim Hart has the most career passing touchdowns for the St. Louis Cardinals, with 209 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-passing-touchdowns)"
+   ],
+   "holders": [
+    "Jim Hart"
+   ],
+   "value": 209,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jim Hart"
+     ],
+     "value": 209.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, season: Carson Palmer, 35 (2015)",
+   "statmuse_text": "Carson Palmer has the most passing touchdowns for the Cardinals in a season, with 35 touchdowns in 2015.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-passing-touchdowns)"
+   ],
+   "holders": [
+    "Carson Palmer"
+   ],
+   "value": 35,
+   "season": [
+    "2015"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Carson Palmer"
+     ],
+     "value": 35.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, season: Carson Palmer, 4,671 (2015)",
+   "statmuse_text": "Carson Palmer has the most passing yards for the Cardinals in a season, with 4,671 yards in 2015.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passing leaders (footballdb.com/teams/nfl/.../leaders/season-passing-yards)"
+   ],
+   "holders": [
+    "Carson Palmer"
+   ],
+   "value": 4671,
+   "season": [
+    "2015"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Carson Palmer"
+     ],
+     "value": 4671.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, game: Boomer Esiason, 522 (1996-11-10, vs Washington Redskins)",
+   "statmuse_text": "Boomer Esiason has the most passing yards for the Cardinals in a game, with 522 yards against the Washington Redskins on November 10, 1996.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Boomer Esiason"
+   ],
+   "value": 522,
+   "dates": [
+    "1996-11-10"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Kurt Warner"
+     ],
+     "value_1999plus": 484.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Boomer Esiason",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 522.0,
+     "text": "Boomer Esiason threw for a career-high 522 yards during the Arizona Cardinals 37-34 win against the Washington Redskins on November 10, 1996."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Boomer Esiason player page, career highs (footballdb.com/players/boomer-esiason-esiasbo01)",
+     "player": "Boomer Esiason",
+     "value": 522.0,
+     "text": "Boomer Esiason threw for a career-high 522 yards during the Arizona Cardinals 37-34 win against the Washington Redskins on November 10, 1996.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, career: Jim Hart, 2,590",
+   "statmuse_text": "Jim Hart has made the most career completions for the St. Louis Cardinals, with 2,590 completions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career pass completions leaders (footballdb.com/teams/nfl/.../leaders/career-passing-completions)"
+   ],
+   "holders": [
+    "Jim Hart"
+   ],
+   "value": 2590,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jim Hart"
+     ],
+     "value": 2590.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, game: Charley Johnson and Jim Hardy (tied), 6",
+   "statmuse_text": "Charley Johnson and Jim Hardy are tied for the most passing touchdowns for the St. Louis Cardinals in a game, with 6 touchdowns.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Charley Johnson",
+    "Jim Hardy"
+   ],
+   "value": 6,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Kurt Warner"
+     ],
+     "value_1999plus": 5.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Charley Johnson",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 6.0,
+     "text": "Charley Johnson threw a career-high 6 touchdown passes on 2 occasions, most recently during the St. Louis Cardinals 51-42 loss against the New Orleans Saints on November 2, 1969."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Charley Johnson player page, career highs (footballdb.com/players/charley-johnson-johnsch11)",
+     "player": "Charley Johnson",
+     "value": 6.0,
+     "text": "Charley Johnson threw a career-high 6 touchdown passes on 2 occasions, most recently during the St. Louis Cardinals 51-42 loss against the New Orleans Saints on November 2, 1969.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, career: Jim Hart, 5,069",
+   "statmuse_text": "Jim Hart has the most career pass attempts for the St. Louis Cardinals, with 5,069 attempts.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career pass attempts leaders (footballdb.com/teams/nfl/.../leaders/career-passing-attempts)"
+   ],
+   "holders": [
+    "Jim Hart"
+   ],
+   "value": 5069,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jim Hart"
+     ],
+     "value": 5069.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, game: Jacoby Brissett, 47 (2025-11-16, vs 49ers)",
+   "statmuse_text": "Jacoby Brissett has made the most completions for the Cardinals in a game, with 47 completions against the 49ers on November 16, 2025.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Jacoby Brissett"
+   ],
+   "value": 47,
+   "dates": [
+    "2025-11-16"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Jacoby Brissett"
+     ],
+     "value": 47.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, season: Kurt Warner, 598 (2008)",
+   "statmuse_text": "Kurt Warner has made the most pass attempts for the Cardinals in a season, with 598 attempts in 2008.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season pass attempts leaders (footballdb.com/teams/nfl/.../leaders/season-passing-attempts)"
+   ],
+   "holders": [
+    "Kurt Warner"
+   ],
+   "value": 598,
+   "season": [
+    "2008"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Kurt Warner"
+     ],
+     "value": 598.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, season: Kurt Warner, 401 (2008)",
+   "statmuse_text": "Kurt Warner has made the most completions for the Cardinals in a season, with 401 completions in 2008.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season pass completions leaders (footballdb.com/teams/nfl/.../leaders/season-passing-completions)"
+   ],
+   "holders": [
+    "Kurt Warner"
+   ],
+   "value": 401,
+   "season": [
+    "2008"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Kurt Warner"
+     ],
+     "value": 401.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, game: Neil Lomax, 61 (1987-09-20, vs San Diego Chargers)",
+   "statmuse_text": "Neil Lomax has made the most passing attempts for the St. Louis Cardinals in a game, with 61 attempts against the San Diego Chargers on September 20, 1987.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Neil Lomax"
+   ],
+   "value": 61,
+   "dates": [
+    "1987-09-20"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Kyler Murray"
+     ],
+     "value_1999plus": 58.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Neil Lomax",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 61.0,
+     "text": "Neil Lomax attempted a career-high 61 passes during the St. Louis Cardinals 28-24 loss against the San Diego Chargers on September 20, 1987."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Neil Lomax player page, career highs (footballdb.com/players/neil-lomax-lomaxne01)",
+     "player": "Neil Lomax",
+     "value": 61.0,
+     "text": "Neil Lomax attempted a career-high 61 passes during the St. Louis Cardinals 28-24 loss against the San Diego Chargers on September 20, 1987.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, career: Ottis Anderson, 7,999",
+   "statmuse_text": "Ottis Anderson has rushed for the most career yards for the St. Louis Cardinals, with 7,999 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-yards)"
+   ],
+   "holders": [
+    "Ottis Anderson"
+   ],
+   "value": 7999,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ottis Anderson"
+     ],
+     "value": 7999.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passes intercepted, career: Jim Hart, 247",
+   "statmuse_text": "Jim Hart has the most career intercepted passes for the St. Louis Cardinals, with 247 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passes intercepted leaders (footballdb.com/teams/nfl/.../leaders/career-passing-interceptions)"
+   ],
+   "holders": [
+    "Jim Hart"
+   ],
+   "value": 247,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jim Hart"
+     ],
+     "value": 247.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passes intercepted, season: Jim Hart, 30 (1967)",
+   "statmuse_text": "Jim Hart has the most interceptions for the St. Louis Cardinals in a season, with 30 interceptions in 1967.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passes intercepted leaders (footballdb.com/teams/nfl/.../leaders/season-passing-interceptions)"
+   ],
+   "holders": [
+    "Jim Hart"
+   ],
+   "value": 30,
+   "season": [
+    "1967"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jim Hart"
+     ],
+     "value": 30.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Jake Plummer"
+     ],
+     "value_1999plus": 24.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, season: Ottis Anderson, 1,605 (1979) (rookie season)",
+   "statmuse_text": "Ottis Anderson has rushed for the most yards for the St. Louis Cardinals in his rookie season in 1979, with 1,605 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-yards)"
+   ],
+   "holders": [
+    "Ottis Anderson"
+   ],
+   "value": 1605,
+   "season": [
+    "1979"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ottis Anderson"
+     ],
+     "value": 1605.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, career: Ottis Anderson, 46",
+   "statmuse_text": "Ottis Anderson has scored the most career rushing touchdowns for the St. Louis Cardinals, with 46 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-touchdowns)"
+   ],
+   "holders": [
+    "Ottis Anderson"
+   ],
+   "value": 46,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ottis Anderson"
+     ],
+     "value": 46.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, season: David Johnson, 16 (2016)",
+   "statmuse_text": "David Johnson has the most rushing touchdowns for the Cardinals in a season, with 16 touchdowns in 2016.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-touchdowns)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "David Johnson"
+   ],
+   "value": 16,
+   "season": [
+    "2016"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "David Johnson"
+     ],
+     "value": 16.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "David Johnson"
+     ],
+     "value": 16.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, game: Beanie Wells, 228 (2011-11-27, vs St. Louis Rams)",
+   "statmuse_text": "Beanie Wells has rushed for the most yards for the Cardinals in a game, with 228 yards against the St. Louis Rams on November 27, 2011.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Wikipedia — Beanie Wells (article text)"
+   ],
+   "holders": [
+    "Beanie Wells"
+   ],
+   "value": 228,
+   "dates": [
+    "2011-11-27"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "value matches but player differs (possible tie or name variant)",
+     "leader": [
+      "Chris Wells"
+     ],
+     "value": 228.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Beanie Wells",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 228.0,
+     "text": "Beanie Wells rushed for a career-high 228 yards during the Arizona Cardinals 23-20 win against the St. Louis Rams on November 27, 2011."
+    },
+    {
+     "source": "Wikipedia player article",
+     "player": "Beanie Wells",
+     "result": "match (prose states the franchise record)",
+     "sentence": "On November 27, 2011, in Week 12, Wells set a Cardinals single-game and personal record by rushing for 228 yards against the St. Louis Rams."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Beanie Wells player page, career highs (footballdb.com/players/beanie-wells-wellsch01)",
+     "player": "Beanie Wells",
+     "value": 228.0,
+     "text": "Beanie Wells rushed for a career-high 228 yards during the Arizona Cardinals 23-20 win against the St. Louis Rams on November 27, 2011.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "upgraded_by": "second-pass cross-check (FootballDB player pages / Wikipedia player articles)"
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, career: Ottis Anderson, 1,858",
+   "statmuse_text": "Ottis Anderson has the most career rush attempts for the St. Louis Cardinals, with 1,858 rush attempts.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing attempts leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-attempts)"
+   ],
+   "holders": [
+    "Ottis Anderson"
+   ],
+   "value": 1858,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ottis Anderson"
+     ],
+     "value": 1858.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, game: Kenyan Drake, Ronald Moore and Wayne Morris (tied), 4",
+   "statmuse_text": "Kenyan Drake, Ronald Moore and Wayne Morris are tied for the most rushing touchdowns for the Cardinals in a game, with 4 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Kenyan Drake",
+    "Ronald Moore",
+    "Wayne Morris"
+   ],
+   "value": 4,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Kenyan Drake"
+     ],
+     "value": 4.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, season: Edgerrin James, 337 (2006)",
+   "statmuse_text": "Edgerrin James has the most rush attempts for the Cardinals in a season, with 337 carries in 2006.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing attempts leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-attempts)"
+   ],
+   "holders": [
+    "Edgerrin James"
+   ],
+   "value": 337,
+   "season": [
+    "2006"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Edgerrin James"
+     ],
+     "value": 337.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, career: Larry Fitzgerald, 17,492",
+   "statmuse_text": "Larry Fitzgerald has the most career receiving yards for the Cardinals, with 17,492.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receiving leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-yards)"
+   ],
+   "holders": [
+    "Larry Fitzgerald"
+   ],
+   "value": 17492,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Larry Fitzgerald"
+     ],
+     "value": 17492.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, season: Trey McBride, 126 (2025)",
+   "statmuse_text": "Trey McBride has made the most catches for the Cardinals in a season, with 126 catches in 2025.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receptions leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-receptions)"
+   ],
+   "holders": [
+    "Trey McBride"
+   ],
+   "value": 126,
+   "season": [
+    "2025"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Trey McBride"
+     ],
+     "value": 126.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, career: Larry Fitzgerald, 1,432",
+   "statmuse_text": "Larry Fitzgerald has made the most career receptions for the Cardinals, with 1,432 receptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receptions leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-receptions)"
+   ],
+   "holders": [
+    "Larry Fitzgerald"
+   ],
+   "value": 1432,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Larry Fitzgerald"
+     ],
+     "value": 1432.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, game: Adrian Peterson, 37 (2017-11-05, vs 49ers)",
+   "statmuse_text": "Adrian Peterson has the most rush attempts for the Cardinals in a game, with 37 rush attempts against the 49ers on November 5, 2017.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Adrian Peterson"
+   ],
+   "value": 37,
+   "dates": [
+    "2017-11-05"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Adrian Peterson"
+     ],
+     "value": 37.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, game: Sonny Randle, 16 (1962-11-04, vs Giants)",
+   "statmuse_text": "Sonny Randle has made the most receptions for the St. Louis Cardinals in a game, with 16 catches against the Giants on November 4, 1962.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Sonny Randle"
+   ],
+   "value": 16,
+   "dates": [
+    "1962-11-04"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Michael Wilson"
+     ],
+     "value_1999plus": 15.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, season: David Boston, 1,598 (2001)",
+   "statmuse_text": "David Boston has the most receiving yards for the Cardinals in a season, with 1,598 in 2001.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receiving leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-yards)"
+   ],
+   "holders": [
+    "David Boston"
+   ],
+   "value": 1598,
+   "season": [
+    "2001"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "David Boston"
+     ],
+     "value": 1598.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, game: Sonny Randle, 256 (1962-11-04, vs Giants)",
+   "statmuse_text": "Sonny Randle has the most receiving yards for the St. Louis Cardinals in a game, with 256 against the Giants on November 4, 1962.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Sonny Randle"
+   ],
+   "value": 256,
+   "dates": [
+    "1962-11-04"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Anquan Boldin"
+     ],
+     "value_1999plus": 217.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most points scored, career: Jim Bakken, 1,380",
+   "statmuse_text": "Jim Bakken has the most career points for the St. Louis Cardinals, with 1,380 points.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career scoring (points) leaders (footballdb.com/teams/nfl/.../leaders/career-scoring-points)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Jim Bakken"
+   ],
+   "value": 1380,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jim Bakken"
+     ],
+     "value": 1380.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, season: Sonny Randle, 15 (1960)",
+   "statmuse_text": "Sonny Randle has the most receiving touchdowns for the St. Louis Cardinals in a season, with 15 touchdowns in 1960.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receiving touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-touchdowns)"
+   ],
+   "holders": [
+    "Sonny Randle"
+   ],
+   "value": 15,
+   "season": [
+    "1960"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Sonny Randle"
+     ],
+     "value": 15.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Larry Fitzgerald"
+     ],
+     "value_1999plus": 13.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, career: Larry Fitzgerald, 121",
+   "statmuse_text": "Larry Fitzgerald has the most career receiving touchdowns for the Cardinals, with 121 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receiving touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-touchdowns)"
+   ],
+   "holders": [
+    "Larry Fitzgerald"
+   ],
+   "value": 121,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Larry Fitzgerald"
+     ],
+     "value": 121.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, game: Bob Shaw, 5 (1950-10-02, vs Baltimore Colts)",
+   "statmuse_text": "Bob Shaw has the most receiving touchdowns for the Chicago Cardinals in a game, with 5 touchdowns against the Baltimore Colts on October 2, 1950.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Bob Shaw"
+   ],
+   "value": 5,
+   "dates": [
+    "1950-10-02"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Anquan Boldin",
+      "Christian Kirk",
+      "Larry Fitzgerald"
+     ],
+     "value_1999plus": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most total touchdowns, career: Larry Fitzgerald, 121",
+   "statmuse_text": "Larry Fitzgerald has gotten the most career total touchdowns for the Cardinals, with 121 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career total touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-scoring-touchdowns)",
+    "Computed from nflverse stats_player_week (regular-season career totals 1999–2026)"
+   ],
+   "holders": [
+    "Larry Fitzgerald"
+   ],
+   "value": 121,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Larry Fitzgerald"
+     ],
+     "value": 121.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Larry Fitzgerald"
+     ],
+     "value": 121.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most points scored, season: Neil Rackers, 140 (2005)",
+   "statmuse_text": "Neil Rackers has the most points for the Cardinals in a season, with 140 points in 2005.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season scoring (points) leaders (footballdb.com/teams/nfl/.../leaders/season-scoring-points)"
+   ],
+   "holders": [
+    "Neil Rackers"
+   ],
+   "value": 140,
+   "season": [
+    "2005"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Neil Rackers"
+     ],
+     "value": 140.0
+    }
+   ]
+  },
+  {
+   "section": "Kicking",
+   "text": "Most field goals made, career: Jim Bakken, 282",
+   "statmuse_text": "Jim Bakken has kicked the most career field goals for the St. Louis Cardinals, with 282 field goals.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career field goals made leaders (footballdb.com/teams/nfl/.../leaders/career-fieldgoals-made)"
+   ],
+   "holders": [
+    "Jim Bakken"
+   ],
+   "value": 282,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jim Bakken"
+     ],
+     "value": 282.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Neil Rackers"
+     ],
+     "value_1999plus": 161.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most total touchdowns, season: David Johnson, 20 (2016)",
+   "statmuse_text": "David Johnson has gotten the most total touchdowns for the Cardinals in a season, with 20 touchdowns in 2016.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season total touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-scoring-touchdowns)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "David Johnson"
+   ],
+   "value": 20,
+   "season": [
+    "2016"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "David Johnson"
+     ],
+     "value": 20.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "David Johnson"
+     ],
+     "value": 20.0
+    }
+   ]
+  },
+  {
+   "section": "Kicking",
+   "text": "Most field goals made, season: Neil Rackers, 40 (2005)",
+   "statmuse_text": "Neil Rackers has the most field goals for the Cardinals in a season, with 40 field goals in 2005.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season field goals made leaders (footballdb.com/teams/nfl/.../leaders/season-fieldgoals-made)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Neil Rackers"
+   ],
+   "value": 40,
+   "season": [
+    "2005"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Neil Rackers"
+     ],
+     "value": 40.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Neil Rackers"
+     ],
+     "value": 40.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, career (official since 1982): Chandler Jones, 71.5",
+   "statmuse_text": "Chandler Jones has the most career sacks for the Cardinals, with 71.5 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career defensive sacks leaders (footballdb.com/teams/nfl/.../leaders/career-defense-sacks)",
+    "Computed from nflverse stats_player_week (regular-season career totals 1999–2026)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Chandler Jones"
+   ],
+   "value": 71.5,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Chandler Jones"
+     ],
+     "value": 71.5
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Chandler Jones"
+     ],
+     "value": 71.5
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, game (official since 1982): Chandler Jones and Haason Reddick (tied), 5",
+   "statmuse_text": "Chandler Jones and Haason Reddick are tied for the most sacks for the Cardinals in a game, with 5 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Chandler Jones",
+    "Haason Reddick"
+   ],
+   "value": 5,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Chandler Jones",
+      "Haason Reddick"
+     ],
+     "value": 5.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, season (official since 1982): Chandler Jones, 19 (2019)",
+   "statmuse_text": "Chandler Jones has the most sacks for the Cardinals in a season, with 19 sacks in 2019.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season defensive sacks leaders (footballdb.com/teams/nfl/.../leaders/season-defense-sacks)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Chandler Jones"
+   ],
+   "value": 19,
+   "season": [
+    "2019"
+   ],
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Chandler Jones"
+     ],
+     "value": 19.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Chandler Jones"
+     ],
+     "value": 19.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, career: Larry Wilson, 52",
+   "statmuse_text": "Larry Wilson has the most career interceptions for the St. Louis Cardinals, with 52 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career defensive interceptions leaders (footballdb.com/teams/nfl/.../leaders/career-defense-interceptions)"
+   ],
+   "holders": [
+    "Larry Wilson"
+   ],
+   "value": 52,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Larry Wilson"
+     ],
+     "value": 52.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Patrick Peterson"
+     ],
+     "value_1999plus": 28.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, game: Kwamie Lassiter and Jerry Norton (tied), 4",
+   "statmuse_text": "Kwamie Lassiter and Jerry Norton are tied for the most interceptions for the Cardinals in a game, with 4 interceptions.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Kwamie Lassiter",
+    "Jerry Norton"
+   ],
+   "value": 4,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Adrian Wilson",
+      "Antrel Rolle"
+     ],
+     "value_1999plus": 3.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Kwamie Lassiter",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 4.0,
+     "text": "Kwamie Lassiter had a career-high 4 interceptions during the Arizona Cardinals 16-13 win against the San Diego Chargers on December 27, 1998."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Kwamie Lassiter player page, career highs (footballdb.com/players/kwamie-lassiter-lassikw01)",
+     "player": "Kwamie Lassiter",
+     "value": 4.0,
+     "text": "Kwamie Lassiter had a career-high 4 interceptions during the Arizona Cardinals 16-13 win against the San Diego Chargers on December 27, 1998.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, career (official since 1994): Budda Baker, 1,120",
+   "statmuse_text": "Budda Baker has the most career combined tackles for the Cardinals, with 1,120 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Budda Baker"
+   ],
+   "value": 1120,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Budda Baker"
+     ],
+     "value": 1050.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Budda Baker",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 1120.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Budda Baker player page, regular-season stats (footballdb.com/players/budda-baker-bakerbu02)",
+     "player": "Budda Baker",
+     "value": 1120.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, season: Bob Nussbaumer, 12 (1949)",
+   "statmuse_text": "Bob Nussbaumer has made the most interceptions for the Chicago Cardinals in a season, with 12 interceptions in 1949.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season defensive interceptions leaders (footballdb.com/teams/nfl/.../leaders/season-defense-interceptions)"
+   ],
+   "holders": [
+    "Bob Nussbaumer"
+   ],
+   "value": 12,
+   "season": [
+    "1949"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Bob Nussbaumer"
+     ],
+     "value": 12.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Kwamie Lassiter"
+     ],
+     "value_1999plus": 9.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, season (official since 1994): Budda Baker, 164 (2024)",
+   "statmuse_text": "Budda Baker has the most combined tackles for the Cardinals in a season, with 164 tackles in 2024.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Budda Baker"
+   ],
+   "value": 164,
+   "season": [
+    "2024"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Budda Baker"
+     ],
+     "value": 154.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Budda Baker",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 164.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Budda Baker player page, regular-season stats (footballdb.com/players/budda-baker-bakerbu02)",
+     "player": "Budda Baker",
+     "value": 164.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most solo tackles, career (official since 1994): Adrian Wilson, 727",
+   "statmuse_text": "Adrian Wilson has the most career tackles for the Cardinals, with 727 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Adrian Wilson"
+   ],
+   "value": 727,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Budda Baker"
+     ],
+     "value": 653.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Adrian Wilson",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 727.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Adrian Wilson player page, regular-season stats (footballdb.com/players/adrian-wilson-wilsoad01)",
+     "player": "Adrian Wilson",
+     "value": 727.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, game (official since 1994): Budda Baker, 18 (2024-12-08, vs Seahawks)",
+   "statmuse_text": "Budda Baker has the most combined tackles for the Cardinals in a game, with 18 tackles against the Seahawks on December 8, 2024.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Budda Baker"
+   ],
+   "value": 18,
+   "dates": [
+    "2024-12-08"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Budda Baker"
+     ],
+     "value": 18.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most solo tackles, season (official since 1994): Karlos Dansby, 114 (2013)",
+   "statmuse_text": "Karlos Dansby has the most tackles for the Cardinals in a season, with 114 tackles in 2013.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Karlos Dansby"
+   ],
+   "value": 114,
+   "season": [
+    "2013"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Karlos Dansby"
+     ],
+     "value": 109.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Karlos Dansby",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 114.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Karlos Dansby player page, regular-season stats (footballdb.com/players/karlos-dansby-dansbka01)",
+     "player": "Karlos Dansby",
+     "value": 114.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most forced fumbles, season (official since 1994): Chandler Jones, 8 (2019)",
+   "statmuse_text": "Chandler Jones has the most forced fumbles for the Cardinals in a season, with 8 forced fumbles in 2019.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Chandler Jones"
+   ],
+   "value": 8,
+   "season": [
+    "2019"
+   ],
+   "notes": [
+    "Forced fumbles became an official NFL statistic in 1994."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Chandler Jones"
+     ],
+     "value": 8.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most forced fumbles, career (official since 1994): Chandler Jones, 23",
+   "statmuse_text": "Chandler Jones has the most career forced fumbles for the Cardinals, with 23 forced fumbles.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season career totals 1999–2026)"
+   ],
+   "holders": [
+    "Chandler Jones"
+   ],
+   "value": 23,
+   "notes": [
+    "Forced fumbles became an official NFL statistic in 1994."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Chandler Jones"
+     ],
+     "value": 23.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing yards, playoffs: Kurt Warner, 1,731",
+   "statmuse_text": "Kurt Warner has the most career passing yards for the Cardinals in the playoffs, with 1,731 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Kurt Warner"
+   ],
+   "value": 1731,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Kurt Warner"
+     ],
+     "value": 1731.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing touchdowns, playoffs: Kurt Warner, 16",
+   "statmuse_text": "Kurt Warner has the most career passing touchdowns for the Cardinals in the playoffs, with 16 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Kurt Warner"
+   ],
+   "value": 16,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Kurt Warner"
+     ],
+     "value": 16.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing yards, playoff game: Neil Lomax, 385 (1983-01-08, vs Packers)",
+   "statmuse_text": "Neil Lomax has the most passing yards for the St. Louis Cardinals in a playoff game, with 385 yards in the 1982 NFC Wild Card game against the Packers on January 8, 1983.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Neil Lomax"
+   ],
+   "value": 385,
+   "dates": [
+    "1983-01-08"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Kurt Warner"
+     ],
+     "value_1999plus": 379.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing touchdowns, playoffs: Tim Hightower and Mario Bates (tied), 3",
+   "statmuse_text": "Tim Hightower and Mario Bates are tied for the most career rushing touchdowns for the Cardinals in the playoffs, with 3 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Tim Hightower",
+    "Mario Bates"
+   ],
+   "value": 3,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Tim Hightower"
+     ],
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing yards, playoff game: Elmer Angsman, 159 (1947-12-28, vs Eagles)",
+   "statmuse_text": "Elmer Angsman has rushed for the most yards for the Chicago Cardinals in a playoff game, with 159 yards in the 1947 NFL championship game against the Eagles on December 28, 1947.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Elmer Angsman"
+   ],
+   "value": 159,
+   "dates": [
+    "1947-12-28"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Chris Wells"
+     ],
+     "value_1999plus": 91.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing yards, playoffs: Tim Hightower, 238",
+   "statmuse_text": "Tim Hightower has the most career rushing yards for the Cardinals in the playoffs, with 238 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Tim Hightower"
+   ],
+   "value": 238,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Tim Hightower"
+     ],
+     "value": 238.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receptions, playoffs: Larry Fitzgerald, 57",
+   "statmuse_text": "Larry Fitzgerald has the most career catches for the Cardinals in the playoffs, with 57 catches.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Larry Fitzgerald"
+   ],
+   "value": 57,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Larry Fitzgerald"
+     ],
+     "value": 57.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving yards, playoffs: Larry Fitzgerald, 942",
+   "statmuse_text": "Larry Fitzgerald has the most career receiving yards for the Cardinals in the playoffs, with 942.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Larry Fitzgerald"
+   ],
+   "value": 942,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Larry Fitzgerald"
+     ],
+     "value": 942.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving yards, playoff game: Larry Fitzgerald, 176 (2016-01-16, vs Packers)",
+   "statmuse_text": "Larry Fitzgerald has the most receiving yards for the Cardinals in a playoff game, with 176 in the 2015 NFC divisional game against the Packers on January 16, 2016.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff games 1999–2026)"
+   ],
+   "holders": [
+    "Larry Fitzgerald"
+   ],
+   "value": 176,
+   "dates": [
+    "2016-01-16"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Larry Fitzgerald"
+     ],
+     "value": 176.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Defense",
+   "text": "Most sacks, playoffs (official since 1982): Bertrand Berry and Darnell Dockett (tied), 4",
+   "statmuse_text": "Bertrand Berry and Darnell Dockett are tied for the most career sacks for the Cardinals in the playoffs, with 4 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Bertrand Berry",
+    "Darnell Dockett"
+   ],
+   "value": 4,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Bertrand Berry"
+     ],
+     "value": 4.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving touchdowns, playoffs: Larry Fitzgerald, 10",
+   "statmuse_text": "Larry Fitzgerald has scored the most career receiving touchdowns for the Cardinals in the playoffs, with 10 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Larry Fitzgerald"
+   ],
+   "value": 10,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Larry Fitzgerald"
+     ],
+     "value": 10.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Defense",
+   "text": "Most interceptions, playoffs: Dominique Rodgers-Cromartie and Aeneas Williams (tied), 3",
+   "statmuse_text": "Dominique Rodgers-Cromartie and Aeneas Williams are tied for the most career interceptions for the Cardinals in the playoffs, with 3 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Dominique Rodgers-Cromartie",
+    "Aeneas Williams"
+   ],
+   "value": 3,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Dominique Rodgers-Cromartie"
+     ],
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a passing touchdown: Kurt Warner, 22 consecutive games (2007-11-11 to 2008-12-14)",
+   "statmuse_text": "Kurt Warner has the longest streak of 1+ passing touchdowns since 1950 at 22 consecutive appearances from November 11, 2007 to December 14, 2008. The streak ended on December 21, 2008 at New England.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "Kurt Warner"
+   ],
+   "value": 22,
+   "dates": [
+    "2007-11-11",
+    "2008-12-14"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "Kurt Warner"
+     ],
+     "value": 22,
+     "span": {
+      "Kurt Warner": [
+       "2007-11-11",
+       "2008-12-14"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a rushing touchdown: 6 players, 5 consecutive games",
+   "statmuse_text": "6 players are tied for the longest streak of 1+ rushing touchdowns since 1960 at 5 consecutive appearances, including MacArthur Lane, Donny Anderson and Jim Otis.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "6 players"
+   ],
+   "value": 5,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 5,
+     "reg_holders": [
+      "James Conner",
+      "Kyler Murray"
+     ],
+     "incl_post_best": 5
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with an interception: Billy Stacy, 8 consecutive games (1961-11-05 to 1962-11-04) [player missed 7 team game(s) during the streak]",
+   "statmuse_text": "Billy Stacy has the longest streak of 1+ interceptions since 1960 at 8 consecutive appearances from November 5, 1961 to November 4, 1962, missing 7 team games. The streak ended on November 25, 1962 vs San Francisco.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Billy Stacy"
+   ],
+   "value": 8,
+   "dates": [
+    "1961-11-05",
+    "1962-11-04"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 4,
+     "reg_holders": [
+      "Patrick Peterson"
+     ],
+     "incl_post_best": 4
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a sack (since 1982): Curtis Greer, 7 consecutive games (1984-11-25 to 1985-09-22)",
+   "statmuse_text": "Curtis Greer has the longest streak of 1+ sacks since 1982 at 7 consecutive appearances from November 25, 1984 to September 22, 1985. The streak ended on September 29, 1985 vs Green Bay.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Curtis Greer"
+   ],
+   "value": 7,
+   "dates": [
+    "1984-11-25",
+    "1985-09-22"
+   ],
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 6,
+     "reg_holders": [
+      "John Abraham"
+     ],
+     "incl_post_best": 6
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a receiving touchdown: Anquan Boldin, 6 consecutive games (2008-09-14 to 2008-11-10) [player missed 2 team game(s) during the streak]",
+   "statmuse_text": "Anquan Boldin has the longest streak of 1+ receiving touchdowns since 1960 at 6 consecutive appearances from September 14, 2008 to November 10, 2008, missing 2 team games. The streak ended on November 16, 2008 at Seattle.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "Anquan Boldin"
+   ],
+   "value": 6,
+   "dates": [
+    "2008-09-14",
+    "2008-11-10"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "Anquan Boldin"
+     ],
+     "value": 6,
+     "span": {
+      "Anquan Boldin": [
+       "2008-09-14",
+       "2008-11-10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season winning streak: 11 games (1948-10-10 to 1949-09-26)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season home winning streak (non-neutral): 9 games (1925-10-04 to 1925-11-29)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest playoff winning streak: 3 games (2009-01-03 to 2009-01-18)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season losing streak: 19 games (1942-10-25 to 1945-10-07)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Records",
+   "text": "Most points scored, season (regular season): 489 points (2015)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Records",
+   "text": "Most regular-season wins, season: 13-3 (2015)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  }
+ ]
+}

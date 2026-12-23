@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Search all teams — NFL Deep Dive</title>
+<link rel="stylesheet" href="preview.css">
+<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;background:#0a1628;color:#fff;margin:0}
+.ctl{padding:4px 12px 0}.count{padding:4px 14px;font-weight:800;color:#9fd8ff}</style></head>
+<body data-page="search">
+<div class="ctl"><input id="q" type="search" placeholder="Player, record, draft pick, owner, team…" aria-label="Search all teams" autocomplete="off" enterkeyhint="search"></div>
+<div class="chips" id="kinds"></div>
+<div class="ctl"><select id="team" aria-label="Limit to one team"><option value="">All 32 teams</option></select></div>
+<div class="count" id="count">Loading search index…</div>
+<div id="results"></div>
+<div style="padding:0 12px"><button class="btn alt" id="more" style="display:none;width:100%">Show more results</button></div>
+<div class="src" id="src"></div>
+<script src="preview.js"></script>
+<script>
+const P=new URLSearchParams(location.search);
+const KINDS=[['all','All'],['team','Teams'],['player','Players'],['draft','Draft picks'],['record','Records'],['leader','Computed leaders'],['owner','Owners & sales']];
+const LABEL={team:'Team',player:'Player',draft:'Draft pick',record:'Record',leader:'Computed leader',owner:'Owner / transaction'};
+let kind=P.get('kind')||'all', rows=[], teamsBy={}, shown=40, hits=[];
+kinds.innerHTML=KINDS.map(([k,l])=>'<button data-k="'+k+'" class="'+(k===kind?'on':'')+'">'+l+'</button>').join('');
+kinds.querySelectorAll('button').forEach(b=>b.onclick=()=>{kind=b.dataset.k;kinds.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));shown=40;run();});
+const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function link(r){const [typ,ab,title,,tab]=r; const t=teamsBy[ab]||{id:'',name:ab};
+  let u='team.html?abbr='+ab+'&id='+(t.id||'')+'&name='+encodeURIComponent(t.name)+'&tab='+tab;
+  if(typ==='player'||typ==='draft') u+='&find='+encodeURIComponent(title);
+  if(typ==='record'||typ==='leader'){ u=u.replace('&tab='+tab,'&tab=statsdb'); }
+  return u;}
+function run(){
+  const q=norm(q_.value), tf=team.value, toks=q.split(' ').filter(Boolean);
+  if(!toks.length){ results.innerHTML='<div class="card"><b>Type to search across all 32 teams.</b><p class="small">Examples: a player name, “tight end touchdowns”, “Alexander”, “franchise sale”, or a college. Tap a type above to narrow results.</p></div>'; count.textContent=rows.length.toLocaleString()+' items indexed'; more.style.display='none'; return; }
+  hits=[];
+  for(const r of rows){ const [typ,ab]=r; if(kind!=='all'&&typ!==kind) continue; if(tf&&ab!==tf) continue;
+    const hay=r._h; if(!toks.every(t=>hay.includes(t))) continue;
+    const nt=r._t; const words=nt.split(' '); let sc = nt===q?0 : nt.startsWith(q)?1 : words.some(w=>toks.includes(w))?1.5 : nt.includes(q)?2 : 3; if(typ==='team') sc-=0.5;
+    hits.push([sc,r]); }
+  hits.sort((a,b)=>a[0]-b[0]);
+  count.textContent=hits.length.toLocaleString()+' result'+(hits.length===1?'':'s')+(hits.length>shown?' — showing '+shown:'');
+  results.innerHTML=hits.slice(0,shown).map(([,r])=>{const [typ,ab,title,detail]=r; const t=teamsBy[ab]||{};
+    return '<a class="result" href="'+link(r)+'"><div class="rt"><span class="rk">'+LABEL[typ]+'</span>'+esc(title)+'</div><div class="rd">'+esc(detail)+'</div><div class="teamtag">'+(t.logo?'<img src="'+t.logo+'" alt="">':'')+esc(t.name||ab)+' →</div></a>';}).join('')
+    || '<div class="card">No matches in the app data for this search. Try fewer words or switch the type filter to <b>All</b>.</div>';
+  more.style.display=hits.length>shown?'block':'none';
+}
+const q_=document.getElementById('q');
+more.onclick=()=>{shown+=40;run();};
+let tmr; q_.oninput=()=>{clearTimeout(tmr);tmr=setTimeout(()=>{shown=40;run(); const u=new URL(location.href); q_.value?u.searchParams.set('q',q_.value):u.searchParams.delete('q'); history.replaceState(null,'',u);},120)};
+team.oninput=()=>{shown=40;run();};
+Promise.all([fetch('data/preview/search_index.json').then(r=>r.json()), fetch('data/preview/coverage.json').then(r=>r.json()).catch(()=>null)]).then(([d])=>{
+  teamsBy=Object.fromEntries(d.teams.map(t=>[t.abbr,t]));
+  team.innerHTML=team.innerHTML + [...d.teams].sort((a,b)=>a.name.localeCompare(b.name)).map(t=>'<option value="'+t.abbr+'">'+t.name+'</option>').join('');
+  if(P.get('team')) team.value=P.get('team').toUpperCase();
+  rows=d.rows.map(r=>{ r._t=norm(r[2]); r._h=r._t+' '+norm(r[3])+' '+norm((teamsBy[r[1]]||{}).name)+' '+r[1].toLowerCase(); return r; });
+  src.innerHTML='Search covers only data already in the app: current rosters/depth charts (ESPN), draft picks (nflverse), franchise and playoff records lists (Wikipedia), computed leaders 1999–2025 (nflverse), and current owners plus listed transactions (Origins &amp; Ownership). Verification labels stay on each team tab. Search index built '+esc(d.built_ct)+' (Central).'+(d.staged_picked_up&&d.staged_picked_up.length?' Includes updates from: '+d.staged_picked_up.length+' files.':'');
+  if(P.get('q')) q_.value=P.get('q');
+  run(); if(!P.get('q')) q_.focus({preventScroll:true});
+}).catch(e=>{count.textContent='Could not load search index: '+e.message;});
+</script></body></html>

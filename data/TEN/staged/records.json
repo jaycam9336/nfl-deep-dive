@@ -1,0 +1,2316 @@
+{
+ "source": "Franchise record book compiled from StatMuse, cross-checked against The Football Database (footballdb.com career/season leader tables) and nflverse stats_player_week (1999–2026, regular season, playoffs, single games and streaks); team streaks/records computed from FiveThirtyEight, Spreadspoke and nflverse game results and checked against Wikipedia season records. Each record is tagged verified_multi_source or single_source_statmuse.",
+ "last_updated_ct": "Dec 23, 2026 12:56 PM CT",
+ "franchise_note": "Unified franchise: Houston Oilers (1960–96), Tennessee Oilers (1997–98), Tennessee Titans (1999–present). AFL stats officially recognized.",
+ "text_format": "Record text reformatted to 'Label: Player, value (season/date)' without changing any numbers. Original StatMuse sentence kept in 'statmuse_text'.",
+ "verification_summary": {
+  "total_records": 74,
+  "verified_multi_source": 50,
+  "single_source_statmuse": 24,
+  "upgraded_in_this_pass": 20,
+  "disagreements": 2
+ },
+ "disagreements": [
+  {
+   "team": "TEN",
+   "record": "Most forced fumbles, career (official since 1994)",
+   "statmuse": "Kyle Vanden Bosch, Keith Bulluck 14",
+   "other_source": "nflverse Jevon Kearse 20 (regular-season career totals 1999–2026)",
+   "handling": "nflverse shows a higher value. Kept StatMuse value; flagged for review."
+  },
+  {
+   "team": "TEN",
+   "record": "Most forced fumbles, season (official since 1994)",
+   "statmuse": "Keith Bulluck 5",
+   "other_source": "nflverse Jevon Kearse 7 (regular seasons 1999–2026)",
+   "handling": "nflverse shows a higher value. Kept StatMuse value; flagged for review."
+  }
+ ],
+ "records": [
+  {
+   "section": "Passing",
+   "text": "Most passing yards, career: Warren Moon, 33,685",
+   "statmuse_text": "Warren Moon has the most career passing yards for the Houston Oilers, with 33,685 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passing leaders (footballdb.com/teams/nfl/.../leaders/career-passing-yards)"
+   ],
+   "holders": [
+    "Warren Moon"
+   ],
+   "value": 33685,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Warren Moon"
+     ],
+     "value": 33685.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, career: Warren Moon, 196",
+   "statmuse_text": "Warren Moon has the most career passing touchdowns for the Houston Oilers, with 196 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-passing-touchdowns)"
+   ],
+   "holders": [
+    "Warren Moon"
+   ],
+   "value": 196,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Warren Moon"
+     ],
+     "value": 196.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, season: George Blanda, 36 (1961)",
+   "statmuse_text": "George Blanda has the most passing touchdowns for the Houston Oilers in a season, with 36 touchdowns in 1961.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-passing-touchdowns)"
+   ],
+   "holders": [
+    "George Blanda"
+   ],
+   "value": 36,
+   "season": [
+    "1961"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "George Blanda"
+     ],
+     "value": 36.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, season: Warren Moon, 4,690 (1991)",
+   "statmuse_text": "Warren Moon has the most passing yards for the Houston Oilers in a season, with 4,690 yards in 1991.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passing leaders (footballdb.com/teams/nfl/.../leaders/season-passing-yards)"
+   ],
+   "holders": [
+    "Warren Moon"
+   ],
+   "value": 4690,
+   "season": [
+    "1991"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Warren Moon"
+     ],
+     "value": 4690.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, game: Warren Moon, 527 (1990-12-16, vs Chiefs)",
+   "statmuse_text": "Warren Moon has the most passing yards for the Houston Oilers in a game, with 527 yards against the Chiefs on December 16, 1990.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Wikipedia — Warren Moon (franchise records list)"
+   ],
+   "holders": [
+    "Warren Moon"
+   ],
+   "value": 527,
+   "dates": [
+    "1990-12-16"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Billy Volek"
+     ],
+     "value_1999plus": 492.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Warren Moon",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 527.0,
+     "text": "Warren Moon threw for a career-high 527 yards during the Houston Oilers 27-10 win against the Kansas City Chiefs on December 16, 1990."
+    },
+    {
+     "source": "Wikipedia player article",
+     "player": "Warren Moon",
+     "result": "match",
+     "line": "Most Passing Yards (game): 527 (1990-12-16 @KAN)"
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Warren Moon player page, career highs (footballdb.com/players/warren-moon-moonwa01)",
+     "player": "Warren Moon",
+     "value": 527.0,
+     "text": "Warren Moon threw for a career-high 527 yards during the Houston Oilers 27-10 win against the Kansas City Chiefs on December 16, 1990.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "upgraded_by": "second-pass cross-check (FootballDB player pages / Wikipedia player articles)"
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, game: George Blanda, 7 (1961-11-19, vs New York Titans)",
+   "statmuse_text": "George Blanda has the most passing touchdowns for the Houston Oilers in a game, with 7 touchdowns against the New York Titans on November 19, 1961.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "George Blanda"
+   ],
+   "value": 7,
+   "dates": [
+    "1961-11-19"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Steve McNair"
+     ],
+     "value_1999plus": 5.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, career: Warren Moon, 2,632",
+   "statmuse_text": "Warren Moon has made the most career completions for the Houston Oilers, with 2,632 completions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career pass completions leaders (footballdb.com/teams/nfl/.../leaders/career-passing-completions)"
+   ],
+   "holders": [
+    "Warren Moon"
+   ],
+   "value": 2632,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Warren Moon"
+     ],
+     "value": 2632.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, season: Warren Moon, 404 (1991)",
+   "statmuse_text": "Warren Moon has made the most completions for the Houston Oilers in a season, with 404 completions in 1991.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season pass completions leaders (footballdb.com/teams/nfl/.../leaders/season-passing-completions)"
+   ],
+   "holders": [
+    "Warren Moon"
+   ],
+   "value": 404,
+   "season": [
+    "1991"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Warren Moon"
+     ],
+     "value": 404.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, game: Warren Moon, 41 (1991-11-10, vs Cowboys)",
+   "statmuse_text": "Warren Moon has the most completions for the Houston Oilers in a game, with 41 completions against the Cowboys on November 10, 1991.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Wikipedia — Warren Moon (franchise records list)"
+   ],
+   "holders": [
+    "Warren Moon"
+   ],
+   "value": 41,
+   "dates": [
+    "1991-11-10"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Billy Volek"
+     ],
+     "value_1999plus": 40.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Warren Moon",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 41.0,
+     "text": "Warren Moon completed a career-high 41 passes during the Houston Oilers 26-23 win against the Dallas Cowboys on November 10, 1991."
+    },
+    {
+     "source": "Wikipedia player article",
+     "player": "Warren Moon",
+     "result": "match",
+     "line": "Most Completions (game): 41 (1991-11-10 DAL)"
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Warren Moon player page, career highs (footballdb.com/players/warren-moon-moonwa01)",
+     "player": "Warren Moon",
+     "value": 41.0,
+     "text": "Warren Moon completed a career-high 41 passes during the Houston Oilers 26-23 win against the Dallas Cowboys on November 10, 1991.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "upgraded_by": "second-pass cross-check (FootballDB player pages / Wikipedia player articles)"
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, career: Warren Moon, 4,546",
+   "statmuse_text": "Warren Moon has the most career passing attempts for the Houston Oilers, with 4,546 attempts.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career pass attempts leaders (footballdb.com/teams/nfl/.../leaders/career-passing-attempts)"
+   ],
+   "holders": [
+    "Warren Moon"
+   ],
+   "value": 4546,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Warren Moon"
+     ],
+     "value": 4546.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, season: Warren Moon, 655 (1991)",
+   "statmuse_text": "Warren Moon has made the most pass attempts for the Houston Oilers in a season, with 655 attempts in 1991.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season pass attempts leaders (footballdb.com/teams/nfl/.../leaders/season-passing-attempts)"
+   ],
+   "holders": [
+    "Warren Moon"
+   ],
+   "value": 655,
+   "season": [
+    "1991"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Warren Moon"
+     ],
+     "value": 655.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, game: George Blanda, 68 (1964-11-01, vs Bills)",
+   "statmuse_text": "George Blanda has the most pass attempts for the Houston Oilers in a game, with 68 attempts against the Bills on November 1, 1964.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "George Blanda"
+   ],
+   "value": 68,
+   "dates": [
+    "1964-11-01"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Billy Volek"
+     ],
+     "value_1999plus": 60.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passes intercepted, career: George Blanda, 189",
+   "statmuse_text": "George Blanda has the most career intercepted passes for the Houston Oilers, with 189 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passes intercepted leaders (footballdb.com/teams/nfl/.../leaders/career-passing-interceptions)"
+   ],
+   "holders": [
+    "George Blanda"
+   ],
+   "value": 189,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "George Blanda"
+     ],
+     "value": 189.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, career: Eddie George, 10,009",
+   "statmuse_text": "Eddie George has the most career rushing yards for the Titans, with 10,009 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-yards)"
+   ],
+   "holders": [
+    "Eddie George"
+   ],
+   "value": 10009,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Eddie George"
+     ],
+     "value": 10009.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passes intercepted, season: George Blanda, 42 (1962)",
+   "statmuse_text": "George Blanda has the most intercepted passes for the Houston Oilers in a season, with 42 interceptions in 1962.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passes intercepted leaders (footballdb.com/teams/nfl/.../leaders/season-passing-interceptions)"
+   ],
+   "holders": [
+    "George Blanda"
+   ],
+   "value": 42,
+   "season": [
+    "1962"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "George Blanda"
+     ],
+     "value": 42.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Vince Young"
+     ],
+     "value_1999plus": 17.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, season: Derrick Henry, 2,027 (2020)",
+   "statmuse_text": "Derrick Henry has rushed for the most yards for the Titans in a season, with 2,027 yards in 2020.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-yards)"
+   ],
+   "holders": [
+    "Derrick Henry"
+   ],
+   "value": 2027,
+   "season": [
+    "2020"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Derrick Henry"
+     ],
+     "value": 2027.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, game: Derrick Henry, 250 (2021-01-03, vs Texans)",
+   "statmuse_text": "Derrick Henry has the most rushing yards for the Titans in a game, with 250 yards against the Texans on January 3, 2021.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Derrick Henry"
+   ],
+   "value": 250,
+   "dates": [
+    "2021-01-03"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Derrick Henry"
+     ],
+     "value": 250.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, career: Derrick Henry, 90",
+   "statmuse_text": "Derrick Henry has the most career rushing touchdowns for the Titans, with 90 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-touchdowns)"
+   ],
+   "holders": [
+    "Derrick Henry"
+   ],
+   "value": 90,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Derrick Henry"
+     ],
+     "value": 90.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, season: Earl Campbell, 19 (1979)",
+   "statmuse_text": "Earl Campbell has scored the most rushing touchdowns for the Houston Oilers in a season, with 19 touchdowns in 1979.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-touchdowns)"
+   ],
+   "holders": [
+    "Earl Campbell"
+   ],
+   "value": 19,
+   "season": [
+    "1979"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Earl Campbell"
+     ],
+     "value": 19.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Derrick Henry"
+     ],
+     "value_1999plus": 17.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, career: Eddie George, 2,733",
+   "statmuse_text": "Eddie George has the most career rush attempts for the Titans, with 2,733 carries.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing attempts leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-attempts)"
+   ],
+   "holders": [
+    "Eddie George"
+   ],
+   "value": 2733,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Eddie George"
+     ],
+     "value": 2733.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, game: Derrick Henry, Lorenzo White and Earl Campbell (tied), 4",
+   "statmuse_text": "Derrick Henry, Lorenzo White and Earl Campbell are tied for the most rushing touchdowns for the Titans in a game, with 4 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Derrick Henry",
+    "Lorenzo White",
+    "Earl Campbell"
+   ],
+   "value": 4,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Derrick Henry"
+     ],
+     "value": 4.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, career: Ernest Givins, 542",
+   "statmuse_text": "Ernest Givins has the most career receptions for the Houston Oilers, with 542 receptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receptions leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-receptions)"
+   ],
+   "holders": [
+    "Ernest Givins"
+   ],
+   "value": 542,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ernest Givins"
+     ],
+     "value": 542.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, season: Eddie George, 403 (2000)",
+   "statmuse_text": "Eddie George has the most carries for the Titans in a season, with 403 carries in 2000.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing attempts leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-attempts)"
+   ],
+   "holders": [
+    "Eddie George"
+   ],
+   "value": 403,
+   "season": [
+    "2000"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Eddie George"
+     ],
+     "value": 403.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, game: Earl Campbell, 39 (1981-10-11, vs Seahawks)",
+   "statmuse_text": "Earl Campbell has the most rush attempts for the Houston Oilers in a game, with 39 rush attempts against the Seahawks on October 11, 1981.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Earl Campbell"
+   ],
+   "value": 39,
+   "dates": [
+    "1981-10-11"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Tony Pollard"
+     ],
+     "value_1999plus": 37.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Earl Campbell",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 39.0,
+     "text": "Earl Campbell rushed the ball a career-high 39 times during the Houston Oilers 35-17 win against the Seattle Seahawks on October 11, 1981."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Earl Campbell player page, career highs (footballdb.com/players/earl-campbell-campbea01)",
+     "player": "Earl Campbell",
+     "value": 39.0,
+     "text": "Earl Campbell rushed the ball a career-high 39 times during the Houston Oilers 35-17 win against the Seattle Seahawks on October 11, 1981.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, season: Charley Hennigan, 101 (1964)",
+   "statmuse_text": "Charley Hennigan has made the most receptions for the Houston Oilers in a season, with 101 catches in 1964.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receptions leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-receptions)"
+   ],
+   "holders": [
+    "Charley Hennigan"
+   ],
+   "value": 101,
+   "season": [
+    "1964"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Charley Hennigan"
+     ],
+     "value": 101.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, career: Ernest Givins, 7,935",
+   "statmuse_text": "Ernest Givins has the most career receiving yards for the Houston Oilers, with 7,935.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receiving leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-yards)"
+   ],
+   "holders": [
+    "Ernest Givins"
+   ],
+   "value": 7935,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ernest Givins"
+     ],
+     "value": 7935.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, game: 4 players (Drew Bennett, Haywood Jeffires, Sid Blanks, ...), 13 (2004-12-19 / 1991-10-13 / 1964-09-12)",
+   "statmuse_text": "4 players are tied for the most receptions for the Titans in a game, with 13 catches. The first three are Drew Bennett on December 19, 2004, Haywood Jeffires on October 13, 1991 and Sid Blanks on September 12, 1964.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "4 players",
+    "Drew Bennett",
+    "Haywood Jeffires",
+    "Sid Blanks"
+   ],
+   "value": 13,
+   "dates": [
+    "2004-12-19",
+    "1991-10-13",
+    "1964-09-12"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Drew Bennett"
+     ],
+     "value": 13.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, season: Charley Hennigan, 1,746 (1961)",
+   "statmuse_text": "Charley Hennigan has the most receiving yards for the Houston Oilers in a season, with 1,746 in 1961.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receiving leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-yards)"
+   ],
+   "holders": [
+    "Charley Hennigan"
+   ],
+   "value": 1746,
+   "season": [
+    "1961"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Charley Hennigan"
+     ],
+     "value": 1746.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, career: Charley Hennigan, 51",
+   "statmuse_text": "Charley Hennigan has scored the most career receiving touchdowns for the Houston Oilers, with 51 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receiving touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-touchdowns)"
+   ],
+   "holders": [
+    "Charley Hennigan"
+   ],
+   "value": 51,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Charley Hennigan"
+     ],
+     "value": 51.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, game: Charley Hennigan, 272 (1961-10-13, vs Boston Patriots)",
+   "statmuse_text": "Charley Hennigan has the most receiving yards for the Houston Oilers in a game, with 272 against the Boston Patriots on October 13, 1961.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Wikipedia — Charley Hennigan (franchise records list)"
+   ],
+   "holders": [
+    "Charley Hennigan"
+   ],
+   "value": 272,
+   "dates": [
+    "1961-10-13"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Drew Bennett"
+     ],
+     "value_1999plus": 233.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Charley Hennigan",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 272.0,
+     "text": "Charley Hennigan gained a career-high 272 receiving yards during the Houston Oilers 31-31 tie against the Boston Patriots on October 13, 1961."
+    },
+    {
+     "source": "Wikipedia player article",
+     "player": "Charley Hennigan",
+     "result": "match",
+     "line": "Most Receiving Yds (game): 272"
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Charley Hennigan player page, career highs (footballdb.com/players/charley-hennigan-hennich02)",
+     "player": "Charley Hennigan",
+     "value": 272.0,
+     "text": "Charley Hennigan gained a career-high 272 receiving yards during the Houston Oilers 31-31 tie against the Boston Patriots on October 13, 1961.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "upgraded_by": "second-pass cross-check (FootballDB player pages / Wikipedia player articles)"
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, season: Bill Groman, 17 (1961)",
+   "statmuse_text": "Bill Groman has scored the most receiving touchdowns for the Houston Oilers in a season, with 17 touchdowns in 1961.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receiving touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-touchdowns)"
+   ],
+   "holders": [
+    "Bill Groman"
+   ],
+   "value": 17,
+   "season": [
+    "1961"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Bill Groman"
+     ],
+     "value": 17.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "A.J. Brown",
+      "Drew Bennett"
+     ],
+     "value_1999plus": 11.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most points scored, career: Al Del Greco, 1,060",
+   "statmuse_text": "Al Del Greco has scored the most career points for the Titans, with 1,060 points.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career scoring (points) leaders (footballdb.com/teams/nfl/.../leaders/career-scoring-points)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Al Del Greco"
+   ],
+   "value": 1060,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Al Del Greco"
+     ],
+     "value": 1060.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most points scored, season: Ryan Succop and Al Del Greco (tied), 136",
+   "statmuse_text": "Ryan Succop and Al Del Greco are tied for the most points for the Titans in a season, with 136 points.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season scoring (points) leaders (footballdb.com/teams/nfl/.../leaders/season-scoring-points)"
+   ],
+   "holders": [
+    "Ryan Succop",
+    "Al Del Greco"
+   ],
+   "value": 136,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Al Del Greco",
+      "Ryan Succop"
+     ],
+     "value": 136.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most total touchdowns, season: Earl Campbell, 19 (1979)",
+   "statmuse_text": "Earl Campbell has gotten the most total touchdowns for the Houston Oilers in a season, with 19 touchdowns in 1979.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season total touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-scoring-touchdowns)"
+   ],
+   "holders": [
+    "Earl Campbell"
+   ],
+   "value": 19,
+   "season": [
+    "1979"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Earl Campbell"
+     ],
+     "value": 19.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Derrick Henry"
+     ],
+     "value_1999plus": 18.0
+    }
+   ]
+  },
+  {
+   "section": "Kicking",
+   "text": "Most field goals made, career: Al Del Greco, 246",
+   "statmuse_text": "Al Del Greco has kicked the most career field goals for the Titans, with 246 field goals.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career field goals made leaders (footballdb.com/teams/nfl/.../leaders/career-fieldgoals-made)"
+   ],
+   "holders": [
+    "Al Del Greco"
+   ],
+   "value": 246,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Al Del Greco"
+     ],
+     "value": 246.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Rob Bironas"
+     ],
+     "value_1999plus": 239.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, game: 13 players (DeAndre Hopkins, Kenny Britt, Drew Bennett, ...), 3 (2023-10-29 / 2010-10-24 / 2004-12-13 / 2004-12-05)",
+   "statmuse_text": "13 players are tied for the most receiving touchdowns for the Titans in a game, with 3 touchdowns. The first three are DeAndre Hopkins on October 29, 2023, Kenny Britt on October 24, 2010 and Drew Bennett on December 13, 2004 and on December 5, 2004.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "13 players",
+    "DeAndre Hopkins",
+    "Kenny Britt",
+    "Drew Bennett"
+   ],
+   "value": 3,
+   "dates": [
+    "2023-10-29",
+    "2010-10-24",
+    "2004-12-13",
+    "2004-12-05"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "DeAndre Hopkins",
+      "Derrick Mason",
+      "Drew Bennett",
+      "Kenny Britt"
+     ],
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most total touchdowns, career: Derrick Henry, 93",
+   "statmuse_text": "Derrick Henry has gotten the most career total touchdowns for the Titans, with 93 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career total touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-scoring-touchdowns)",
+    "Computed from nflverse stats_player_week (regular-season career totals 1999–2026)"
+   ],
+   "holders": [
+    "Derrick Henry"
+   ],
+   "value": 93,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Derrick Henry"
+     ],
+     "value": 93.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Derrick Henry"
+     ],
+     "value": 93.0
+    }
+   ]
+  },
+  {
+   "section": "Kicking",
+   "text": "Most field goals made, season: Al Del Greco, 36 (1998)",
+   "statmuse_text": "Al Del Greco has kicked the most field goals for the Tennessee Oilers in a season, with 36 field goals in 1998.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season field goals made leaders (footballdb.com/teams/nfl/.../leaders/season-fieldgoals-made)"
+   ],
+   "holders": [
+    "Al Del Greco"
+   ],
+   "value": 36,
+   "season": [
+    "1998"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Al Del Greco"
+     ],
+     "value": 36.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Rob Bironas",
+      "Ryan Succop"
+     ],
+     "value_1999plus": 35.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, career (official since 1982): Ray Childress, 75.5",
+   "statmuse_text": "Ray Childress has the most career sacks for the Houston Oilers, with 75.5 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career defensive sacks leaders (footballdb.com/teams/nfl/.../leaders/career-defense-sacks)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Ray Childress"
+   ],
+   "value": 75.5,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ray Childress"
+     ],
+     "value": 75.5
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Jurrell Casey"
+     ],
+     "value_1999plus": 51.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, season (official since 1982): William Fuller, 15 (1991)",
+   "statmuse_text": "William Fuller has the most sacks for the Houston Oilers in a season, with 15 sacks in 1991.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season defensive sacks leaders (footballdb.com/teams/nfl/.../leaders/season-defense-sacks)"
+   ],
+   "holders": [
+    "William Fuller"
+   ],
+   "value": 15,
+   "season": [
+    "1991"
+   ],
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "William Fuller"
+     ],
+     "value": 15.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Jevon Kearse"
+     ],
+     "value_1999plus": 14.5
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, game (official since 1982): William Fuller, 4 (1993-11-28, vs Steelers)",
+   "statmuse_text": "William Fuller has the most sacks for the Houston Oilers in a game, with 4 sacks against the Steelers on November 28, 1993.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "William Fuller"
+   ],
+   "value": 4,
+   "dates": [
+    "1993-11-28"
+   ],
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Jason Jones"
+     ],
+     "value_1999plus": 3.5
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "William Fuller",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 4.0,
+     "text": "William Fuller had a career-high 4.0 sacks during the Houston Oilers 23-3 win against the Pittsburgh Steelers on November 28, 1993."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — William Fuller player page, career highs (footballdb.com/players/william-fuller-fullewi01)",
+     "player": "William Fuller",
+     "value": 4.0,
+     "text": "William Fuller had a career-high 4.0 sacks during the Houston Oilers 23-3 win against the Pittsburgh Steelers on November 28, 1993.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, career: Jim Norton, 45",
+   "statmuse_text": "Jim Norton has caught the most career interceptions for the Houston Oilers, with 45 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career defensive interceptions leaders (footballdb.com/teams/nfl/.../leaders/career-defense-interceptions)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Jim Norton"
+   ],
+   "value": 45,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jim Norton"
+     ],
+     "value": 45.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Kevin Byard"
+     ],
+     "value_1999plus": 27.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, career (official since 1994): Keith Bulluck, 1,043",
+   "statmuse_text": "Keith Bulluck has the most career combined tackles for the Titans, with 1,043 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Keith Bulluck"
+   ],
+   "value": 1043,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Keith Bulluck"
+     ],
+     "value": 840.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Keith Bulluck",
+     "result": "value differs",
+     "value": 1078.0
+    }
+   ],
+   "player_page_notes": [
+    {
+     "player": "Keith Bulluck",
+     "statmuse": 1043,
+     "footballdb_player_page": 1078.0,
+     "note": "Player-page total differs from the listed record (possible stat-definition or playoff-coverage difference). Not treated as a confirmed disagreement."
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, season: Mike Reinfeldt and Fred Glick (tied), 12",
+   "statmuse_text": "Mike Reinfeldt and Fred Glick are tied for the most interceptions for the Houston Oilers in a season, with 12 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season defensive interceptions leaders (footballdb.com/teams/nfl/.../leaders/season-defense-interceptions)"
+   ],
+   "holders": [
+    "Mike Reinfeldt",
+    "Fred Glick"
+   ],
+   "value": 12,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Fred Glick",
+      "Mike Reinfeldt"
+     ],
+     "value": 12.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Kevin Byard"
+     ],
+     "value_1999plus": 8.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, game: 10 players (Amani Hooker on November 1, Kevin Byard III, Keith Bulluck, ...), 3 (2017-10-22 / 2007-09-24)",
+   "statmuse_text": "10 players are tied for the most interceptions for the Titans in a game, with 3 interceptions. The first three are Amani Hooker on November 1, Kevin Byard III on October 22, 2017 and Keith Bulluck on September 24, 2007.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "10 players",
+    "Amani Hooker on November 1",
+    "Kevin Byard III",
+    "Keith Bulluck"
+   ],
+   "value": 3,
+   "dates": [
+    "2017-10-22",
+    "2007-09-24"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Amani Hooker",
+      "Keith Bulluck",
+      "Kevin Byard",
+      "Samari Rolle"
+     ],
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, season (official since 1994): Cedric Gray, 164 (2025)",
+   "statmuse_text": "Cedric Gray has the most combined tackles for the Titans in a season, with 164 tackles in 2025.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Cedric Gray"
+   ],
+   "value": 164,
+   "season": [
+    "2025"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Cedric Gray"
+     ],
+     "value": 161.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most solo tackles, career (official since 1994): Keith Bulluck, 763",
+   "statmuse_text": "Keith Bulluck has made the most career tackles for the Titans, with 763 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Keith Bulluck"
+   ],
+   "value": 763,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Keith Bulluck"
+     ],
+     "value": 551.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Keith Bulluck",
+     "result": "value differs",
+     "value": 790.0
+    }
+   ],
+   "player_page_notes": [
+    {
+     "player": "Keith Bulluck",
+     "statmuse": 763,
+     "footballdb_player_page": 790.0,
+     "note": "Player-page total differs from the listed record (possible stat-definition or playoff-coverage difference). Not treated as a confirmed disagreement."
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, game (official since 1994): Michael Griffin and Brad Kassell (tied), 18",
+   "statmuse_text": "Michael Griffin and Brad Kassell are tied for the most combined tackles for the Titans in a game, with 18 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Michael Griffin",
+    "Brad Kassell"
+   ],
+   "value": 18,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Akeem Ayers"
+     ],
+     "value": 17.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most solo tackles, season (official since 1994): Stephen Tulloch, 111 (2010)",
+   "statmuse_text": "Stephen Tulloch has the most tackles for the Titans in a season, with 111 tackles in 2010.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Stephen Tulloch"
+   ],
+   "value": 111,
+   "season": [
+    "2010"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Cedric Gray"
+     ],
+     "value": 94.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Stephen Tulloch",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 111.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Stephen Tulloch player page, regular-season stats (footballdb.com/players/stephen-tulloch-tullost01)",
+     "player": "Stephen Tulloch",
+     "value": 111.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most forced fumbles, career (official since 1994): Kyle Vanden Bosch and Keith Bulluck (tied), 14",
+   "statmuse_text": "Kyle Vanden Bosch and Keith Bulluck are tied for the most career forced fumbles for the Titans, with 14 forced fumbles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Kyle Vanden Bosch",
+    "Keith Bulluck"
+   ],
+   "value": 14,
+   "notes": [
+    "Forced fumbles became an official NFL statistic in 1994."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "higher value in nflverse",
+     "leader": [
+      "Jevon Kearse"
+     ],
+     "value": 20.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Kyle Vanden Bosch",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 14.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Keith Bulluck",
+     "result": "value differs",
+     "value": 15.0
+    }
+   ],
+   "disagreements": [
+    {
+     "team": "TEN",
+     "record": "Most forced fumbles, career (official since 1994)",
+     "statmuse": "Kyle Vanden Bosch, Keith Bulluck 14",
+     "other_source": "nflverse Jevon Kearse 20 (regular-season career totals 1999–2026)",
+     "handling": "nflverse shows a higher value. Kept StatMuse value; flagged for review."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Kyle Vanden Bosch player page, regular-season stats (footballdb.com/players/kyle-vanden-bosch-vandeky01)",
+     "player": "Kyle Vanden Bosch",
+     "value": 14.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "player_page_notes": [
+    {
+     "player": "Keith Bulluck",
+     "statmuse": 14,
+     "footballdb_player_page": 15.0,
+     "note": "Player-page total differs from the listed record (possible stat-definition or playoff-coverage difference). Not treated as a confirmed disagreement."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing yards, playoffs: Warren Moon, 2,578",
+   "statmuse_text": "Warren Moon has the most career passing yards for the Houston Oilers in the playoffs, with 2,578 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Wikipedia — Warren Moon (franchise records list)"
+   ],
+   "holders": [
+    "Warren Moon"
+   ],
+   "value": 2578,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Steve McNair"
+     ],
+     "value_1999plus": 1591.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Warren Moon",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 2578.0
+    },
+    {
+     "source": "Wikipedia player article",
+     "player": "Warren Moon",
+     "result": "match",
+     "line": "Most Passing Yards (playoff career): 2,578"
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Warren Moon player page, postseason stats (footballdb.com/players/warren-moon-moonwa01)",
+     "player": "Warren Moon",
+     "value": 2578.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "upgraded_by": "second-pass cross-check (FootballDB player pages / Wikipedia player articles)"
+  },
+  {
+   "section": "Defense",
+   "text": "Most forced fumbles, season (official since 1994): Keith Bulluck, 5 (2003)",
+   "statmuse_text": "Keith Bulluck has the most forced fumbles for the Titans in a season, with 5 forced fumbles in 2003.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Keith Bulluck"
+   ],
+   "value": 5,
+   "season": [
+    "2003"
+   ],
+   "notes": [
+    "Forced fumbles became an official NFL statistic in 1994."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "higher value in nflverse",
+     "leader": [
+      "Jevon Kearse"
+     ],
+     "value": 7.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Keith Bulluck",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 5.0
+    }
+   ],
+   "disagreements": [
+    {
+     "team": "TEN",
+     "record": "Most forced fumbles, season (official since 1994)",
+     "statmuse": "Keith Bulluck 5",
+     "other_source": "nflverse Jevon Kearse 7 (regular seasons 1999–2026)",
+     "handling": "nflverse shows a higher value. Kept StatMuse value; flagged for review."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Keith Bulluck player page, regular-season stats (footballdb.com/players/keith-bulluck-bulluke01)",
+     "player": "Keith Bulluck",
+     "value": 5.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing yards, playoff game: Warren Moon, 371 (1993-01-03, vs Bills)",
+   "statmuse_text": "Warren Moon has the most passing yards for the Houston Oilers in a playoff game, with 371 yards in the 1992 AFC Wild Card game against the Bills on January 3, 1993.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Wikipedia — Warren Moon (franchise records list)"
+   ],
+   "holders": [
+    "Warren Moon"
+   ],
+   "value": 371,
+   "dates": [
+    "1993-01-03"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Steve McNair"
+     ],
+     "value_1999plus": 338.0
+    },
+    {
+     "source": "Wikipedia player article",
+     "player": "Warren Moon",
+     "result": "match",
+     "line": "Most Passing Yards (playoff game): 371 (1993-01-03 @BUF)"
+    }
+   ],
+   "upgraded_by": "second-pass cross-check (FootballDB player pages / Wikipedia player articles)"
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing touchdowns, playoffs: Warren Moon, 15",
+   "statmuse_text": "Warren Moon has the most career passing touchdowns for the Houston Oilers in the playoffs, with 15 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Wikipedia — Warren Moon (franchise records list)"
+   ],
+   "holders": [
+    "Warren Moon"
+   ],
+   "value": 15,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Ryan Tannehill"
+     ],
+     "value_1999plus": 7.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Warren Moon",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 15.0
+    },
+    {
+     "source": "Wikipedia player article",
+     "player": "Warren Moon",
+     "result": "match",
+     "line": "Most Passing TDs (playoff career): 15"
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Warren Moon player page, postseason stats (footballdb.com/players/warren-moon-moonwa01)",
+     "player": "Warren Moon",
+     "value": 15.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "upgraded_by": "second-pass cross-check (FootballDB player pages / Wikipedia player articles)"
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing yards, playoffs: Eddie George, 776",
+   "statmuse_text": "Eddie George has rushed for the most career yards for the Titans in the playoffs, with 776 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Eddie George"
+   ],
+   "value": 776,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Eddie George"
+     ],
+     "value": 776.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing yards, playoff game: Derrick Henry, 195 (2020-01-11, vs Ravens)",
+   "statmuse_text": "Derrick Henry has rushed for the most yards for the Titans in a playoff game, with 195 yards in the 2019 AFC divisional game against the Ravens on January 11, 2020.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff games 1999–2026)"
+   ],
+   "holders": [
+    "Derrick Henry"
+   ],
+   "value": 195,
+   "dates": [
+    "2020-01-11"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Derrick Henry"
+     ],
+     "value": 195.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing touchdowns, playoffs: Steve McNair, 6",
+   "statmuse_text": "Steve McNair has the most career rushing touchdowns for the Titans in the playoffs, with 6 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Steve McNair"
+   ],
+   "value": 6,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Steve McNair"
+     ],
+     "value": 6.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receptions, playoffs: Ernest Givins, 60",
+   "statmuse_text": "Ernest Givins has made the most career receptions for the Houston Oilers in the playoffs, with 60 catches.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Ernest Givins"
+   ],
+   "value": 60,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Frank Wycheck"
+     ],
+     "value_1999plus": 37.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Ernest Givins",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 60.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Ernest Givins player page, postseason stats (footballdb.com/players/ernest-givins-giviner01)",
+     "player": "Ernest Givins",
+     "value": 60.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving yards, playoffs: Ernest Givins, 774",
+   "statmuse_text": "Ernest Givins has the most career receiving yards for the Houston Oilers in the playoffs, with 774.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Ernest Givins"
+   ],
+   "value": 774,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Frank Wycheck"
+     ],
+     "value_1999plus": 313.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Ernest Givins",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 774.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Ernest Givins player page, postseason stats (footballdb.com/players/ernest-givins-giviner01)",
+     "player": "Ernest Givins",
+     "value": 774.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving touchdowns, playoffs: Ernest Givins, 8",
+   "statmuse_text": "Ernest Givins has the most career receiving touchdowns for the Houston Oilers in the playoffs, with 8 touchdowns.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Ernest Givins"
+   ],
+   "value": 8,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Corey Davis"
+     ],
+     "value_1999plus": 3.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Ernest Givins",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 8.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Ernest Givins player page, postseason stats (footballdb.com/players/ernest-givins-giviner01)",
+     "player": "Ernest Givins",
+     "value": 8.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving yards, playoff game: A.J. Brown, 142 (2022-01-22, vs Bengals)",
+   "statmuse_text": "A.J. Brown has the most receiving yards for the Titans in a playoff game, with 142 in the 2021 AFC divisional game against the Bengals on January 22, 2022.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff games 1999–2026)"
+   ],
+   "holders": [
+    "A.J. Brown"
+   ],
+   "value": 142,
+   "dates": [
+    "2022-01-22"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "A.J. Brown"
+     ],
+     "value": 142.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Defense",
+   "text": "Most sacks, playoffs (official since 1982): Harold Landry III, 4.5",
+   "statmuse_text": "Harold Landry III has the most career sacks for the Titans in the playoffs, with 4.5 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Harold Landry III"
+   ],
+   "value": 4.5,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Harold Landry III"
+     ],
+     "value": 4.5
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Defense",
+   "text": "Most interceptions, playoffs: Vernon Perry, 6",
+   "statmuse_text": "Vernon Perry has caught the most career interceptions for the Houston Oilers in the playoffs, with 6 interceptions.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Vernon Perry"
+   ],
+   "value": 6,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Samari Rolle"
+     ],
+     "value_1999plus": 2.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Vernon Perry",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 6.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Vernon Perry player page, postseason stats (footballdb.com/players/vernon-perry-perryve01)",
+     "player": "Vernon Perry",
+     "value": 6.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a passing touchdown: Steve McNair, 23 consecutive games (2001-10-14 to 2002-11-17)",
+   "statmuse_text": "Steve McNair has the longest streak of 1+ passing touchdowns since 1950 at 23 consecutive appearances from October 14, 2001 to November 17, 2002. The streak ended on November 24, 2002 at Baltimore.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "Steve McNair"
+   ],
+   "value": 23,
+   "dates": [
+    "2001-10-14",
+    "2002-11-17"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "Steve McNair"
+     ],
+     "value": 23,
+     "span": {
+      "Steve McNair": [
+       "2001-10-14",
+       "2002-11-17"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a receiving touchdown: Bill Groman, 8 consecutive games (1961-10-01 to 1961-11-19)",
+   "statmuse_text": "Bill Groman has the longest streak of 1+ receiving touchdowns since 1960 at 8 consecutive appearances from October 1, 1961 to November 19, 1961. The streak ended on November 26, 1961 vs Denver.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Bill Groman"
+   ],
+   "value": 8,
+   "dates": [
+    "1961-10-01",
+    "1961-11-19"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 5,
+     "reg_holders": [
+      "A.J. Brown",
+      "Kenny Britt"
+     ],
+     "incl_post_best": 5
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with an interception: Fred Glick and Pete Jaquess (tied), 5 consecutive games",
+   "statmuse_text": "Fred Glick and Pete Jaquess are tied for the longest streak of 1+ interceptions since 1960 at 5 consecutive appearances.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Fred Glick",
+    "Pete Jaquess"
+   ],
+   "value": 5,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 4,
+     "reg_holders": [
+      "Michael Griffin"
+     ],
+     "incl_post_best": 4
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a rushing touchdown: Earl Campbell, 6 consecutive games (1983-09-04 to 1983-10-16) [player missed 1 team game(s) during the streak]",
+   "statmuse_text": "Earl Campbell has the longest streak of 1+ rushing touchdowns since 1960 at 6 consecutive appearances from September 4, 1983 to October 16, 1983, missing 1 team game. The streak ended on October 23, 1983 vs Kansas City.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Earl Campbell"
+   ],
+   "value": 6,
+   "dates": [
+    "1983-09-04",
+    "1983-10-16"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 5,
+     "reg_holders": [
+      "DeMarco Murray",
+      "Derrick Henry"
+     ],
+     "incl_post_best": 5
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a sack (since 1982): Jevon Kearse, 8 consecutive games (1999-11-14 to 2000-01-02)",
+   "statmuse_text": "Jevon Kearse has the longest streak of 1+ sacks since 1982 at 8 consecutive appearances from November 14, 1999 to January 2, 2000. The streak ended on September 3, 2000 at Buffalo with 0.5 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "Jevon Kearse"
+   ],
+   "value": 8,
+   "dates": [
+    "1999-11-14",
+    "2000-01-02"
+   ],
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "Jevon Kearse"
+     ],
+     "value": 8,
+     "span": {
+      "Jevon Kearse": [
+       "1999-11-14",
+       "2000-01-02"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season winning streak: 13 games (2007-12-16 to 2008-11-16)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season home winning streak (non-neutral): 12 games (1999-09-12 to 2000-11-05)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest playoff winning streak: 3 games (2000-01-08 to 2000-01-23)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season losing streak: 18 games (1972-10-09 to 1973-10-28)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Records",
+   "text": "Most points scored, season (regular season): 513 points (1961)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Records",
+   "text": "Most regular-season wins, season: 13-3 (1999)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  }
+ ]
+}

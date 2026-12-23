@@ -1,8 +1,8 @@
 {
  "meta": {
   "source": "ESPN public API (site.api.espn.com) \u2014 teams, depthcharts, roster, injuries",
-  "fetched_at_ct": "Oct 19, 2026 12:31 AM CT",
-  "fetched_at_utc": "2026-10-19T05:31:47.369377+00:00",
+  "fetched_at_ct": "Dec 23, 2026 04:19 PM CT",
+  "fetched_at_utc": "2026-12-23T22:19:13.034480+00:00",
   "season": "2026"
  },
  "depth": [
@@ -27,18 +27,10 @@
        "rank": null,
        "pos": "LDE",
        "jersey": "94",
-       "injuries": []
-      },
-      {
-       "id": "4699802",
-       "name": "Sabastian Harsh",
-       "rank": null,
-       "pos": "LDE",
-       "jersey": "54",
        "injuries": [
         {
-         "status": "Out",
-         "date": "2026-10-18T12:03Z"
+         "status": "Injured Reserve",
+         "date": "2026-12-22T00:59Z"
         }
        ]
       },
@@ -51,7 +43,7 @@
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-08-26T00:42Z"
+         "date": "2026-12-22T20:26Z"
         }
        ]
       }
@@ -67,7 +59,12 @@
        "rank": null,
        "pos": "LDT",
        "jersey": "72",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T00:52Z"
+        }
+       ]
       },
       {
        "id": "4870893",
@@ -78,11 +75,19 @@
        "injuries": []
       },
       {
-       "id": "4360189",
-       "name": "Logan Hall",
+       "id": "4046716",
+       "name": "Naquan Jones",
        "rank": null,
        "pos": "LDT",
-       "jersey": "96",
+       "jersey": "91",
+       "injuries": []
+      },
+      {
+       "id": "4362910",
+       "name": "Jaden Crumedy",
+       "rank": null,
+       "pos": "LDT",
+       "jersey": "95",
        "injuries": []
       }
      ]
@@ -92,6 +97,14 @@
      "name": "RDT",
      "athletes": [
       {
+       "id": "4372030",
+       "name": "Christian Barmore",
+       "rank": null,
+       "pos": "RDT",
+       "jersey": "58",
+       "injuries": []
+      },
+      {
        "id": "2970204",
        "name": "Sheldon Rankins",
        "rank": null,
@@ -100,12 +113,17 @@
        "injuries": []
       },
       {
-       "id": "4362910",
-       "name": "Jaden Crumedy",
+       "id": "4360189",
+       "name": "Logan Hall",
        "rank": null,
        "pos": "RDT",
-       "jersey": "95",
-       "injuries": []
+       "jersey": "96",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T12:23Z"
+        }
+       ]
       },
       {
        "id": "2969921",
@@ -175,53 +193,39 @@
      "name": "WLB",
      "athletes": [
       {
-       "id": "4426350",
-       "name": "Henry To'oTo'o",
+       "id": "4033812",
+       "name": "Jake Hansen",
        "rank": null,
        "pos": "WLB",
-       "jersey": "39",
+       "jersey": "35",
        "injuries": []
       },
       {
-       "id": "4427479",
-       "name": "Jamal Hill",
+       "id": "4051069",
+       "name": "Caleb Johnson",
        "rank": null,
        "pos": "WLB",
-       "jersey": "56",
+       "jersey": "47",
        "injuries": []
       },
       {
-       "id": "3071353",
-       "name": "E.J. Speed",
+       "id": "4241250",
+       "name": "Jake Hummel",
        "rank": null,
        "pos": "WLB",
-       "jersey": "45",
+       "jersey": "33",
        "injuries": [
         {
-         "status": "Out",
-         "date": "2026-08-31T17:01Z"
+         "status": "Injured Reserve",
+         "date": "2026-12-05T19:54Z"
         }
        ]
-      }
-     ]
-    },
-    {
-     "pos": "MLB",
-     "name": "MLB",
-     "athletes": [
-      {
-       "id": "3919117",
-       "name": "Azeez Al-Shaair",
-       "rank": null,
-       "pos": "MLB",
-       "jersey": "0",
-       "injuries": []
       },
       {
        "id": "4687188",
        "name": "K.C. Ossai",
        "rank": null,
-       "pos": "MLB",
+       "pos": "WLB",
        "jersey": "52",
        "injuries": [
         {
@@ -233,17 +237,49 @@
      ]
     },
     {
+     "pos": "MLB",
+     "name": "MLB",
+     "athletes": [
+      {
+       "id": "4426350",
+       "name": "Henry To'oTo'o",
+       "rank": null,
+       "pos": "MLB",
+       "jersey": "39",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-20T20:49Z"
+        }
+       ]
+      },
+      {
+       "id": "4241394",
+       "name": "Kenneth Murray Jr.",
+       "rank": null,
+       "pos": "MLB",
+       "jersey": "50",
+       "injuries": []
+      },
+      {
+       "id": "3919117",
+       "name": "Azeez Al-Shaair",
+       "rank": null,
+       "pos": "MLB",
+       "jersey": "0",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-01T00:22Z"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "pos": "SLB",
      "name": "SLB",
      "athletes": [
-      {
-       "id": "4033812",
-       "name": "Jake Hansen",
-       "rank": null,
-       "pos": "SLB",
-       "jersey": "35",
-       "injuries": []
-      },
       {
        "id": "4837286",
        "name": "Wade Woodaz",
@@ -253,15 +289,23 @@
        "injuries": []
       },
       {
-       "id": "4241250",
-       "name": "Jake Hummel",
+       "id": "4361707",
+       "name": "Chad Muma",
        "rank": null,
        "pos": "SLB",
-       "jersey": "33",
+       "jersey": "49",
+       "injuries": []
+      },
+      {
+       "id": "3071353",
+       "name": "E.J. Speed",
+       "rank": null,
+       "pos": "SLB",
+       "jersey": "45",
        "injuries": [
         {
-         "status": "Injured Reserve",
-         "date": "2026-09-26T17:52Z"
+         "status": "Out",
+         "date": "2026-08-31T17:01Z"
         }
        ]
       }
@@ -280,25 +324,12 @@
        "injuries": []
       },
       {
-       "id": "4037584",
-       "name": "Bryce Hall",
-       "rank": null,
-       "pos": "LCB",
-       "jersey": "34",
-       "injuries": []
-      },
-      {
        "id": "4594277",
        "name": "Jaylin Smith",
        "rank": null,
        "pos": "LCB",
        "jersey": "22",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-10-07T00:29Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -312,19 +343,14 @@
        "rank": null,
        "pos": "SS",
        "jersey": "6",
-       "injuries": [
-        {
-         "status": "Questionable",
-         "date": "2026-10-18T15:33Z"
-        }
-       ]
+       "injuries": []
       },
       {
-       "id": "4685518",
-       "name": "Kamari Ramsey",
+       "id": "3116679",
+       "name": "M.J. Stewart",
        "rank": null,
        "pos": "SS",
-       "jersey": "27",
+       "jersey": "29",
        "injuries": []
       }
      ]
@@ -342,11 +368,11 @@
        "injuries": []
       },
       {
-       "id": "3116679",
-       "name": "M.J. Stewart",
+       "id": "4685518",
+       "name": "Kamari Ramsey",
        "rank": null,
        "pos": "FS",
-       "jersey": "29",
+       "jersey": "27",
        "injuries": []
       }
      ]
@@ -361,14 +387,6 @@
        "rank": null,
        "pos": "RCB",
        "jersey": "3",
-       "injuries": []
-      },
-      {
-       "id": "4240059",
-       "name": "Ja'Marcus Ingram",
-       "rank": null,
-       "pos": "RCB",
-       "jersey": "20",
        "injuries": []
       },
       {
@@ -391,12 +409,7 @@
        "rank": null,
        "pos": "NB",
        "jersey": "5",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T12:03Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     }
@@ -452,19 +465,11 @@
      "name": "PR",
      "athletes": [
       {
-       "id": "4586312",
-       "name": "Jaylin Noel",
+       "id": "4372716",
+       "name": "Nikko Remigio",
        "rank": null,
        "pos": "PR",
-       "jersey": "13",
-       "injuries": []
-      },
-      {
-       "id": "3134448",
-       "name": "Tremon Smith",
-       "rank": null,
-       "pos": "PR",
-       "jersey": "11",
+       "jersey": "88",
        "injuries": []
       },
       {
@@ -475,8 +480,29 @@
        "jersey": "1",
        "injuries": [
         {
+         "status": "Questionable",
+         "date": "2026-12-23T00:47Z"
+        }
+       ]
+      },
+      {
+       "id": "3134448",
+       "name": "Tremon Smith",
+       "rank": null,
+       "pos": "PR",
+       "jersey": "11",
+       "injuries": []
+      },
+      {
+       "id": "4586312",
+       "name": "Jaylin Noel",
+       "rank": null,
+       "pos": "PR",
+       "jersey": "13",
+       "injuries": [
+        {
          "status": "Injured Reserve",
-         "date": "2026-10-15T21:43Z"
+         "date": "2026-10-28T22:30Z"
         }
        ]
       }
@@ -487,11 +513,11 @@
      "name": "KR",
      "athletes": [
       {
-       "id": "4586312",
-       "name": "Jaylin Noel",
+       "id": "4372716",
+       "name": "Nikko Remigio",
        "rank": null,
        "pos": "KR",
-       "jersey": "13",
+       "jersey": "88",
        "injuries": []
       },
       {
@@ -517,6 +543,19 @@
        "pos": "KR",
        "jersey": "19",
        "injuries": []
+      },
+      {
+       "id": "4586312",
+       "name": "Jaylin Noel",
+       "rank": null,
+       "pos": "KR",
+       "jersey": "13",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-10-28T22:30Z"
+        }
+       ]
       }
      ]
     },
@@ -552,12 +591,17 @@
        "injuries": []
       },
       {
-       "id": "4686422",
-       "name": "Xavier Hutchinson",
+       "id": "4366031",
+       "name": "Tank Dell",
        "rank": null,
        "pos": "WR1",
-       "jersey": "19",
-       "injuries": []
+       "jersey": "1",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T00:47Z"
+        }
+       ]
       },
       {
        "id": "4877706",
@@ -579,11 +623,19 @@
      "name": "WR2",
      "athletes": [
       {
-       "id": "4432708",
-       "name": "Marvin Harrison Jr.",
+       "id": "4686422",
+       "name": "Xavier Hutchinson",
        "rank": null,
        "pos": "WR2",
-       "jersey": "18",
+       "jersey": "19",
+       "injuries": []
+      },
+      {
+       "id": "4429022",
+       "name": "Kayshon Boutte",
+       "rank": null,
+       "pos": "WR2",
+       "jersey": "14",
        "injuries": []
       },
       {
@@ -592,7 +644,12 @@
        "rank": null,
        "pos": "WR2",
        "jersey": "13",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-10-28T22:30Z"
+        }
+       ]
       }
      ]
     },
@@ -601,25 +658,20 @@
      "name": "WR3",
      "athletes": [
       {
-       "id": "4429022",
-       "name": "Kayshon Boutte",
+       "id": "4432708",
+       "name": "Marvin Harrison Jr.",
        "rank": null,
        "pos": "WR3",
-       "jersey": "14",
+       "jersey": "18",
        "injuries": []
       },
       {
-       "id": "4366031",
-       "name": "Tank Dell",
+       "id": "4372716",
+       "name": "Nikko Remigio",
        "rank": null,
        "pos": "WR3",
-       "jersey": "1",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-10-15T21:43Z"
-        }
-       ]
+       "jersey": "88",
+       "injuries": []
       }
      ]
     },
@@ -636,15 +688,31 @@
        "injuries": []
       },
       {
+       "id": "3043109",
+       "name": "Trent Brown",
+       "rank": null,
+       "pos": "LT",
+       "jersey": "77",
+       "injuries": []
+      },
+      {
        "id": "4428656",
        "name": "Nate Thomas",
        "rank": null,
        "pos": "LT",
        "jersey": "78",
+       "injuries": []
+      },
+      {
+       "id": "4432699",
+       "name": "Blake Fisher",
+       "rank": null,
+       "pos": "LT",
+       "jersey": "57",
        "injuries": [
         {
-         "status": "Out",
-         "date": "2026-10-18T12:03Z"
+         "status": "Injured Reserve",
+         "date": "2026-12-16T01:54Z"
         }
        ]
       }
@@ -660,6 +728,14 @@
        "rank": null,
        "pos": "LG",
        "jersey": "66",
+       "injuries": []
+      },
+      {
+       "id": "4880873",
+       "name": "Febechi Nwaiwu",
+       "rank": null,
+       "pos": "LG",
+       "jersey": "64",
        "injuries": []
       },
       {
@@ -720,6 +796,19 @@
        "rank": null,
        "pos": "RG",
        "jersey": "69",
+       "injuries": [
+        {
+         "status": "Doubtful",
+         "date": "2026-12-22T20:05Z"
+        }
+       ]
+      },
+      {
+       "id": "4880873",
+       "name": "Febechi Nwaiwu",
+       "rank": null,
+       "pos": "RG",
+       "jersey": "64",
        "injuries": []
       },
       {
@@ -729,19 +818,6 @@
        "pos": "RG",
        "jersey": "75",
        "injuries": []
-      },
-      {
-       "id": "4880873",
-       "name": "Febechi Nwaiwu",
-       "rank": null,
-       "pos": "RG",
-       "jersey": "64",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T12:03Z"
-        }
-       ]
       }
      ]
     },
@@ -750,32 +826,19 @@
      "name": "RT",
      "athletes": [
       {
-       "id": "3043109",
-       "name": "Trent Brown",
-       "rank": null,
-       "pos": "RT",
-       "jersey": "77",
-       "injuries": []
-      },
-      {
        "id": "3121595",
        "name": "Braden Smith",
        "rank": null,
        "pos": "RT",
        "jersey": "71",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T12:03Z"
-        }
-       ]
+       "injuries": []
       },
       {
-       "id": "4432699",
-       "name": "Blake Fisher",
+       "id": "3043109",
+       "name": "Trent Brown",
        "rank": null,
        "pos": "RT",
-       "jersey": "57",
+       "jersey": "77",
        "injuries": []
       },
       {
@@ -788,6 +851,19 @@
         {
          "status": "Injured Reserve",
          "date": "2026-09-02T00:13Z"
+        }
+       ]
+      },
+      {
+       "id": "4432699",
+       "name": "Blake Fisher",
+       "rank": null,
+       "pos": "RT",
+       "jersey": "57",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-16T01:54Z"
         }
        ]
       }
@@ -841,6 +917,19 @@
        "injuries": []
       },
       {
+       "id": "4695705",
+       "name": "Marlin Klein",
+       "rank": null,
+       "pos": "TE",
+       "jersey": "83",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T01:09Z"
+        }
+       ]
+      },
+      {
        "id": "3843945",
        "name": "Foster Moreau",
        "rank": null,
@@ -863,19 +952,6 @@
        "pos": "TE",
        "jersey": "9",
        "injuries": []
-      },
-      {
-       "id": "4695705",
-       "name": "Marlin Klein",
-       "rank": null,
-       "pos": "TE",
-       "jersey": "83",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T12:03Z"
-        }
-       ]
       }
      ]
     },
@@ -883,19 +959,6 @@
      "pos": "RB",
      "name": "RB",
      "athletes": [
-      {
-       "id": "4035538",
-       "name": "David Montgomery",
-       "rank": null,
-       "pos": "RB",
-       "jersey": "32",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T12:03Z"
-        }
-       ]
-      },
       {
        "id": "4429059",
        "name": "Woody Marks",
@@ -905,19 +968,11 @@
        "injuries": []
       },
       {
-       "id": "4429939",
-       "name": "Jawhar Jordan",
+       "id": "4362478",
+       "name": "Emari Demercado",
        "rank": null,
        "pos": "RB",
-       "jersey": "25",
-       "injuries": []
-      },
-      {
-       "id": "2983509",
-       "name": "Dare Ogunbowale",
-       "rank": null,
-       "pos": "RB",
-       "jersey": "23",
+       "jersey": "21",
        "injuries": []
       },
       {
@@ -932,6 +987,19 @@
          "date": "2026-10-03T00:35Z"
         }
        ]
+      },
+      {
+       "id": "4035538",
+       "name": "David Montgomery",
+       "rank": null,
+       "pos": "RB",
+       "jersey": "32",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-09T16:55Z"
+        }
+       ]
       }
      ]
     }
@@ -940,93 +1008,23 @@
  ],
  "injuries": [
   {
-   "id": "643237",
-   "name": "Dalton Schultz",
-   "pos": "TE",
-   "status": "Active",
-   "date": "2026-10-19T03:23Z",
-   "shortComment": "Schultz caught four of six targets for 33 yards in Sunday's 34-31 win over the Jaguars.",
-   "longComment": "Schultz actually led the team with his six targets, but C.J. Stroud spread the ball around to 10 different pass catchers on a day he attempted 34 passes. Schultz has been held to 35 yards or fewer in five of six games this season and has yet to visit the end zone. He's a low-floor, low-ceiling fantasy bet ahead of next Sunday's date with the Giants.",
-   "details": null
-  },
-  {
-   "id": "643204",
-   "name": "Jawhar Jordan",
+   "id": "654792",
+   "name": "Emari Demercado",
    "pos": "RB",
    "status": "Active",
-   "date": "2026-10-19T01:07Z",
-   "shortComment": "Jordan rushed six times for 43 yards and a touchdown in Sunday's 34-31 win over the Jaguars. He added one catch for seven yards on one target.",
-   "longComment": "With David Montgomery (groin) out, Jordan was called up from the practice squad for Sunday's game and logged 14 offensive snaps behind Woody Marks' 49 out of the backfield. Jordan's big play was a 25-yard touchdown scamper in the third quarter that gave Houston a 31-21 lead. Montgomery is considered week-to-week, so Jordan could again play a significant role behind Marks next Sunday against the Giants.",
+   "date": "2026-12-23T01:52Z",
+   "shortComment": "Demercado played three snaps on special teams and didn't show up in the box score otherwise during the Texans' 16-10 loss to the Jaguars on Sunday.",
+   "longComment": "Demercado failed to see the field on offense for a second consecutive week, while Woody Marks and Jawhar Jordan split backfield duties for Houston. The Texans' next game is Thursday against the Eagles, and Demercado is unlikely to be involved in the offensive gameplan unless Marks or Jordan miss time.",
    "details": null
   },
   {
-   "id": "643193",
-   "name": "Foster Moreau",
+   "id": "654767",
+   "name": "Marlin Klein",
    "pos": "TE",
-   "status": "Active",
-   "date": "2026-10-19T00:49Z",
-   "shortComment": "Moreau caught both of his targets for seven yards and two touchdowns in Sunday's 34-31 win over the Jaguars in London.",
-   "longComment": "Moreau made the most of his two opportunities, securing a pair of red-zone scores from one and six yards. Three of Moreau's 11 grabs this season have resulted in red-zone touchdowns. He can mostly be ignored in fantasy football while Dalton Schultz is healthy.",
-   "details": null
-  },
-  {
-   "id": "643152",
-   "name": "Jaylin Noel",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-18T21:18Z",
-   "shortComment": "Noel gathered in all four targets for 107 yards and one touchdown during Sunday's 34-31 win against the Jaguars in London.",
-   "longComment": "Noel has made much of his mark on special teams through five games this season, including two kick returns for 65 yards and one punt return for two yards in Week 6. However, he reached the end zone for a second consecutive game on a 13-yard connection with QB C.J. Stroud, and Noel's receiving-yardage total easily bested his previous career high of 85 yards, which he managed in Week 4 against the Cowboys. Nico Collins remains the top dog in the Texans' receiving corps, and Marvin Harrison just showed up from Arizona via trade, but Noel appears to have built a nice rapport with Stroud as his second season has gone on.",
-   "details": null
-  },
-  {
-   "id": "643069",
-   "name": "Woody Marks",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-18T17:25Z",
-   "shortComment": "Marks carried the ball 15 times for 56 yards and caught two of three targets for 25 yards in Sunday's 34-31 win over the Jaguars.",
-   "longComment": "With David Montgomery (groin) inactive, Marks led the Texans backfield in touches and scrimmage yards, but practice-squad elevation Jawhar Jordan arguably made a bigger splash with 43 rushing yards and a touchdown on just six carries. Jordan showed some upside late last season when pressed into duty as well, so even if Montgomery's absence continues, Marks could see his workload shrink. Marks will take on the Giants in Week 7.",
-   "details": null
-  },
-  {
-   "id": "643068",
-   "name": "Marvin Harrison Jr.",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-18T17:20Z",
-   "shortComment": "Harrison caught three of four targets for 34 yards in Sunday's 34-31 win over the Jaguars.",
-   "longComment": "Making his Texans debut, Harrison wasn't especially productive on his own, but quarterback C.J. Stroud seemed to benefit from his presence and spread the ball around to 10 different pass catchers. The three grabs still tied Harrison's season high, giving him something to build on as he looks to put his disappointing Cardinals tenure behind him. The two former Ohio State teammates will look to re-buiild their chemistry further in Week 7 against the Giants.",
-   "details": null
-  },
-  {
-   "id": "643066",
-   "name": "C.J. Stroud",
-   "pos": "QB",
-   "status": "Active",
-   "date": "2026-10-18T17:17Z",
-   "shortComment": "Stroud completed 24 of 34 passes for 312 yards and three touchdowns with one interception in Sunday's 34-31 win over the Jaguars. He added five yards on his only carry.",
-   "longComment": "With Marvin Harrison making his Texans debut, Stroud spread the ball around to 10 different pass catchers as he set a new season high in TD passes and topped 300 yards for the third time in six games. The QB did throw his first INT of the season at a potentially crucial time, getting picked off by Travis Hunter in the end zone in the fourth quarter, but Stroud made up for it by putting together a game-winning field goal drive as time expired on his next possession. He'll take a 9:1 TD:INT into a Week 7 clash with the Giants.",
-   "details": null
-  },
-  {
-   "id": "643065",
-   "name": "Nico Collins",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-18T17:08Z",
-   "shortComment": "Collins caught three of five targets for 74 yards in Sunday's 34-31 win over the Jaguars. He added five yards on his only carry.",
-   "longComment": "C.J. Stroud spread the ball around to 10 different pass catchers, and Jaylin Noel wound up being the most productive of the bunch with a 4-107-1 line. Collins still hit for a 42-yard gain on his first catch of the day, helping to set up a Foster Moreau TD in the first quarter. Collins has topped 70 receiving yards in three of his four games this season, compiling a 22-323-3 line on 30 targets. He'll take on an injury-thinned Giants secondary at home in Week 7.",
-   "details": null
-  },
-  {
-   "id": "642998",
-   "name": "Reed Blankenship",
-   "pos": "S",
    "status": "Questionable",
-   "date": "2026-10-18T15:33Z",
-   "shortComment": "Blankenship (concussion) has been ruled out for the remainder of Sunday's game against the Jaguars in London.",
-   "longComment": "Blankenship was deemed to have a concussion by one of the NFL's independent neurologists. The safety has now entered the league's five-step concussion protocol and will not participate in full-contact practices or games until he is cleared. M.J. Stewart will likely finish the game at strong safety alongside Calen Bullock.",
+   "date": "2026-12-23T01:09Z",
+   "shortComment": "Klein (concussion) did not participate at practice Tuesday.",
+   "longComment": "Klein was estimated as a limited participant for the Texans' walkthrough practice Monday, but he was sidelined for Tuesday's full-speed session. He'll probably have to return to practice Wednesday to have any chance of suiting up Thursday at Philadelphia.",
    "details": {
     "fantasyStatus": {
      "description": "QUESTIONABLE",
@@ -1036,247 +1034,307 @@
     "location": "Head",
     "detail": "Concussion",
     "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "returnDate": "2026-12-24"
    }
   },
   {
-   "id": "642997",
-   "name": "Azeez Al-Shaair",
-   "pos": "LB",
-   "status": "Active",
-   "date": "2026-10-18T15:24Z",
-   "shortComment": "Al-Shaair has cleared concussion protocol and will be available for the second half of Sunday's game against the Jaguars, Jonathan M. Alexander of the Houston Chronicle reports.",
-   "longComment": "Al-Shaair was being evaluated by medical staff for a possible concussion in the second quarter. The veteran linebacker has passed all the benchmarks and will be back on the field for the second half of Sunday's contest in London.",
-   "details": null
-  },
-  {
-   "id": "642981",
-   "name": "Ja'Marcus Ingram",
-   "pos": "CB",
-   "status": "Active",
-   "date": "2026-10-18T12:14Z",
-   "shortComment": "Ingram (elbow) is active for Sunday's game against the Jaguars in London.",
-   "longComment": "Listed as questionable heading into Sunday, Ingram had been expected to suit up against Jacksonville after he closed Week 6 prep with a pair of full practices before being officially reinstated from injured reserve Saturday. The 29-year-old will likely handle a depth role in the Houston secondary and will be featured on the special-teams units.",
-   "details": null
-  },
-  {
-   "id": "642980",
-   "name": "Henry To'oTo'o",
-   "pos": "LB",
-   "status": "Active",
-   "date": "2026-10-18T12:12Z",
-   "shortComment": "To'oTo'o (shoulder) is active for Sunday's game against the Jaguars in London.",
-   "longComment": "The 25-year-old linebacker had been listed as questionable heading into Sunday's contest, but after being activated from injured reserve Saturday, the writing was on the wall for him to suit up in London. To'oTo'o will be suiting up for the first time since the Texans' Week 1 loss to the Bills, when he exited in the fourth quarter after injuring his shoulder.",
-   "details": null
-  },
-  {
-   "id": "-2045165",
-   "name": "Jalen Pitre",
-   "pos": "S",
-   "status": "Out",
-   "date": "2026-10-18T12:03Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Shoulder - AC Joint",
-    "location": "Arm",
-    "detail": "Sprain",
-    "side": "Left",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045167",
-   "name": "Braden Smith",
-   "pos": "OT",
-   "status": "Out",
-   "date": "2026-10-18T12:03Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045168",
-   "name": "Nate Thomas",
-   "pos": "OT",
-   "status": "Out",
-   "date": "2026-10-18T12:03Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045161",
-   "name": "Marlin Klein",
-   "pos": "TE",
-   "status": "Out",
-   "date": "2026-10-18T12:03Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045162",
-   "name": "David Montgomery",
-   "pos": "RB",
-   "status": "Out",
-   "date": "2026-10-18T12:03Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Groin",
-    "location": "Groin",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045163",
-   "name": "Febechi Nwaiwu",
-   "pos": "G",
-   "status": "Out",
-   "date": "2026-10-18T12:03Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045158",
-   "name": "Sabastian Harsh",
-   "pos": "DE",
-   "status": "Out",
-   "date": "2026-10-18T12:03Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2043319",
-   "name": "Jake Hansen",
-   "pos": "LB",
-   "status": "Active",
-   "date": "2026-10-16T18:52Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "642611",
+   "id": "654752",
    "name": "Tank Dell",
    "pos": "WR",
-   "status": "Injured Reserve",
-   "date": "2026-10-15T21:43Z",
-   "shortComment": "The Texans ruled out Dell (knee) for Sunday's game against the Jaguars in London.",
-   "longComment": "Currently in the midst of his second week of practicing with the Texans after having his 21-day evaluation window opened Oct. 7, Dell has taken a notable step forward in his recovery from a severe left knee injury by turning in back-to-back full sessions Wednesday and Thursday. Though the Texans won't bring him back from injured reserve for the London game, Dell stands a strong chance of being activated ahead of the team's Oct. 25 matchup with the Giants and seeing his first game action since December 2024 if he can continue to practice without restrictions next week.",
+   "status": "Questionable",
+   "date": "2026-12-23T00:47Z",
+   "shortComment": "Dell (abdomen) was limited in Tuesday's practice.",
+   "longComment": "The abdominal injury is new for Dell, but he's been able to at least get in limited designations each of the past two days, giving him a reasonable shot to suit up Thursday night against the Eagles. Dell had his most productive game since Week 9 in Sunday's 16-10 loss to the Jaguars, securing five of seven targets for 68 yards. He's gone six straight games without a touchdown and will be a boom-or-bust fantasy option on the one-game DFS slate against Philadelphia.",
    "details": {
     "fantasyStatus": {
-     "description": "IR-R",
-     "abbreviation": "IR-R"
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
     },
-    "type": "Knee - ACL + MCL",
-    "location": "Leg",
-    "detail": "Surgery",
-    "side": "Left",
-    "returnDate": "2026-10-25"
+    "type": "Abdomen",
+    "location": "Torso",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-24"
    }
   },
   {
-   "id": "-2042259",
-   "name": "Trent Brown",
-   "pos": "OT",
+   "id": "654748",
+   "name": "Xavier Hutchinson",
+   "pos": "WR",
    "status": "Active",
-   "date": "2026-10-15T21:25Z",
+   "date": "2026-12-23T00:39Z",
+   "shortComment": "Hutchinson (hip) was a full participant at practice Tuesday.",
+   "longComment": "Hutchinson played through his hip issue in Sunday's loss versus the Jaguars, and it now looks like he's put it behind him entirely ahead of a Thursday matchup at Philadelphia. He has averaged more than seven targets per game over his last three games, and some fantasy managers in deeper leagues might not have many better options for a potential flex play in Week 16, especially given the overall weakness the Eagles' defense has displayed so far in 2026.",
+   "details": null
+  },
+  {
+   "id": "-2102736",
+   "name": "Derek Stingley Jr.",
+   "pos": "CB",
+   "status": "Active",
+   "date": "2026-12-23T00:12Z",
    "shortComment": "",
    "longComment": "",
    "details": null
   },
   {
-   "id": "-2042262",
+   "id": "-2102733",
    "name": "Jadeveon Clowney",
    "pos": "DE",
    "status": "Active",
-   "date": "2026-10-15T21:25Z",
+   "date": "2026-12-23T00:12Z",
    "shortComment": "",
    "longComment": "",
    "details": null
   },
   {
-   "id": "642271",
+   "id": "-2102729",
+   "name": "Will Anderson Jr.",
+   "pos": "DE",
+   "status": "Active",
+   "date": "2026-12-23T00:11Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2102730",
+   "name": "Reed Blankenship",
+   "pos": "S",
+   "status": "Active",
+   "date": "2026-12-23T00:11Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "654729",
+   "name": "Jawhar Jordan",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-23T00:09Z",
+   "shortComment": "Jordan reverted to the Texans' practice squad Monday.",
+   "longComment": "With David Montgomery (foot) on injured reserve, Jordan served as the Texans' No. 2 back behind Woody Marks during Sunday's 16-10 loss to the Jaguars. Jordan's 26 offensive snaps were slightly behind Marks (35), and the former finished with five carries for seven yards and a three-yard catch on his only target. Jordan has been elevated from the practice squad three times in 2026, so he would have to be signed to the 53-man roster in order to play during the Texans' final three contests of the season.",
+   "details": null
+  },
+  {
+   "id": "654694",
+   "name": "Dylan Horton",
+   "pos": "DE",
+   "status": "Injured Reserve",
+   "date": "2026-12-22T20:26Z",
+   "shortComment": "Horton (Achilles) signed a one-year $1.62 million extension with the Texans last Friday, Dec. 18, Aaron Wilson of KPRC 2 Houston reports.",
+   "longComment": "Horton is currently on injured reserve with a torn Achilles he sustained before the start of the 2026 season. It appears the Texans hope to have the 26-year-old healthy for the 2027 season.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR",
+     "abbreviation": "IR"
+    },
+    "type": "Achilles",
+    "location": "Leg",
+    "detail": "Surgery",
+    "side": "Not Specified",
+    "returnDate": "2027-02-15"
+   }
+  },
+  {
+   "id": "-2102501",
+   "name": "Ed Ingram",
+   "pos": "G",
+   "status": "Doubtful",
+   "date": "2026-12-22T20:05Z",
+   "shortComment": "doubtful",
+   "longComment": "doubtful",
+   "details": {
+    "fantasyStatus": {
+     "description": "DOUBTFUL",
+     "abbreviation": "DOUBTFUL"
+    },
+    "type": "Ankle",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-24"
+   }
+  },
+  {
+   "id": "-2102316",
+   "name": "Logan Hall",
+   "pos": "DE",
+   "status": "Questionable",
+   "date": "2026-12-22T12:23Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Knee",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-24"
+   }
+  },
+  {
+   "id": "654612",
+   "name": "Ka'imi Fairbairn",
+   "pos": "PK",
+   "status": "Active",
+   "date": "2026-12-22T02:37Z",
+   "shortComment": "Fairbairn made his sole field-goal attempt and only PAT in the Texans' 16-10 loss to the Jaguars on Sunday.",
+   "longComment": "Fairbairn was not called upon much in Sunday's defensive loss. The kicker made a 59-yard field goal to cut the Texans' deficit to 10 points, but the offense couldn't consistently reach the edge of Fairbairn's range. The 32-year-old now is 10-for-12 on field-goal attempts of 50 yards or more over 14 regular-season games this year.",
+   "details": null
+  },
+  {
+   "id": "654573",
+   "name": "Jake Hansen",
+   "pos": "LB",
+   "status": "Active",
+   "date": "2026-12-22T01:08Z",
+   "shortComment": "Hansen (back) was listed as a full participant in the Texans' walkthrough practice Monday.",
+   "longComment": "Hansen has missed the Texans' last three games, but with a full practice to begin Week 16 prep, he's on track to play Thursday versus the Eagles. In 11 appearances this season, Hansen has tallied 57 tackles, one sack, four pass breakups and one interception.",
+   "details": null
+  },
+  {
+   "id": "654566",
+   "name": "Dominique Robinson",
+   "pos": "DE",
+   "status": "Injured Reserve",
+   "date": "2026-12-22T00:59Z",
+   "shortComment": "Robinson (knee) was placed on injured reserve by the Texans on Monday.",
+   "longComment": "Robinson suffered a knee injury during Sunday's 16-10 loss to the Jaguars, and he ultimately needed to be carted off the field. On the bright side, the defensive lineman is expected to avoid surgery, but his season has now come to a premature end.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR",
+     "abbreviation": "IR"
+    },
+    "type": "Knee",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Left",
+    "returnDate": "2027-02-15"
+   }
+  },
+  {
+   "id": "-2102182",
+   "name": "Tommy Togiai",
+   "pos": "DT",
+   "status": "Questionable",
+   "date": "2026-12-22T00:52Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Hip",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-24"
+   }
+  },
+  {
+   "id": "-2101751",
    "name": "Kayshon Boutte",
    "pos": "WR",
    "status": "Active",
-   "date": "2026-10-13T01:42Z",
-   "shortComment": "Boutte caught three of five targets for 38 yards during Sunday's 26-3 win over the Titans.",
-   "longComment": "Boutte finished tied with fellow wide receivers Xavier Hutchinson and Jaylin Noel for second on the team in targets, and his 38 receiving yards set a new season high for him. With Houston acquiring Marvin Harrison from the Cardinals on Sunday, it's unclear how the wide receiver room will be organized moving forward. On the season, Boutte has caught 12 of 18 targets for 153 yards over five contests.",
+   "date": "2026-12-21T17:17Z",
+   "shortComment": "",
+   "longComment": "",
    "details": null
   },
   {
-   "id": "-2038190",
-   "name": "Chris Braswell",
-   "pos": "DE",
+   "id": "-2101752",
+   "name": "Wyatt Teller",
+   "pos": "G",
    "status": "Active",
-   "date": "2026-10-12T19:13Z",
+   "date": "2026-12-21T17:17Z",
    "shortComment": "",
    "longComment": "",
+   "details": null
+  },
+  {
+   "id": "654481",
+   "name": "Dalton Schultz",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-21T05:42Z",
+   "shortComment": "Schultz caught five of eight targets for 36 yards during Sunday's 16-10 loss to the Jaguars.",
+   "longComment": "Schultz garnered at least eight targets for the first time since Week 2, and he led the way for Houston in the category Sunday. The tight end's five catches were also his most since Week 7, and he has now caught 49 of 72 targets for 484 yards and two touchdowns over 14 games this season.",
+   "details": null
+  },
+  {
+   "id": "654420",
+   "name": "Marvin Harrison Jr.",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T02:13Z",
+   "shortComment": "Harrison caught four of five targets for 58 yards and a touchdown in Sunday's 16-10 loss to the Jaguars.",
+   "longComment": "The former Cardinal scored the Texans' only TD of the day, connecting with C.J. Stroud for a 27-yard catch and run in the third quarter. It was Harrison's third touchdown in seven games since being traded to Houston, and he's managed a 23-267-3 line on 34 targets over that stretch. He'll try to find another gear in Week 16 against the Eagles.",
+   "details": null
+  },
+  {
+   "id": "654416",
+   "name": "Woody Marks",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-21T02:07Z",
+   "shortComment": "Marks carried the ball four times for seven yards and caught three of five targets for nine yards in Sunday's 16-10 loss to the Jaguars.",
+   "longComment": "It was a brutal showing for the Texans' offense in a must-win game, and for the backfield in particular as C.J. Stroud wound up leading the team with just 15 rushing yards. With David Montgomery (foot) lost for the season, Marks should continue to be one of Houston's primary options at running back, but that role won't guarantee useful fantasy numbers. He'll try to bounce back in Week 16 against the Eagles.",
+   "details": null
+  },
+  {
+   "id": "654413",
+   "name": "C.J. Stroud",
+   "pos": "QB",
+   "status": "Active",
+   "date": "2026-12-21T02:04Z",
+   "shortComment": "Stroud completed 27 of 45 passes for 235 yards and one touchdown with two interceptions in Sunday's 16-10 loss to the Jaguars. He added 15 yards on three carries and lost a fumble.",
+   "longComment": "The 15 rushing yards actually led the Texans on the day, as the whole offense no-showed with the team's season on the line. Stroud did manage to find Marvin Harrison for a 27-yard TD in the third quarter, but the fourth-year QB has now gone three straight games without tossing multiple touchdowns, a stretch in which he's completed 62.7 percent of his passes with a 3:4 TD:INT and meager 5.4 YPA. Stroud will try to turn things around in Week 16 against the Eagles.",
+   "details": null
+  },
+  {
+   "id": "654411",
+   "name": "Nico Collins",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T01:57Z",
+   "shortComment": "Collins caught five of seven targets for 37 yards in Sunday's 16-10 loss to the Jaguars.",
+   "longComment": "With the Texans' season on the line, the offense simply failed to show up. Collins did tie for the team lead in receptions, but he failed to reach 40 receiving yards for the third time in 12 appearances this season. The 27-year-old wideout will take a 61-773-6 line on 91 targets into a Week 16 clash with the Eagles.",
+   "details": null
+  },
+  {
+   "id": "654309",
+   "name": "Henry To'oTo'o",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-20T20:49Z",
+   "shortComment": "To'oTo'o (shoulder) is questionable to return to Sunday's matchup against the Jaguars.",
+   "longComment": "To'oTo'o visited the medical tent in the second half and was subsequently deemed questionable to return. He hurt his hand during practice earlier in the week, but the new issue is to his shoulder. Kenneth Murray has entered Sunday's game at linebacker in To'oTo'o's place.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Shoulder",
+    "location": "Arm",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-24"
+   }
+  },
+  {
+   "id": "654237",
+   "name": "Trent Brown",
+   "pos": "OT",
+   "status": "Active",
+   "date": "2026-12-20T17:42Z",
+   "shortComment": "Brown (finger) is active for Sunday's game against the Jaguars.",
+   "longComment": "Brown underwent surgery for a dislocated finger he suffered against the Commanders in Week 14. The right tackle quickly recovered from the procedure and is all set to suit up for Sunday's AFC South showdown with the Jaguars. Brown's presence means Braden Smith is set to revert to a depth role for the Texans' offensive line.",
    "details": null
   }
  ],
@@ -1289,7 +1347,7 @@
    "jersey": "60",
    "height": "6' 3\"",
    "weight": "308 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Active",
    "injuries": []
   },
@@ -1354,6 +1412,35 @@
    "injuries": []
   },
   {
+   "id": "4366031",
+   "name": "Tank Dell",
+   "pos": "WR",
+   "posGroup": "offense",
+   "jersey": "1",
+   "height": "5' 10\"",
+   "weight": "165 lbs",
+   "age": 27,
+   "status": "Active",
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-23T00:47Z"
+    }
+   ]
+  },
+  {
+   "id": "4362478",
+   "name": "Emari Demercado",
+   "pos": "RB",
+   "posGroup": "offense",
+   "jersey": "21",
+   "height": "5' 9\"",
+   "weight": "215 lbs",
+   "age": 27,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "4429693",
    "name": "Aireontae Ersery",
    "pos": "OT",
@@ -1362,18 +1449,6 @@
    "height": "6' 6\"",
    "weight": "330 lbs",
    "age": 24,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4432699",
-   "name": "Blake Fisher",
-   "pos": "OT",
-   "posGroup": "offense",
-   "jersey": "57",
-   "height": "6' 6\"",
-   "weight": "312 lbs",
-   "age": 23,
    "status": "Active",
    "injuries": []
   },
@@ -1411,7 +1486,12 @@
    "weight": "307 lbs",
    "age": 27,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Doubtful",
+     "date": "2026-12-22T20:05Z"
+    }
+   ]
   },
   {
    "id": "4362504",
@@ -1422,18 +1502,6 @@
    "height": "6' 3\"",
    "weight": "245 lbs",
    "age": 26,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4429939",
-   "name": "Jawhar Jordan",
-   "pos": "RB",
-   "posGroup": "offense",
-   "jersey": "25",
-   "height": "5' 10\"",
-   "weight": "185 lbs",
-   "age": 27,
    "status": "Active",
    "injuries": []
   },
@@ -1449,8 +1517,8 @@
    "status": "Active",
    "injuries": [
     {
-     "status": "Out",
-     "date": "2026-10-18T12:03Z"
+     "status": "Questionable",
+     "date": "2026-12-23T01:09Z"
     }
    ]
   },
@@ -1474,26 +1542,9 @@
    "jersey": "10",
    "height": "6' 4\"",
    "weight": "225 lbs",
-   "age": 27,
+   "age": 28,
    "status": "Active",
    "injuries": []
-  },
-  {
-   "id": "4035538",
-   "name": "David Montgomery",
-   "pos": "RB",
-   "posGroup": "offense",
-   "jersey": "32",
-   "height": "5' 11\"",
-   "weight": "230 lbs",
-   "age": 29,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T12:03Z"
-    }
-   ]
   },
   {
    "id": "3843945",
@@ -1517,7 +1568,12 @@
    "weight": "201 lbs",
    "age": 24,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-10-28T22:30Z"
+    }
+   ]
   },
   {
    "id": "4880873",
@@ -1529,22 +1585,17 @@
    "weight": "319 lbs",
    "age": 23,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T12:03Z"
-    }
-   ]
+   "injuries": []
   },
   {
-   "id": "2983509",
-   "name": "Dare Ogunbowale",
-   "pos": "RB",
+   "id": "4372716",
+   "name": "Nikko Remigio",
+   "pos": "WR",
    "posGroup": "offense",
-   "jersey": "23",
-   "height": "5' 10\"",
-   "weight": "205 lbs",
-   "age": 32,
+   "jersey": "88",
+   "height": "5' 9\"",
+   "weight": "187 lbs",
+   "age": 27,
    "status": "Active",
    "injuries": []
   },
@@ -1582,12 +1633,7 @@
    "weight": "312 lbs",
    "age": 30,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T12:03Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4426496",
@@ -1621,7 +1667,7 @@
    "jersey": "75",
    "height": "6' 4\"",
    "weight": "315 lbs",
-   "age": 31,
+   "age": 32,
    "status": "Active",
    "injuries": []
   },
@@ -1634,23 +1680,6 @@
    "height": "6' 5\"",
    "weight": "330 lbs",
    "age": 25,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T12:03Z"
-    }
-   ]
-  },
-  {
-   "id": "3919117",
-   "name": "Azeez Al-Shaair",
-   "pos": "LB",
-   "posGroup": "defense",
-   "jersey": "0",
-   "height": "6' 2\"",
-   "weight": "228 lbs",
-   "age": 29,
    "status": "Active",
    "injuries": []
   },
@@ -1667,6 +1696,18 @@
    "injuries": []
   },
   {
+   "id": "4372030",
+   "name": "Christian Barmore",
+   "pos": "DT",
+   "posGroup": "defense",
+   "jersey": "58",
+   "height": "6' 5\"",
+   "weight": "310 lbs",
+   "age": 27,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "4243956",
    "name": "Reed Blankenship",
    "pos": "S",
@@ -1676,12 +1717,7 @@
    "weight": "203 lbs",
    "age": 27,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Questionable",
-     "date": "2026-10-18T15:33Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4431517",
@@ -1727,7 +1763,7 @@
    "jersey": "34",
    "height": "6' 1\"",
    "weight": "202 lbs",
-   "age": 28,
+   "age": 29,
    "status": "Active",
    "injuries": []
   },
@@ -1741,7 +1777,12 @@
    "weight": "283 lbs",
    "age": 26,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T12:23Z"
+    }
+   ]
   },
   {
    "id": "4033812",
@@ -1756,35 +1797,6 @@
    "injuries": []
   },
   {
-   "id": "4699802",
-   "name": "Sabastian Harsh",
-   "pos": "DE",
-   "posGroup": "defense",
-   "jersey": "54",
-   "height": "6' 2\"",
-   "weight": "255 lbs",
-   "age": 24,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T12:03Z"
-    }
-   ]
-  },
-  {
-   "id": "4427479",
-   "name": "Jamal Hill",
-   "pos": "LB",
-   "posGroup": "defense",
-   "jersey": "56",
-   "height": "6' 0\"",
-   "weight": "227 lbs",
-   "age": 25,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "2976560",
    "name": "Danielle Hunter",
    "pos": "DE",
@@ -1792,19 +1804,31 @@
    "jersey": "55",
    "height": "6' 5\"",
    "weight": "263 lbs",
-   "age": 31,
+   "age": 32,
    "status": "Active",
    "injuries": []
   },
   {
-   "id": "4240059",
-   "name": "Ja'Marcus Ingram",
-   "pos": "CB",
+   "id": "4051069",
+   "name": "Caleb Johnson",
+   "pos": "LB",
    "posGroup": "defense",
-   "jersey": "20",
+   "jersey": "47",
    "height": "6' 2\"",
-   "weight": "190 lbs",
-   "age": 29,
+   "weight": "227 lbs",
+   "age": 28,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4046716",
+   "name": "Naquan Jones",
+   "pos": "DT",
+   "posGroup": "defense",
+   "jersey": "91",
+   "height": "6' 3\"",
+   "weight": "313 lbs",
+   "age": 28,
    "status": "Active",
    "injuries": []
   },
@@ -1833,6 +1857,30 @@
    "injuries": []
   },
   {
+   "id": "4361707",
+   "name": "Chad Muma",
+   "pos": "LB",
+   "posGroup": "defense",
+   "jersey": "49",
+   "height": "6' 3\"",
+   "weight": "239 lbs",
+   "age": 27,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4241394",
+   "name": "Kenneth Murray Jr.",
+   "pos": "LB",
+   "posGroup": "defense",
+   "jersey": "50",
+   "height": "6' 2\"",
+   "weight": "241 lbs",
+   "age": 28,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "3050199",
    "name": "George Odum",
    "pos": "S",
@@ -1840,7 +1888,7 @@
    "jersey": "36",
    "height": "6' 1\"",
    "weight": "200 lbs",
-   "age": 32,
+   "age": 33,
    "status": "Active",
    "injuries": []
   },
@@ -1854,12 +1902,7 @@
    "weight": "200 lbs",
    "age": 27,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T12:03Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4685518",
@@ -1886,18 +1929,6 @@
    "injuries": []
   },
   {
-   "id": "4244300",
-   "name": "Dominique Robinson",
-   "pos": "DE",
-   "posGroup": "defense",
-   "jersey": "94",
-   "height": "6' 5\"",
-   "weight": "275 lbs",
-   "age": 28,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "4594277",
    "name": "Jaylin Smith",
    "pos": "CB",
@@ -1905,14 +1936,9 @@
    "jersey": "22",
    "height": "5' 11\"",
    "weight": "190 lbs",
-   "age": 22,
+   "age": 23,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-10-07T00:29Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "3134448",
@@ -1960,7 +1986,12 @@
    "weight": "228 lbs",
    "age": 25,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-20T20:49Z"
+    }
+   ]
   },
   {
    "id": "4361366",
@@ -1972,7 +2003,12 @@
    "weight": "296 lbs",
    "age": 27,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T00:52Z"
+    }
+   ]
   },
   {
    "id": "4837286",
@@ -2023,6 +2059,23 @@
    "injuries": []
   },
   {
+   "id": "3919117",
+   "name": "Azeez Al-Shaair",
+   "pos": "LB",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "0",
+   "height": "6' 2\"",
+   "weight": "228 lbs",
+   "age": 29,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-12-01T00:22Z"
+    }
+   ]
+  },
+  {
    "id": "4373273",
    "name": "British Brooks",
    "pos": "RB",
@@ -2030,7 +2083,7 @@
    "jersey": "44",
    "height": "5' 11\"",
    "weight": "225 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Day-To-Day",
    "injuries": [
     {
@@ -2047,29 +2100,12 @@
    "jersey": "50",
    "height": "6' 3\"",
    "weight": "250 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
      "date": "2026-09-01T01:08Z"
-    }
-   ]
-  },
-  {
-   "id": "4366031",
-   "name": "Tank Dell",
-   "pos": "WR",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "1",
-   "height": "5' 10\"",
-   "weight": "165 lbs",
-   "age": 26,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-10-15T21:43Z"
     }
    ]
   },
@@ -2091,6 +2127,23 @@
    ]
   },
   {
+   "id": "4432699",
+   "name": "Blake Fisher",
+   "pos": "OT",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "57",
+   "height": "6' 6\"",
+   "weight": "312 lbs",
+   "age": 23,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-12-16T01:54Z"
+    }
+   ]
+  },
+  {
    "id": "4243321",
    "name": "Ali Gaye",
    "pos": "DE",
@@ -2098,7 +2151,7 @@
    "jersey": "95",
    "height": "6' 6\"",
    "weight": "265 lbs",
-   "age": 27,
+   "age": 28,
    "status": "Day-To-Day",
    "injuries": [
     {
@@ -2132,7 +2185,7 @@
    "jersey": "81",
    "height": "6' 4\"",
    "weight": "215 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Day-To-Day",
    "injuries": [
     {
@@ -2154,7 +2207,7 @@
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-08-26T00:42Z"
+     "date": "2026-12-22T20:26Z"
     }
    ]
   },
@@ -2171,7 +2224,7 @@
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-09-26T17:52Z"
+     "date": "2026-12-05T19:54Z"
     }
    ]
   },
@@ -2183,12 +2236,29 @@
    "jersey": "18",
    "height": "6' 2\"",
    "weight": "216 lbs",
-   "age": 25,
+   "age": 26,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
      "date": "2026-08-19T12:07Z"
+    }
+   ]
+  },
+  {
+   "id": "4035538",
+   "name": "David Montgomery",
+   "pos": "RB",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "32",
+   "height": "5' 11\"",
+   "weight": "230 lbs",
+   "age": 29,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-12-09T16:55Z"
     }
    ]
   },
@@ -2200,12 +2270,29 @@
    "jersey": "52",
    "height": "6' 1\"",
    "weight": "240 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
      "date": "2026-08-22T16:30Z"
+    }
+   ]
+  },
+  {
+   "id": "4244300",
+   "name": "Dominique Robinson",
+   "pos": "DE",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "94",
+   "height": "6' 5\"",
+   "weight": "275 lbs",
+   "age": 28,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-12-22T00:59Z"
     }
    ]
   },
@@ -2227,6 +2314,18 @@
    ]
   },
   {
+   "id": "4572675",
+   "name": "Evan Beerntsen",
+   "pos": "G",
+   "posGroup": "practiceSquad",
+   "jersey": null,
+   "height": "6' 3\"",
+   "weight": "301 lbs",
+   "age": 26,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
    "id": "4428989",
    "name": "Chris Braswell",
    "pos": "DE",
@@ -2234,55 +2333,72 @@
    "jersey": "53",
    "height": "6' 3\"",
    "weight": "255 lbs",
-   "age": 24,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4426435",
-   "name": "Jaden Davis",
-   "pos": "CB",
-   "posGroup": "practiceSquad",
-   "jersey": "28",
-   "height": "5' 10\"",
-   "weight": "182 lbs",
    "age": 25,
    "status": "Practice Squad",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Out",
+     "date": "2026-11-24T00:55Z"
+    }
+   ]
   },
   {
-   "id": "4685355",
-   "name": "Aaron Graves",
-   "pos": "DT",
-   "posGroup": "practiceSquad",
-   "jersey": "68",
-   "height": "6' 5\"",
-   "weight": "292 lbs",
-   "age": 23,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4695400",
-   "name": "Mark Gronowski",
-   "pos": "QB",
-   "posGroup": "practiceSquad",
-   "jersey": "16",
-   "height": "6' 2\"",
-   "weight": "234 lbs",
-   "age": 25,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4051069",
-   "name": "Caleb Johnson",
+   "id": "4569563",
+   "name": "John Bullock",
    "pos": "LB",
    "posGroup": "practiceSquad",
-   "jersey": "47",
+   "jersey": "59",
+   "height": "6' 0\"",
+   "weight": "230 lbs",
+   "age": 25,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4242229",
+   "name": "Austin Deculus",
+   "pos": "OT",
+   "posGroup": "practiceSquad",
+   "jersey": "73",
+   "height": "6' 5\"",
+   "weight": "321 lbs",
+   "age": 27,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4699802",
+   "name": "Sabastian Harsh",
+   "pos": "DE",
+   "posGroup": "practiceSquad",
+   "jersey": "54",
    "height": "6' 2\"",
-   "weight": "227 lbs",
-   "age": 28,
+   "weight": "255 lbs",
+   "age": 25,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4240059",
+   "name": "Ja'Marcus Ingram",
+   "pos": "CB",
+   "posGroup": "practiceSquad",
+   "jersey": "20",
+   "height": "6' 2\"",
+   "weight": "190 lbs",
+   "age": 29,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4429939",
+   "name": "Jawhar Jordan",
+   "pos": "RB",
+   "posGroup": "practiceSquad",
+   "jersey": "25",
+   "height": "5' 10\"",
+   "weight": "185 lbs",
+   "age": 27,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2299,25 +2415,13 @@
    "injuries": []
   },
   {
-   "id": "4876006",
-   "name": "Zaire Mitchell-Paden",
-   "pos": "TE",
-   "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "6' 5\"",
-   "weight": "257 lbs",
-   "age": 27,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4361707",
-   "name": "Chad Muma",
+   "id": "4361419",
+   "name": "Jesse Luketa",
    "pos": "LB",
    "posGroup": "practiceSquad",
-   "jersey": "49",
+   "jersey": null,
    "height": "6' 3\"",
-   "weight": "239 lbs",
+   "weight": "260 lbs",
    "age": 27,
    "status": "Practice Squad",
    "injuries": []
@@ -2332,7 +2436,12 @@
    "weight": "325 lbs",
    "age": 23,
    "status": "Practice Squad",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Out",
+     "date": "2026-12-01T01:39Z"
+    }
+   ]
   },
   {
    "id": "4362617",
@@ -2359,6 +2468,18 @@
    "injuries": []
   },
   {
+   "id": "5094042",
+   "name": "Josh Pitsenberger",
+   "pos": "RB",
+   "posGroup": "practiceSquad",
+   "jersey": "31",
+   "height": "6' 0\"",
+   "weight": "215 lbs",
+   "age": 23,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
    "id": "5085942",
    "name": "Treyvhon Saunders",
    "pos": "WR",
@@ -2376,25 +2497,13 @@
    ]
   },
   {
-   "id": "4695607",
-   "name": "Junior Tafuna",
-   "pos": "DT",
+   "id": "4878293",
+   "name": "Daniel Sobkowicz",
+   "pos": "WR",
    "posGroup": "practiceSquad",
-   "jersey": null,
+   "jersey": "17",
    "height": "6' 3\"",
-   "weight": "305 lbs",
-   "age": 25,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4431453",
-   "name": "Deuce Vaughn",
-   "pos": "RB",
-   "posGroup": "practiceSquad",
-   "jersey": "31",
-   "height": "5' 6\"",
-   "weight": "176 lbs",
+   "weight": "205 lbs",
    "age": 24,
    "status": "Practice Squad",
    "injuries": []
@@ -2407,7 +2516,7 @@
    "jersey": "26",
    "height": "5' 8\"",
    "weight": "203 lbs",
-   "age": 24,
+   "age": 25,
    "status": "Practice Squad",
    "injuries": [
     {
@@ -2415,6 +2524,18 @@
      "date": "2026-10-01T23:24Z"
     }
    ]
+  },
+  {
+   "id": "4833376",
+   "name": "Collin Wright",
+   "pos": "CB",
+   "posGroup": "practiceSquad",
+   "jersey": "37",
+   "height": "6' 0\"",
+   "weight": "195 lbs",
+   "age": 23,
+   "status": "Practice Squad",
+   "injuries": []
   }
  ]
 }

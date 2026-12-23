@@ -1,0 +1,2133 @@
+{
+ "source": "Franchise record book compiled from StatMuse, cross-checked against The Football Database (footballdb.com career/season leader tables) and nflverse stats_player_week (1999–2026, regular season, playoffs, single games and streaks); team streaks/records computed from FiveThirtyEight, Spreadspoke and nflverse game results and checked against Wikipedia season records. Each record is tagged verified_multi_source or single_source_statmuse.",
+ "last_updated_ct": "Dec 23, 2026 12:56 PM CT",
+ "franchise_note": "Unified franchise: Los Angeles Chargers (1960 AFL), San Diego Chargers (1961–2016), Los Angeles Chargers (2017–present). AFL stats officially recognized.",
+ "text_format": "Record text reformatted to 'Label: Player, value (season/date)' without changing any numbers. Original StatMuse sentence kept in 'statmuse_text'.",
+ "verification_summary": {
+  "total_records": 74,
+  "verified_multi_source": 60,
+  "single_source_statmuse": 14,
+  "upgraded_in_this_pass": 29,
+  "disagreements": 0
+ },
+ "disagreements": [],
+ "records": [
+  {
+   "section": "Passing",
+   "text": "Most passing yards, career: Philip Rivers, 59,271",
+   "statmuse_text": "Philip Rivers has the most career passing yards for the Chargers, with 59,271 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passing leaders (footballdb.com/teams/nfl/.../leaders/career-passing-yards)"
+   ],
+   "holders": [
+    "Philip Rivers"
+   ],
+   "value": 59271,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Philip Rivers"
+     ],
+     "value": 59271.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, career: Philip Rivers, 397",
+   "statmuse_text": "Philip Rivers has the most career passing touchdowns for the Chargers, with 397 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-passing-touchdowns)"
+   ],
+   "holders": [
+    "Philip Rivers"
+   ],
+   "value": 397,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Philip Rivers"
+     ],
+     "value": 397.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, season: Justin Herbert, 38 (2021)",
+   "statmuse_text": "Justin Herbert has the most passing touchdowns for the Chargers in a season, with 38 touchdowns in 2021.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-passing-touchdowns)"
+   ],
+   "holders": [
+    "Justin Herbert"
+   ],
+   "value": 38,
+   "season": [
+    "2021"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Justin Herbert"
+     ],
+     "value": 38.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, season: Justin Herbert, 5,014 (2021)",
+   "statmuse_text": "Justin Herbert has the most passing yards for the Chargers in a season, with 5,014 yards in 2021.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passing leaders (footballdb.com/teams/nfl/.../leaders/season-passing-yards)"
+   ],
+   "holders": [
+    "Justin Herbert"
+   ],
+   "value": 5014,
+   "season": [
+    "2021"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Justin Herbert"
+     ],
+     "value": 5014.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, game: Dan Fouts, 6 (1981-11-22, vs Oakland Raiders)",
+   "statmuse_text": "Dan Fouts has the most passing touchdowns for the San Diego Chargers in a game, with 6 touchdowns against the Oakland Raiders on November 22, 1981.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Dan Fouts"
+   ],
+   "value": 6,
+   "dates": [
+    "1981-11-22"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Drew Brees"
+     ],
+     "value_1999plus": 5.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Dan Fouts",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 6.0,
+     "text": "Dan Fouts threw a career-high 6 touchdown passes during the San Diego Chargers 55-21 win against the Oakland Raiders on November 22, 1981."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Dan Fouts player page, career highs (footballdb.com/players/dan-fouts-foutsda01)",
+     "player": "Dan Fouts",
+     "value": 6.0,
+     "text": "Dan Fouts threw a career-high 6 touchdown passes during the San Diego Chargers 55-21 win against the Oakland Raiders on November 22, 1981.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, game: Philip Rivers, 503 (2015-10-18, vs Packers)",
+   "statmuse_text": "Philip Rivers has the most passing yards for the San Diego Chargers in a game, with 503 yards against the Packers on October 18, 2015.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Philip Rivers"
+   ],
+   "value": 503,
+   "dates": [
+    "2015-10-18"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Philip Rivers"
+     ],
+     "value": 503.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, career: Philip Rivers, 4,908",
+   "statmuse_text": "Philip Rivers has made the most career completions for the Chargers, with 4,908 completions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career pass completions leaders (footballdb.com/teams/nfl/.../leaders/career-passing-completions)"
+   ],
+   "holders": [
+    "Philip Rivers"
+   ],
+   "value": 4908,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Philip Rivers"
+     ],
+     "value": 4908.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, career: Philip Rivers, 7,591",
+   "statmuse_text": "Philip Rivers has the most career passing attempts for the Chargers, with 7,591 attempts.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career pass attempts leaders (footballdb.com/teams/nfl/.../leaders/career-passing-attempts)"
+   ],
+   "holders": [
+    "Philip Rivers"
+   ],
+   "value": 7591,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Philip Rivers"
+     ],
+     "value": 7591.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, season: Justin Herbert, 477 (2022)",
+   "statmuse_text": "Justin Herbert has made the most completions for the Chargers in a season, with 477 completions in 2022.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season pass completions leaders (footballdb.com/teams/nfl/.../leaders/season-passing-completions)"
+   ],
+   "holders": [
+    "Justin Herbert"
+   ],
+   "value": 477,
+   "season": [
+    "2022"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Justin Herbert"
+     ],
+     "value": 477.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, game: Philip Rivers, 43 (2015-10-18, vs Packers)",
+   "statmuse_text": "Philip Rivers has made the most completions for the San Diego Chargers in a game, with 43 completions against the Packers on October 18, 2015.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Philip Rivers"
+   ],
+   "value": 43,
+   "dates": [
+    "2015-10-18"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Philip Rivers"
+     ],
+     "value": 43.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, season: Justin Herbert, 699 (2022)",
+   "statmuse_text": "Justin Herbert has made the most pass attempts for the Chargers in a season, with 699 attempts in 2022.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season pass attempts leaders (footballdb.com/teams/nfl/.../leaders/season-passing-attempts)"
+   ],
+   "holders": [
+    "Justin Herbert"
+   ],
+   "value": 699,
+   "season": [
+    "2022"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Justin Herbert"
+     ],
+     "value": 699.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, game: Philip Rivers, 65 (2015-10-18, vs Packers)",
+   "statmuse_text": "Philip Rivers has the most passing attempts for the San Diego Chargers in a game, with 65 attempts against the Packers on October 18, 2015.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Philip Rivers"
+   ],
+   "value": 65,
+   "dates": [
+    "2015-10-18"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Philip Rivers"
+     ],
+     "value": 65.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, career: LaDainian Tomlinson, 12,490",
+   "statmuse_text": "LaDainian Tomlinson has the most career rushing yards for the San Diego Chargers, with 12,490 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-yards)"
+   ],
+   "holders": [
+    "LaDainian Tomlinson"
+   ],
+   "value": 12490,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "LaDainian Tomlinson"
+     ],
+     "value": 12490.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passes intercepted, season: John Hadl, 32 (1968)",
+   "statmuse_text": "John Hadl has the most intercepted passes for the San Diego Chargers in a season, with 32 interceptions in 1968.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passes intercepted leaders (footballdb.com/teams/nfl/.../leaders/season-passing-interceptions)"
+   ],
+   "holders": [
+    "John Hadl"
+   ],
+   "value": 32,
+   "season": [
+    "1968"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "John Hadl"
+     ],
+     "value": 32.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Philip Rivers"
+     ],
+     "value_1999plus": 21.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passes intercepted, career: Dan Fouts, 242",
+   "statmuse_text": "Dan Fouts has thrown the most career intercepted passes for the San Diego Chargers, with 242 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passes intercepted leaders (footballdb.com/teams/nfl/.../leaders/career-passing-interceptions)"
+   ],
+   "holders": [
+    "Dan Fouts"
+   ],
+   "value": 242,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Dan Fouts"
+     ],
+     "value": 242.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, season: LaDainian Tomlinson, 1,815 (2006)",
+   "statmuse_text": "LaDainian Tomlinson has the most rushing yards for the San Diego Chargers in a season, with 1,815 yards in 2006.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-yards)"
+   ],
+   "holders": [
+    "LaDainian Tomlinson"
+   ],
+   "value": 1815,
+   "season": [
+    "2006"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "LaDainian Tomlinson"
+     ],
+     "value": 1815.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, game: LaDainian Tomlinson, 243 (2003-12-28, vs Oakland Raiders)",
+   "statmuse_text": "LaDainian Tomlinson has the most rushing yards for the San Diego Chargers in a game, with 243 yards against the Oakland Raiders on December 28, 2003.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "LaDainian Tomlinson"
+   ],
+   "value": 243,
+   "dates": [
+    "2003-12-28"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "LaDainian Tomlinson"
+     ],
+     "value": 243.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, career: LaDainian Tomlinson, 138",
+   "statmuse_text": "LaDainian Tomlinson has scored the most career rushing touchdowns for the San Diego Chargers, with 138 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-touchdowns)"
+   ],
+   "holders": [
+    "LaDainian Tomlinson"
+   ],
+   "value": 138,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "LaDainian Tomlinson"
+     ],
+     "value": 138.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, season: LaDainian Tomlinson, 28 (2006)",
+   "statmuse_text": "LaDainian Tomlinson has the most rushing touchdowns for the San Diego Chargers in a season, with 28 touchdowns in 2006.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-touchdowns)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "LaDainian Tomlinson"
+   ],
+   "value": 28,
+   "season": [
+    "2006"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "LaDainian Tomlinson"
+     ],
+     "value": 28.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "LaDainian Tomlinson"
+     ],
+     "value": 28.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, career: LaDainian Tomlinson, 2,880",
+   "statmuse_text": "LaDainian Tomlinson has the most career carries for the San Diego Chargers, with 2,880 rush attempts.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing attempts leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-attempts)"
+   ],
+   "holders": [
+    "LaDainian Tomlinson"
+   ],
+   "value": 2880,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "LaDainian Tomlinson"
+     ],
+     "value": 2880.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, game: LaDainian Tomlinson, Chuck Muncie and Clarence Williams (tied), 4",
+   "statmuse_text": "LaDainian Tomlinson, Chuck Muncie and Clarence Williams are tied for the most rushing touchdowns for the San Diego Chargers in a game, with 4 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "LaDainian Tomlinson",
+    "Chuck Muncie",
+    "Clarence Williams"
+   ],
+   "value": 4,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "LaDainian Tomlinson"
+     ],
+     "value": 4.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, season: LaDainian Tomlinson, 372 (2002)",
+   "statmuse_text": "LaDainian Tomlinson has the most carries for the San Diego Chargers in a season, with 372 carries in 2002.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing attempts leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-attempts)"
+   ],
+   "holders": [
+    "LaDainian Tomlinson"
+   ],
+   "value": 372,
+   "season": [
+    "2002"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "LaDainian Tomlinson"
+     ],
+     "value": 372.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, game: LaDainian Tomlinson and Marion Butts (tied), 39",
+   "statmuse_text": "LaDainian Tomlinson and Marion Butts are tied for the most rush attempts for the San Diego Chargers in a game, with 39 rush attempts.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "LaDainian Tomlinson",
+    "Marion Butts"
+   ],
+   "value": 39,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "LaDainian Tomlinson"
+     ],
+     "value": 39.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, career: Keenan Allen, 985",
+   "statmuse_text": "Keenan Allen has the most career catches for the Chargers, with 985 catches.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receptions leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-receptions)"
+   ],
+   "holders": [
+    "Keenan Allen"
+   ],
+   "value": 985,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Keenan Allen"
+     ],
+     "value": 985.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, career: Antonio Gates, 11,841",
+   "statmuse_text": "Antonio Gates has the most career receiving yards for the Chargers, with 11,841.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receiving leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-yards)"
+   ],
+   "holders": [
+    "Antonio Gates"
+   ],
+   "value": 11841,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Antonio Gates"
+     ],
+     "value": 11841.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, season: Keenan Allen, 108 (2023)",
+   "statmuse_text": "Keenan Allen has made the most receptions for the Chargers in a season, with 108 receptions in 2023.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receptions leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-receptions)"
+   ],
+   "holders": [
+    "Keenan Allen"
+   ],
+   "value": 108,
+   "season": [
+    "2023"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Keenan Allen"
+     ],
+     "value": 108.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, game: Keenan Allen, 18 (2023-09-24, vs Vikings)",
+   "statmuse_text": "Keenan Allen has made the most receptions for the Chargers in a game, with 18 catches against the Vikings on September 24, 2023.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Keenan Allen"
+   ],
+   "value": 18,
+   "dates": [
+    "2023-09-24"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Keenan Allen"
+     ],
+     "value": 18.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, season: Lance Alworth, 1,602 (1965)",
+   "statmuse_text": "Lance Alworth has the most receiving yards for the San Diego Chargers in a season, with 1,602 in 1965.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receiving leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-yards)"
+   ],
+   "holders": [
+    "Lance Alworth"
+   ],
+   "value": 1602,
+   "season": [
+    "1965"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Lance Alworth"
+     ],
+     "value": 1602.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, career: Antonio Gates, 116",
+   "statmuse_text": "Antonio Gates has scored the most career receiving touchdowns for the Chargers, with 116 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receiving touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-touchdowns)"
+   ],
+   "holders": [
+    "Antonio Gates"
+   ],
+   "value": 116,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Antonio Gates"
+     ],
+     "value": 116.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, game: Wes Chandler, 260 (1982-12-20, vs Bengals)",
+   "statmuse_text": "Wes Chandler has the most receiving yards for the San Diego Chargers in a game, with 260 against the Bengals on December 20, 1982.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Wes Chandler"
+   ],
+   "value": 260,
+   "dates": [
+    "1982-12-20"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Keenan Allen"
+     ],
+     "value_1999plus": 215.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Wes Chandler",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 260.0,
+     "text": "Wes Chandler gained a career-high 260 receiving yards during the San Diego Chargers 50-34 win against the Cincinnati Bengals on December 20, 1982."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Wes Chandler player page, career highs (footballdb.com/players/wes-chandler-chandwe01)",
+     "player": "Wes Chandler",
+     "value": 260.0,
+     "text": "Wes Chandler gained a career-high 260 receiving yards during the San Diego Chargers 50-34 win against the Cincinnati Bengals on December 20, 1982.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Scoring",
+   "text": "Most points scored, career: John Carney, 1,076",
+   "statmuse_text": "John Carney has put up the most career points for the San Diego Chargers, with 1,076 points.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career scoring (points) leaders (footballdb.com/teams/nfl/.../leaders/career-scoring-points)"
+   ],
+   "holders": [
+    "John Carney"
+   ],
+   "value": 1076,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "John Carney"
+     ],
+     "value": 1076.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, season: Tony Martin and Lance Alworth (tied), 14",
+   "statmuse_text": "Tony Martin and Lance Alworth are tied for the most receiving touchdowns for the San Diego Chargers in a season, with 14 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receiving touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-touchdowns)"
+   ],
+   "holders": [
+    "Tony Martin",
+    "Lance Alworth"
+   ],
+   "value": 14,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Lance Alworth",
+      "Tony Martin"
+     ],
+     "value": 14.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Antonio Gates"
+     ],
+     "value_1999plus": 13.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, game: Kellen Winslow, 5 (1981-11-22, vs Oakland Raiders)",
+   "statmuse_text": "Kellen Winslow has the most receiving touchdowns for the San Diego Chargers in a game, with 5 touchdowns against the Oakland Raiders on November 22, 1981.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Kellen Winslow"
+   ],
+   "value": 5,
+   "dates": [
+    "1981-11-22"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Antonio Gates",
+      "Danny Woodhead",
+      "Dante Rosario",
+      "Eddie Royal",
+      "Vincent Jackson"
+     ],
+     "value_1999plus": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most total touchdowns, career: LaDainian Tomlinson, 153",
+   "statmuse_text": "LaDainian Tomlinson has scored the most career total touchdowns for the San Diego Chargers, with 153 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career total touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-scoring-touchdowns)",
+    "Computed from nflverse stats_player_week (regular-season career totals 1999–2026)"
+   ],
+   "holders": [
+    "LaDainian Tomlinson"
+   ],
+   "value": 153,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "LaDainian Tomlinson"
+     ],
+     "value": 153.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "LaDainian Tomlinson"
+     ],
+     "value": 153.0
+    }
+   ]
+  },
+  {
+   "section": "Kicking",
+   "text": "Most field goals made, season: Cameron Dicker, 39 (2024)",
+   "statmuse_text": "Cameron Dicker has kicked the most field goals for the Chargers in a season, with 39 field goals in 2024.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season field goals made leaders (footballdb.com/teams/nfl/.../leaders/season-fieldgoals-made)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Cameron Dicker"
+   ],
+   "value": 39,
+   "season": [
+    "2024"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Cameron Dicker"
+     ],
+     "value": 39.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Cameron Dicker"
+     ],
+     "value": 39.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most points scored, season: LaDainian Tomlinson, 186 (2006)",
+   "statmuse_text": "LaDainian Tomlinson has put up the most points for the San Diego Chargers in a season, with 186 points in 2006.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season scoring (points) leaders (footballdb.com/teams/nfl/.../leaders/season-scoring-points)"
+   ],
+   "holders": [
+    "LaDainian Tomlinson"
+   ],
+   "value": 186,
+   "season": [
+    "2006"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "LaDainian Tomlinson"
+     ],
+     "value": 186.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most total touchdowns, season: LaDainian Tomlinson, 31 (2006)",
+   "statmuse_text": "LaDainian Tomlinson has gotten the most total touchdowns for the San Diego Chargers in a season, with 31 touchdowns in 2006.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season total touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-scoring-touchdowns)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "LaDainian Tomlinson"
+   ],
+   "value": 31,
+   "season": [
+    "2006"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "LaDainian Tomlinson"
+     ],
+     "value": 31.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "LaDainian Tomlinson"
+     ],
+     "value": 31.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, career (official since 1982): Leslie O'Neal, 105.5",
+   "statmuse_text": "Leslie O'Neal has the most career sacks for the San Diego Chargers, with 105.5 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career defensive sacks leaders (footballdb.com/teams/nfl/.../leaders/career-defense-sacks)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Leslie O'Neal"
+   ],
+   "value": 105.5,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Leslie O'Neal"
+     ],
+     "value": 105.5
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Joey Bosa"
+     ],
+     "value_1999plus": 72.0
+    }
+   ]
+  },
+  {
+   "section": "Kicking",
+   "text": "Most field goals made, career: John Carney, 261",
+   "statmuse_text": "John Carney has the most career field goals for the San Diego Chargers, with 261 field goals.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career field goals made leaders (footballdb.com/teams/nfl/.../leaders/career-fieldgoals-made)"
+   ],
+   "holders": [
+    "John Carney"
+   ],
+   "value": 261,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "John Carney"
+     ],
+     "value": 261.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Nate Kaeding"
+     ],
+     "value_1999plus": 180.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, career: Gill Byrd, 42",
+   "statmuse_text": "Gill Byrd has made the most career interceptions for the San Diego Chargers, with 42 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career defensive interceptions leaders (footballdb.com/teams/nfl/.../leaders/career-defense-interceptions)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Gill Byrd"
+   ],
+   "value": 42,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Gill Byrd"
+     ],
+     "value": 42.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Quentin Jammer"
+     ],
+     "value_1999plus": 21.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, game (official since 1982): Khalil Mack, 6 (2023-10-01, vs Raiders)",
+   "statmuse_text": "Khalil Mack has the most sacks for the Chargers in a game, with 6 sacks against the Raiders on October 1, 2023.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Khalil Mack"
+   ],
+   "value": 6,
+   "dates": [
+    "2023-10-01"
+   ],
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Khalil Mack"
+     ],
+     "value": 6.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, season: Antonio Cromartie, 10 (2007)",
+   "statmuse_text": "Antonio Cromartie has the most interceptions for the San Diego Chargers in a season, with 10 interceptions in 2007.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season defensive interceptions leaders (footballdb.com/teams/nfl/.../leaders/season-defense-interceptions)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Antonio Cromartie"
+   ],
+   "value": 10,
+   "season": [
+    "2007"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Antonio Cromartie"
+     ],
+     "value": 10.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Antonio Cromartie"
+     ],
+     "value": 10.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, game: 10 players (Antonio Cromartie, Dwayne Harper, Pete Shaw, ...), 3 (2007-11-11 / 1995-11-27 / 1980-11-02)",
+   "statmuse_text": "10 players are tied for the most interceptions for the San Diego Chargers in a game, with 3 interceptions. The first three are Antonio Cromartie on November 11, 2007, Dwayne Harper on November 27, 1995 and Pete Shaw on November 2, 1980.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "10 players",
+    "Antonio Cromartie",
+    "Dwayne Harper",
+    "Pete Shaw"
+   ],
+   "value": 3,
+   "dates": [
+    "2007-11-11",
+    "1995-11-27",
+    "1980-11-02"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Antonio Cromartie"
+     ],
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, career (official since 1994): Eric Weddle, 851",
+   "statmuse_text": "Eric Weddle has the most career combined tackles for the San Diego Chargers, with 851 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Eric Weddle"
+   ],
+   "value": 851,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Eric Weddle"
+     ],
+     "value": 740.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Eric Weddle",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 851.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Eric Weddle player page, regular-season stats (footballdb.com/players/eric-weddle-weddler01)",
+     "player": "Eric Weddle",
+     "value": 851.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, season (official since 1982): Khalil Mack, Shawne Merriman and Leslie O'Neal (tied), 17",
+   "statmuse_text": "Khalil Mack, Shawne Merriman and Leslie O'Neal are tied for the most sacks for the Chargers in a season, with 17 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season defensive sacks leaders (footballdb.com/teams/nfl/.../leaders/season-defense-sacks)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Khalil Mack",
+    "Shawne Merriman",
+    "Leslie O'Neal"
+   ],
+   "value": 17,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Khalil Mack",
+      "Shawne Merriman",
+      "Leslie O'Neal"
+     ],
+     "value": 17.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Khalil Mack"
+     ],
+     "value": 17.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, season (official since 1994): Donnie Edwards, 162 (2003)",
+   "statmuse_text": "Donnie Edwards has the most combined tackles for the San Diego Chargers in a season, with 162 tackles in 2003.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Donnie Edwards"
+   ],
+   "value": 162,
+   "season": [
+    "2003"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Donnie Edwards"
+     ],
+     "value": 137.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Donnie Edwards",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 162.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Donnie Edwards player page, regular-season stats (footballdb.com/players/donnie-edwards-edwardo01)",
+     "player": "Donnie Edwards",
+     "value": 162.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most forced fumbles, career (official since 1994): Shaun Phillips, 20",
+   "statmuse_text": "Shaun Phillips has the most career forced fumbles for the San Diego Chargers, with 20 forced fumbles.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season career totals 1999–2026)"
+   ],
+   "holders": [
+    "Shaun Phillips"
+   ],
+   "value": 20,
+   "notes": [
+    "Forced fumbles became an official NFL statistic in 1994."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Shaun Phillips"
+     ],
+     "value": 20.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most solo tackles, season (official since 1994): Donnie Edwards, 124 (2003)",
+   "statmuse_text": "Donnie Edwards has the most tackles for the San Diego Chargers in a season, with 124 tackles in 2003.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Donnie Edwards"
+   ],
+   "value": 124,
+   "season": [
+    "2003"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Donnie Edwards"
+     ],
+     "value": 99.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Donnie Edwards",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 124.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Donnie Edwards player page, regular-season stats (footballdb.com/players/donnie-edwards-edwardo01)",
+     "player": "Donnie Edwards",
+     "value": 124.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most solo tackles, career (official since 1994): Eric Weddle, 683",
+   "statmuse_text": "Eric Weddle has the most career tackles for the San Diego Chargers, with 683 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Eric Weddle"
+   ],
+   "value": 683,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Eric Weddle"
+     ],
+     "value": 573.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Eric Weddle",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 683.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Eric Weddle player page, regular-season stats (footballdb.com/players/eric-weddle-weddler01)",
+     "player": "Eric Weddle",
+     "value": 683.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, game (official since 1994): Donnie Edwards, 20 (2004-12-05, vs Broncos)",
+   "statmuse_text": "Donnie Edwards has the most combined tackles for the San Diego Chargers in a game, with 20 tackles against the Broncos on December 5, 2004.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Donnie Edwards"
+   ],
+   "value": 20,
+   "dates": [
+    "2004-12-05"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Donnie Edwards"
+     ],
+     "value": 18.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most forced fumbles, season (official since 1994): Joey Bosa and Shaun Phillips (tied), 7",
+   "statmuse_text": "Joey Bosa and Shaun Phillips are tied for the most forced fumbles for the Chargers in a season, with 7 forced fumbles.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Joey Bosa",
+    "Shaun Phillips"
+   ],
+   "value": 7,
+   "notes": [
+    "Forced fumbles became an official NFL statistic in 1994."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Joey Bosa",
+      "Shaun Phillips"
+     ],
+     "value": 7.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing yards, playoffs: Philip Rivers, 2,656",
+   "statmuse_text": "Philip Rivers has the most career passing yards for the Chargers in the playoffs, with 2,656 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Philip Rivers"
+   ],
+   "value": 2656,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Philip Rivers"
+     ],
+     "value": 2656.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing touchdowns, playoffs: Philip Rivers, 14",
+   "statmuse_text": "Philip Rivers has the most career passing touchdowns for the Chargers in the playoffs, with 14 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Philip Rivers"
+   ],
+   "value": 14,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Philip Rivers"
+     ],
+     "value": 14.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing yards, playoff game: Dan Fouts, 433 (1982-01-02, vs Dolphins)",
+   "statmuse_text": "Dan Fouts has the most passing yards for the San Diego Chargers in a playoff game, with 433 yards in the 1981 AFC divisional game against the Dolphins on January 2, 1982.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Dan Fouts"
+   ],
+   "value": 433,
+   "dates": [
+    "1982-01-02"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Philip Rivers"
+     ],
+     "value_1999plus": 331.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing yards, playoff game: Keith Lincoln, 206 (1964-01-05, vs Boston Patriots)",
+   "statmuse_text": "Keith Lincoln has rushed for the most yards for the San Diego Chargers in a playoff game, with 206 yards in the 1963 AFL championship game against the Boston Patriots on January 5, 1964.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Keith Lincoln"
+   ],
+   "value": 206,
+   "dates": [
+    "1964-01-05"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "LaDainian Tomlinson"
+     ],
+     "value_1999plus": 123.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing yards, playoffs: Chuck Muncie, 516",
+   "statmuse_text": "Chuck Muncie has rushed for the most career yards for the San Diego Chargers in the playoffs, with 516 yards.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Chuck Muncie"
+   ],
+   "value": 516,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "LaDainian Tomlinson"
+     ],
+     "value_1999plus": 327.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Chuck Muncie",
+     "result": "value differs",
+     "value": 402.0
+    }
+   ],
+   "player_page_notes": [
+    {
+     "player": "Chuck Muncie",
+     "statmuse": 516,
+     "footballdb_player_page": 402.0,
+     "note": "Player-page total differs from the listed record (possible stat-definition or playoff-coverage difference). Not treated as a confirmed disagreement."
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing touchdowns, playoffs: LaDainian Tomlinson, 4",
+   "statmuse_text": "LaDainian Tomlinson has scored the most career rushing touchdowns for the San Diego Chargers in the playoffs, with 4 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "LaDainian Tomlinson"
+   ],
+   "value": 4,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "LaDainian Tomlinson"
+     ],
+     "value": 4.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receptions, playoffs: Antonio Gates, 51",
+   "statmuse_text": "Antonio Gates has made the most career receptions for the Chargers in the playoffs, with 51 receptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Antonio Gates"
+   ],
+   "value": 51,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Antonio Gates"
+     ],
+     "value": 51.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving yards, playoffs: Antonio Gates, 540",
+   "statmuse_text": "Antonio Gates has the most career receiving yards for the Chargers in the playoffs, with 540.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Antonio Gates"
+   ],
+   "value": 540,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Antonio Gates"
+     ],
+     "value": 540.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving yards, playoff game: Ladd McConkey, 197 (2025-01-11, vs Texans)",
+   "statmuse_text": "Ladd McConkey has the most receiving yards for the Chargers in a playoff game, with 197 in the 2024 AFC Wild Card game against the Texans on January 11, 2025.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff games 1999–2026)"
+   ],
+   "holders": [
+    "Ladd McConkey"
+   ],
+   "value": 197,
+   "dates": [
+    "2025-01-11"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Ladd McConkey"
+     ],
+     "value": 197.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving touchdowns, playoffs: Kellen Winslow and Charlie Joiner (tied), 4",
+   "statmuse_text": "Kellen Winslow and Charlie Joiner are tied for the most career receiving touchdowns for the San Diego Chargers in the playoffs, with 4 touchdowns.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Kellen Winslow",
+    "Charlie Joiner"
+   ],
+   "value": 4,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Keenan Allen",
+      "Vincent Jackson"
+     ],
+     "value_1999plus": 3.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Kellen Winslow",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 4.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Kellen Winslow",
+     "result": "stat not available on page (not tracked for this era)"
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Charlie Joiner",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 4.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Kellen Winslow player page, postseason stats (footballdb.com/players/kellen-winslow-winslke01)",
+     "player": "Kellen Winslow",
+     "value": 4.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    },
+    {
+     "source": "The Football Database — Charlie Joiner player page, postseason stats (footballdb.com/players/charlie-joiner-joinech01)",
+     "player": "Charlie Joiner",
+     "value": 4.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Defense",
+   "text": "Most interceptions, playoffs: Asante Samuel Jr., Drayton Florence and Glen Edwards (tied), 3",
+   "statmuse_text": "Asante Samuel Jr., Drayton Florence and Glen Edwards are tied for the most career interceptions for the Chargers in the playoffs, with 3 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Asante Samuel Jr.",
+    "Drayton Florence",
+    "Glen Edwards"
+   ],
+   "value": 3,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Asante Samuel Jr.",
+      "Drayton Florence"
+     ],
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Defense",
+   "text": "Most sacks, playoffs (official since 1982): Odafe Oweh, Khalil Mack and Shawn Lee (tied), 3",
+   "statmuse_text": "Odafe Oweh, Khalil Mack and Shawn Lee are tied for the most career sacks for the Chargers in the playoffs, with 3 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Odafe Oweh",
+    "Khalil Mack",
+    "Shawn Lee"
+   ],
+   "value": 3,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Khalil Mack",
+      "Odafe Oweh"
+     ],
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a sack (since 1982): Leslie O'Neal, 8 consecutive games (1992-12-06 to 1993-10-03)",
+   "statmuse_text": "Leslie O'Neal has the longest streak of 1+ sacks since 1982 at 8 consecutive appearances from December 6, 1992 to October 3, 1993. The streak ended on October 10, 1993 at Pittsburgh.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Leslie O'Neal"
+   ],
+   "value": 8,
+   "dates": [
+    "1992-12-06",
+    "1993-10-03"
+   ],
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 7,
+     "reg_holders": [
+      "Marcellus Wiley"
+     ],
+     "incl_post_best": 7
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a passing touchdown: Philip Rivers, 28 consecutive games (2012-12-09 to 2014-10-23)",
+   "statmuse_text": "Philip Rivers has the longest streak of 1+ passing touchdowns since 1950 at 28 consecutive appearances from December 9, 2012 to October 23, 2014. The streak ended on November 2, 2014 at Miami.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "Philip Rivers"
+   ],
+   "value": 28,
+   "dates": [
+    "2012-12-09",
+    "2014-10-23"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "Philip Rivers"
+     ],
+     "value": 28,
+     "span": {
+      "Philip Rivers": [
+       "2012-12-09",
+       "2014-10-23"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a rushing touchdown: LaDainian Tomlinson, 18 consecutive games (2004-10-03 to 2005-10-16) [player missed 1 team game(s) during the streak]",
+   "statmuse_text": "LaDainian Tomlinson has the longest streak of 1+ rushing touchdowns since 1960 at 18 consecutive appearances from October 3, 2004 to October 16, 2005, missing 1 team game. The streak ended on October 23, 2005 at Philadelphia.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "LaDainian Tomlinson"
+   ],
+   "value": 18,
+   "dates": [
+    "2004-10-03",
+    "2005-10-16"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "LaDainian Tomlinson"
+     ],
+     "value": 18,
+     "span": {
+      "LaDainian Tomlinson": [
+       "2004-10-03",
+       "2005-10-16"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a receiving touchdown: Lance Alworth and Antonio Gates (tied), 9 consecutive games",
+   "statmuse_text": "Lance Alworth and Antonio Gates are tied for the longest streak of 1+ receiving touchdowns since 1960 at 9 consecutive appearances.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "Lance Alworth",
+    "Antonio Gates"
+   ],
+   "value": 9,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "Antonio Gates"
+     ],
+     "value": 9,
+     "span": {
+      "Antonio Gates": [
+       "2009-12-13",
+       "2010-10-10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with an interception: Charlie McNeil, 7 consecutive games (1962-09-07 to 1964-10-09) [player missed 26 team game(s) during the streak]",
+   "statmuse_text": "Charlie McNeil has the longest streak of 1+ interceptions since 1960 at 7 consecutive appearances from September 7, 1962 to October 9, 1964, missing 26 team games.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Charlie McNeil"
+   ],
+   "value": 7,
+   "dates": [
+    "1962-09-07",
+    "1964-10-09"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 3,
+     "reg_holders": [
+      "Antonio Cromartie",
+      "Donnie Edwards",
+      "Ryan McNeil",
+      "Stephen Cooper"
+     ],
+     "incl_post_best": 3
+    }
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season winning streak: 15 games (1960-11-27 to 1961-11-19)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season home winning streak (non-neutral): 10 games (1978-11-05 to 1979-11-25)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest playoff winning streak: 2 games (1995-01-08 to 1995-01-15)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season losing streak: 11 games (1975-09-21 to 1975-11-30)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Records",
+   "text": "Most points scored, season (regular season): 492 points (2006)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Records",
+   "text": "Most regular-season wins, season: 14-2 (2006)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  }
+ ]
+}

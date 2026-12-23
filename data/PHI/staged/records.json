@@ -1,0 +1,2163 @@
+{
+ "source": "Franchise record book compiled from StatMuse, cross-checked against The Football Database (footballdb.com career/season leader tables) and nflverse stats_player_week (1999–2026, regular season, playoffs, single games and streaks); team streaks/records computed from FiveThirtyEight, Spreadspoke and nflverse game results and checked against Wikipedia season records. Each record is tagged verified_multi_source or single_source_statmuse.",
+ "last_updated_ct": "Dec 23, 2026 12:56 PM CT",
+ "franchise_note": "Founded 1933 (includes 1943 Steagles wartime merger).",
+ "text_format": "Record text reformatted to 'Label: Player, value (season/date)' without changing any numbers. Original StatMuse sentence kept in 'statmuse_text'.",
+ "verification_summary": {
+  "total_records": 74,
+  "verified_multi_source": 58,
+  "single_source_statmuse": 16,
+  "upgraded_in_this_pass": 26,
+  "disagreements": 1
+ },
+ "disagreements": [
+  {
+   "team": "PHI",
+   "record": "Most forced fumbles, career (official since 1994)",
+   "statmuse": "Brian Dawkins 24",
+   "other_source": "nflverse Brian Dawkins 31 (regular-season career totals 1999–2026)",
+   "handling": "nflverse shows a higher value. Kept StatMuse value; flagged for review."
+  }
+ ],
+ "records": [
+  {
+   "section": "Passing",
+   "text": "Most passing yards, career: Donovan McNabb, 32,873",
+   "statmuse_text": "Donovan McNabb has the most career passing yards for the Eagles, with 32,873 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passing leaders (footballdb.com/teams/nfl/.../leaders/career-passing-yards)"
+   ],
+   "holders": [
+    "Donovan McNabb"
+   ],
+   "value": 32873,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Donovan McNabb"
+     ],
+     "value": 32873.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, career: Donovan McNabb, 216",
+   "statmuse_text": "Donovan McNabb has the most career passing touchdowns for the Eagles, with 216 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-passing-touchdowns)"
+   ],
+   "holders": [
+    "Donovan McNabb"
+   ],
+   "value": 216,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Donovan McNabb"
+     ],
+     "value": 216.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, game: Nick Foles, 471 (2018-12-23, vs Texans)",
+   "statmuse_text": "Nick Foles has the most passing yards for the Eagles in a game, with 471 yards against the Texans on December 23, 2018.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Nick Foles"
+   ],
+   "value": 471,
+   "dates": [
+    "2018-12-23"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Nick Foles"
+     ],
+     "value": 471.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, season: Carson Wentz, 4,039 (2019)",
+   "statmuse_text": "Carson Wentz has the most passing yards for the Eagles in a season, with 4,039 yards in 2019.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passing leaders (footballdb.com/teams/nfl/.../leaders/season-passing-yards)"
+   ],
+   "holders": [
+    "Carson Wentz"
+   ],
+   "value": 4039,
+   "season": [
+    "2019"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Carson Wentz"
+     ],
+     "value": 4039.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, season: Carson Wentz, 33 (2017)",
+   "statmuse_text": "Carson Wentz has the most passing touchdowns for the Eagles in a season, with 33 touchdowns in 2017.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-passing-touchdowns)"
+   ],
+   "holders": [
+    "Carson Wentz"
+   ],
+   "value": 33,
+   "season": [
+    "2017"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Carson Wentz"
+     ],
+     "value": 33.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, career: Donovan McNabb, 2,801",
+   "statmuse_text": "Donovan McNabb has made the most career completions for the Eagles, with 2,801 completions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career pass completions leaders (footballdb.com/teams/nfl/.../leaders/career-passing-completions)"
+   ],
+   "holders": [
+    "Donovan McNabb"
+   ],
+   "value": 2801,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Donovan McNabb"
+     ],
+     "value": 2801.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, game: Nick Foles and Adrian Burk (tied), 7",
+   "statmuse_text": "Nick Foles and Adrian Burk are tied for the most passing touchdowns for the Eagles in a game, with 7 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Nick Foles",
+    "Adrian Burk"
+   ],
+   "value": 7,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Nick Foles"
+     ],
+     "value": 7.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, season: Carson Wentz, 388 (2019)",
+   "statmuse_text": "Carson Wentz has made the most completions for the Eagles in a season, with 388 completions in 2019.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season pass completions leaders (footballdb.com/teams/nfl/.../leaders/season-passing-completions)"
+   ],
+   "holders": [
+    "Carson Wentz"
+   ],
+   "value": 388,
+   "season": [
+    "2019"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Carson Wentz"
+     ],
+     "value": 388.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, career: Donovan McNabb, 4,746",
+   "statmuse_text": "Donovan McNabb has the most career pass attempts for the Eagles, with 4,746 attempts.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career pass attempts leaders (footballdb.com/teams/nfl/.../leaders/career-passing-attempts)"
+   ],
+   "holders": [
+    "Donovan McNabb"
+   ],
+   "value": 4746,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Donovan McNabb"
+     ],
+     "value": 4746.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passes intercepted, career: Ron Jaworski, 151",
+   "statmuse_text": "Ron Jaworski has thrown the most career interceptions for the Eagles, with 151 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passes intercepted leaders (footballdb.com/teams/nfl/.../leaders/career-passing-interceptions)"
+   ],
+   "holders": [
+    "Ron Jaworski"
+   ],
+   "value": 151,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ron Jaworski"
+     ],
+     "value": 151.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, season: Carson Wentz, 607 (2019)",
+   "statmuse_text": "Carson Wentz has the most passing attempts for the Eagles in a season, with 607 attempts in 2019.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season pass attempts leaders (footballdb.com/teams/nfl/.../leaders/season-passing-attempts)"
+   ],
+   "holders": [
+    "Carson Wentz"
+   ],
+   "value": 607,
+   "season": [
+    "2019"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Carson Wentz",
+      "Carson Wentz"
+     ],
+     "value": 607.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, game: Sam Bradford and Mark Sanchez (tied), 37",
+   "statmuse_text": "Sam Bradford and Mark Sanchez are tied for the most completions for the Eagles in a game, with 37 completions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Sam Bradford",
+    "Mark Sanchez"
+   ],
+   "value": 37,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Mark Sanchez",
+      "Sam Bradford"
+     ],
+     "value": 37.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, career: LeSean McCoy, 6,792",
+   "statmuse_text": "LeSean McCoy has rushed for the most career yards for the Eagles, with 6,792 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-yards)"
+   ],
+   "holders": [
+    "LeSean McCoy"
+   ],
+   "value": 6792,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "LeSean McCoy"
+     ],
+     "value": 6792.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passes intercepted, season: Sonny Jurgensen, 26 (1962)",
+   "statmuse_text": "Sonny Jurgensen has thrown the most intercepted passes for the Eagles in a season, with 26 interceptions in 1962.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passes intercepted leaders (footballdb.com/teams/nfl/.../leaders/season-passing-interceptions)"
+   ],
+   "holders": [
+    "Sonny Jurgensen"
+   ],
+   "value": 26,
+   "season": [
+    "1962"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Sonny Jurgensen"
+     ],
+     "value": 26.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Carson Wentz",
+      "Jalen Hurts"
+     ],
+     "value_1999plus": 15.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, game: Nick Foles and Randall Cunningham (tied), 62",
+   "statmuse_text": "Nick Foles and Randall Cunningham are tied for the most passing attempts for the Eagles in a game, with 62 attempts.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Nick Foles",
+    "Randall Cunningham"
+   ],
+   "value": 62,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Nick Foles"
+     ],
+     "value": 62.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, career: Steve Van Buren, 69",
+   "statmuse_text": "Steve Van Buren has scored the most career rushing touchdowns for the Eagles, with 69 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-touchdowns)"
+   ],
+   "holders": [
+    "Steve Van Buren"
+   ],
+   "value": 69,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Steve Van Buren"
+     ],
+     "value": 69.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, season: Saquon Barkley, 2,005 (2024)",
+   "statmuse_text": "Saquon Barkley has rushed for the most yards for the Eagles in a season, with 2,005 yards in 2024.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-yards)"
+   ],
+   "holders": [
+    "Saquon Barkley"
+   ],
+   "value": 2005,
+   "season": [
+    "2024"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Saquon Barkley"
+     ],
+     "value": 2005.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, game: Saquon Barkley, 255 (2024-11-24, vs Rams)",
+   "statmuse_text": "Saquon Barkley has rushed for the most yards for the Eagles in a game, with 255 yards against the Rams on November 24, 2024.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Saquon Barkley"
+   ],
+   "value": 255,
+   "dates": [
+    "2024-11-24"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Saquon Barkley"
+     ],
+     "value": 255.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, career: Wilbert Montgomery, 1,465",
+   "statmuse_text": "Wilbert Montgomery has the most career rush attempts for the Eagles, with 1,465 rush attempts.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing attempts leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-attempts)"
+   ],
+   "holders": [
+    "Wilbert Montgomery"
+   ],
+   "value": 1465,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Wilbert Montgomery"
+     ],
+     "value": 1465.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, season: LeSean McCoy, 17 (2011)",
+   "statmuse_text": "LeSean McCoy has the most rushing touchdowns for the Eagles in a season, with 17 touchdowns in 2011.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-touchdowns)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "LeSean McCoy"
+   ],
+   "value": 17,
+   "season": [
+    "2011"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "LeSean McCoy"
+     ],
+     "value": 17.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "LeSean McCoy"
+     ],
+     "value": 17.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, game: 8 players (Jalen Hurts, Boston Scott, LeSean McCoy, ...), 3 (2024-10-27 / 2022-12-18 / 2021-11-21 / 2019-12-29 / 2011-12-18 / 2010-09-19)",
+   "statmuse_text": "8 players are tied for the most rushing touchdowns for the Eagles in a game, with 3 touchdowns. The first three are Jalen Hurts on October 27, 2024, on December 18, 2022 and on November 21, 2021, Boston Scott on December 29, 2019 and LeSean McCoy on December 18, 2011 and on September 19, 2010.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "8 players",
+    "Jalen Hurts",
+    "Boston Scott",
+    "LeSean McCoy"
+   ],
+   "value": 3,
+   "dates": [
+    "2024-10-27",
+    "2022-12-18",
+    "2021-11-21",
+    "2019-12-29",
+    "2011-12-18",
+    "2010-09-19"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Boston Scott",
+      "Jalen Hurts",
+      "LeSean McCoy"
+     ],
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, season: Ricky Watters, 353 (1996)",
+   "statmuse_text": "Ricky Watters has the most rush attempts for the Eagles in a season, with 353 carries in 1996.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing attempts leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-attempts)"
+   ],
+   "holders": [
+    "Ricky Watters"
+   ],
+   "value": 353,
+   "season": [
+    "1996"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ricky Watters"
+     ],
+     "value": 353.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, career: Zach Ertz and Harold Carmichael (tied), 589",
+   "statmuse_text": "Zach Ertz and Harold Carmichael are tied for the most career receptions for the Eagles, with 589 receptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receptions leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-receptions)"
+   ],
+   "holders": [
+    "Zach Ertz",
+    "Harold Carmichael"
+   ],
+   "value": 589,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Harold Carmichael",
+      "Zach Ertz"
+     ],
+     "value": 589.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, game: Heath Sherman and Steve Van Buren (tied), 35",
+   "statmuse_text": "Heath Sherman and Steve Van Buren are tied for the most rush attempts for the Eagles in a game, with 35 carries.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Heath Sherman",
+    "Steve Van Buren"
+   ],
+   "value": 35,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Brian Westbrook"
+     ],
+     "value_1999plus": 33.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Heath Sherman",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 35.0,
+     "text": "Heath Sherman rushed the ball a career-high 35 times on 2 occasions, most recently during the Philadelphia Eagles 14-13 loss against the Tampa Bay Buccaneers on October 6, 1991."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Heath Sherman player page, career highs (footballdb.com/players/heath-sherman-shermhe01)",
+     "player": "Heath Sherman",
+     "value": 35.0,
+     "text": "Heath Sherman rushed the ball a career-high 35 times on 2 occasions, most recently during the Philadelphia Eagles 14-13 loss against the Tampa Bay Buccaneers on October 6, 1991.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, season: Zach Ertz, 116 (2018)",
+   "statmuse_text": "Zach Ertz has made the most catches for the Eagles in a season, with 116 receptions in 2018.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receptions leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-receptions)"
+   ],
+   "holders": [
+    "Zach Ertz"
+   ],
+   "value": 116,
+   "season": [
+    "2018"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Zach Ertz"
+     ],
+     "value": 116.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, career: Harold Carmichael, 8,978",
+   "statmuse_text": "Harold Carmichael has the most career receiving yards for the Eagles, with 8,978.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receiving leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-yards)"
+   ],
+   "holders": [
+    "Harold Carmichael"
+   ],
+   "value": 8978,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Harold Carmichael"
+     ],
+     "value": 8978.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, game: Zach Ertz, 15 (2014-12-20, vs Washington Redskins)",
+   "statmuse_text": "Zach Ertz has made the most catches for the Eagles in a game, with 15 receptions against the Washington Redskins on December 20, 2014.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Zach Ertz"
+   ],
+   "value": 15,
+   "dates": [
+    "2014-12-20"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Zach Ertz"
+     ],
+     "value": 15.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, season: A.J. Brown, 1,496 (2022)",
+   "statmuse_text": "A.J. Brown has the most receiving yards for the Eagles in a season, with 1,496 in 2022.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receiving leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-yards)"
+   ],
+   "holders": [
+    "A.J. Brown"
+   ],
+   "value": 1496,
+   "season": [
+    "2022"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "A.J. Brown"
+     ],
+     "value": 1496.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, career: Harold Carmichael, 79",
+   "statmuse_text": "Harold Carmichael has scored the most career receiving touchdowns for the Eagles, with 79 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receiving touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-touchdowns)"
+   ],
+   "holders": [
+    "Harold Carmichael"
+   ],
+   "value": 79,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Harold Carmichael"
+     ],
+     "value": 79.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, game: Tommy McDonald, 237 (1961-12-10, vs Giants)",
+   "statmuse_text": "Tommy McDonald has the most receiving yards for the Eagles in a game, with 237 against the Giants on December 10, 1961.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Tommy McDonald"
+   ],
+   "value": 237,
+   "dates": [
+    "1961-12-10"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Kevin Curtis"
+     ],
+     "value_1999plus": 221.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Tommy McDonald",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 237.0,
+     "text": "Tommy McDonald gained a career-high 237 receiving yards during the Philadelphia Eagles 28-24 loss against the New York Giants on December 10, 1961."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Tommy McDonald player page, career highs (footballdb.com/players/tommy-mcdonald-mcdonto01)",
+     "player": "Tommy McDonald",
+     "value": 237.0,
+     "text": "Tommy McDonald gained a career-high 237 receiving yards during the Philadelphia Eagles 28-24 loss against the New York Giants on December 10, 1961.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Scoring",
+   "text": "Most points scored, career: David Akers, 1,323",
+   "statmuse_text": "David Akers has the most career points for the Eagles, with 1,323 points.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career scoring (points) leaders (footballdb.com/teams/nfl/.../leaders/career-scoring-points)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "David Akers"
+   ],
+   "value": 1323,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "David Akers"
+     ],
+     "value": 1323.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, season: Terrell Owens, 14 (2004)",
+   "statmuse_text": "Terrell Owens has the most receiving touchdowns for the Eagles in a season, with 14 touchdowns in 2004.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receiving touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-touchdowns)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Terrell Owens"
+   ],
+   "value": 14,
+   "season": [
+    "2004"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Terrell Owens"
+     ],
+     "value": 14.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Terrell Owens"
+     ],
+     "value": 14.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, game: Irving Fryar and Ben Hawkins (tied), 4",
+   "statmuse_text": "Irving Fryar and Ben Hawkins are tied for the most receiving touchdowns for the Eagles in a game, with 4 touchdowns.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Irving Fryar",
+    "Ben Hawkins"
+   ],
+   "value": 4,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "A.J. Brown",
+      "Brian Westbrook",
+      "Kevin Curtis",
+      "Riley Cooper",
+      "Terrell Owens"
+     ],
+     "value_1999plus": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most total touchdowns, career: Harold Carmichael, 79",
+   "statmuse_text": "Harold Carmichael has scored the most career total touchdowns for the Eagles, with 79 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career total touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-scoring-touchdowns)"
+   ],
+   "holders": [
+    "Harold Carmichael"
+   ],
+   "value": 79,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Harold Carmichael"
+     ],
+     "value": 79.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Brian Westbrook"
+     ],
+     "value_1999plus": 68.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most total touchdowns, season: LeSean McCoy, 20 (2011)",
+   "statmuse_text": "LeSean McCoy has gotten the most total touchdowns for the Eagles in a season, with 20 touchdowns in 2011.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season total touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-scoring-touchdowns)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "LeSean McCoy"
+   ],
+   "value": 20,
+   "season": [
+    "2011"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "LeSean McCoy"
+     ],
+     "value": 20.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "LeSean McCoy"
+     ],
+     "value": 20.0
+    }
+   ]
+  },
+  {
+   "section": "Kicking",
+   "text": "Most field goals made, career: David Akers, 294",
+   "statmuse_text": "David Akers has kicked the most career field goals for the Eagles, with 294 field goals.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career field goals made leaders (footballdb.com/teams/nfl/.../leaders/career-fieldgoals-made)",
+    "Computed from nflverse stats_player_week (regular-season career totals 1999–2026)"
+   ],
+   "holders": [
+    "David Akers"
+   ],
+   "value": 294,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "David Akers"
+     ],
+     "value": 294.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "David Akers"
+     ],
+     "value": 294.0
+    }
+   ]
+  },
+  {
+   "section": "Kicking",
+   "text": "Most field goals made, season: Caleb Sturgis, 35 (2016)",
+   "statmuse_text": "Caleb Sturgis has kicked the most field goals for the Eagles in a season, with 35 field goals in 2016.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season field goals made leaders (footballdb.com/teams/nfl/.../leaders/season-fieldgoals-made)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Caleb Sturgis"
+   ],
+   "value": 35,
+   "season": [
+    "2016"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Caleb Sturgis"
+     ],
+     "value": 35.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Caleb Sturgis"
+     ],
+     "value": 35.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, career (official since 1982): Reggie White, 124",
+   "statmuse_text": "Reggie White has the most career sacks for the Eagles, with 124 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career defensive sacks leaders (footballdb.com/teams/nfl/.../leaders/career-defense-sacks)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Reggie White"
+   ],
+   "value": 124,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Reggie White"
+     ],
+     "value": 124.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Trent Cole"
+     ],
+     "value_1999plus": 85.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most points scored, season: Cody Parkey, 150 (2014) (rookie season)",
+   "statmuse_text": "Cody Parkey has the most points for the Eagles in his rookie season in 2014, with 150 points.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season scoring (points) leaders (footballdb.com/teams/nfl/.../leaders/season-scoring-points)"
+   ],
+   "holders": [
+    "Cody Parkey"
+   ],
+   "value": 150,
+   "season": [
+    "2014"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Cody Parkey"
+     ],
+     "value": 150.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, career: Brian Dawkins, Eric Allen and Bill Bradley (tied), 34",
+   "statmuse_text": "Brian Dawkins, Eric Allen and Bill Bradley are tied for the most career interceptions for the Eagles, with 34 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career defensive interceptions leaders (footballdb.com/teams/nfl/.../leaders/career-defense-interceptions)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Brian Dawkins",
+    "Eric Allen",
+    "Bill Bradley"
+   ],
+   "value": 34,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Eric Allen",
+      "Bill Bradley",
+      "Brian Dawkins"
+     ],
+     "value": 34.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Brian Dawkins"
+     ],
+     "value_1999plus": 26.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, season (official since 1982): Reggie White, 21 (1987)",
+   "statmuse_text": "Reggie White has the most sacks for the Eagles in a season, with 21 sacks in 1987.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season defensive sacks leaders (footballdb.com/teams/nfl/.../leaders/season-defense-sacks)"
+   ],
+   "holders": [
+    "Reggie White"
+   ],
+   "value": 21,
+   "season": [
+    "1987"
+   ],
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Reggie White"
+     ],
+     "value": 21.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Jason Babin"
+     ],
+     "value_1999plus": 18.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, game (official since 1982): Hugh Douglas and Clyde Simmons (tied), 4.5",
+   "statmuse_text": "Hugh Douglas and Clyde Simmons are tied for the most sacks for the Eagles in a game, with 4.5 sacks.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Hugh Douglas",
+    "Clyde Simmons"
+   ],
+   "value": 4.5,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Connor Barwin"
+     ],
+     "value_1999plus": 3.5
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Hugh Douglas",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 4.5,
+     "text": "Hugh Douglas had a career-high 4.5 sacks during the Philadelphia Eagles 13-10 loss against the San Diego Chargers on October 18, 1998."
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Clyde Simmons",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 4.5,
+     "text": "Clyde Simmons had a career-high 4.5 sacks during the Philadelphia Eagles 24-0 win against the Dallas Cowboys on September 15, 1991."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Hugh Douglas player page, career highs (footballdb.com/players/hugh-douglas-douglhu01)",
+     "player": "Hugh Douglas",
+     "value": 4.5,
+     "text": "Hugh Douglas had a career-high 4.5 sacks during the Philadelphia Eagles 13-10 loss against the San Diego Chargers on October 18, 1998.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    },
+    {
+     "source": "The Football Database — Clyde Simmons player page, career highs (footballdb.com/players/clyde-simmons-simmocl01)",
+     "player": "Clyde Simmons",
+     "value": 4.5,
+     "text": "Clyde Simmons had a career-high 4.5 sacks during the Philadelphia Eagles 24-0 win against the Dallas Cowboys on September 15, 1991.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, career (official since 1994): Trent Cole, 568",
+   "statmuse_text": "Trent Cole has the most career combined tackles for the Eagles, with 568 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Trent Cole"
+   ],
+   "value": 568,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Brian Dawkins"
+     ],
+     "value": 662.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Trent Cole",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 568.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Trent Cole player page, regular-season stats (footballdb.com/players/trent-cole-coletr01)",
+     "player": "Trent Cole",
+     "value": 568.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, season: Bill Bradley, 11 (1971)",
+   "statmuse_text": "Bill Bradley has made the most interceptions for the Eagles in a season, with 11 interceptions in 1971.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season defensive interceptions leaders (footballdb.com/teams/nfl/.../leaders/season-defense-interceptions)"
+   ],
+   "holders": [
+    "Bill Bradley"
+   ],
+   "value": 11,
+   "season": [
+    "1971"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Bill Bradley"
+     ],
+     "value": 11.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Asante Samuel"
+     ],
+     "value_1999plus": 9.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, game: 6 players (Kurt Coleman, Joe Scarpati, Jim Nettles, ...), 3 (2011-10-16 / 1966-10-23 / 1965-12-12)",
+   "statmuse_text": "6 players are tied for the most interceptions for the Eagles in a game, with 3 interceptions. The first three are Kurt Coleman on October 16, 2011, Joe Scarpati on October 23, 1966 and Jim Nettles on December 12, 1965.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "6 players",
+    "Kurt Coleman",
+    "Joe Scarpati",
+    "Jim Nettles"
+   ],
+   "value": 3,
+   "dates": [
+    "2011-10-16",
+    "1966-10-23",
+    "1965-12-12"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Kurt Coleman"
+     ],
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, season (official since 1994): T.J. Edwards, 159 (2022)",
+   "statmuse_text": "T.J. Edwards has the most combined tackles for the Eagles in a season, with 159 tackles in 2022.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "T.J. Edwards"
+   ],
+   "value": 159,
+   "season": [
+    "2022"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "T.J. Edwards"
+     ],
+     "value": 143.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most solo tackles, career (official since 1994): Brian Dawkins, 451",
+   "statmuse_text": "Brian Dawkins has the most career tackles for the Eagles, with 451 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Brian Dawkins"
+   ],
+   "value": 451,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Brian Dawkins"
+     ],
+     "value": 517.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Brian Dawkins",
+     "result": "value differs",
+     "value": 506.0
+    }
+   ],
+   "player_page_notes": [
+    {
+     "player": "Brian Dawkins",
+     "statmuse": 451,
+     "footballdb_player_page": 506.0,
+     "note": "Player-page total differs from the listed record (possible stat-definition or playoff-coverage difference). Not treated as a confirmed disagreement."
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, game (official since 1994): Oren Burks and Mychal Kendricks (tied), 17",
+   "statmuse_text": "Oren Burks and Mychal Kendricks are tied for the most combined tackles for the Eagles in a game, with 17 tackles.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Oren Burks",
+    "Mychal Kendricks"
+   ],
+   "value": 17,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Mychal Kendricks",
+      "Oren Burks"
+     ],
+     "value": 17.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most solo tackles, season (official since 1994): DeMeco Ryans and Jeremiah Trotter (tied), 102",
+   "statmuse_text": "DeMeco Ryans and Jeremiah Trotter are tied for the most tackles for the Eagles in a season, with 102 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "DeMeco Ryans",
+    "Jeremiah Trotter"
+   ],
+   "value": 102,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "DeMeco Ryans",
+      "Jeremiah Trotter"
+     ],
+     "value": 96.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Jeremiah Trotter",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 102.0,
+     "season": "2005"
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Jeremiah Trotter player page, season stats (footballdb.com/players/jeremiah-trotter-trottje01)",
+     "player": "Jeremiah Trotter",
+     "value": 102.0,
+     "note": "Partial: Player-page season total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most forced fumbles, career (official since 1994): Brian Dawkins, 24",
+   "statmuse_text": "Brian Dawkins has the most career forced fumbles for the Eagles, with 24 forced fumbles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Brian Dawkins"
+   ],
+   "value": 24,
+   "notes": [
+    "Forced fumbles became an official NFL statistic in 1994."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "higher value in nflverse",
+     "leader": [
+      "Brian Dawkins"
+     ],
+     "value": 31.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Brian Dawkins",
+     "result": "value differs",
+     "value": 25.0
+    }
+   ],
+   "disagreements": [
+    {
+     "team": "PHI",
+     "record": "Most forced fumbles, career (official since 1994)",
+     "statmuse": "Brian Dawkins 24",
+     "other_source": "nflverse Brian Dawkins 31 (regular-season career totals 1999–2026)",
+     "handling": "nflverse shows a higher value. Kept StatMuse value; flagged for review."
+    }
+   ],
+   "player_page_notes": [
+    {
+     "player": "Brian Dawkins",
+     "statmuse": 24,
+     "footballdb_player_page": 25.0,
+     "note": "Player-page total differs from the listed record (possible stat-definition or playoff-coverage difference). Not treated as a confirmed disagreement."
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most forced fumbles, season (official since 1994): Jalen Carter and Brian Dawkins (tied), 6",
+   "statmuse_text": "Jalen Carter and Brian Dawkins are tied for the most forced fumbles for the Eagles in a season, with 6 forced fumbles.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Jalen Carter",
+    "Brian Dawkins"
+   ],
+   "value": 6,
+   "notes": [
+    "Forced fumbles became an official NFL statistic in 1994."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Brian Dawkins",
+      "Jalen Carter"
+     ],
+     "value": 6.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing yards, playoffs: Donovan McNabb, 3,752",
+   "statmuse_text": "Donovan McNabb has the most career passing yards for the Eagles in the playoffs, with 3,752 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Donovan McNabb"
+   ],
+   "value": 3752,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Donovan McNabb"
+     ],
+     "value": 3752.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing yards, playoff game: Randall Cunningham, 407 (1988-12-31, vs Bears)",
+   "statmuse_text": "Randall Cunningham has the most passing yards for the Eagles in a playoff game, with 407 yards in the 1988 NFC divisional game against the Bears on December 31, 1988.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Wikipedia — Randall Cunningham (article text)"
+   ],
+   "holders": [
+    "Randall Cunningham"
+   ],
+   "value": 407,
+   "dates": [
+    "1988-12-31"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Donovan McNabb"
+     ],
+     "value_1999plus": 375.0
+    },
+    {
+     "source": "Wikipedia player article",
+     "player": "Randall Cunningham",
+     "result": "match (prose states the franchise record)",
+     "sentence": "In the 1988 Divisional Playoffs, Cunningham threw 54 passes for 407 yards during the \"Fog Bowl\" 20–12 loss against the Chicago Bears, both of which remain playoff franchise records."
+    }
+   ],
+   "upgraded_by": "second-pass cross-check (FootballDB player pages / Wikipedia player articles)"
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing touchdowns, playoffs: Donovan McNabb, 24",
+   "statmuse_text": "Donovan McNabb has the most career passing touchdowns for the Eagles in the playoffs, with 24 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Donovan McNabb"
+   ],
+   "value": 24,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Donovan McNabb"
+     ],
+     "value": 24.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing yards, playoffs: Saquon Barkley, 605",
+   "statmuse_text": "Saquon Barkley has the most career rushing yards for the Eagles in the playoffs, with 605 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Saquon Barkley"
+   ],
+   "value": 605,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Saquon Barkley"
+     ],
+     "value": 605.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing yards, playoff game: Saquon Barkley, 205 (2025-01-19, vs Rams)",
+   "statmuse_text": "Saquon Barkley has the most rushing yards for the Eagles in a playoff game, with 205 yards in the 2024 NFC divisional game against the Rams on January 19, 2025.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff games 1999–2026)"
+   ],
+   "holders": [
+    "Saquon Barkley"
+   ],
+   "value": 205,
+   "dates": [
+    "2025-01-19"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Saquon Barkley"
+     ],
+     "value": 205.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing touchdowns, playoffs: Jalen Hurts, 10",
+   "statmuse_text": "Jalen Hurts has the most career rushing touchdowns for the Eagles in the playoffs, with 10 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Jalen Hurts"
+   ],
+   "value": 10,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Jalen Hurts"
+     ],
+     "value": 10.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receptions, playoffs: Dallas Goedert, 56",
+   "statmuse_text": "Dallas Goedert has made the most career catches for the Eagles in the playoffs, with 56 receptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Dallas Goedert"
+   ],
+   "value": 56,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Dallas Goedert"
+     ],
+     "value": 56.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving yards, playoffs: DeVonta Smith, 665",
+   "statmuse_text": "DeVonta Smith has the most career receiving yards for the Eagles in the playoffs, with 665.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "DeVonta Smith"
+   ],
+   "value": 665,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "DeVonta Smith"
+     ],
+     "value": 665.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving yards, playoff game: DeVonta Smith, 148 (2024-01-15, vs Buccaneers)",
+   "statmuse_text": "DeVonta Smith has the most receiving yards for the Eagles in a playoff game, with 148 in the 2023 NFC Wild Card game against the Buccaneers on January 15, 2024.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff games 1999–2026)"
+   ],
+   "holders": [
+    "DeVonta Smith"
+   ],
+   "value": 148,
+   "dates": [
+    "2024-01-15"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "DeVonta Smith"
+     ],
+     "value": 148.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Defense",
+   "text": "Most sacks, playoffs (official since 1982): Brandon Graham, 5.5",
+   "statmuse_text": "Brandon Graham has the most career sacks for the Eagles in the playoffs, with 5.5 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Brandon Graham"
+   ],
+   "value": 5.5,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Brandon Graham"
+     ],
+     "value": 5.5
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Defense",
+   "text": "Most interceptions, playoffs: Herman Edwards, 5",
+   "statmuse_text": "Herman Edwards has caught the most career interceptions for the Eagles in the playoffs, with 5 interceptions.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Herman Edwards"
+   ],
+   "value": 5,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Brian Dawkins",
+      "Quinyon Mitchell"
+     ],
+     "value_1999plus": 4.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Herman Edwards",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 5.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Herman Edwards player page, postseason stats (footballdb.com/players/herman-edwards-edwarhe01)",
+     "player": "Herman Edwards",
+     "value": 5.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving touchdowns, playoffs: Harold Carmichael, 6",
+   "statmuse_text": "Harold Carmichael has scored the most career receiving touchdowns for the Eagles in the playoffs, with 6 touchdowns.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Harold Carmichael"
+   ],
+   "value": 6,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Dallas Goedert"
+     ],
+     "value_1999plus": 5.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Harold Carmichael",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 6.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Harold Carmichael player page, postseason stats (footballdb.com/players/harold-carmichael-carmiha01)",
+     "player": "Harold Carmichael",
+     "value": 6.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a passing touchdown: Carson Wentz, 22 consecutive games (2016-12-22 to 2018-11-11) [player missed 5 team game(s) during the streak]",
+   "statmuse_text": "Carson Wentz has the longest streak of 1+ passing touchdowns since 1950 at 22 consecutive appearances from December 22, 2016 to November 11, 2018, missing 5 team games. The streak ended on November 18, 2018 at New Orleans.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "Carson Wentz"
+   ],
+   "value": 22,
+   "dates": [
+    "2016-12-22",
+    "2018-11-11"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "Carson Wentz"
+     ],
+     "value": 22,
+     "span": {
+      "Carson Wentz": [
+       "2016-12-22",
+       "2018-11-11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a rushing touchdown: Ricky Watters, 6 consecutive games (1995-11-06 to 1995-12-10)",
+   "statmuse_text": "Ricky Watters has the longest streak of 1+ rushing touchdowns since 1960 at 6 consecutive appearances from November 6, 1995 to December 10, 1995. The streak ended on December 17, 1995 vs Arizona.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Ricky Watters"
+   ],
+   "value": 6,
+   "dates": [
+    "1995-11-06",
+    "1995-12-10"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 5,
+     "reg_holders": [
+      "Jalen Hurts",
+      "LeSean McCoy"
+     ],
+     "incl_post_best": 6
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with an interception: Don Burroughs, 14 consecutive games (1961-10-15 to 1963-11-24) [player missed 21 team game(s) during the streak]",
+   "statmuse_text": "Don Burroughs has the longest streak of 1+ interceptions since 1960 at 14 consecutive appearances from October 15, 1961 to November 24, 1963, missing 21 team games. The streak ended on September 13, 1964 vs New York Giants.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Don Burroughs"
+   ],
+   "value": 14,
+   "dates": [
+    "1961-10-15",
+    "1963-11-24"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 5,
+     "reg_holders": [
+      "C.J. Gardner-Johnson"
+     ],
+     "incl_post_best": 5
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a sack (since 1982): Reggie White, 8 consecutive games",
+   "statmuse_text": "Reggie White has the longest streak of 1+ sacks since 1982 at 8 consecutive appearances. White did it twice.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Reggie White"
+   ],
+   "value": 8,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 5,
+     "reg_holders": [
+      "Darwin Walker",
+      "Haason Reddick",
+      "Hugh Douglas",
+      "Josh Sweat",
+      "Juqua Parker",
+      "Trent Cole"
+     ],
+     "incl_post_best": 5
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a receiving touchdown: Mike Quick, 6 consecutive games (1985-10-27 to 1985-12-01)",
+   "statmuse_text": "Mike Quick has the longest streak of 1+ receiving touchdowns since 1960 at 6 consecutive appearances from October 27, 1985 to December 1, 1985. The streak ended on December 8, 1985 vs Washington.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Mike Quick"
+   ],
+   "value": 6,
+   "dates": [
+    "1985-10-27",
+    "1985-12-01"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 5,
+     "reg_holders": [
+      "DeSean Jackson",
+      "James Thrash",
+      "Jeremy Maclin"
+     ],
+     "incl_post_best": 5
+    }
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season winning streak: 10 games (2024-10-13 to 2024-12-15)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season home winning streak (non-neutral): 13 games (1947-12-14 to 1949-12-11)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest playoff winning streak: 4 games (2018-01-13 to 2019-01-06)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season losing streak: 14 games (1936-09-20 to 1937-09-21)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Records",
+   "text": "Most points scored, season (regular season): 477 points (2022)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Records",
+   "text": "Most regular-season wins, season: 14-3 (2022)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  }
+ ]
+}

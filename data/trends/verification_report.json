@@ -1,0 +1,9044 @@
+{
+ "fetched_at_ct": "Dec 23, 2026 04:19 PM CT",
+ "season": 2026,
+ "completed_through_week": 15,
+ "week_numbering_note": "As of Dec 23, 2026 04:19 PM CT, games are complete through Week 15. The holiday slate on Dec 24–28, 2026 is NFL Week 16 (16 games), per ESPN and nflverse schedules. Official Week 17 is Dec 31, 2026 – Jan 4, 2027. This file's top-level 'games' list is the upcoming holiday slate (Week 16); 'week17_official_games' holds the official Week 17 slate.",
+ "games": {
+  "completed_games_checked": 224,
+  "verified_multi_source": 224,
+  "single_source": 0,
+  "disagreements": 0,
+  "sources": "ESPN weekly scoreboard vs ESPN team schedule endpoints vs nflverse games.csv",
+  "discrepancies": [],
+  "rows": [
+   {
+    "event_id": "401872656",
+    "week": 1,
+    "kickoff_ct": "Wed Sep 09, 2026 07:20 PM CT",
+    "away": "NE",
+    "home": "SEA",
+    "away_score": 10,
+    "home_score": 13,
+    "sources": {
+     "espn_scoreboard": [
+      10,
+      13
+     ],
+     "espn_team_schedule": [
+      10,
+      13
+     ],
+     "nflverse_games_csv": [
+      10,
+      13
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872657",
+    "week": 1,
+    "kickoff_ct": "Thu Sep 10, 2026 07:35 PM CT",
+    "away": "SF",
+    "home": "LAR",
+    "away_score": 27,
+    "home_score": 7,
+    "sources": {
+     "espn_scoreboard": [
+      27,
+      7
+     ],
+     "espn_team_schedule": [
+      27,
+      7
+     ],
+     "nflverse_games_csv": [
+      27,
+      7
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872925",
+    "week": 1,
+    "kickoff_ct": "Sun Sep 13, 2026 12:00 PM CT",
+    "away": "TB",
+    "home": "CIN",
+    "away_score": 27,
+    "home_score": 33,
+    "sources": {
+     "espn_scoreboard": [
+      27,
+      33
+     ],
+     "espn_team_schedule": [
+      27,
+      33
+     ],
+     "nflverse_games_csv": [
+      27,
+      33
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872923",
+    "week": 1,
+    "kickoff_ct": "Sun Sep 13, 2026 12:00 PM CT",
+    "away": "NO",
+    "home": "DET",
+    "away_score": 30,
+    "home_score": 31,
+    "sources": {
+     "espn_scoreboard": [
+      30,
+      31
+     ],
+     "espn_team_schedule": [
+      30,
+      31
+     ],
+     "nflverse_games_csv": [
+      30,
+      31
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872924",
+    "week": 1,
+    "kickoff_ct": "Sun Sep 13, 2026 12:00 PM CT",
+    "away": "NYJ",
+    "home": "TEN",
+    "away_score": 23,
+    "home_score": 10,
+    "sources": {
+     "espn_scoreboard": [
+      23,
+      10
+     ],
+     "espn_team_schedule": [
+      23,
+      10
+     ],
+     "nflverse_games_csv": [
+      23,
+      10
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872659",
+    "week": 1,
+    "kickoff_ct": "Sun Sep 13, 2026 12:00 PM CT",
+    "away": "BAL",
+    "home": "IND",
+    "away_score": 41,
+    "home_score": 23,
+    "sources": {
+     "espn_scoreboard": [
+      41,
+      23
+     ],
+     "espn_team_schedule": [
+      41,
+      23
+     ],
+     "nflverse_games_csv": [
+      41,
+      23
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872658",
+    "week": 1,
+    "kickoff_ct": "Sun Sep 13, 2026 12:00 PM CT",
+    "away": "ATL",
+    "home": "PIT",
+    "away_score": 13,
+    "home_score": 20,
+    "sources": {
+     "espn_scoreboard": [
+      13,
+      20
+     ],
+     "espn_team_schedule": [
+      13,
+      20
+     ],
+     "nflverse_games_csv": [
+      13,
+      20
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872661",
+    "week": 1,
+    "kickoff_ct": "Sun Sep 13, 2026 12:00 PM CT",
+    "away": "CHI",
+    "home": "CAR",
+    "away_score": 59,
+    "home_score": 37,
+    "sources": {
+     "espn_scoreboard": [
+      59,
+      37
+     ],
+     "espn_team_schedule": [
+      59,
+      37
+     ],
+     "nflverse_games_csv": [
+      59,
+      37
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872922",
+    "week": 1,
+    "kickoff_ct": "Sun Sep 13, 2026 12:00 PM CT",
+    "away": "CLE",
+    "home": "JAX",
+    "away_score": 10,
+    "home_score": 34,
+    "sources": {
+     "espn_scoreboard": [
+      10,
+      34
+     ],
+     "espn_team_schedule": [
+      10,
+      34
+     ],
+     "nflverse_games_csv": [
+      10,
+      34
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872660",
+    "week": 1,
+    "kickoff_ct": "Sun Sep 13, 2026 12:00 PM CT",
+    "away": "BUF",
+    "home": "HOU",
+    "away_score": 36,
+    "home_score": 31,
+    "sources": {
+     "espn_scoreboard": [
+      36,
+      31
+     ],
+     "espn_team_schedule": [
+      36,
+      31
+     ],
+     "nflverse_games_csv": [
+      36,
+      31
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872928",
+    "week": 1,
+    "kickoff_ct": "Sun Sep 13, 2026 03:25 PM CT",
+    "away": "MIA",
+    "home": "LV",
+    "away_score": 13,
+    "home_score": 27,
+    "sources": {
+     "espn_scoreboard": [
+      13,
+      27
+     ],
+     "espn_team_schedule": [
+      13,
+      27
+     ],
+     "nflverse_games_csv": [
+      13,
+      27
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872927",
+    "week": 1,
+    "kickoff_ct": "Sun Sep 13, 2026 03:25 PM CT",
+    "away": "GB",
+    "home": "MIN",
+    "away_score": 22,
+    "home_score": 39,
+    "sources": {
+     "espn_scoreboard": [
+      22,
+      39
+     ],
+     "espn_team_schedule": [
+      22,
+      39
+     ],
+     "nflverse_games_csv": [
+      22,
+      39
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872929",
+    "week": 1,
+    "kickoff_ct": "Sun Sep 13, 2026 03:25 PM CT",
+    "away": "WSH",
+    "home": "PHI",
+    "away_score": 22,
+    "home_score": 24,
+    "sources": {
+     "espn_scoreboard": [
+      22,
+      24
+     ],
+     "espn_team_schedule": [
+      22,
+      24
+     ],
+     "nflverse_games_csv": [
+      22,
+      24
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872926",
+    "week": 1,
+    "kickoff_ct": "Sun Sep 13, 2026 03:25 PM CT",
+    "away": "ARI",
+    "home": "LAC",
+    "away_score": 26,
+    "home_score": 14,
+    "sources": {
+     "espn_scoreboard": [
+      26,
+      14
+     ],
+     "espn_team_schedule": [
+      26,
+      14
+     ],
+     "nflverse_games_csv": [
+      26,
+      14
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872930",
+    "week": 1,
+    "kickoff_ct": "Sun Sep 13, 2026 07:20 PM CT",
+    "away": "DAL",
+    "home": "NYG",
+    "away_score": 20,
+    "home_score": 28,
+    "sources": {
+     "espn_scoreboard": [
+      20,
+      28
+     ],
+     "espn_team_schedule": [
+      20,
+      28
+     ],
+     "nflverse_games_csv": [
+      20,
+      28
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872931",
+    "week": 1,
+    "kickoff_ct": "Mon Sep 14, 2026 07:15 PM CT",
+    "away": "DEN",
+    "home": "KC",
+    "away_score": 10,
+    "home_score": 31,
+    "sources": {
+     "espn_scoreboard": [
+      10,
+      31
+     ],
+     "espn_team_schedule": [
+      10,
+      31
+     ],
+     "nflverse_games_csv": [
+      10,
+      31
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872932",
+    "week": 2,
+    "kickoff_ct": "Thu Sep 17, 2026 07:15 PM CT",
+    "away": "DET",
+    "home": "BUF",
+    "away_score": 31,
+    "home_score": 41,
+    "sources": {
+     "espn_scoreboard": [
+      31,
+      41
+     ],
+     "espn_team_schedule": [
+      31,
+      41
+     ],
+     "nflverse_games_csv": [
+      31,
+      41
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872933",
+    "week": 2,
+    "kickoff_ct": "Sun Sep 20, 2026 12:00 PM CT",
+    "away": "CAR",
+    "home": "ATL",
+    "away_score": 34,
+    "home_score": 3,
+    "sources": {
+     "espn_scoreboard": [
+      34,
+      3
+     ],
+     "espn_team_schedule": [
+      34,
+      3
+     ],
+     "nflverse_games_csv": [
+      34,
+      3
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872937",
+    "week": 2,
+    "kickoff_ct": "Sun Sep 20, 2026 12:00 PM CT",
+    "away": "MIN",
+    "home": "CHI",
+    "away_score": 9,
+    "home_score": 3,
+    "sources": {
+     "espn_scoreboard": [
+      9,
+      3
+     ],
+     "espn_team_schedule": [
+      9,
+      3
+     ],
+     "nflverse_games_csv": [
+      9,
+      3
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872939",
+    "week": 2,
+    "kickoff_ct": "Sun Sep 20, 2026 12:00 PM CT",
+    "away": "PHI",
+    "home": "TEN",
+    "away_score": 24,
+    "home_score": 20,
+    "sources": {
+     "espn_scoreboard": [
+      24,
+      20
+     ],
+     "espn_team_schedule": [
+      24,
+      20
+     ],
+     "nflverse_games_csv": [
+      24,
+      20
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872946",
+    "week": 2,
+    "kickoff_ct": "Sun Sep 20, 2026 12:00 PM CT",
+    "away": "PIT",
+    "home": "NE",
+    "away_score": 3,
+    "home_score": 20,
+    "sources": {
+     "espn_scoreboard": [
+      3,
+      20
+     ],
+     "espn_team_schedule": [
+      3,
+      20
+     ],
+     "nflverse_games_csv": [
+      3,
+      20
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872936",
+    "week": 2,
+    "kickoff_ct": "Sun Sep 20, 2026 12:00 PM CT",
+    "away": "GB",
+    "home": "NYJ",
+    "away_score": 20,
+    "home_score": 17,
+    "sources": {
+     "espn_scoreboard": [
+      20,
+      17
+     ],
+     "espn_team_schedule": [
+      20,
+      17
+     ],
+     "nflverse_games_csv": [
+      20,
+      17
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872935",
+    "week": 2,
+    "kickoff_ct": "Sun Sep 20, 2026 12:00 PM CT",
+    "away": "CLE",
+    "home": "TB",
+    "away_score": 23,
+    "home_score": 19,
+    "sources": {
+     "espn_scoreboard": [
+      23,
+      19
+     ],
+     "espn_team_schedule": [
+      23,
+      19
+     ],
+     "nflverse_games_csv": [
+      23,
+      19
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872938",
+    "week": 2,
+    "kickoff_ct": "Sun Sep 20, 2026 12:00 PM CT",
+    "away": "NO",
+    "home": "BAL",
+    "away_score": 24,
+    "home_score": 17,
+    "sources": {
+     "espn_scoreboard": [
+      24,
+      17
+     ],
+     "espn_team_schedule": [
+      24,
+      17
+     ],
+     "nflverse_games_csv": [
+      24,
+      17
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872934",
+    "week": 2,
+    "kickoff_ct": "Sun Sep 20, 2026 12:00 PM CT",
+    "away": "CIN",
+    "home": "HOU",
+    "away_score": 20,
+    "home_score": 6,
+    "sources": {
+     "espn_scoreboard": [
+      20,
+      6
+     ],
+     "espn_team_schedule": [
+      20,
+      6
+     ],
+     "nflverse_games_csv": [
+      20,
+      6
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872940",
+    "week": 2,
+    "kickoff_ct": "Sun Sep 20, 2026 03:05 PM CT",
+    "away": "JAX",
+    "home": "DEN",
+    "away_score": 13,
+    "home_score": 20,
+    "sources": {
+     "espn_scoreboard": [
+      13,
+      20
+     ],
+     "espn_team_schedule": [
+      13,
+      20
+     ],
+     "nflverse_games_csv": [
+      13,
+      20
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872941",
+    "week": 2,
+    "kickoff_ct": "Sun Sep 20, 2026 03:05 PM CT",
+    "away": "LV",
+    "home": "LAC",
+    "away_score": 26,
+    "home_score": 14,
+    "sources": {
+     "espn_scoreboard": [
+      26,
+      14
+     ],
+     "espn_team_schedule": [
+      26,
+      14
+     ],
+     "nflverse_games_csv": [
+      26,
+      14
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872944",
+    "week": 2,
+    "kickoff_ct": "Sun Sep 20, 2026 03:25 PM CT",
+    "away": "WSH",
+    "home": "DAL",
+    "away_score": 20,
+    "home_score": 37,
+    "sources": {
+     "espn_scoreboard": [
+      20,
+      37
+     ],
+     "espn_team_schedule": [
+      20,
+      37
+     ],
+     "nflverse_games_csv": [
+      20,
+      37
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872943",
+    "week": 2,
+    "kickoff_ct": "Sun Sep 20, 2026 03:25 PM CT",
+    "away": "SEA",
+    "home": "ARI",
+    "away_score": 31,
+    "home_score": 7,
+    "sources": {
+     "espn_scoreboard": [
+      31,
+      7
+     ],
+     "espn_team_schedule": [
+      31,
+      7
+     ],
+     "nflverse_games_csv": [
+      31,
+      7
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872942",
+    "week": 2,
+    "kickoff_ct": "Sun Sep 20, 2026 03:25 PM CT",
+    "away": "MIA",
+    "home": "SF",
+    "away_score": 13,
+    "home_score": 35,
+    "sources": {
+     "espn_scoreboard": [
+      13,
+      35
+     ],
+     "espn_team_schedule": [
+      13,
+      35
+     ],
+     "nflverse_games_csv": [
+      13,
+      35
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872945",
+    "week": 2,
+    "kickoff_ct": "Sun Sep 20, 2026 07:20 PM CT",
+    "away": "IND",
+    "home": "KC",
+    "away_score": 30,
+    "home_score": 33,
+    "sources": {
+     "espn_scoreboard": [
+      30,
+      33
+     ],
+     "espn_team_schedule": [
+      30,
+      33
+     ],
+     "nflverse_games_csv": [
+      30,
+      33
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872947",
+    "week": 2,
+    "kickoff_ct": "Mon Sep 21, 2026 07:15 PM CT",
+    "away": "NYG",
+    "home": "LAR",
+    "away_score": 6,
+    "home_score": 28,
+    "sources": {
+     "espn_scoreboard": [
+      6,
+      28
+     ],
+     "espn_team_schedule": [
+      6,
+      28
+     ],
+     "nflverse_games_csv": [
+      6,
+      28
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872948",
+    "week": 3,
+    "kickoff_ct": "Thu Sep 24, 2026 07:15 PM CT",
+    "away": "ATL",
+    "home": "GB",
+    "away_score": 35,
+    "home_score": 14,
+    "sources": {
+     "espn_scoreboard": [
+      35,
+      14
+     ],
+     "espn_team_schedule": [
+      35,
+      14
+     ],
+     "nflverse_games_csv": [
+      35,
+      14
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872953",
+    "week": 3,
+    "kickoff_ct": "Sun Sep 27, 2026 12:00 PM CT",
+    "away": "LAC",
+    "home": "BUF",
+    "away_score": 16,
+    "home_score": 24,
+    "sources": {
+     "espn_scoreboard": [
+      16,
+      24
+     ],
+     "espn_team_schedule": [
+      16,
+      24
+     ],
+     "nflverse_games_csv": [
+      16,
+      24
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872949",
+    "week": 3,
+    "kickoff_ct": "Sun Sep 27, 2026 12:00 PM CT",
+    "away": "CAR",
+    "home": "CLE",
+    "away_score": 18,
+    "home_score": 21,
+    "sources": {
+     "espn_scoreboard": [
+      18,
+      21
+     ],
+     "espn_team_schedule": [
+      18,
+      21
+     ],
+     "nflverse_games_csv": [
+      18,
+      21
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872954",
+    "week": 3,
+    "kickoff_ct": "Sun Sep 27, 2026 12:00 PM CT",
+    "away": "NYJ",
+    "home": "DET",
+    "away_score": 24,
+    "home_score": 31,
+    "sources": {
+     "espn_scoreboard": [
+      24,
+      31
+     ],
+     "espn_team_schedule": [
+      24,
+      31
+     ],
+     "nflverse_games_csv": [
+      24,
+      31
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872951",
+    "week": 3,
+    "kickoff_ct": "Sun Sep 27, 2026 12:00 PM CT",
+    "away": "HOU",
+    "home": "IND",
+    "away_score": 17,
+    "home_score": 19,
+    "sources": {
+     "espn_scoreboard": [
+      17,
+      19
+     ],
+     "espn_team_schedule": [
+      17,
+      19
+     ],
+     "nflverse_games_csv": [
+      17,
+      19
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872952",
+    "week": 3,
+    "kickoff_ct": "Sun Sep 27, 2026 12:00 PM CT",
+    "away": "KC",
+    "home": "MIA",
+    "away_score": 24,
+    "home_score": 10,
+    "sources": {
+     "espn_scoreboard": [
+      24,
+      10
+     ],
+     "espn_team_schedule": [
+      24,
+      10
+     ],
+     "nflverse_games_csv": [
+      24,
+      10
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872956",
+    "week": 3,
+    "kickoff_ct": "Sun Sep 27, 2026 12:00 PM CT",
+    "away": "TEN",
+    "home": "NYG",
+    "away_score": 7,
+    "home_score": 12,
+    "sources": {
+     "espn_scoreboard": [
+      7,
+      12
+     ],
+     "espn_team_schedule": [
+      7,
+      12
+     ],
+     "nflverse_games_csv": [
+      7,
+      12
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872950",
+    "week": 3,
+    "kickoff_ct": "Sun Sep 27, 2026 12:00 PM CT",
+    "away": "CIN",
+    "home": "PIT",
+    "away_score": 27,
+    "home_score": 30,
+    "sources": {
+     "espn_scoreboard": [
+      27,
+      30
+     ],
+     "espn_team_schedule": [
+      27,
+      30
+     ],
+     "nflverse_games_csv": [
+      27,
+      30
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872955",
+    "week": 3,
+    "kickoff_ct": "Sun Sep 27, 2026 12:00 PM CT",
+    "away": "SEA",
+    "home": "WSH",
+    "away_score": 31,
+    "home_score": 33,
+    "sources": {
+     "espn_scoreboard": [
+      31,
+      33
+     ],
+     "espn_team_schedule": [
+      31,
+      33
+     ],
+     "nflverse_games_csv": [
+      31,
+      33
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872957",
+    "week": 3,
+    "kickoff_ct": "Sun Sep 27, 2026 12:00 PM CT",
+    "away": "NE",
+    "home": "JAX",
+    "away_score": 6,
+    "home_score": 35,
+    "sources": {
+     "espn_scoreboard": [
+      6,
+      35
+     ],
+     "espn_team_schedule": [
+      6,
+      35
+     ],
+     "nflverse_games_csv": [
+      6,
+      35
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872958",
+    "week": 3,
+    "kickoff_ct": "Sun Sep 27, 2026 03:05 PM CT",
+    "away": "ARI",
+    "home": "SF",
+    "away_score": 30,
+    "home_score": 36,
+    "sources": {
+     "espn_scoreboard": [
+      30,
+      36
+     ],
+     "espn_team_schedule": [
+      30,
+      36
+     ],
+     "nflverse_games_csv": [
+      30,
+      36
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872959",
+    "week": 3,
+    "kickoff_ct": "Sun Sep 27, 2026 03:05 PM CT",
+    "away": "MIN",
+    "home": "TB",
+    "away_score": 23,
+    "home_score": 16,
+    "sources": {
+     "espn_scoreboard": [
+      23,
+      16
+     ],
+     "espn_team_schedule": [
+      23,
+      16
+     ],
+     "nflverse_games_csv": [
+      23,
+      16
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872960",
+    "week": 3,
+    "kickoff_ct": "Sun Sep 27, 2026 03:25 PM CT",
+    "away": "BAL",
+    "home": "DAL",
+    "away_score": 34,
+    "home_score": 31,
+    "sources": {
+     "espn_scoreboard": [
+      34,
+      31
+     ],
+     "espn_team_schedule": [
+      34,
+      31
+     ],
+     "nflverse_games_csv": [
+      34,
+      31
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872961",
+    "week": 3,
+    "kickoff_ct": "Sun Sep 27, 2026 03:25 PM CT",
+    "away": "LV",
+    "home": "NO",
+    "away_score": 35,
+    "home_score": 27,
+    "sources": {
+     "espn_scoreboard": [
+      35,
+      27
+     ],
+     "espn_team_schedule": [
+      35,
+      27
+     ],
+     "nflverse_games_csv": [
+      35,
+      27
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872962",
+    "week": 3,
+    "kickoff_ct": "Sun Sep 27, 2026 07:20 PM CT",
+    "away": "LAR",
+    "home": "DEN",
+    "away_score": 26,
+    "home_score": 30,
+    "sources": {
+     "espn_scoreboard": [
+      26,
+      30
+     ],
+     "espn_team_schedule": [
+      26,
+      30
+     ],
+     "nflverse_games_csv": [
+      26,
+      30
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872963",
+    "week": 3,
+    "kickoff_ct": "Mon Sep 28, 2026 07:15 PM CT",
+    "away": "PHI",
+    "home": "CHI",
+    "away_score": 7,
+    "home_score": 27,
+    "sources": {
+     "espn_scoreboard": [
+      7,
+      27
+     ],
+     "espn_team_schedule": [
+      7,
+      27
+     ],
+     "nflverse_games_csv": [
+      7,
+      27
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872964",
+    "week": 4,
+    "kickoff_ct": "Thu Oct 01, 2026 07:15 PM CT",
+    "away": "PIT",
+    "home": "CLE",
+    "away_score": 24,
+    "home_score": 27,
+    "sources": {
+     "espn_scoreboard": [
+      24,
+      27
+     ],
+     "espn_team_schedule": [
+      24,
+      27
+     ],
+     "nflverse_games_csv": [
+      24,
+      27
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872965",
+    "week": 4,
+    "kickoff_ct": "Sun Oct 04, 2026 08:30 AM CT",
+    "away": "IND",
+    "home": "WSH",
+    "away_score": 30,
+    "home_score": 13,
+    "sources": {
+     "espn_scoreboard": [
+      30,
+      13
+     ],
+     "espn_team_schedule": [
+      30,
+      13
+     ],
+     "nflverse_games_csv": [
+      30,
+      13
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872971",
+    "week": 4,
+    "kickoff_ct": "Sun Oct 04, 2026 12:00 PM CT",
+    "away": "NE",
+    "home": "BUF",
+    "away_score": 29,
+    "home_score": 26,
+    "sources": {
+     "espn_scoreboard": [
+      29,
+      26
+     ],
+     "espn_team_schedule": [
+      29,
+      26
+     ],
+     "nflverse_games_csv": [
+      29,
+      26
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872972",
+    "week": 4,
+    "kickoff_ct": "Sun Oct 04, 2026 12:00 PM CT",
+    "away": "NYJ",
+    "home": "CHI",
+    "away_score": 12,
+    "home_score": 23,
+    "sources": {
+     "espn_scoreboard": [
+      12,
+      23
+     ],
+     "espn_team_schedule": [
+      12,
+      23
+     ],
+     "nflverse_games_csv": [
+      12,
+      23
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872969",
+    "week": 4,
+    "kickoff_ct": "Sun Oct 04, 2026 12:00 PM CT",
+    "away": "JAX",
+    "home": "CIN",
+    "away_score": 22,
+    "home_score": 17,
+    "sources": {
+     "espn_scoreboard": [
+      22,
+      17
+     ],
+     "espn_team_schedule": [
+      22,
+      17
+     ],
+     "nflverse_games_csv": [
+      22,
+      17
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872966",
+    "week": 4,
+    "kickoff_ct": "Sun Oct 04, 2026 12:00 PM CT",
+    "away": "ARI",
+    "home": "NYG",
+    "away_score": 24,
+    "home_score": 36,
+    "sources": {
+     "espn_scoreboard": [
+      24,
+      36
+     ],
+     "espn_team_schedule": [
+      24,
+      36
+     ],
+     "nflverse_games_csv": [
+      24,
+      36
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872970",
+    "week": 4,
+    "kickoff_ct": "Sun Oct 04, 2026 12:00 PM CT",
+    "away": "LAR",
+    "home": "PHI",
+    "away_score": 24,
+    "home_score": 20,
+    "sources": {
+     "espn_scoreboard": [
+      24,
+      20
+     ],
+     "espn_team_schedule": [
+      24,
+      20
+     ],
+     "nflverse_games_csv": [
+      24,
+      20
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872968",
+    "week": 4,
+    "kickoff_ct": "Sun Oct 04, 2026 12:00 PM CT",
+    "away": "GB",
+    "home": "TB",
+    "away_score": 17,
+    "home_score": 14,
+    "sources": {
+     "espn_scoreboard": [
+      17,
+      14
+     ],
+     "espn_team_schedule": [
+      17,
+      14
+     ],
+     "nflverse_games_csv": [
+      17,
+      14
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872973",
+    "week": 4,
+    "kickoff_ct": "Sun Oct 04, 2026 12:00 PM CT",
+    "away": "TEN",
+    "home": "BAL",
+    "away_score": 18,
+    "home_score": 24,
+    "sources": {
+     "espn_scoreboard": [
+      18,
+      24
+     ],
+     "espn_team_schedule": [
+      18,
+      24
+     ],
+     "nflverse_games_csv": [
+      18,
+      24
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872967",
+    "week": 4,
+    "kickoff_ct": "Sun Oct 04, 2026 12:00 PM CT",
+    "away": "DAL",
+    "home": "HOU",
+    "away_score": 34,
+    "home_score": 30,
+    "sources": {
+     "espn_scoreboard": [
+      34,
+      30
+     ],
+     "espn_team_schedule": [
+      34,
+      30
+     ],
+     "nflverse_games_csv": [
+      34,
+      30
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872974",
+    "week": 4,
+    "kickoff_ct": "Sun Oct 04, 2026 03:05 PM CT",
+    "away": "MIA",
+    "home": "MIN",
+    "away_score": 10,
+    "home_score": 15,
+    "sources": {
+     "espn_scoreboard": [
+      10,
+      15
+     ],
+     "espn_team_schedule": [
+      10,
+      15
+     ],
+     "nflverse_games_csv": [
+      10,
+      15
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872976",
+    "week": 4,
+    "kickoff_ct": "Sun Oct 04, 2026 03:25 PM CT",
+    "away": "KC",
+    "home": "LV",
+    "away_score": 30,
+    "home_score": 27,
+    "sources": {
+     "espn_scoreboard": [
+      30,
+      27
+     ],
+     "espn_team_schedule": [
+      30,
+      27
+     ],
+     "nflverse_games_csv": [
+      30,
+      27
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872975",
+    "week": 4,
+    "kickoff_ct": "Sun Oct 04, 2026 03:25 PM CT",
+    "away": "DEN",
+    "home": "SF",
+    "away_score": 14,
+    "home_score": 24,
+    "sources": {
+     "espn_scoreboard": [
+      14,
+      24
+     ],
+     "espn_team_schedule": [
+      14,
+      24
+     ],
+     "nflverse_games_csv": [
+      14,
+      24
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872977",
+    "week": 4,
+    "kickoff_ct": "Sun Oct 04, 2026 03:25 PM CT",
+    "away": "LAC",
+    "home": "SEA",
+    "away_score": 23,
+    "home_score": 30,
+    "sources": {
+     "espn_scoreboard": [
+      23,
+      30
+     ],
+     "espn_team_schedule": [
+      23,
+      30
+     ],
+     "nflverse_games_csv": [
+      23,
+      30
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872978",
+    "week": 4,
+    "kickoff_ct": "Sun Oct 04, 2026 07:20 PM CT",
+    "away": "DET",
+    "home": "CAR",
+    "away_score": 26,
+    "home_score": 32,
+    "sources": {
+     "espn_scoreboard": [
+      26,
+      32
+     ],
+     "espn_team_schedule": [
+      26,
+      32
+     ],
+     "nflverse_games_csv": [
+      26,
+      32
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872979",
+    "week": 4,
+    "kickoff_ct": "Mon Oct 05, 2026 07:15 PM CT",
+    "away": "ATL",
+    "home": "NO",
+    "away_score": 45,
+    "home_score": 24,
+    "sources": {
+     "espn_scoreboard": [
+      45,
+      24
+     ],
+     "espn_team_schedule": [
+      45,
+      24
+     ],
+     "nflverse_games_csv": [
+      45,
+      24
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872980",
+    "week": 5,
+    "kickoff_ct": "Thu Oct 08, 2026 07:15 PM CT",
+    "away": "TB",
+    "home": "DAL",
+    "away_score": 24,
+    "home_score": 16,
+    "sources": {
+     "espn_scoreboard": [
+      24,
+      16
+     ],
+     "espn_team_schedule": [
+      24,
+      16
+     ],
+     "nflverse_games_csv": [
+      24,
+      16
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872981",
+    "week": 5,
+    "kickoff_ct": "Sun Oct 11, 2026 08:30 AM CT",
+    "away": "PHI",
+    "home": "JAX",
+    "away_score": 17,
+    "home_score": 19,
+    "sources": {
+     "espn_scoreboard": [
+      17,
+      19
+     ],
+     "espn_team_schedule": [
+      17,
+      19
+     ],
+     "nflverse_games_csv": [
+      17,
+      19
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872990",
+    "week": 5,
+    "kickoff_ct": "Sun Oct 11, 2026 12:00 PM CT",
+    "away": "CHI",
+    "home": "GB",
+    "away_score": 7,
+    "home_score": 31,
+    "sources": {
+     "espn_scoreboard": [
+      7,
+      31
+     ],
+     "espn_team_schedule": [
+      7,
+      31
+     ],
+     "nflverse_games_csv": [
+      7,
+      31
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872984",
+    "week": 5,
+    "kickoff_ct": "Sun Oct 11, 2026 12:00 PM CT",
+    "away": "HOU",
+    "home": "TEN",
+    "away_score": 26,
+    "home_score": 3,
+    "sources": {
+     "espn_scoreboard": [
+      26,
+      3
+     ],
+     "espn_team_schedule": [
+      26,
+      3
+     ],
+     "nflverse_games_csv": [
+      26,
+      3
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872982",
+    "week": 5,
+    "kickoff_ct": "Sun Oct 11, 2026 12:00 PM CT",
+    "away": "CIN",
+    "home": "MIA",
+    "away_score": 31,
+    "home_score": 24,
+    "sources": {
+     "espn_scoreboard": [
+      31,
+      24
+     ],
+     "espn_team_schedule": [
+      31,
+      24
+     ],
+     "nflverse_games_csv": [
+      31,
+      24
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872986",
+    "week": 5,
+    "kickoff_ct": "Sun Oct 11, 2026 12:00 PM CT",
+    "away": "LV",
+    "home": "NE",
+    "away_score": 17,
+    "home_score": 45,
+    "sources": {
+     "espn_scoreboard": [
+      17,
+      45
+     ],
+     "espn_team_schedule": [
+      17,
+      45
+     ],
+     "nflverse_games_csv": [
+      17,
+      45
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872987",
+    "week": 5,
+    "kickoff_ct": "Sun Oct 11, 2026 12:00 PM CT",
+    "away": "MIN",
+    "home": "NO",
+    "away_score": 23,
+    "home_score": 13,
+    "sources": {
+     "espn_scoreboard": [
+      23,
+      13
+     ],
+     "espn_team_schedule": [
+      23,
+      13
+     ],
+     "nflverse_games_csv": [
+      23,
+      13
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872983",
+    "week": 5,
+    "kickoff_ct": "Sun Oct 11, 2026 12:00 PM CT",
+    "away": "CLE",
+    "home": "NYJ",
+    "away_score": 12,
+    "home_score": 17,
+    "sources": {
+     "espn_scoreboard": [
+      12,
+      17
+     ],
+     "espn_team_schedule": [
+      12,
+      17
+     ],
+     "nflverse_games_csv": [
+      12,
+      17
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872985",
+    "week": 5,
+    "kickoff_ct": "Sun Oct 11, 2026 12:00 PM CT",
+    "away": "IND",
+    "home": "PIT",
+    "away_score": 22,
+    "home_score": 34,
+    "sources": {
+     "espn_scoreboard": [
+      22,
+      34
+     ],
+     "espn_team_schedule": [
+      22,
+      34
+     ],
+     "nflverse_games_csv": [
+      22,
+      34
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872988",
+    "week": 5,
+    "kickoff_ct": "Sun Oct 11, 2026 12:00 PM CT",
+    "away": "NYG",
+    "home": "WSH",
+    "away_score": 27,
+    "home_score": 27,
+    "sources": {
+     "espn_scoreboard": [
+      27,
+      27
+     ],
+     "espn_team_schedule": [
+      27,
+      27
+     ],
+     "nflverse_games_csv": [
+      27,
+      27
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872989",
+    "week": 5,
+    "kickoff_ct": "Sun Oct 11, 2026 03:05 PM CT",
+    "away": "DEN",
+    "home": "LAC",
+    "away_score": 23,
+    "home_score": 17,
+    "sources": {
+     "espn_scoreboard": [
+      23,
+      17
+     ],
+     "espn_team_schedule": [
+      23,
+      17
+     ],
+     "nflverse_games_csv": [
+      23,
+      17
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872991",
+    "week": 5,
+    "kickoff_ct": "Sun Oct 11, 2026 03:25 PM CT",
+    "away": "DET",
+    "home": "ARI",
+    "away_score": 45,
+    "home_score": 21,
+    "sources": {
+     "espn_scoreboard": [
+      45,
+      21
+     ],
+     "espn_team_schedule": [
+      45,
+      21
+     ],
+     "nflverse_games_csv": [
+      45,
+      21
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872992",
+    "week": 5,
+    "kickoff_ct": "Sun Oct 11, 2026 03:25 PM CT",
+    "away": "SF",
+    "home": "SEA",
+    "away_score": 32,
+    "home_score": 29,
+    "sources": {
+     "espn_scoreboard": [
+      32,
+      29
+     ],
+     "espn_team_schedule": [
+      32,
+      29
+     ],
+     "nflverse_games_csv": [
+      32,
+      29
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872993",
+    "week": 5,
+    "kickoff_ct": "Sun Oct 11, 2026 07:20 PM CT",
+    "away": "BAL",
+    "home": "ATL",
+    "away_score": 30,
+    "home_score": 23,
+    "sources": {
+     "espn_scoreboard": [
+      30,
+      23
+     ],
+     "espn_team_schedule": [
+      30,
+      23
+     ],
+     "nflverse_games_csv": [
+      30,
+      23
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872994",
+    "week": 5,
+    "kickoff_ct": "Mon Oct 12, 2026 07:15 PM CT",
+    "away": "BUF",
+    "home": "LAR",
+    "away_score": 37,
+    "home_score": 34,
+    "sources": {
+     "espn_scoreboard": [
+      37,
+      34
+     ],
+     "espn_team_schedule": [
+      37,
+      34
+     ],
+     "nflverse_games_csv": [
+      37,
+      34
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872995",
+    "week": 6,
+    "kickoff_ct": "Thu Oct 15, 2026 07:15 PM CT",
+    "away": "SEA",
+    "home": "DEN",
+    "away_score": 14,
+    "home_score": 17,
+    "sources": {
+     "espn_scoreboard": [
+      14,
+      17
+     ],
+     "espn_team_schedule": [
+      14,
+      17
+     ],
+     "nflverse_games_csv": [
+      14,
+      17
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872996",
+    "week": 6,
+    "kickoff_ct": "Sun Oct 18, 2026 08:30 AM CT",
+    "away": "HOU",
+    "home": "JAX",
+    "away_score": 34,
+    "home_score": 31,
+    "sources": {
+     "espn_scoreboard": [
+      34,
+      31
+     ],
+     "espn_team_schedule": [
+      34,
+      31
+     ],
+     "nflverse_games_csv": [
+      34,
+      31
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872999",
+    "week": 6,
+    "kickoff_ct": "Sun Oct 18, 2026 12:00 PM CT",
+    "away": "CHI",
+    "home": "ATL",
+    "away_score": 31,
+    "home_score": 23,
+    "sources": {
+     "espn_scoreboard": [
+      31,
+      23
+     ],
+     "espn_team_schedule": [
+      31,
+      23
+     ],
+     "nflverse_games_csv": [
+      31,
+      23
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872997",
+    "week": 6,
+    "kickoff_ct": "Sun Oct 18, 2026 12:00 PM CT",
+    "away": "BAL",
+    "home": "CLE",
+    "away_score": 10,
+    "home_score": 13,
+    "sources": {
+     "espn_scoreboard": [
+      10,
+      13
+     ],
+     "espn_team_schedule": [
+      10,
+      13
+     ],
+     "nflverse_games_csv": [
+      10,
+      13
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873003",
+    "week": 6,
+    "kickoff_ct": "Sun Oct 18, 2026 12:00 PM CT",
+    "away": "TEN",
+    "home": "IND",
+    "away_score": 26,
+    "home_score": 20,
+    "sources": {
+     "espn_scoreboard": [
+      26,
+      20
+     ],
+     "espn_team_schedule": [
+      26,
+      20
+     ],
+     "nflverse_games_csv": [
+      26,
+      20
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873001",
+    "week": 6,
+    "kickoff_ct": "Sun Oct 18, 2026 12:00 PM CT",
+    "away": "NYJ",
+    "home": "NE",
+    "away_score": 19,
+    "home_score": 26,
+    "sources": {
+     "espn_scoreboard": [
+      19,
+      26
+     ],
+     "espn_team_schedule": [
+      19,
+      26
+     ],
+     "nflverse_games_csv": [
+      19,
+      26
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873000",
+    "week": 6,
+    "kickoff_ct": "Sun Oct 18, 2026 12:00 PM CT",
+    "away": "NO",
+    "home": "NYG",
+    "away_score": 34,
+    "home_score": 27,
+    "sources": {
+     "espn_scoreboard": [
+      34,
+      27
+     ],
+     "espn_team_schedule": [
+      34,
+      27
+     ],
+     "nflverse_games_csv": [
+      34,
+      27
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401872998",
+    "week": 6,
+    "kickoff_ct": "Sun Oct 18, 2026 12:00 PM CT",
+    "away": "CAR",
+    "home": "PHI",
+    "away_score": 25,
+    "home_score": 14,
+    "sources": {
+     "espn_scoreboard": [
+      25,
+      14
+     ],
+     "espn_team_schedule": [
+      25,
+      14
+     ],
+     "nflverse_games_csv": [
+      25,
+      14
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873002",
+    "week": 6,
+    "kickoff_ct": "Sun Oct 18, 2026 12:00 PM CT",
+    "away": "PIT",
+    "home": "TB",
+    "away_score": 26,
+    "home_score": 19,
+    "sources": {
+     "espn_scoreboard": [
+      26,
+      19
+     ],
+     "espn_team_schedule": [
+      26,
+      19
+     ],
+     "nflverse_games_csv": [
+      26,
+      19
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873004",
+    "week": 6,
+    "kickoff_ct": "Sun Oct 18, 2026 03:05 PM CT",
+    "away": "ARI",
+    "home": "LAR",
+    "away_score": 18,
+    "home_score": 16,
+    "sources": {
+     "espn_scoreboard": [
+      18,
+      16
+     ],
+     "espn_team_schedule": [
+      18,
+      16
+     ],
+     "nflverse_games_csv": [
+      18,
+      16
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873006",
+    "week": 6,
+    "kickoff_ct": "Sun Oct 18, 2026 03:25 PM CT",
+    "away": "LAC",
+    "home": "KC",
+    "away_score": 6,
+    "home_score": 22,
+    "sources": {
+     "espn_scoreboard": [
+      6,
+      22
+     ],
+     "espn_team_schedule": [
+      6,
+      22
+     ],
+     "nflverse_games_csv": [
+      6,
+      22
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873005",
+    "week": 6,
+    "kickoff_ct": "Sun Oct 18, 2026 03:25 PM CT",
+    "away": "BUF",
+    "home": "LV",
+    "away_score": 33,
+    "home_score": 30,
+    "sources": {
+     "espn_scoreboard": [
+      33,
+      30
+     ],
+     "espn_team_schedule": [
+      33,
+      30
+     ],
+     "nflverse_games_csv": [
+      33,
+      30
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873007",
+    "week": 6,
+    "kickoff_ct": "Sun Oct 18, 2026 07:20 PM CT",
+    "away": "DAL",
+    "home": "GB",
+    "away_score": 13,
+    "home_score": 23,
+    "sources": {
+     "espn_scoreboard": [
+      13,
+      23
+     ],
+     "espn_team_schedule": [
+      13,
+      23
+     ],
+     "nflverse_games_csv": [
+      13,
+      23
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873008",
+    "week": 6,
+    "kickoff_ct": "Mon Oct 19, 2026 07:15 PM CT",
+    "away": "WSH",
+    "home": "SF",
+    "away_score": 17,
+    "home_score": 23,
+    "sources": {
+     "espn_scoreboard": [
+      17,
+      23
+     ],
+     "espn_team_schedule": [
+      17,
+      23
+     ],
+     "nflverse_games_csv": [
+      17,
+      23
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873010",
+    "week": 7,
+    "kickoff_ct": "Thu Oct 22, 2026 07:15 PM CT",
+    "away": "NE",
+    "home": "CHI",
+    "away_score": 24,
+    "home_score": 30,
+    "sources": {
+     "espn_scoreboard": [
+      24,
+      30
+     ],
+     "espn_team_schedule": [
+      24,
+      30
+     ],
+     "nflverse_games_csv": [
+      24,
+      30
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873011",
+    "week": 7,
+    "kickoff_ct": "Sun Oct 25, 2026 08:30 AM CT",
+    "away": "PIT",
+    "home": "NO",
+    "away_score": 16,
+    "home_score": 10,
+    "sources": {
+     "espn_scoreboard": [
+      16,
+      10
+     ],
+     "espn_team_schedule": [
+      16,
+      10
+     ],
+     "nflverse_games_csv": [
+      16,
+      10
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873017",
+    "week": 7,
+    "kickoff_ct": "Sun Oct 25, 2026 12:00 PM CT",
+    "away": "SF",
+    "home": "ATL",
+    "away_score": 20,
+    "home_score": 29,
+    "sources": {
+     "espn_scoreboard": [
+      20,
+      29
+     ],
+     "espn_team_schedule": [
+      20,
+      29
+     ],
+     "nflverse_games_csv": [
+      20,
+      29
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873013",
+    "week": 7,
+    "kickoff_ct": "Sun Oct 25, 2026 12:00 PM CT",
+    "away": "CLE",
+    "home": "TEN",
+    "away_score": 27,
+    "home_score": 24,
+    "sources": {
+     "espn_scoreboard": [
+      27,
+      24
+     ],
+     "espn_team_schedule": [
+      27,
+      24
+     ],
+     "nflverse_games_csv": [
+      27,
+      24
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873014",
+    "week": 7,
+    "kickoff_ct": "Sun Oct 25, 2026 12:00 PM CT",
+    "away": "IND",
+    "home": "MIN",
+    "away_score": 10,
+    "home_score": 16,
+    "sources": {
+     "espn_scoreboard": [
+      10,
+      16
+     ],
+     "espn_team_schedule": [
+      10,
+      16
+     ],
+     "nflverse_games_csv": [
+      10,
+      16
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873015",
+    "week": 7,
+    "kickoff_ct": "Sun Oct 25, 2026 12:00 PM CT",
+    "away": "MIA",
+    "home": "NYJ",
+    "away_score": 28,
+    "home_score": 25,
+    "sources": {
+     "espn_scoreboard": [
+      28,
+      25
+     ],
+     "espn_team_schedule": [
+      28,
+      25
+     ],
+     "nflverse_games_csv": [
+      28,
+      25
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873018",
+    "week": 7,
+    "kickoff_ct": "Sun Oct 25, 2026 12:00 PM CT",
+    "away": "TB",
+    "home": "CAR",
+    "away_score": 43,
+    "home_score": 13,
+    "sources": {
+     "espn_scoreboard": [
+      43,
+      13
+     ],
+     "espn_team_schedule": [
+      43,
+      13
+     ],
+     "nflverse_games_csv": [
+      43,
+      13
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873012",
+    "week": 7,
+    "kickoff_ct": "Sun Oct 25, 2026 12:00 PM CT",
+    "away": "CIN",
+    "home": "BAL",
+    "away_score": 35,
+    "home_score": 13,
+    "sources": {
+     "espn_scoreboard": [
+      35,
+      13
+     ],
+     "espn_team_schedule": [
+      35,
+      13
+     ],
+     "nflverse_games_csv": [
+      35,
+      13
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873016",
+    "week": 7,
+    "kickoff_ct": "Sun Oct 25, 2026 12:00 PM CT",
+    "away": "NYG",
+    "home": "HOU",
+    "away_score": 27,
+    "home_score": 21,
+    "sources": {
+     "espn_scoreboard": [
+      27,
+      21
+     ],
+     "espn_team_schedule": [
+      27,
+      21
+     ],
+     "nflverse_games_csv": [
+      27,
+      21
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873019",
+    "week": 7,
+    "kickoff_ct": "Sun Oct 25, 2026 03:05 PM CT",
+    "away": "DEN",
+    "home": "ARI",
+    "away_score": 30,
+    "home_score": 16,
+    "sources": {
+     "espn_scoreboard": [
+      30,
+      16
+     ],
+     "espn_team_schedule": [
+      30,
+      16
+     ],
+     "nflverse_games_csv": [
+      30,
+      16
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873020",
+    "week": 7,
+    "kickoff_ct": "Sun Oct 25, 2026 03:25 PM CT",
+    "away": "GB",
+    "home": "DET",
+    "away_score": 17,
+    "home_score": 20,
+    "sources": {
+     "espn_scoreboard": [
+      17,
+      20
+     ],
+     "espn_team_schedule": [
+      17,
+      20
+     ],
+     "nflverse_games_csv": [
+      17,
+      20
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873021",
+    "week": 7,
+    "kickoff_ct": "Sun Oct 25, 2026 03:25 PM CT",
+    "away": "LAR",
+    "home": "LV",
+    "away_score": 35,
+    "home_score": 21,
+    "sources": {
+     "espn_scoreboard": [
+      35,
+      21
+     ],
+     "espn_team_schedule": [
+      35,
+      21
+     ],
+     "nflverse_games_csv": [
+      35,
+      21
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873022",
+    "week": 7,
+    "kickoff_ct": "Sun Oct 25, 2026 07:20 PM CT",
+    "away": "KC",
+    "home": "SEA",
+    "away_score": 3,
+    "home_score": 20,
+    "sources": {
+     "espn_scoreboard": [
+      3,
+      20
+     ],
+     "espn_team_schedule": [
+      3,
+      20
+     ],
+     "nflverse_games_csv": [
+      3,
+      20
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873009",
+    "week": 7,
+    "kickoff_ct": "Mon Oct 26, 2026 07:15 PM CT",
+    "away": "DAL",
+    "home": "PHI",
+    "away_score": 38,
+    "home_score": 21,
+    "sources": {
+     "espn_scoreboard": [
+      38,
+      21
+     ],
+     "espn_team_schedule": [
+      38,
+      21
+     ],
+     "nflverse_games_csv": [
+      38,
+      21
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873023",
+    "week": 8,
+    "kickoff_ct": "Thu Oct 29, 2026 07:15 PM CT",
+    "away": "CAR",
+    "home": "GB",
+    "away_score": 19,
+    "home_score": 27,
+    "sources": {
+     "espn_scoreboard": [
+      19,
+      27
+     ],
+     "espn_team_schedule": [
+      19,
+      27
+     ],
+     "nflverse_games_csv": [
+      19,
+      27
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873026",
+    "week": 8,
+    "kickoff_ct": "Sun Nov 01, 2026 12:00 PM CT",
+    "away": "BAL",
+    "home": "BUF",
+    "away_score": 10,
+    "home_score": 36,
+    "sources": {
+     "espn_scoreboard": [
+      10,
+      36
+     ],
+     "espn_team_schedule": [
+      10,
+      36
+     ],
+     "nflverse_games_csv": [
+      10,
+      36
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873031",
+    "week": 8,
+    "kickoff_ct": "Sun Nov 01, 2026 12:00 PM CT",
+    "away": "TEN",
+    "home": "CIN",
+    "away_score": 36,
+    "home_score": 43,
+    "sources": {
+     "espn_scoreboard": [
+      36,
+      43
+     ],
+     "espn_team_schedule": [
+      36,
+      43
+     ],
+     "nflverse_games_csv": [
+      36,
+      43
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873024",
+    "week": 8,
+    "kickoff_ct": "Sun Nov 01, 2026 12:00 PM CT",
+    "away": "ARI",
+    "home": "DAL",
+    "away_score": 33,
+    "home_score": 30,
+    "sources": {
+     "espn_scoreboard": [
+      33,
+      30
+     ],
+     "espn_team_schedule": [
+      33,
+      30
+     ],
+     "nflverse_games_csv": [
+      33,
+      30
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873030",
+    "week": 8,
+    "kickoff_ct": "Sun Nov 01, 2026 12:00 PM CT",
+    "away": "MIN",
+    "home": "DET",
+    "away_score": 15,
+    "home_score": 19,
+    "sources": {
+     "espn_scoreboard": [
+      15,
+      19
+     ],
+     "espn_team_schedule": [
+      15,
+      19
+     ],
+     "nflverse_games_csv": [
+      15,
+      19
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873029",
+    "week": 8,
+    "kickoff_ct": "Sun Nov 01, 2026 12:00 PM CT",
+    "away": "LV",
+    "home": "NYJ",
+    "away_score": 38,
+    "home_score": 33,
+    "sources": {
+     "espn_scoreboard": [
+      38,
+      33
+     ],
+     "espn_team_schedule": [
+      38,
+      33
+     ],
+     "nflverse_games_csv": [
+      38,
+      33
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873027",
+    "week": 8,
+    "kickoff_ct": "Sun Nov 01, 2026 12:00 PM CT",
+    "away": "CLE",
+    "home": "PIT",
+    "away_score": 6,
+    "home_score": 27,
+    "sources": {
+     "espn_scoreboard": [
+      6,
+      27
+     ],
+     "espn_team_schedule": [
+      6,
+      27
+     ],
+     "nflverse_games_csv": [
+      6,
+      27
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873025",
+    "week": 8,
+    "kickoff_ct": "Sun Nov 01, 2026 12:00 PM CT",
+    "away": "ATL",
+    "home": "TB",
+    "away_score": 0,
+    "home_score": 16,
+    "sources": {
+     "espn_scoreboard": [
+      0,
+      16
+     ],
+     "espn_team_schedule": [
+      0,
+      16
+     ],
+     "nflverse_games_csv": [
+      0,
+      16
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873028",
+    "week": 8,
+    "kickoff_ct": "Sun Nov 01, 2026 12:00 PM CT",
+    "away": "IND",
+    "home": "JAX",
+    "away_score": 7,
+    "home_score": 42,
+    "sources": {
+     "espn_scoreboard": [
+      7,
+      42
+     ],
+     "espn_team_schedule": [
+      7,
+      42
+     ],
+     "nflverse_games_csv": [
+      7,
+      42
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873032",
+    "week": 8,
+    "kickoff_ct": "Sun Nov 01, 2026 03:05 PM CT",
+    "away": "LAC",
+    "home": "LAR",
+    "away_score": 9,
+    "home_score": 24,
+    "sources": {
+     "espn_scoreboard": [
+      9,
+      24
+     ],
+     "espn_team_schedule": [
+      9,
+      24
+     ],
+     "nflverse_games_csv": [
+      9,
+      24
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873033",
+    "week": 8,
+    "kickoff_ct": "Sun Nov 01, 2026 03:25 PM CT",
+    "away": "KC",
+    "home": "DEN",
+    "away_score": 24,
+    "home_score": 28,
+    "sources": {
+     "espn_scoreboard": [
+      24,
+      28
+     ],
+     "espn_team_schedule": [
+      24,
+      28
+     ],
+     "nflverse_games_csv": [
+      24,
+      28
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873034",
+    "week": 8,
+    "kickoff_ct": "Sun Nov 01, 2026 03:25 PM CT",
+    "away": "NE",
+    "home": "MIA",
+    "away_score": 24,
+    "home_score": 19,
+    "sources": {
+     "espn_scoreboard": [
+      24,
+      19
+     ],
+     "espn_team_schedule": [
+      24,
+      19
+     ],
+     "nflverse_games_csv": [
+      24,
+      19
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873035",
+    "week": 8,
+    "kickoff_ct": "Sun Nov 01, 2026 07:20 PM CT",
+    "away": "PHI",
+    "home": "WSH",
+    "away_score": 10,
+    "home_score": 27,
+    "sources": {
+     "espn_scoreboard": [
+      10,
+      27
+     ],
+     "espn_team_schedule": [
+      10,
+      27
+     ],
+     "nflverse_games_csv": [
+      10,
+      27
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873036",
+    "week": 8,
+    "kickoff_ct": "Mon Nov 02, 2026 07:15 PM CT",
+    "away": "CHI",
+    "home": "SEA",
+    "away_score": 34,
+    "home_score": 17,
+    "sources": {
+     "espn_scoreboard": [
+      34,
+      17
+     ],
+     "espn_team_schedule": [
+      34,
+      17
+     ],
+     "nflverse_games_csv": [
+      34,
+      17
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873037",
+    "week": 9,
+    "kickoff_ct": "Thu Nov 05, 2026 07:15 PM CT",
+    "away": "JAX",
+    "home": "BAL",
+    "away_score": 33,
+    "home_score": 10,
+    "sources": {
+     "espn_scoreboard": [
+      33,
+      10
+     ],
+     "espn_team_schedule": [
+      33,
+      10
+     ],
+     "nflverse_games_csv": [
+      33,
+      10
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873038",
+    "week": 9,
+    "kickoff_ct": "Sun Nov 08, 2026 08:30 AM CT",
+    "away": "CIN",
+    "home": "ATL",
+    "away_score": 34,
+    "home_score": 17,
+    "sources": {
+     "espn_scoreboard": [
+      34,
+      17
+     ],
+     "espn_team_schedule": [
+      34,
+      17
+     ],
+     "nflverse_games_csv": [
+      34,
+      17
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873040",
+    "week": 9,
+    "kickoff_ct": "Sun Nov 08, 2026 12:00 PM CT",
+    "away": "DAL",
+    "home": "IND",
+    "away_score": 27,
+    "home_score": 23,
+    "sources": {
+     "espn_scoreboard": [
+      27,
+      23
+     ],
+     "espn_team_schedule": [
+      27,
+      23
+     ],
+     "nflverse_games_csv": [
+      27,
+      23
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873045",
+    "week": 9,
+    "kickoff_ct": "Sun Nov 08, 2026 12:00 PM CT",
+    "away": "NYJ",
+    "home": "KC",
+    "away_score": 12,
+    "home_score": 35,
+    "sources": {
+     "espn_scoreboard": [
+      12,
+      35
+     ],
+     "espn_team_schedule": [
+      12,
+      35
+     ],
+     "nflverse_games_csv": [
+      12,
+      35
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873042",
+    "week": 9,
+    "kickoff_ct": "Sun Nov 08, 2026 12:00 PM CT",
+    "away": "DET",
+    "home": "MIA",
+    "away_score": 19,
+    "home_score": 9,
+    "sources": {
+     "espn_scoreboard": [
+      19,
+      9
+     ],
+     "espn_team_schedule": [
+      19,
+      9
+     ],
+     "nflverse_games_csv": [
+      19,
+      9
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873039",
+    "week": 9,
+    "kickoff_ct": "Sun Nov 08, 2026 12:00 PM CT",
+    "away": "CLE",
+    "home": "NO",
+    "away_score": 22,
+    "home_score": 23,
+    "sources": {
+     "espn_scoreboard": [
+      22,
+      23
+     ],
+     "espn_team_schedule": [
+      22,
+      23
+     ],
+     "nflverse_games_csv": [
+      22,
+      23
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873044",
+    "week": 9,
+    "kickoff_ct": "Sun Nov 08, 2026 12:00 PM CT",
+    "away": "NYG",
+    "home": "PHI",
+    "away_score": 19,
+    "home_score": 11,
+    "sources": {
+     "espn_scoreboard": [
+      19,
+      11
+     ],
+     "espn_team_schedule": [
+      19,
+      11
+     ],
+     "nflverse_games_csv": [
+      19,
+      11
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873043",
+    "week": 9,
+    "kickoff_ct": "Sun Nov 08, 2026 12:00 PM CT",
+    "away": "LAR",
+    "home": "WSH",
+    "away_score": 20,
+    "home_score": 13,
+    "sources": {
+     "espn_scoreboard": [
+      20,
+      13
+     ],
+     "espn_team_schedule": [
+      20,
+      13
+     ],
+     "nflverse_games_csv": [
+      20,
+      13
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873041",
+    "week": 9,
+    "kickoff_ct": "Sun Nov 08, 2026 12:00 PM CT",
+    "away": "DEN",
+    "home": "CAR",
+    "away_score": 26,
+    "home_score": 21,
+    "sources": {
+     "espn_scoreboard": [
+      26,
+      21
+     ],
+     "espn_team_schedule": [
+      26,
+      21
+     ],
+     "nflverse_games_csv": [
+      26,
+      21
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873046",
+    "week": 9,
+    "kickoff_ct": "Sun Nov 08, 2026 03:05 PM CT",
+    "away": "HOU",
+    "home": "LAC",
+    "away_score": 44,
+    "home_score": 22,
+    "sources": {
+     "espn_scoreboard": [
+      44,
+      22
+     ],
+     "espn_team_schedule": [
+      44,
+      22
+     ],
+     "nflverse_games_csv": [
+      44,
+      22
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873049",
+    "week": 9,
+    "kickoff_ct": "Sun Nov 08, 2026 03:25 PM CT",
+    "away": "GB",
+    "home": "NE",
+    "away_score": 45,
+    "home_score": 27,
+    "sources": {
+     "espn_scoreboard": [
+      45,
+      27
+     ],
+     "espn_team_schedule": [
+      45,
+      27
+     ],
+     "nflverse_games_csv": [
+      45,
+      27
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873047",
+    "week": 9,
+    "kickoff_ct": "Sun Nov 08, 2026 03:25 PM CT",
+    "away": "LV",
+    "home": "SF",
+    "away_score": 17,
+    "home_score": 38,
+    "sources": {
+     "espn_scoreboard": [
+      17,
+      38
+     ],
+     "espn_team_schedule": [
+      17,
+      38
+     ],
+     "nflverse_games_csv": [
+      17,
+      38
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873048",
+    "week": 9,
+    "kickoff_ct": "Sun Nov 08, 2026 03:25 PM CT",
+    "away": "ARI",
+    "home": "SEA",
+    "away_score": 3,
+    "home_score": 17,
+    "sources": {
+     "espn_scoreboard": [
+      3,
+      17
+     ],
+     "espn_team_schedule": [
+      3,
+      17
+     ],
+     "nflverse_games_csv": [
+      3,
+      17
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873050",
+    "week": 9,
+    "kickoff_ct": "Sun Nov 08, 2026 07:20 PM CT",
+    "away": "TB",
+    "home": "CHI",
+    "away_score": 24,
+    "home_score": 27,
+    "sources": {
+     "espn_scoreboard": [
+      24,
+      27
+     ],
+     "espn_team_schedule": [
+      24,
+      27
+     ],
+     "nflverse_games_csv": [
+      24,
+      27
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873051",
+    "week": 9,
+    "kickoff_ct": "Mon Nov 09, 2026 07:15 PM CT",
+    "away": "BUF",
+    "home": "MIN",
+    "away_score": 23,
+    "home_score": 6,
+    "sources": {
+     "espn_scoreboard": [
+      23,
+      6
+     ],
+     "espn_team_schedule": [
+      23,
+      6
+     ],
+     "nflverse_games_csv": [
+      23,
+      6
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873052",
+    "week": 10,
+    "kickoff_ct": "Thu Nov 12, 2026 07:15 PM CT",
+    "away": "WSH",
+    "home": "NYG",
+    "away_score": 24,
+    "home_score": 21,
+    "sources": {
+     "espn_scoreboard": [
+      24,
+      21
+     ],
+     "espn_team_schedule": [
+      24,
+      21
+     ],
+     "nflverse_games_csv": [
+      24,
+      21
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873053",
+    "week": 10,
+    "kickoff_ct": "Sun Nov 15, 2026 08:30 AM CT",
+    "away": "NE",
+    "home": "DET",
+    "away_score": 10,
+    "home_score": 35,
+    "sources": {
+     "espn_scoreboard": [
+      10,
+      35
+     ],
+     "espn_team_schedule": [
+      10,
+      35
+     ],
+     "nflverse_games_csv": [
+      10,
+      35
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873058",
+    "week": 10,
+    "kickoff_ct": "Sun Nov 15, 2026 12:00 PM CT",
+    "away": "KC",
+    "home": "ATL",
+    "away_score": 35,
+    "home_score": 13,
+    "sources": {
+     "espn_scoreboard": [
+      35,
+      13
+     ],
+     "espn_team_schedule": [
+      35,
+      13
+     ],
+     "nflverse_games_csv": [
+      35,
+      13
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873056",
+    "week": 10,
+    "kickoff_ct": "Sun Nov 15, 2026 12:00 PM CT",
+    "away": "HOU",
+    "home": "CLE",
+    "away_score": 24,
+    "home_score": 27,
+    "sources": {
+     "espn_scoreboard": [
+      24,
+      27
+     ],
+     "espn_team_schedule": [
+      24,
+      27
+     ],
+     "nflverse_games_csv": [
+      24,
+      27
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873060",
+    "week": 10,
+    "kickoff_ct": "Sun Nov 15, 2026 12:00 PM CT",
+    "away": "MIN",
+    "home": "GB",
+    "away_score": 30,
+    "home_score": 10,
+    "sources": {
+     "espn_scoreboard": [
+      30,
+      10
+     ],
+     "espn_team_schedule": [
+      30,
+      10
+     ],
+     "nflverse_games_csv": [
+      30,
+      10
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873057",
+    "week": 10,
+    "kickoff_ct": "Sun Nov 15, 2026 12:00 PM CT",
+    "away": "JAX",
+    "home": "TEN",
+    "away_score": 40,
+    "home_score": 23,
+    "sources": {
+     "espn_scoreboard": [
+      40,
+      23
+     ],
+     "espn_team_schedule": [
+      40,
+      23
+     ],
+     "nflverse_games_csv": [
+      40,
+      23
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873059",
+    "week": 10,
+    "kickoff_ct": "Sun Nov 15, 2026 12:00 PM CT",
+    "away": "MIA",
+    "home": "IND",
+    "away_score": 22,
+    "home_score": 24,
+    "sources": {
+     "espn_scoreboard": [
+      22,
+      24
+     ],
+     "espn_team_schedule": [
+      22,
+      24
+     ],
+     "nflverse_games_csv": [
+      22,
+      24
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873055",
+    "week": 10,
+    "kickoff_ct": "Sun Nov 15, 2026 12:00 PM CT",
+    "away": "CAR",
+    "home": "NO",
+    "away_score": 20,
+    "home_score": 17,
+    "sources": {
+     "espn_scoreboard": [
+      20,
+      17
+     ],
+     "espn_team_schedule": [
+      20,
+      17
+     ],
+     "nflverse_games_csv": [
+      20,
+      17
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873054",
+    "week": 10,
+    "kickoff_ct": "Sun Nov 15, 2026 12:00 PM CT",
+    "away": "BUF",
+    "home": "NYJ",
+    "away_score": 31,
+    "home_score": 12,
+    "sources": {
+     "espn_scoreboard": [
+      31,
+      12
+     ],
+     "espn_team_schedule": [
+      31,
+      12
+     ],
+     "nflverse_games_csv": [
+      31,
+      12
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873062",
+    "week": 10,
+    "kickoff_ct": "Sun Nov 15, 2026 03:05 PM CT",
+    "away": "SEA",
+    "home": "LV",
+    "away_score": 21,
+    "home_score": 13,
+    "sources": {
+     "espn_scoreboard": [
+      21,
+      13
+     ],
+     "espn_team_schedule": [
+      21,
+      13
+     ],
+     "nflverse_games_csv": [
+      21,
+      13
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873061",
+    "week": 10,
+    "kickoff_ct": "Sun Nov 15, 2026 03:05 PM CT",
+    "away": "LAR",
+    "home": "ARI",
+    "away_score": 34,
+    "home_score": 6,
+    "sources": {
+     "espn_scoreboard": [
+      34,
+      6
+     ],
+     "espn_team_schedule": [
+      34,
+      6
+     ],
+     "nflverse_games_csv": [
+      34,
+      6
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873063",
+    "week": 10,
+    "kickoff_ct": "Sun Nov 15, 2026 03:25 PM CT",
+    "away": "SF",
+    "home": "DAL",
+    "away_score": 46,
+    "home_score": 40,
+    "sources": {
+     "espn_scoreboard": [
+      46,
+      40
+     ],
+     "espn_team_schedule": [
+      46,
+      40
+     ],
+     "nflverse_games_csv": [
+      46,
+      40
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873064",
+    "week": 10,
+    "kickoff_ct": "Sun Nov 15, 2026 07:20 PM CT",
+    "away": "PIT",
+    "home": "CIN",
+    "away_score": 18,
+    "home_score": 38,
+    "sources": {
+     "espn_scoreboard": [
+      18,
+      38
+     ],
+     "espn_team_schedule": [
+      18,
+      38
+     ],
+     "nflverse_games_csv": [
+      18,
+      38
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873065",
+    "week": 10,
+    "kickoff_ct": "Mon Nov 16, 2026 07:15 PM CT",
+    "away": "LAC",
+    "home": "BAL",
+    "away_score": 23,
+    "home_score": 20,
+    "sources": {
+     "espn_scoreboard": [
+      23,
+      20
+     ],
+     "espn_team_schedule": [
+      23,
+      20
+     ],
+     "nflverse_games_csv": [
+      23,
+      20
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873066",
+    "week": 11,
+    "kickoff_ct": "Thu Nov 19, 2026 07:15 PM CT",
+    "away": "IND",
+    "home": "HOU",
+    "away_score": 3,
+    "home_score": 26,
+    "sources": {
+     "espn_scoreboard": [
+      3,
+      26
+     ],
+     "espn_team_schedule": [
+      3,
+      26
+     ],
+     "nflverse_games_csv": [
+      3,
+      26
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873070",
+    "week": 11,
+    "kickoff_ct": "Sun Nov 22, 2026 12:00 PM CT",
+    "away": "MIA",
+    "home": "BUF",
+    "away_score": 9,
+    "home_score": 26,
+    "sources": {
+     "espn_scoreboard": [
+      9,
+      26
+     ],
+     "espn_team_schedule": [
+      9,
+      26
+     ],
+     "nflverse_games_csv": [
+      9,
+      26
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873071",
+    "week": 11,
+    "kickoff_ct": "Sun Nov 22, 2026 12:00 PM CT",
+    "away": "NO",
+    "home": "CHI",
+    "away_score": 13,
+    "home_score": 21,
+    "sources": {
+     "espn_scoreboard": [
+      13,
+      21
+     ],
+     "espn_team_schedule": [
+      13,
+      21
+     ],
+     "nflverse_games_csv": [
+      13,
+      21
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873073",
+    "week": 11,
+    "kickoff_ct": "Sun Nov 22, 2026 12:00 PM CT",
+    "away": "TEN",
+    "home": "DAL",
+    "away_score": 30,
+    "home_score": 51,
+    "sources": {
+     "espn_scoreboard": [
+      30,
+      51
+     ],
+     "espn_team_schedule": [
+      30,
+      51
+     ],
+     "nflverse_games_csv": [
+      30,
+      51
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873072",
+    "week": 11,
+    "kickoff_ct": "Sun Nov 22, 2026 12:00 PM CT",
+    "away": "TB",
+    "home": "DET",
+    "away_score": 21,
+    "home_score": 31,
+    "sources": {
+     "espn_scoreboard": [
+      21,
+      31
+     ],
+     "espn_team_schedule": [
+      21,
+      31
+     ],
+     "nflverse_games_csv": [
+      21,
+      31
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873067",
+    "week": 11,
+    "kickoff_ct": "Sun Nov 22, 2026 12:00 PM CT",
+    "away": "ARI",
+    "home": "KC",
+    "away_score": 7,
+    "home_score": 34,
+    "sources": {
+     "espn_scoreboard": [
+      7,
+      34
+     ],
+     "espn_team_schedule": [
+      7,
+      34
+     ],
+     "nflverse_games_csv": [
+      7,
+      34
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873076",
+    "week": 11,
+    "kickoff_ct": "Sun Nov 22, 2026 12:00 PM CT",
+    "away": "PIT",
+    "home": "PHI",
+    "away_score": 16,
+    "home_score": 19,
+    "sources": {
+     "espn_scoreboard": [
+      16,
+      19
+     ],
+     "espn_team_schedule": [
+      16,
+      19
+     ],
+     "nflverse_games_csv": [
+      16,
+      19
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873068",
+    "week": 11,
+    "kickoff_ct": "Sun Nov 22, 2026 12:00 PM CT",
+    "away": "BAL",
+    "home": "CAR",
+    "away_score": 33,
+    "home_score": 35,
+    "sources": {
+     "espn_scoreboard": [
+      33,
+      35
+     ],
+     "espn_team_schedule": [
+      33,
+      35
+     ],
+     "nflverse_games_csv": [
+      33,
+      35
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873074",
+    "week": 11,
+    "kickoff_ct": "Sun Nov 22, 2026 03:05 PM CT",
+    "away": "NYJ",
+    "home": "LAC",
+    "away_score": 27,
+    "home_score": 24,
+    "sources": {
+     "espn_scoreboard": [
+      27,
+      24
+     ],
+     "espn_team_schedule": [
+      27,
+      24
+     ],
+     "nflverse_games_csv": [
+      27,
+      24
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873075",
+    "week": 11,
+    "kickoff_ct": "Sun Nov 22, 2026 03:25 PM CT",
+    "away": "LV",
+    "home": "DEN",
+    "away_score": 24,
+    "home_score": 38,
+    "sources": {
+     "espn_scoreboard": [
+      24,
+      38
+     ],
+     "espn_team_schedule": [
+      24,
+      38
+     ],
+     "nflverse_games_csv": [
+      24,
+      38
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873069",
+    "week": 11,
+    "kickoff_ct": "Sun Nov 22, 2026 03:25 PM CT",
+    "away": "JAX",
+    "home": "NYG",
+    "away_score": 18,
+    "home_score": 23,
+    "sources": {
+     "espn_scoreboard": [
+      18,
+      23
+     ],
+     "espn_team_schedule": [
+      18,
+      23
+     ],
+     "nflverse_games_csv": [
+      18,
+      23
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873077",
+    "week": 11,
+    "kickoff_ct": "Sun Nov 22, 2026 07:20 PM CT",
+    "away": "MIN",
+    "home": "SF",
+    "away_score": 10,
+    "home_score": 35,
+    "sources": {
+     "espn_scoreboard": [
+      10,
+      35
+     ],
+     "espn_team_schedule": [
+      10,
+      35
+     ],
+     "nflverse_games_csv": [
+      10,
+      35
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873078",
+    "week": 11,
+    "kickoff_ct": "Mon Nov 23, 2026 07:15 PM CT",
+    "away": "CIN",
+    "home": "WSH",
+    "away_score": 20,
+    "home_score": 22,
+    "sources": {
+     "espn_scoreboard": [
+      20,
+      22
+     ],
+     "espn_team_schedule": [
+      20,
+      22
+     ],
+     "nflverse_games_csv": [
+      20,
+      22
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873079",
+    "week": 12,
+    "kickoff_ct": "Wed Nov 25, 2026 07:00 PM CT",
+    "away": "GB",
+    "home": "LAR",
+    "away_score": 13,
+    "home_score": 26,
+    "sources": {
+     "espn_scoreboard": [
+      13,
+      26
+     ],
+     "espn_team_schedule": [
+      13,
+      26
+     ],
+     "nflverse_games_csv": [
+      13,
+      26
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873081",
+    "week": 12,
+    "kickoff_ct": "Thu Nov 26, 2026 12:00 PM CT",
+    "away": "CHI",
+    "home": "DET",
+    "away_score": 39,
+    "home_score": 35,
+    "sources": {
+     "espn_scoreboard": [
+      39,
+      35
+     ],
+     "espn_team_schedule": [
+      39,
+      35
+     ],
+     "nflverse_games_csv": [
+      39,
+      35
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873080",
+    "week": 12,
+    "kickoff_ct": "Thu Nov 26, 2026 03:30 PM CT",
+    "away": "PHI",
+    "home": "DAL",
+    "away_score": 39,
+    "home_score": 38,
+    "sources": {
+     "espn_scoreboard": [
+      39,
+      38
+     ],
+     "espn_team_schedule": [
+      39,
+      38
+     ],
+     "nflverse_games_csv": [
+      39,
+      38
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873082",
+    "week": 12,
+    "kickoff_ct": "Thu Nov 26, 2026 07:20 PM CT",
+    "away": "KC",
+    "home": "BUF",
+    "away_score": 10,
+    "home_score": 13,
+    "sources": {
+     "espn_scoreboard": [
+      10,
+      13
+     ],
+     "espn_team_schedule": [
+      10,
+      13
+     ],
+     "nflverse_games_csv": [
+      10,
+      13
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873083",
+    "week": 12,
+    "kickoff_ct": "Fri Nov 27, 2026 02:00 PM CT",
+    "away": "DEN",
+    "home": "PIT",
+    "away_score": 5,
+    "home_score": 27,
+    "sources": {
+     "espn_scoreboard": [
+      5,
+      27
+     ],
+     "espn_team_schedule": [
+      5,
+      27
+     ],
+     "nflverse_games_csv": [
+      5,
+      27
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873087",
+    "week": 12,
+    "kickoff_ct": "Sun Nov 29, 2026 12:00 PM CT",
+    "away": "NO",
+    "home": "CIN",
+    "away_score": 9,
+    "home_score": 19,
+    "sources": {
+     "espn_scoreboard": [
+      9,
+      19
+     ],
+     "espn_team_schedule": [
+      9,
+      19
+     ],
+     "nflverse_games_csv": [
+      9,
+      19
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873088",
+    "week": 12,
+    "kickoff_ct": "Sun Nov 29, 2026 12:00 PM CT",
+    "away": "NYG",
+    "home": "IND",
+    "away_score": 34,
+    "home_score": 30,
+    "sources": {
+     "espn_scoreboard": [
+      34,
+      30
+     ],
+     "espn_team_schedule": [
+      34,
+      30
+     ],
+     "nflverse_games_csv": [
+      34,
+      30
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873089",
+    "week": 12,
+    "kickoff_ct": "Sun Nov 29, 2026 12:00 PM CT",
+    "away": "NYJ",
+    "home": "MIA",
+    "away_score": 23,
+    "home_score": 12,
+    "sources": {
+     "espn_scoreboard": [
+      23,
+      12
+     ],
+     "espn_team_schedule": [
+      23,
+      12
+     ],
+     "nflverse_games_csv": [
+      23,
+      12
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873084",
+    "week": 12,
+    "kickoff_ct": "Sun Nov 29, 2026 12:00 PM CT",
+    "away": "ATL",
+    "home": "MIN",
+    "away_score": 14,
+    "home_score": 28,
+    "sources": {
+     "espn_scoreboard": [
+      14,
+      28
+     ],
+     "espn_team_schedule": [
+      14,
+      28
+     ],
+     "nflverse_games_csv": [
+      14,
+      28
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873090",
+    "week": 12,
+    "kickoff_ct": "Sun Nov 29, 2026 12:00 PM CT",
+    "away": "TEN",
+    "home": "JAX",
+    "away_score": 20,
+    "home_score": 37,
+    "sources": {
+     "espn_scoreboard": [
+      20,
+      37
+     ],
+     "espn_team_schedule": [
+      20,
+      37
+     ],
+     "nflverse_games_csv": [
+      20,
+      37
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873085",
+    "week": 12,
+    "kickoff_ct": "Sun Nov 29, 2026 12:00 PM CT",
+    "away": "BAL",
+    "home": "HOU",
+    "away_score": 23,
+    "home_score": 26,
+    "sources": {
+     "espn_scoreboard": [
+      23,
+      26
+     ],
+     "espn_team_schedule": [
+      23,
+      26
+     ],
+     "nflverse_games_csv": [
+      23,
+      26
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873093",
+    "week": 12,
+    "kickoff_ct": "Sun Nov 29, 2026 03:05 PM CT",
+    "away": "NE",
+    "home": "LAC",
+    "away_score": 35,
+    "home_score": 10,
+    "sources": {
+     "espn_scoreboard": [
+      35,
+      10
+     ],
+     "espn_team_schedule": [
+      35,
+      10
+     ],
+     "nflverse_games_csv": [
+      35,
+      10
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873092",
+    "week": 12,
+    "kickoff_ct": "Sun Nov 29, 2026 03:25 PM CT",
+    "away": "WSH",
+    "home": "ARI",
+    "away_score": 27,
+    "home_score": 17,
+    "sources": {
+     "espn_scoreboard": [
+      27,
+      17
+     ],
+     "espn_team_schedule": [
+      27,
+      17
+     ],
+     "nflverse_games_csv": [
+      27,
+      17
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873091",
+    "week": 12,
+    "kickoff_ct": "Sun Nov 29, 2026 03:25 PM CT",
+    "away": "SEA",
+    "home": "SF",
+    "away_score": 17,
+    "home_score": 20,
+    "sources": {
+     "espn_scoreboard": [
+      17,
+      20
+     ],
+     "espn_team_schedule": [
+      17,
+      20
+     ],
+     "nflverse_games_csv": [
+      17,
+      20
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873086",
+    "week": 12,
+    "kickoff_ct": "Sun Nov 29, 2026 07:20 PM CT",
+    "away": "LV",
+    "home": "CLE",
+    "away_score": 16,
+    "home_score": 13,
+    "sources": {
+     "espn_scoreboard": [
+      16,
+      13
+     ],
+     "espn_team_schedule": [
+      16,
+      13
+     ],
+     "nflverse_games_csv": [
+      16,
+      13
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873094",
+    "week": 12,
+    "kickoff_ct": "Mon Nov 30, 2026 07:15 PM CT",
+    "away": "CAR",
+    "home": "TB",
+    "away_score": 38,
+    "home_score": 20,
+    "sources": {
+     "espn_scoreboard": [
+      38,
+      20
+     ],
+     "espn_team_schedule": [
+      38,
+      20
+     ],
+     "nflverse_games_csv": [
+      38,
+      20
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873096",
+    "week": 13,
+    "kickoff_ct": "Thu Dec 03, 2026 07:15 PM CT",
+    "away": "KC",
+    "home": "LAR",
+    "away_score": 17,
+    "home_score": 10,
+    "sources": {
+     "espn_scoreboard": [
+      17,
+      10
+     ],
+     "espn_team_schedule": [
+      17,
+      10
+     ],
+     "nflverse_games_csv": [
+      17,
+      10
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873098",
+    "week": 13,
+    "kickoff_ct": "Sun Dec 06, 2026 12:00 PM CT",
+    "away": "DET",
+    "home": "ATL",
+    "away_score": 20,
+    "home_score": 12,
+    "sources": {
+     "espn_scoreboard": [
+      20,
+      12
+     ],
+     "espn_team_schedule": [
+      20,
+      12
+     ],
+     "nflverse_games_csv": [
+      20,
+      12
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873100",
+    "week": 13,
+    "kickoff_ct": "Sun Dec 06, 2026 12:00 PM CT",
+    "away": "JAX",
+    "home": "CHI",
+    "away_score": 9,
+    "home_score": 27,
+    "sources": {
+     "espn_scoreboard": [
+      9,
+      27
+     ],
+     "espn_team_schedule": [
+      9,
+      27
+     ],
+     "nflverse_games_csv": [
+      9,
+      27
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873097",
+    "week": 13,
+    "kickoff_ct": "Sun Dec 06, 2026 12:00 PM CT",
+    "away": "CIN",
+    "home": "CLE",
+    "away_score": 10,
+    "home_score": 27,
+    "sources": {
+     "espn_scoreboard": [
+      10,
+      27
+     ],
+     "espn_team_schedule": [
+      10,
+      27
+     ],
+     "nflverse_games_csv": [
+      10,
+      27
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873102",
+    "week": 13,
+    "kickoff_ct": "Sun Dec 06, 2026 12:00 PM CT",
+    "away": "WSH",
+    "home": "TEN",
+    "away_score": 20,
+    "home_score": 27,
+    "sources": {
+     "espn_scoreboard": [
+      20,
+      27
+     ],
+     "espn_team_schedule": [
+      20,
+      27
+     ],
+     "nflverse_games_csv": [
+      20,
+      27
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873099",
+    "week": 13,
+    "kickoff_ct": "Sun Dec 06, 2026 12:00 PM CT",
+    "away": "GB",
+    "home": "NO",
+    "away_score": 33,
+    "home_score": 20,
+    "sources": {
+     "espn_scoreboard": [
+      33,
+      20
+     ],
+     "espn_team_schedule": [
+      33,
+      20
+     ],
+     "nflverse_games_csv": [
+      33,
+      20
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873095",
+    "week": 13,
+    "kickoff_ct": "Sun Dec 06, 2026 12:00 PM CT",
+    "away": "SF",
+    "home": "NYG",
+    "away_score": 33,
+    "home_score": 23,
+    "sources": {
+     "espn_scoreboard": [
+      33,
+      23
+     ],
+     "espn_team_schedule": [
+      33,
+      23
+     ],
+     "nflverse_games_csv": [
+      33,
+      23
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873101",
+    "week": 13,
+    "kickoff_ct": "Sun Dec 06, 2026 12:00 PM CT",
+    "away": "LAC",
+    "home": "TB",
+    "away_score": 12,
+    "home_score": 20,
+    "sources": {
+     "espn_scoreboard": [
+      12,
+      20
+     ],
+     "espn_team_schedule": [
+      12,
+      20
+     ],
+     "nflverse_games_csv": [
+      12,
+      20
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873103",
+    "week": 13,
+    "kickoff_ct": "Sun Dec 06, 2026 03:05 PM CT",
+    "away": "MIA",
+    "home": "DEN",
+    "away_score": 10,
+    "home_score": 41,
+    "sources": {
+     "espn_scoreboard": [
+      10,
+      41
+     ],
+     "espn_team_schedule": [
+      10,
+      41
+     ],
+     "nflverse_games_csv": [
+      10,
+      41
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873104",
+    "week": 13,
+    "kickoff_ct": "Sun Dec 06, 2026 03:05 PM CT",
+    "away": "PHI",
+    "home": "ARI",
+    "away_score": 38,
+    "home_score": 39,
+    "sources": {
+     "espn_scoreboard": [
+      38,
+      39
+     ],
+     "espn_team_schedule": [
+      38,
+      39
+     ],
+     "nflverse_games_csv": [
+      38,
+      39
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873106",
+    "week": 13,
+    "kickoff_ct": "Sun Dec 06, 2026 03:25 PM CT",
+    "away": "CAR",
+    "home": "MIN",
+    "away_score": 17,
+    "home_score": 30,
+    "sources": {
+     "espn_scoreboard": [
+      17,
+      30
+     ],
+     "espn_team_schedule": [
+      17,
+      30
+     ],
+     "nflverse_games_csv": [
+      17,
+      30
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873105",
+    "week": 13,
+    "kickoff_ct": "Sun Dec 06, 2026 03:25 PM CT",
+    "away": "BUF",
+    "home": "NE",
+    "away_score": 24,
+    "home_score": 26,
+    "sources": {
+     "espn_scoreboard": [
+      24,
+      26
+     ],
+     "espn_team_schedule": [
+      24,
+      26
+     ],
+     "nflverse_games_csv": [
+      24,
+      26
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873107",
+    "week": 13,
+    "kickoff_ct": "Sun Dec 06, 2026 07:20 PM CT",
+    "away": "HOU",
+    "home": "PIT",
+    "away_score": 10,
+    "home_score": 13,
+    "sources": {
+     "espn_scoreboard": [
+      10,
+      13
+     ],
+     "espn_team_schedule": [
+      10,
+      13
+     ],
+     "nflverse_games_csv": [
+      10,
+      13
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873108",
+    "week": 13,
+    "kickoff_ct": "Mon Dec 07, 2026 07:15 PM CT",
+    "away": "DAL",
+    "home": "SEA",
+    "away_score": 10,
+    "home_score": 36,
+    "sources": {
+     "espn_scoreboard": [
+      10,
+      36
+     ],
+     "espn_team_schedule": [
+      10,
+      36
+     ],
+     "nflverse_games_csv": [
+      10,
+      36
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873109",
+    "week": 14,
+    "kickoff_ct": "Thu Dec 10, 2026 07:15 PM CT",
+    "away": "MIN",
+    "home": "NE",
+    "away_score": 10,
+    "home_score": 9,
+    "sources": {
+     "espn_scoreboard": [
+      10,
+      9
+     ],
+     "espn_team_schedule": [
+      10,
+      9
+     ],
+     "nflverse_games_csv": [
+      10,
+      9
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873119",
+    "week": 14,
+    "kickoff_ct": "Sun Dec 13, 2026 12:00 PM CT",
+    "away": "KC",
+    "home": "CIN",
+    "away_score": 20,
+    "home_score": 30,
+    "sources": {
+     "espn_scoreboard": [
+      20,
+      30
+     ],
+     "espn_team_schedule": [
+      20,
+      30
+     ],
+     "nflverse_games_csv": [
+      20,
+      30
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873110",
+    "week": 14,
+    "kickoff_ct": "Sun Dec 13, 2026 12:00 PM CT",
+    "away": "ATL",
+    "home": "CLE",
+    "away_score": 13,
+    "home_score": 27,
+    "sources": {
+     "espn_scoreboard": [
+      13,
+      27
+     ],
+     "espn_team_schedule": [
+      13,
+      27
+     ],
+     "nflverse_games_csv": [
+      13,
+      27
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873117",
+    "week": 14,
+    "kickoff_ct": "Sun Dec 13, 2026 12:00 PM CT",
+    "away": "TEN",
+    "home": "DET",
+    "away_score": 24,
+    "home_score": 31,
+    "sources": {
+     "espn_scoreboard": [
+      24,
+      31
+     ],
+     "espn_team_schedule": [
+      24,
+      31
+     ],
+     "nflverse_games_csv": [
+      24,
+      31
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873111",
+    "week": 14,
+    "kickoff_ct": "Sun Dec 13, 2026 12:00 PM CT",
+    "away": "CHI",
+    "home": "MIA",
+    "away_score": 29,
+    "home_score": 23,
+    "sources": {
+     "espn_scoreboard": [
+      29,
+      23
+     ],
+     "espn_team_schedule": [
+      29,
+      23
+     ],
+     "nflverse_games_csv": [
+      29,
+      23
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873112",
+    "week": 14,
+    "kickoff_ct": "Sun Dec 13, 2026 12:00 PM CT",
+    "away": "DEN",
+    "home": "NYJ",
+    "away_score": 24,
+    "home_score": 22,
+    "sources": {
+     "espn_scoreboard": [
+      24,
+      22
+     ],
+     "espn_team_schedule": [
+      24,
+      22
+     ],
+     "nflverse_games_csv": [
+      24,
+      22
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873114",
+    "week": 14,
+    "kickoff_ct": "Sun Dec 13, 2026 12:00 PM CT",
+    "away": "IND",
+    "home": "PHI",
+    "away_score": 27,
+    "home_score": 0,
+    "sources": {
+     "espn_scoreboard": [
+      27,
+      0
+     ],
+     "espn_team_schedule": [
+      27,
+      0
+     ],
+     "nflverse_games_csv": [
+      27,
+      0
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873113",
+    "week": 14,
+    "kickoff_ct": "Sun Dec 13, 2026 12:00 PM CT",
+    "away": "HOU",
+    "home": "WSH",
+    "away_score": 19,
+    "home_score": 22,
+    "sources": {
+     "espn_scoreboard": [
+      19,
+      22
+     ],
+     "espn_team_schedule": [
+      19,
+      22
+     ],
+     "nflverse_games_csv": [
+      19,
+      22
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873115",
+    "week": 14,
+    "kickoff_ct": "Sun Dec 13, 2026 12:00 PM CT",
+    "away": "NO",
+    "home": "CAR",
+    "away_score": 35,
+    "home_score": 52,
+    "sources": {
+     "espn_scoreboard": [
+      35,
+      52
+     ],
+     "espn_team_schedule": [
+      35,
+      52
+     ],
+     "nflverse_games_csv": [
+      35,
+      52
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873116",
+    "week": 14,
+    "kickoff_ct": "Sun Dec 13, 2026 12:00 PM CT",
+    "away": "TB",
+    "home": "BAL",
+    "away_score": 33,
+    "home_score": 32,
+    "sources": {
+     "espn_scoreboard": [
+      33,
+      32
+     ],
+     "espn_team_schedule": [
+      33,
+      32
+     ],
+     "nflverse_games_csv": [
+      33,
+      32
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873118",
+    "week": 14,
+    "kickoff_ct": "Sun Dec 13, 2026 03:05 PM CT",
+    "away": "LAC",
+    "home": "LV",
+    "away_score": 41,
+    "home_score": 18,
+    "sources": {
+     "espn_scoreboard": [
+      41,
+      18
+     ],
+     "espn_team_schedule": [
+      41,
+      18
+     ],
+     "nflverse_games_csv": [
+      41,
+      18
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873120",
+    "week": 14,
+    "kickoff_ct": "Sun Dec 13, 2026 03:25 PM CT",
+    "away": "LAR",
+    "home": "SF",
+    "away_score": 12,
+    "home_score": 27,
+    "sources": {
+     "espn_scoreboard": [
+      12,
+      27
+     ],
+     "espn_team_schedule": [
+      12,
+      27
+     ],
+     "nflverse_games_csv": [
+      12,
+      27
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873121",
+    "week": 14,
+    "kickoff_ct": "Sun Dec 13, 2026 03:25 PM CT",
+    "away": "NYG",
+    "home": "SEA",
+    "away_score": 10,
+    "home_score": 38,
+    "sources": {
+     "espn_scoreboard": [
+      10,
+      38
+     ],
+     "espn_team_schedule": [
+      10,
+      38
+     ],
+     "nflverse_games_csv": [
+      10,
+      38
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873122",
+    "week": 14,
+    "kickoff_ct": "Sun Dec 13, 2026 07:20 PM CT",
+    "away": "BUF",
+    "home": "GB",
+    "away_score": 40,
+    "home_score": 37,
+    "sources": {
+     "espn_scoreboard": [
+      40,
+      37
+     ],
+     "espn_team_schedule": [
+      40,
+      37
+     ],
+     "nflverse_games_csv": [
+      40,
+      37
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873123",
+    "week": 14,
+    "kickoff_ct": "Mon Dec 14, 2026 07:15 PM CT",
+    "away": "PIT",
+    "home": "JAX",
+    "away_score": 9,
+    "home_score": 27,
+    "sources": {
+     "espn_scoreboard": [
+      9,
+      27
+     ],
+     "espn_team_schedule": [
+      9,
+      27
+     ],
+     "nflverse_games_csv": [
+      9,
+      27
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873124",
+    "week": 15,
+    "kickoff_ct": "Thu Dec 17, 2026 07:15 PM CT",
+    "away": "SF",
+    "home": "LAC",
+    "away_score": 31,
+    "home_score": 21,
+    "sources": {
+     "espn_scoreboard": [
+      31,
+      21
+     ],
+     "espn_team_schedule": [
+      31,
+      21
+     ],
+     "nflverse_games_csv": [
+      31,
+      21
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873125",
+    "week": 15,
+    "kickoff_ct": "Sat Dec 19, 2026 04:00 PM CT",
+    "away": "SEA",
+    "home": "PHI",
+    "away_score": 25,
+    "home_score": 17,
+    "sources": {
+     "espn_scoreboard": [
+      25,
+      17
+     ],
+     "espn_team_schedule": [
+      25,
+      17
+     ],
+     "nflverse_games_csv": [
+      25,
+      17
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873126",
+    "week": 15,
+    "kickoff_ct": "Sat Dec 19, 2026 07:20 PM CT",
+    "away": "CHI",
+    "home": "BUF",
+    "away_score": 28,
+    "home_score": 34,
+    "sources": {
+     "espn_scoreboard": [
+      28,
+      34
+     ],
+     "espn_team_schedule": [
+      28,
+      34
+     ],
+     "nflverse_games_csv": [
+      28,
+      34
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873133",
+    "week": 15,
+    "kickoff_ct": "Sun Dec 20, 2026 12:00 PM CT",
+    "away": "MIA",
+    "home": "GB",
+    "away_score": 7,
+    "home_score": 28,
+    "sources": {
+     "espn_scoreboard": [
+      7,
+      28
+     ],
+     "espn_team_schedule": [
+      7,
+      28
+     ],
+     "nflverse_games_csv": [
+      7,
+      28
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873131",
+    "week": 15,
+    "kickoff_ct": "Sun Dec 20, 2026 12:00 PM CT",
+    "away": "IND",
+    "home": "TEN",
+    "away_score": 14,
+    "home_score": 20,
+    "sources": {
+     "espn_scoreboard": [
+      14,
+      20
+     ],
+     "espn_team_schedule": [
+      14,
+      20
+     ],
+     "nflverse_games_csv": [
+      14,
+      20
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873130",
+    "week": 15,
+    "kickoff_ct": "Sun Dec 20, 2026 12:00 PM CT",
+    "away": "CLE",
+    "home": "NYG",
+    "away_score": 13,
+    "home_score": 21,
+    "sources": {
+     "espn_scoreboard": [
+      13,
+      21
+     ],
+     "espn_team_schedule": [
+      13,
+      21
+     ],
+     "nflverse_games_csv": [
+      13,
+      21
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873128",
+    "week": 15,
+    "kickoff_ct": "Sun Dec 20, 2026 12:00 PM CT",
+    "away": "BAL",
+    "home": "PIT",
+    "away_score": 13,
+    "home_score": 13,
+    "sources": {
+     "espn_scoreboard": [
+      13,
+      13
+     ],
+     "espn_team_schedule": [
+      13,
+      13
+     ],
+     "nflverse_games_csv": [
+      13,
+      13
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873134",
+    "week": 15,
+    "kickoff_ct": "Sun Dec 20, 2026 12:00 PM CT",
+    "away": "NO",
+    "home": "TB",
+    "away_score": 32,
+    "home_score": 20,
+    "sources": {
+     "espn_scoreboard": [
+      32,
+      20
+     ],
+     "espn_team_schedule": [
+      32,
+      20
+     ],
+     "nflverse_games_csv": [
+      32,
+      20
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873127",
+    "week": 15,
+    "kickoff_ct": "Sun Dec 20, 2026 12:00 PM CT",
+    "away": "ATL",
+    "home": "WSH",
+    "away_score": 22,
+    "home_score": 21,
+    "sources": {
+     "espn_scoreboard": [
+      22,
+      21
+     ],
+     "espn_team_schedule": [
+      22,
+      21
+     ],
+     "nflverse_games_csv": [
+      22,
+      21
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873129",
+    "week": 15,
+    "kickoff_ct": "Sun Dec 20, 2026 12:00 PM CT",
+    "away": "CIN",
+    "home": "CAR",
+    "away_score": 20,
+    "home_score": 45,
+    "sources": {
+     "espn_scoreboard": [
+      20,
+      45
+     ],
+     "espn_team_schedule": [
+      20,
+      45
+     ],
+     "nflverse_games_csv": [
+      20,
+      45
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873132",
+    "week": 15,
+    "kickoff_ct": "Sun Dec 20, 2026 12:00 PM CT",
+    "away": "JAX",
+    "home": "HOU",
+    "away_score": 16,
+    "home_score": 10,
+    "sources": {
+     "espn_scoreboard": [
+      16,
+      10
+     ],
+     "espn_team_schedule": [
+      16,
+      10
+     ],
+     "nflverse_games_csv": [
+      16,
+      10
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873135",
+    "week": 15,
+    "kickoff_ct": "Sun Dec 20, 2026 03:05 PM CT",
+    "away": "NYJ",
+    "home": "ARI",
+    "away_score": 35,
+    "home_score": 14,
+    "sources": {
+     "espn_scoreboard": [
+      35,
+      14
+     ],
+     "espn_team_schedule": [
+      35,
+      14
+     ],
+     "nflverse_games_csv": [
+      35,
+      14
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873137",
+    "week": 15,
+    "kickoff_ct": "Sun Dec 20, 2026 03:25 PM CT",
+    "away": "DEN",
+    "home": "LV",
+    "away_score": 31,
+    "home_score": 30,
+    "sources": {
+     "espn_scoreboard": [
+      31,
+      30
+     ],
+     "espn_team_schedule": [
+      31,
+      30
+     ],
+     "nflverse_games_csv": [
+      31,
+      30
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873136",
+    "week": 15,
+    "kickoff_ct": "Sun Dec 20, 2026 03:25 PM CT",
+    "away": "DAL",
+    "home": "LAR",
+    "away_score": 23,
+    "home_score": 30,
+    "sources": {
+     "espn_scoreboard": [
+      23,
+      30
+     ],
+     "espn_team_schedule": [
+      23,
+      30
+     ],
+     "nflverse_games_csv": [
+      23,
+      30
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873138",
+    "week": 15,
+    "kickoff_ct": "Sun Dec 20, 2026 07:20 PM CT",
+    "away": "DET",
+    "home": "MIN",
+    "away_score": 27,
+    "home_score": 24,
+    "sources": {
+     "espn_scoreboard": [
+      27,
+      24
+     ],
+     "espn_team_schedule": [
+      27,
+      24
+     ],
+     "nflverse_games_csv": [
+      27,
+      24
+     ]
+    },
+    "verification": "verified_multi_source"
+   },
+   {
+    "event_id": "401873139",
+    "week": 15,
+    "kickoff_ct": "Mon Dec 21, 2026 07:15 PM CT",
+    "away": "NE",
+    "home": "KC",
+    "away_score": 23,
+    "home_score": 20,
+    "sources": {
+     "espn_scoreboard": [
+      23,
+      20
+     ],
+     "espn_team_schedule": [
+      23,
+      20
+     ],
+     "nflverse_games_csv": [
+      23,
+      20
+     ]
+    },
+    "verification": "verified_multi_source"
+   }
+  ]
+ },
+ "team_records": {
+  "teams_checked": 32,
+  "verified_multi_source": 32,
+  "disagreements": [],
+  "records": {
+   "ARI": {
+    "record": "4-10",
+    "wins": 4,
+    "losses": 10,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 261,
+    "points_against": 423,
+    "espn_standings_record": "4-10",
+    "espn_schedule_record": "4-10",
+    "nflverse_record": "4-10",
+    "home_record": "1-6",
+    "road_record": "3-4",
+    "division_record": "1-4",
+    "conference_record": "3-7",
+    "streak": "L1",
+    "playoff_seed_espn": "14",
+    "clincher": "e",
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "ATL": {
+    "record": "4-10",
+    "wins": 4,
+    "losses": 10,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 262,
+    "points_against": 354,
+    "espn_standings_record": "4-10",
+    "espn_schedule_record": "4-10",
+    "nflverse_record": "4-10",
+    "home_record": "1-6",
+    "road_record": "3-4",
+    "division_record": "1-2",
+    "conference_record": "4-5",
+    "streak": "W1",
+    "playoff_seed_espn": "13",
+    "clincher": "e",
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "BAL": {
+    "record": "4-9-1",
+    "wins": 4,
+    "losses": 9,
+    "ties": 1,
+    "games_played": 14,
+    "points_for": 310,
+    "points_against": 366,
+    "espn_standings_record": "4-9-1",
+    "espn_schedule_record": "4-9-1",
+    "nflverse_record": "4-9-1",
+    "home_record": "1-5",
+    "road_record": "3-4-1",
+    "division_record": "0-2-1",
+    "conference_record": "2-6-1",
+    "streak": "-",
+    "playoff_seed_espn": "12",
+    "clincher": "e",
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "BUF": {
+    "record": "12-2",
+    "wins": 12,
+    "losses": 2,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 424,
+    "points_against": 309,
+    "espn_standings_record": "12-2",
+    "espn_schedule_record": "12-2",
+    "nflverse_record": "12-2",
+    "home_record": "6-1",
+    "road_record": "6-1",
+    "division_record": "2-2",
+    "conference_record": "7-2",
+    "streak": "W2",
+    "playoff_seed_espn": "1",
+    "clincher": "z",
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "CAR": {
+    "record": "8-6",
+    "wins": 8,
+    "losses": 6,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 406,
+    "points_against": 374,
+    "espn_standings_record": "8-6",
+    "espn_schedule_record": "8-6",
+    "nflverse_record": "8-6",
+    "home_record": "4-3",
+    "road_record": "4-3",
+    "division_record": "4-1",
+    "conference_record": "6-4",
+    "streak": "W2",
+    "playoff_seed_espn": "4",
+    "clincher": "z",
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "CHI": {
+    "record": "11-3",
+    "wins": 11,
+    "losses": 3,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 385,
+    "points_against": 298,
+    "espn_standings_record": "11-3",
+    "espn_schedule_record": "11-3",
+    "nflverse_record": "11-3",
+    "home_record": "6-1",
+    "road_record": "5-2",
+    "division_record": "1-2",
+    "conference_record": "7-2",
+    "streak": "L1",
+    "playoff_seed_espn": "2",
+    "clincher": null,
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "CIN": {
+    "record": "9-5",
+    "wins": 9,
+    "losses": 5,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 377,
+    "points_against": 316,
+    "espn_standings_record": "9-5",
+    "espn_schedule_record": "9-5",
+    "nflverse_record": "9-5",
+    "home_record": "5-1",
+    "road_record": "4-4",
+    "division_record": "2-2",
+    "conference_record": "6-3",
+    "streak": "L1",
+    "playoff_seed_espn": "4",
+    "clincher": null,
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "CLE": {
+    "record": "8-6",
+    "wins": 8,
+    "losses": 6,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 268,
+    "points_against": 280,
+    "espn_standings_record": "8-6",
+    "espn_schedule_record": "8-6",
+    "nflverse_record": "8-6",
+    "home_record": "6-1",
+    "road_record": "2-5",
+    "division_record": "3-1",
+    "conference_record": "5-4",
+    "streak": "L1",
+    "playoff_seed_espn": "8",
+    "clincher": null,
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "DAL": {
+    "record": "5-9",
+    "wins": 5,
+    "losses": 9,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 408,
+    "points_against": 417,
+    "espn_standings_record": "5-9",
+    "espn_schedule_record": "5-9",
+    "nflverse_record": "5-9",
+    "home_record": "2-5",
+    "road_record": "3-4",
+    "division_record": "2-2",
+    "conference_record": "2-8",
+    "streak": "L3",
+    "playoff_seed_espn": "12",
+    "clincher": "e",
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "DEN": {
+    "record": "11-3",
+    "wins": 11,
+    "losses": 3,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 337,
+    "points_against": 299,
+    "espn_standings_record": "11-3",
+    "espn_schedule_record": "11-3",
+    "nflverse_record": "11-3",
+    "home_record": "6-0",
+    "road_record": "5-3",
+    "division_record": "4-1",
+    "conference_record": "7-2",
+    "streak": "W3",
+    "playoff_seed_espn": "2",
+    "clincher": null,
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "DET": {
+    "record": "11-3",
+    "wins": 11,
+    "losses": 3,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 401,
+    "points_against": 319,
+    "espn_standings_record": "11-3",
+    "espn_schedule_record": "11-3",
+    "nflverse_record": "11-3",
+    "home_record": "7-1",
+    "road_record": "4-2",
+    "division_record": "3-1",
+    "conference_record": "7-2",
+    "streak": "W3",
+    "playoff_seed_espn": "5",
+    "clincher": null,
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "GB": {
+    "record": "8-6",
+    "wins": 8,
+    "losses": 6,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 337,
+    "points_against": 314,
+    "espn_standings_record": "8-6",
+    "espn_schedule_record": "8-6",
+    "nflverse_record": "8-6",
+    "home_record": "4-3",
+    "road_record": "4-3",
+    "division_record": "1-3",
+    "conference_record": "5-5",
+    "streak": "W1",
+    "playoff_seed_espn": "9",
+    "clincher": null,
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "HOU": {
+    "record": "5-9",
+    "wins": 5,
+    "losses": 9,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 324,
+    "points_against": 296,
+    "espn_standings_record": "5-9",
+    "espn_schedule_record": "5-9",
+    "nflverse_record": "5-9",
+    "home_record": "2-5",
+    "road_record": "3-4",
+    "division_record": "3-2",
+    "conference_record": "5-6",
+    "streak": "L3",
+    "playoff_seed_espn": "9",
+    "clincher": "e",
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "IND": {
+    "record": "4-10",
+    "wins": 4,
+    "losses": 10,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 282,
+    "points_against": 351,
+    "espn_standings_record": "4-10",
+    "espn_schedule_record": "4-10",
+    "nflverse_record": "4-10",
+    "home_record": "2-4",
+    "road_record": "2-6",
+    "division_record": "1-4",
+    "conference_record": "2-7",
+    "streak": "L1",
+    "playoff_seed_espn": "13",
+    "clincher": "e",
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "JAX": {
+    "record": "10-4",
+    "wins": 10,
+    "losses": 4,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 376,
+    "points_against": 233,
+    "espn_standings_record": "10-4",
+    "espn_schedule_record": "10-4",
+    "nflverse_record": "10-4",
+    "home_record": "6-1",
+    "road_record": "4-3",
+    "division_record": "4-1",
+    "conference_record": "9-2",
+    "streak": "W2",
+    "playoff_seed_espn": "3",
+    "clincher": "z",
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "KC": {
+    "record": "9-5",
+    "wins": 9,
+    "losses": 5,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 338,
+    "points_against": 239,
+    "espn_standings_record": "9-5",
+    "espn_schedule_record": "9-5",
+    "nflverse_record": "9-5",
+    "home_record": "5-1",
+    "road_record": "4-4",
+    "division_record": "3-1",
+    "conference_record": "6-4",
+    "streak": "L2",
+    "playoff_seed_espn": "5",
+    "clincher": null,
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "LAC": {
+    "record": "2-12",
+    "wins": 2,
+    "losses": 12,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 252,
+    "points_against": 370,
+    "espn_standings_record": "2-12",
+    "espn_schedule_record": "2-12",
+    "nflverse_record": "2-12",
+    "home_record": "0-7",
+    "road_record": "2-5",
+    "division_record": "1-3",
+    "conference_record": "2-7",
+    "streak": "L1",
+    "playoff_seed_espn": "15",
+    "clincher": "e",
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "LAR": {
+    "record": "8-6",
+    "wins": 8,
+    "losses": 6,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 326,
+    "points_against": 267,
+    "espn_standings_record": "8-6",
+    "espn_schedule_record": "8-6",
+    "nflverse_record": "8-6",
+    "home_record": "4-4",
+    "road_record": "4-2",
+    "division_record": "1-3",
+    "conference_record": "6-3",
+    "streak": "W1",
+    "playoff_seed_espn": "8",
+    "clincher": null,
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "LV": {
+    "record": "5-9",
+    "wins": 5,
+    "losses": 9,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 339,
+    "points_against": 412,
+    "espn_standings_record": "5-9",
+    "espn_schedule_record": "5-9",
+    "nflverse_record": "5-9",
+    "home_record": "1-6",
+    "road_record": "4-3",
+    "division_record": "1-4",
+    "conference_record": "4-6",
+    "streak": "L2",
+    "playoff_seed_espn": "10",
+    "clincher": "e",
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "MIA": {
+    "record": "1-13",
+    "wins": 1,
+    "losses": 13,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 209,
+    "points_against": 371,
+    "espn_standings_record": "1-13",
+    "espn_schedule_record": "1-13",
+    "nflverse_record": "1-13",
+    "home_record": "0-6",
+    "road_record": "1-7",
+    "division_record": "1-3",
+    "conference_record": "1-8",
+    "streak": "L8",
+    "playoff_seed_espn": "16",
+    "clincher": "e",
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "MIN": {
+    "record": "10-4",
+    "wins": 10,
+    "losses": 4,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 278,
+    "points_against": 228,
+    "espn_standings_record": "10-4",
+    "espn_schedule_record": "10-4",
+    "nflverse_record": "10-4",
+    "home_record": "5-2",
+    "road_record": "5-2",
+    "division_record": "3-2",
+    "conference_record": "7-3",
+    "streak": "L1",
+    "playoff_seed_espn": "6",
+    "clincher": null,
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "NE": {
+    "record": "8-6",
+    "wins": 8,
+    "losses": 6,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 314,
+    "points_against": 306,
+    "espn_standings_record": "8-6",
+    "espn_schedule_record": "8-6",
+    "nflverse_record": "8-6",
+    "home_record": "4-2",
+    "road_record": "4-4",
+    "division_record": "4-0",
+    "conference_record": "8-1",
+    "streak": "W1",
+    "playoff_seed_espn": "7",
+    "clincher": null,
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "NO": {
+    "record": "4-10",
+    "wins": 4,
+    "losses": 10,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 311,
+    "points_against": 381,
+    "espn_standings_record": "4-10",
+    "espn_schedule_record": "4-10",
+    "nflverse_record": "4-10",
+    "home_record": "1-6",
+    "road_record": "3-4",
+    "division_record": "1-3",
+    "conference_record": "2-7",
+    "streak": "W1",
+    "playoff_seed_espn": "15",
+    "clincher": "e",
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "NYG": {
+    "record": "8-5-1",
+    "wins": 8,
+    "losses": 5,
+    "ties": 1,
+    "games_played": 14,
+    "points_for": 314,
+    "points_against": 328,
+    "espn_standings_record": "8-5-1",
+    "espn_schedule_record": "8-5-1",
+    "nflverse_record": "8-5-1",
+    "home_record": "5-3",
+    "road_record": "3-2-1",
+    "division_record": "2-1-1",
+    "conference_record": "3-5-1",
+    "streak": "W1",
+    "playoff_seed_espn": "3",
+    "clincher": null,
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "NYJ": {
+    "record": "5-9",
+    "wins": 5,
+    "losses": 9,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 301,
+    "points_against": 328,
+    "espn_standings_record": "5-9",
+    "espn_schedule_record": "5-9",
+    "nflverse_record": "5-9",
+    "home_record": "1-5",
+    "road_record": "4-4",
+    "division_record": "1-3",
+    "conference_record": "4-6",
+    "streak": "W1",
+    "playoff_seed_espn": "11",
+    "clincher": "e",
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "PHI": {
+    "record": "4-10",
+    "wins": 4,
+    "losses": 10,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 261,
+    "points_against": 366,
+    "espn_standings_record": "4-10",
+    "espn_schedule_record": "4-10",
+    "nflverse_record": "4-10",
+    "home_record": "2-6",
+    "road_record": "2-4",
+    "division_record": "2-3",
+    "conference_record": "2-8",
+    "streak": "L3",
+    "playoff_seed_espn": "16",
+    "clincher": "e",
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "PIT": {
+    "record": "8-5-1",
+    "wins": 8,
+    "losses": 5,
+    "ties": 1,
+    "games_played": 14,
+    "points_for": 276,
+    "points_against": 256,
+    "espn_standings_record": "8-5-1",
+    "espn_schedule_record": "8-5-1",
+    "nflverse_record": "8-5-1",
+    "home_record": "6-0-1",
+    "road_record": "2-5",
+    "division_record": "2-2-1",
+    "conference_record": "5-4-1",
+    "streak": "-",
+    "playoff_seed_espn": "6",
+    "clincher": null,
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "SEA": {
+    "record": "9-5",
+    "wins": 9,
+    "losses": 5,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 339,
+    "points_against": 232,
+    "espn_standings_record": "9-5",
+    "espn_schedule_record": "9-5",
+    "nflverse_record": "9-5",
+    "home_record": "6-2",
+    "road_record": "3-3",
+    "division_record": "2-2",
+    "conference_record": "5-4",
+    "streak": "W3",
+    "playoff_seed_espn": "7",
+    "clincher": null,
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "SF": {
+    "record": "13-1",
+    "wins": 13,
+    "losses": 1,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 427,
+    "points_against": 279,
+    "espn_standings_record": "13-1",
+    "espn_schedule_record": "13-1",
+    "nflverse_record": "13-1",
+    "home_record": "8-0",
+    "road_record": "5-1",
+    "division_record": "5-0",
+    "conference_record": "9-1",
+    "streak": "W7",
+    "playoff_seed_espn": "1",
+    "clincher": "z",
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "TB": {
+    "record": "5-9",
+    "wins": 5,
+    "losses": 9,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 316,
+    "points_against": 323,
+    "espn_standings_record": "5-9",
+    "espn_schedule_record": "5-9",
+    "nflverse_record": "5-9",
+    "home_record": "2-6",
+    "road_record": "3-3",
+    "division_record": "2-2",
+    "conference_record": "3-6",
+    "streak": "L1",
+    "playoff_seed_espn": "11",
+    "clincher": "e",
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "TEN": {
+    "record": "3-11",
+    "wins": 3,
+    "losses": 11,
+    "ties": 0,
+    "games_played": 14,
+    "points_for": 288,
+    "points_against": 392,
+    "espn_standings_record": "3-11",
+    "espn_schedule_record": "3-11",
+    "nflverse_record": "3-11",
+    "home_record": "2-5",
+    "road_record": "1-6",
+    "division_record": "2-3",
+    "conference_record": "2-7",
+    "streak": "W1",
+    "playoff_seed_espn": "14",
+    "clincher": "e",
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   },
+   "WSH": {
+    "record": "6-7-1",
+    "wins": 6,
+    "losses": 7,
+    "ties": 1,
+    "games_played": 14,
+    "points_for": 308,
+    "points_against": 328,
+    "espn_standings_record": "6-7-1",
+    "espn_schedule_record": "6-7-1",
+    "nflverse_record": "6-7-1",
+    "home_record": "4-3-1",
+    "road_record": "2-4",
+    "division_record": "2-2-1",
+    "conference_record": "4-5-1",
+    "streak": "L1",
+    "playoff_seed_espn": "10",
+    "clincher": null,
+    "verification": "verified_multi_source",
+    "sources": [
+     "ESPN team schedule (computed W-L, PF, PA)",
+     "ESPN standings",
+     "nflverse games.csv (computed)"
+    ]
+   }
+  }
+ },
+ "team_stats": {
+  "teams": 32,
+  "verified_multi_source": 32,
+  "verified_all_stats_exact": 30,
+  "verified_except_turnovers": 2,
+  "disagreement": 0,
+  "season_total_checks": 480,
+  "season_total_checks_matched": 478,
+  "disagreements": [
+   {
+    "team": "ATL",
+    "stat": "takeaways",
+    "nflverse": 15,
+    "espn": 14
+   },
+   {
+    "team": "CAR",
+    "stat": "takeaways",
+    "nflverse": 23,
+    "espn": 22
+   }
+  ]
+ },
+ "player_trends": {
+  "players": 349,
+  "verified_multi_source": 349,
+  "verified_all_checked_stats_exact": 160,
+  "verified_core_stats_with_games_or_targets_difference": 189,
+  "disagreements": [
+   {
+    "player": "Tyler Allgeier",
+    "team": "ARI",
+    "espn_id": "4373626",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 30,
+      "espn": 32
+     }
+    ]
+   },
+   {
+    "player": "Jeremiyah Love",
+    "team": "ARI",
+    "espn_id": "4870808",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 14,
+      "espn": 15
+     }
+    ]
+   },
+   {
+    "player": "Bam Knight",
+    "team": "ARI",
+    "espn_id": "4427728",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 9,
+      "espn": 12
+     },
+     {
+      "stat": "targets",
+      "nflverse": 13,
+      "espn": 12
+     }
+    ]
+   },
+   {
+    "player": "Michael Wilson",
+    "team": "ARI",
+    "espn_id": "4360761",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 88,
+      "espn": 89
+     }
+    ]
+   },
+   {
+    "player": "Kendrick Bourne",
+    "team": "ARI",
+    "espn_id": "3045523",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 7,
+      "espn": 8
+     },
+     {
+      "stat": "targets",
+      "nflverse": 38,
+      "espn": 39
+     }
+    ]
+   },
+   {
+    "player": "Harrison Wallace III",
+    "team": "ARI",
+    "espn_id": "4699354",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 5,
+      "espn": 6
+     }
+    ]
+   },
+   {
+    "player": "Reggie Virgil",
+    "team": "ARI",
+    "espn_id": "4869132",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 5,
+      "espn": 10
+     },
+     {
+      "stat": "targets",
+      "nflverse": 25,
+      "espn": 24
+     }
+    ]
+   },
+   {
+    "player": "Trey McBride",
+    "team": "ARI",
+    "espn_id": "4361307",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 137,
+      "espn": 135
+     }
+    ]
+   },
+   {
+    "player": "Elijah Higgins",
+    "team": "ARI",
+    "espn_id": "4426844",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 12,
+      "espn": 14
+     },
+     {
+      "stat": "targets",
+      "nflverse": 25,
+      "espn": 26
+     }
+    ]
+   },
+   {
+    "player": "Bijan Robinson",
+    "team": "ATL",
+    "espn_id": "4430807",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 65,
+      "espn": 66
+     }
+    ]
+   },
+   {
+    "player": "Khalil Herbert",
+    "team": "ATL",
+    "espn_id": "4035886",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 7,
+      "espn": 8
+     }
+    ]
+   },
+   {
+    "player": "Drake London",
+    "team": "ATL",
+    "espn_id": "4426502",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 113,
+      "espn": 114
+     }
+    ]
+   },
+   {
+    "player": "Jahan Dotson",
+    "team": "ATL",
+    "espn_id": "4361409",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 49,
+      "espn": 48
+     }
+    ]
+   },
+   {
+    "player": "Olamide Zaccheaus",
+    "team": "ATL",
+    "espn_id": "3917914",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 11,
+      "espn": 12
+     }
+    ]
+   },
+   {
+    "player": "Austin Hooper",
+    "team": "ATL",
+    "espn_id": "3043275",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 10,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Derrick Henry",
+    "team": "BAL",
+    "espn_id": "3043078",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 32,
+      "espn": 33
+     }
+    ]
+   },
+   {
+    "player": "Justice Hill",
+    "team": "BAL",
+    "espn_id": "4038441",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 53,
+      "espn": 52
+     }
+    ]
+   },
+   {
+    "player": "Rasheen Ali",
+    "team": "BAL",
+    "espn_id": "4690013",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 10,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Zay Flowers",
+    "team": "BAL",
+    "espn_id": "4429615",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 108,
+      "espn": 110
+     }
+    ]
+   },
+   {
+    "player": "Ja'Kobi Lane",
+    "team": "BAL",
+    "espn_id": "4870847",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 8,
+      "espn": 10
+     },
+     {
+      "stat": "targets",
+      "nflverse": 36,
+      "espn": 37
+     }
+    ]
+   },
+   {
+    "player": "Devontez Walker",
+    "team": "BAL",
+    "espn_id": "4696882",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 8,
+      "espn": 12
+     },
+     {
+      "stat": "targets",
+      "nflverse": 14,
+      "espn": 13
+     }
+    ]
+   },
+   {
+    "player": "Mark Andrews",
+    "team": "BAL",
+    "espn_id": "3116365",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 63,
+      "espn": 64
+     }
+    ]
+   },
+   {
+    "player": "Josh Cuevas",
+    "team": "BAL",
+    "espn_id": "4876132",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 11,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "James Cook",
+    "team": "BUF",
+    "espn_id": "4379399",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 27,
+      "espn": 28
+     }
+    ]
+   },
+   {
+    "player": "Ray Davis",
+    "team": "BUF",
+    "espn_id": "4429501",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 13,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Khalil Shakir",
+    "team": "BUF",
+    "espn_id": "4373678",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 81,
+      "espn": 80
+     }
+    ]
+   },
+   {
+    "player": "DJ Moore",
+    "team": "BUF",
+    "espn_id": "3915416",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 75,
+      "espn": 76
+     }
+    ]
+   },
+   {
+    "player": "Josh Palmer",
+    "team": "BUF",
+    "espn_id": "4242433",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 5,
+      "espn": 6
+     }
+    ]
+   },
+   {
+    "player": "Chuba Hubbard",
+    "team": "CAR",
+    "espn_id": "4241416",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 54,
+      "espn": 55
+     }
+    ]
+   },
+   {
+    "player": "Tetairoa McMillan",
+    "team": "CAR",
+    "espn_id": "4685472",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 115,
+      "espn": 116
+     }
+    ]
+   },
+   {
+    "player": "Jalen Coker",
+    "team": "CAR",
+    "espn_id": "4695883",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 85,
+      "espn": 84
+     }
+    ]
+   },
+   {
+    "player": "John Metchie III",
+    "team": "CAR",
+    "espn_id": "4567096",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 12,
+      "espn": 13
+     },
+     {
+      "stat": "targets",
+      "nflverse": 33,
+      "espn": 34
+     }
+    ]
+   },
+   {
+    "player": "Tommy Tremble",
+    "team": "CAR",
+    "espn_id": "4372780",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 57,
+      "espn": 56
+     }
+    ]
+   },
+   {
+    "player": "Darren Waller",
+    "team": "CAR",
+    "espn_id": "2576925",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 48,
+      "espn": 47
+     }
+    ]
+   },
+   {
+    "player": "Caleb Williams",
+    "team": "CHI",
+    "espn_id": "4431611",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 1,
+      "espn": 2
+     }
+    ]
+   },
+   {
+    "player": "Rome Odunze",
+    "team": "CHI",
+    "espn_id": "4431299",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 83,
+      "espn": 84
+     }
+    ]
+   },
+   {
+    "player": "Zavion Thomas",
+    "team": "CHI",
+    "espn_id": "4869748",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 12,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Colston Loveland",
+    "team": "CHI",
+    "espn_id": "4723086",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 61,
+      "espn": 60
+     }
+    ]
+   },
+   {
+    "player": "Sam Roush",
+    "team": "CHI",
+    "espn_id": "4685504",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 11,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Joe Flacco",
+    "team": "CIN",
+    "espn_id": "11252",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 2,
+      "espn": 4
+     }
+    ]
+   },
+   {
+    "player": "Tahj Brooks",
+    "team": "CIN",
+    "espn_id": "4429299",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 12,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Andrei Iosivas",
+    "team": "CIN",
+    "espn_id": "4368003",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 5,
+      "espn": 6
+     }
+    ]
+   },
+   {
+    "player": "Mike Gesicki",
+    "team": "CIN",
+    "espn_id": "3116164",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 13,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Drew Sample",
+    "team": "CIN",
+    "espn_id": "3127310",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 9,
+      "espn": 14
+     },
+     {
+      "stat": "targets",
+      "nflverse": 19,
+      "espn": 18
+     }
+    ]
+   },
+   {
+    "player": "Quinshon Judkins",
+    "team": "CLE",
+    "espn_id": "4685702",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 34,
+      "espn": 35
+     }
+    ]
+   },
+   {
+    "player": "Dylan Sampson",
+    "team": "CLE",
+    "espn_id": "5081397",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 39,
+      "espn": 40
+     }
+    ]
+   },
+   {
+    "player": "Raheim Sanders",
+    "team": "CLE",
+    "espn_id": "4601080",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 14,
+      "espn": 15
+     }
+    ]
+   },
+   {
+    "player": "Jerry Jeudy",
+    "team": "CLE",
+    "espn_id": "4241463",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 13,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Tylan Wallace",
+    "team": "CLE",
+    "espn_id": "4241424",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 9,
+      "espn": 12
+     }
+    ]
+   },
+   {
+    "player": "Blake Whiteheart",
+    "team": "CLE",
+    "espn_id": "4362018",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 11,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Dak Prescott",
+    "team": "DAL",
+    "espn_id": "2577417",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 0,
+      "espn": 1
+     }
+    ]
+   },
+   {
+    "player": "Javonte Williams",
+    "team": "DAL",
+    "espn_id": "4361579",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 41,
+      "espn": 42
+     }
+    ]
+   },
+   {
+    "player": "Tyler Goodson",
+    "team": "DAL",
+    "espn_id": "4429676",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 6,
+      "espn": 7
+     }
+    ]
+   },
+   {
+    "player": "CeeDee Lamb",
+    "team": "DAL",
+    "espn_id": "4241389",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 156,
+      "espn": 158
+     }
+    ]
+   },
+   {
+    "player": "George Pickens",
+    "team": "DAL",
+    "espn_id": "4426354",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 115,
+      "espn": 114
+     }
+    ]
+   },
+   {
+    "player": "Ryan Flournoy",
+    "team": "DAL",
+    "espn_id": "5083754",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 13,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Brevyn Spann-Ford",
+    "team": "DAL",
+    "espn_id": "4360967",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 32,
+      "espn": 31
+     }
+    ]
+   },
+   {
+    "player": "Jake Ferguson",
+    "team": "DAL",
+    "espn_id": "4242355",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 8,
+      "espn": 9
+     }
+    ]
+   },
+   {
+    "player": "Bo Nix",
+    "team": "DEN",
+    "espn_id": "4426338",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 0,
+      "espn": 1
+     }
+    ]
+   },
+   {
+    "player": "Tyler Badie",
+    "team": "DEN",
+    "espn_id": "4362748",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 7,
+      "espn": 6
+     }
+    ]
+   },
+   {
+    "player": "Courtland Sutton",
+    "team": "DEN",
+    "espn_id": "3128429",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 13,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Troy Franklin",
+    "team": "DEN",
+    "espn_id": "4431280",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 13,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Evan Engram",
+    "team": "DEN",
+    "espn_id": "3051876",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 45,
+      "espn": 47
+     }
+    ]
+   },
+   {
+    "player": "Adam Trautman",
+    "team": "DEN",
+    "espn_id": "3911853",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 10,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Joshua Dobbs",
+    "team": "DET",
+    "espn_id": "3044720",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 1,
+      "espn": 2
+     }
+    ]
+   },
+   {
+    "player": "Isaac TeSlaa",
+    "team": "DET",
+    "espn_id": "5123663",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 13,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Tay Martin",
+    "team": "DET",
+    "espn_id": "4245144",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 11,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Sam LaPorta",
+    "team": "DET",
+    "espn_id": "4430027",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 83,
+      "espn": 84
+     }
+    ]
+   },
+   {
+    "player": "Brock Wright",
+    "team": "DET",
+    "espn_id": "4242392",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 9,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Tyrod Taylor",
+    "team": "GB",
+    "espn_id": "14163",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 3,
+      "espn": 4
+     }
+    ]
+   },
+   {
+    "player": "Kaleb Johnson",
+    "team": "GB",
+    "espn_id": "4819231",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 11,
+      "espn": 12
+     }
+    ]
+   },
+   {
+    "player": "Matthew Golden",
+    "team": "GB",
+    "espn_id": "4701936",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 126,
+      "espn": 125
+     }
+    ]
+   },
+   {
+    "player": "Tucker Kraft",
+    "team": "GB",
+    "espn_id": "4572680",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 67,
+      "espn": 68
+     }
+    ]
+   },
+   {
+    "player": "Jonnu Smith",
+    "team": "GB",
+    "espn_id": "3054212",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 6,
+      "espn": 13
+     }
+    ]
+   },
+   {
+    "player": "Emari Demercado",
+    "team": "HOU",
+    "espn_id": "4362478",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 6,
+      "espn": 9
+     },
+     {
+      "stat": "targets",
+      "nflverse": 6,
+      "espn": 5
+     }
+    ]
+   },
+   {
+    "player": "Nico Collins",
+    "team": "HOU",
+    "espn_id": "4258173",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 91,
+      "espn": 90
+     }
+    ]
+   },
+   {
+    "player": "Xavier Hutchinson",
+    "team": "HOU",
+    "espn_id": "4686422",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 83,
+      "espn": 84
+     }
+    ]
+   },
+   {
+    "player": "Marvin Harrison Jr.",
+    "team": "HOU",
+    "espn_id": "4432708",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 47,
+      "espn": 46
+     }
+    ]
+   },
+   {
+    "player": "Dalton Schultz",
+    "team": "HOU",
+    "espn_id": "3117256",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 72,
+      "espn": 73
+     }
+    ]
+   },
+   {
+    "player": "Foster Moreau",
+    "team": "HOU",
+    "espn_id": "3843945",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 8,
+      "espn": 14
+     },
+     {
+      "stat": "targets",
+      "nflverse": 15,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "DJ Giddens",
+    "team": "IND",
+    "espn_id": "4874509",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 4,
+      "espn": 5
+     }
+    ]
+   },
+   {
+    "player": "Laquon Treadwell",
+    "team": "IND",
+    "espn_id": "3051889",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 48,
+      "espn": 51
+     }
+    ]
+   },
+   {
+    "player": "Ashton Dulin",
+    "team": "IND",
+    "espn_id": "4061956",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 21,
+      "espn": 20
+     }
+    ]
+   },
+   {
+    "player": "Deion Burks",
+    "team": "IND",
+    "espn_id": "4683151",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 12,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Andrew Ogletree",
+    "team": "IND",
+    "espn_id": "4722908",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 10,
+      "espn": 13
+     }
+    ]
+   },
+   {
+    "player": "Quinn Ewers",
+    "team": "JAX",
+    "espn_id": "4889929",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 2,
+      "espn": 3
+     }
+    ]
+   },
+   {
+    "player": "J.K. Dobbins",
+    "team": "JAX",
+    "espn_id": "4241985",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 11,
+      "espn": 12
+     }
+    ]
+   },
+   {
+    "player": "Jakobi Meyers",
+    "team": "JAX",
+    "espn_id": "3916433",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 93,
+      "espn": 92
+     }
+    ]
+   },
+   {
+    "player": "Brian Thomas Jr.",
+    "team": "JAX",
+    "espn_id": "4432773",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 13,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Nate Boerkircher",
+    "team": "JAX",
+    "espn_id": "4686248",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 12,
+      "espn": 14
+     },
+     {
+      "stat": "targets",
+      "nflverse": 20,
+      "espn": 21
+     }
+    ]
+   },
+   {
+    "player": "Justin Fields",
+    "team": "KC",
+    "espn_id": "4362887",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 3,
+      "espn": 4
+     }
+    ]
+   },
+   {
+    "player": "Kenneth Walker III",
+    "team": "KC",
+    "espn_id": "4567048",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 46,
+      "espn": 45
+     }
+    ]
+   },
+   {
+    "player": "Jaydn Ott",
+    "team": "KC",
+    "espn_id": "4685489",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 6,
+      "espn": 8
+     }
+    ]
+   },
+   {
+    "player": "Josh Downs",
+    "team": "KC",
+    "espn_id": "4688813",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 88,
+      "espn": 86
+     }
+    ]
+   },
+   {
+    "player": "Rashee Rice",
+    "team": "KC",
+    "espn_id": "4428331",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 11,
+      "espn": 12
+     },
+     {
+      "stat": "targets",
+      "nflverse": 64,
+      "espn": 65
+     }
+    ]
+   },
+   {
+    "player": "Cyrus Allen",
+    "team": "KC",
+    "espn_id": "4912218",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 12,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Travis Kelce",
+    "team": "KC",
+    "espn_id": "15847",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 89,
+      "espn": 90
+     }
+    ]
+   },
+   {
+    "player": "Noah Gray",
+    "team": "KC",
+    "espn_id": "4240472",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 36,
+      "espn": 34
+     }
+    ]
+   },
+   {
+    "player": "Keaton Mitchell",
+    "team": "LAC",
+    "espn_id": "4596334",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 30,
+      "espn": 29
+     }
+    ]
+   },
+   {
+    "player": "Kimani Vidal",
+    "team": "LAC",
+    "espn_id": "4430968",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 10,
+      "espn": 11
+     }
+    ]
+   },
+   {
+    "player": "Ladd McConkey",
+    "team": "LAC",
+    "espn_id": "4612826",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 58,
+      "espn": 59
+     }
+    ]
+   },
+   {
+    "player": "Quentin Johnston",
+    "team": "LAC",
+    "espn_id": "4429025",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 57,
+      "espn": 56
+     }
+    ]
+   },
+   {
+    "player": "Tre Harris",
+    "team": "LAC",
+    "espn_id": "4686612",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 53,
+      "espn": 56
+     }
+    ]
+   },
+   {
+    "player": "KeAndre Lambert-Smith",
+    "team": "LAC",
+    "espn_id": "4430870",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 7,
+      "espn": 9
+     }
+    ]
+   },
+   {
+    "player": "Oronde Gadsden II",
+    "team": "LAC",
+    "espn_id": "4595342",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 13,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Stetson Bennett",
+    "team": "LAR",
+    "espn_id": "4259553",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 1,
+      "espn": 2
+     }
+    ]
+   },
+   {
+    "player": "Kyren Williams",
+    "team": "LAR",
+    "espn_id": "4430737",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 62,
+      "espn": 63
+     }
+    ]
+   },
+   {
+    "player": "Blake Corum",
+    "team": "LAR",
+    "espn_id": "4429096",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 29,
+      "espn": 30
+     }
+    ]
+   },
+   {
+    "player": "Ronnie Rivers",
+    "team": "LAR",
+    "espn_id": "4243003",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 6,
+      "espn": 8
+     }
+    ]
+   },
+   {
+    "player": "Konata Mumpfield",
+    "team": "LAR",
+    "espn_id": "4710855",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 13,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Tutu Atwell",
+    "team": "LAR",
+    "espn_id": "4360797",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 9,
+      "espn": 11
+     }
+    ]
+   },
+   {
+    "player": "Tyler Higbee",
+    "team": "LAR",
+    "espn_id": "2573401",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 13,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Mike Washington Jr.",
+    "team": "LV",
+    "espn_id": "4686658",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 8,
+      "espn": 9
+     }
+    ]
+   },
+   {
+    "player": "Connor Heyward",
+    "team": "LV",
+    "espn_id": "4241961",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 13,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Tre Tucker",
+    "team": "LV",
+    "espn_id": "4428718",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 79,
+      "espn": 80
+     }
+    ]
+   },
+   {
+    "player": "Jalen Nailor",
+    "team": "LV",
+    "espn_id": "4382466",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 10,
+      "espn": 13
+     }
+    ]
+   },
+   {
+    "player": "Jack Bech",
+    "team": "LV",
+    "espn_id": "4603186",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 7,
+      "espn": 9
+     }
+    ]
+   },
+   {
+    "player": "Malik Benson",
+    "team": "LV",
+    "espn_id": "5150247",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 8,
+      "espn": 9
+     }
+    ]
+   },
+   {
+    "player": "Brock Bowers",
+    "team": "LV",
+    "espn_id": "4432665",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 88,
+      "espn": 86
+     }
+    ]
+   },
+   {
+    "player": "Michael Mayer",
+    "team": "LV",
+    "espn_id": "4429086",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 69,
+      "espn": 68
+     }
+    ]
+   },
+   {
+    "player": "Ollie Gordon II",
+    "team": "MIA",
+    "espn_id": "4711533",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 11,
+      "espn": 12
+     },
+     {
+      "stat": "targets",
+      "nflverse": 27,
+      "espn": 26
+     }
+    ]
+   },
+   {
+    "player": "Caleb Douglas",
+    "team": "MIA",
+    "espn_id": "4869645",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 65,
+      "espn": 67
+     }
+    ]
+   },
+   {
+    "player": "Chris Bell",
+    "team": "MIA",
+    "espn_id": "4869961",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 49,
+      "espn": 48
+     }
+    ]
+   },
+   {
+    "player": "Kevin Coleman Jr.",
+    "team": "MIA",
+    "espn_id": "4685307",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 13,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Greg Dulcich",
+    "team": "MIA",
+    "espn_id": "4367209",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 13,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Will Kacmarek",
+    "team": "MIA",
+    "espn_id": "4880236",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 11,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Aaron Jones",
+    "team": "MIN",
+    "espn_id": "3042519",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 39,
+      "espn": 38
+     }
+    ]
+   },
+   {
+    "player": "Justin Jefferson",
+    "team": "MIN",
+    "espn_id": "4262921",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 129,
+      "espn": 130
+     }
+    ]
+   },
+   {
+    "player": "Jordan Addison",
+    "team": "MIN",
+    "espn_id": "4429205",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 55,
+      "espn": 54
+     }
+    ]
+   },
+   {
+    "player": "Tai Felton",
+    "team": "MIN",
+    "espn_id": "4565185",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 10,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Myles Price",
+    "team": "MIN",
+    "espn_id": "4430656",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 24,
+      "espn": 25
+     }
+    ]
+   },
+   {
+    "player": "Gavin Bartholomew",
+    "team": "MIN",
+    "espn_id": "4708049",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 6,
+      "espn": 13
+     }
+    ]
+   },
+   {
+    "player": "Efton Chism III",
+    "team": "NE",
+    "espn_id": "4695193",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 10,
+      "espn": 13
+     }
+    ]
+   },
+   {
+    "player": "Eli Raridon",
+    "team": "NE",
+    "espn_id": "4831959",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 12,
+      "espn": 13
+     }
+    ]
+   },
+   {
+    "player": "Spencer Rattler",
+    "team": "NO",
+    "espn_id": "4426339",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 4,
+      "espn": 5
+     }
+    ]
+   },
+   {
+    "player": "Devaughn Vele",
+    "team": "NO",
+    "espn_id": "4569559",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 78,
+      "espn": 76
+     }
+    ]
+   },
+   {
+    "player": "Jordyn Tyson",
+    "team": "NO",
+    "espn_id": "4880281",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 39,
+      "espn": 38
+     }
+    ]
+   },
+   {
+    "player": "Bryce Lance",
+    "team": "NO",
+    "espn_id": "4879276",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 11,
+      "espn": 12
+     }
+    ]
+   },
+   {
+    "player": "Juwan Johnson",
+    "team": "NO",
+    "espn_id": "3929645",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 63,
+      "espn": 65
+     }
+    ]
+   },
+   {
+    "player": "Cam Skattebo",
+    "team": "NYG",
+    "espn_id": "4696981",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 11,
+      "espn": 12
+     }
+    ]
+   },
+   {
+    "player": "Malik Nabers",
+    "team": "NYG",
+    "espn_id": "4595348",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 126,
+      "espn": 124
+     }
+    ]
+   },
+   {
+    "player": "Darnell Mooney",
+    "team": "NYG",
+    "espn_id": "4040655",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 43,
+      "espn": 42
+     }
+    ]
+   },
+   {
+    "player": "Isaiah Likely",
+    "team": "NYG",
+    "espn_id": "4361050",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 113,
+      "espn": 114
+     }
+    ]
+   },
+   {
+    "player": "Theo Johnson",
+    "team": "NYG",
+    "espn_id": "4429148",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 6,
+      "espn": 9
+     }
+    ]
+   },
+   {
+    "player": "Braelon Allen",
+    "team": "NYJ",
+    "espn_id": "4685247",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 34,
+      "espn": 33
+     }
+    ]
+   },
+   {
+    "player": "Isaiah Davis",
+    "team": "NYJ",
+    "espn_id": "4695404",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 13,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Adonai Mitchell",
+    "team": "NYJ",
+    "espn_id": "4597500",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 57,
+      "espn": 56
+     }
+    ]
+   },
+   {
+    "player": "Omar Cooper Jr.",
+    "team": "NYJ",
+    "espn_id": "4723820",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 6,
+      "espn": 8
+     }
+    ]
+   },
+   {
+    "player": "Isaiah Williams",
+    "team": "NYJ",
+    "espn_id": "4569371",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 24,
+      "espn": 25
+     }
+    ]
+   },
+   {
+    "player": "Kenyon Sadiq",
+    "team": "NYJ",
+    "espn_id": "5083315",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 44,
+      "espn": 43
+     }
+    ]
+   },
+   {
+    "player": "Mason Taylor",
+    "team": "NYJ",
+    "espn_id": "4808766",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 11,
+      "espn": 12
+     }
+    ]
+   },
+   {
+    "player": "Saquon Barkley",
+    "team": "PHI",
+    "espn_id": "3929630",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 15,
+      "espn": 16
+     }
+    ]
+   },
+   {
+    "player": "Darius Cooper",
+    "team": "PHI",
+    "espn_id": "4715355",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 47,
+      "espn": 46
+     }
+    ]
+   },
+   {
+    "player": "Dontayvion Wicks",
+    "team": "PHI",
+    "espn_id": "4428850",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 32,
+      "espn": 31
+     }
+    ]
+   },
+   {
+    "player": "Dallas Goedert",
+    "team": "PHI",
+    "espn_id": "3121023",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 44,
+      "espn": 45
+     }
+    ]
+   },
+   {
+    "player": "Zach Ertz",
+    "team": "PHI",
+    "espn_id": "15835",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 6,
+      "espn": 8
+     }
+    ]
+   },
+   {
+    "player": "Mason Rudolph",
+    "team": "PIT",
+    "espn_id": "3116407",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 7,
+      "espn": 8
+     }
+    ]
+   },
+   {
+    "player": "Jaylen Warren",
+    "team": "PIT",
+    "espn_id": "4569987",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 57,
+      "espn": 59
+     }
+    ]
+   },
+   {
+    "player": "Pierre Strong",
+    "team": "PIT",
+    "espn_id": "4249836",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 4,
+      "espn": 5
+     }
+    ]
+   },
+   {
+    "player": "DK Metcalf",
+    "team": "PIT",
+    "espn_id": "4047650",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 98,
+      "espn": 99
+     }
+    ]
+   },
+   {
+    "player": "Germie Bernard",
+    "team": "PIT",
+    "espn_id": "4685261",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 13,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Pat Freiermuth",
+    "team": "PIT",
+    "espn_id": "4361411",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 59,
+      "espn": 60
+     }
+    ]
+   },
+   {
+    "player": "Darnell Washington",
+    "team": "PIT",
+    "espn_id": "4430802",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 13,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Emanuel Wilson",
+    "team": "SEA",
+    "espn_id": "4887558",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 10,
+      "espn": 11
+     }
+    ]
+   },
+   {
+    "player": "Jadarian Price",
+    "team": "SEA",
+    "espn_id": "4685512",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 17,
+      "espn": 18
+     }
+    ]
+   },
+   {
+    "player": "Rashid Shaheed",
+    "team": "SEA",
+    "espn_id": "4032473",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 38,
+      "espn": 37
+     }
+    ]
+   },
+   {
+    "player": "Tory Horton",
+    "team": "SEA",
+    "espn_id": "4597703",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 8,
+      "espn": 13
+     }
+    ]
+   },
+   {
+    "player": "AJ Barner",
+    "team": "SEA",
+    "espn_id": "4576297",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 54,
+      "espn": 52
+     }
+    ]
+   },
+   {
+    "player": "Eric Saubert",
+    "team": "SEA",
+    "espn_id": "2975863",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 11,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Kaelon Black",
+    "team": "SF",
+    "espn_id": "4696044",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 12,
+      "espn": 13
+     }
+    ]
+   },
+   {
+    "player": "Kyle Juszczyk",
+    "team": "SF",
+    "espn_id": "16002",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 10,
+      "espn": 13
+     }
+    ]
+   },
+   {
+    "player": "Jordan Watkins",
+    "team": "SF",
+    "espn_id": "4431466",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 9,
+      "espn": 11
+     }
+    ]
+   },
+   {
+    "player": "George Kittle",
+    "team": "SF",
+    "espn_id": "3040151",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 88,
+      "espn": 87
+     }
+    ]
+   },
+   {
+    "player": "Luke Farrell",
+    "team": "SF",
+    "espn_id": "4040612",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 11,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Sean Tucker",
+    "team": "TB",
+    "espn_id": "4430871",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 9,
+      "espn": 12
+     }
+    ]
+   },
+   {
+    "player": "Ted Hurst III",
+    "team": "TB",
+    "espn_id": "5220680",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 13,
+      "espn": 14
+     },
+     {
+      "stat": "targets",
+      "nflverse": 56,
+      "espn": 55
+     }
+    ]
+   },
+   {
+    "player": "Chris Godwin Jr.",
+    "team": "TB",
+    "espn_id": "3116165",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 55,
+      "espn": 56
+     }
+    ]
+   },
+   {
+    "player": "Cade Otton",
+    "team": "TB",
+    "espn_id": "4243331",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 13,
+      "espn": 14
+     },
+     {
+      "stat": "targets",
+      "nflverse": 64,
+      "espn": 65
+     }
+    ]
+   },
+   {
+    "player": "Bauer Sharp",
+    "team": "TB",
+    "espn_id": "4890373",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 12,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Tony Pollard",
+    "team": "TEN",
+    "espn_id": "3916148",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 47,
+      "espn": 45
+     }
+    ]
+   },
+   {
+    "player": "Nicholas Singleton",
+    "team": "TEN",
+    "espn_id": "4685555",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 5,
+      "espn": 8
+     },
+     {
+      "stat": "targets",
+      "nflverse": 1,
+      "espn": 2
+     }
+    ]
+   },
+   {
+    "player": "Elic Ayomanor",
+    "team": "TEN",
+    "espn_id": "4883647",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 55,
+      "espn": 56
+     }
+    ]
+   },
+   {
+    "player": "Chimere Dike",
+    "team": "TEN",
+    "espn_id": "4431268",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 31,
+      "espn": 32
+     }
+    ]
+   },
+   {
+    "player": "Gunnar Helm",
+    "team": "TEN",
+    "espn_id": "4686728",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 13,
+      "espn": 14
+     },
+     {
+      "stat": "targets",
+      "nflverse": 55,
+      "espn": 54
+     }
+    ]
+   },
+   {
+    "player": "Daniel Bellinger",
+    "team": "TEN",
+    "espn_id": "4361516",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 29,
+      "espn": 27
+     }
+    ]
+   },
+   {
+    "player": "Jacory Croskey-Merritt",
+    "team": "WSH",
+    "espn_id": "4575131",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 16,
+      "espn": 14
+     }
+    ]
+   },
+   {
+    "player": "Rachaad White",
+    "team": "WSH",
+    "espn_id": "4697815",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 28,
+      "espn": 29
+     }
+    ]
+   },
+   {
+    "player": "Chig Okonkwo",
+    "team": "WSH",
+    "espn_id": "4360635",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "targets",
+      "nflverse": 65,
+      "espn": 64
+     }
+    ]
+   },
+   {
+    "player": "Ben Sinnott",
+    "team": "WSH",
+    "espn_id": "4690923",
+    "kind": "games_played/targets difference only (box-score stats match)",
+    "mismatches": [
+     {
+      "stat": "games",
+      "nflverse": 6,
+      "espn": 14
+     }
+    ]
+   }
+  ]
+ },
+ "injuries": {
+  "non_active_entries": 235,
+  "single_source": 235,
+  "injury_type_differences": 4
+ },
+ "depth_charts": {
+  "teams": 32,
+  "summary": {
+   "mostly_matching": 32
+  },
+  "starter_slots_total": 941,
+  "starter_slots_matching_nflverse": 843,
+  "note": "nflverse depth_charts_2026 latest snapshot vs ESPN depthcharts; both ultimately trace to ESPN depth charts, so treat depth order as ESPN-sourced."
+ },
+ "live_refresh_counts": {
+  "ARI": {
+   "roster": 90,
+   "injury_entries": 25,
+   "non_active_injuries": 10,
+   "depth_charts": 3,
+   "record": "4-10",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "ATL": {
+   "roster": 79,
+   "injury_entries": 25,
+   "non_active_injuries": 8,
+   "depth_charts": 3,
+   "record": "4-10",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "BAL": {
+   "roster": 83,
+   "injury_entries": 25,
+   "non_active_injuries": 6,
+   "depth_charts": 3,
+   "record": "4-9-1",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "BUF": {
+   "roster": 74,
+   "injury_entries": 25,
+   "non_active_injuries": 7,
+   "depth_charts": 3,
+   "record": "12-2",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "CAR": {
+   "roster": 82,
+   "injury_entries": 25,
+   "non_active_injuries": 8,
+   "depth_charts": 3,
+   "record": "8-6",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "CHI": {
+   "roster": 88,
+   "injury_entries": 25,
+   "non_active_injuries": 7,
+   "depth_charts": 3,
+   "record": "11-3",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "CIN": {
+   "roster": 73,
+   "injury_entries": 25,
+   "non_active_injuries": 8,
+   "depth_charts": 3,
+   "record": "9-5",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "CLE": {
+   "roster": 81,
+   "injury_entries": 25,
+   "non_active_injuries": 6,
+   "depth_charts": 3,
+   "record": "8-6",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "DAL": {
+   "roster": 78,
+   "injury_entries": 25,
+   "non_active_injuries": 6,
+   "depth_charts": 3,
+   "record": "5-9",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "DEN": {
+   "roster": 79,
+   "injury_entries": 25,
+   "non_active_injuries": 6,
+   "depth_charts": 3,
+   "record": "11-3",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "DET": {
+   "roster": 90,
+   "injury_entries": 25,
+   "non_active_injuries": 11,
+   "depth_charts": 3,
+   "record": "11-3",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "GB": {
+   "roster": 81,
+   "injury_entries": 25,
+   "non_active_injuries": 10,
+   "depth_charts": 3,
+   "record": "8-6",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "HOU": {
+   "roster": 89,
+   "injury_entries": 25,
+   "non_active_injuries": 8,
+   "depth_charts": 3,
+   "record": "5-9",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "IND": {
+   "roster": 81,
+   "injury_entries": 25,
+   "non_active_injuries": 7,
+   "depth_charts": 3,
+   "record": "4-10",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "JAX": {
+   "roster": 86,
+   "injury_entries": 25,
+   "non_active_injuries": 11,
+   "depth_charts": 3,
+   "record": "10-4",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "KC": {
+   "roster": 80,
+   "injury_entries": 25,
+   "non_active_injuries": 6,
+   "depth_charts": 3,
+   "record": "9-5",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "LAC": {
+   "roster": 81,
+   "injury_entries": 25,
+   "non_active_injuries": 6,
+   "depth_charts": 3,
+   "record": "2-12",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "LAR": {
+   "roster": 89,
+   "injury_entries": 25,
+   "non_active_injuries": 7,
+   "depth_charts": 3,
+   "record": "8-6",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "LV": {
+   "roster": 77,
+   "injury_entries": 25,
+   "non_active_injuries": 6,
+   "depth_charts": 3,
+   "record": "5-9",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "MIA": {
+   "roster": 78,
+   "injury_entries": 25,
+   "non_active_injuries": 6,
+   "depth_charts": 3,
+   "record": "1-13",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "MIN": {
+   "roster": 82,
+   "injury_entries": 25,
+   "non_active_injuries": 8,
+   "depth_charts": 3,
+   "record": "10-4",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "NE": {
+   "roster": 79,
+   "injury_entries": 25,
+   "non_active_injuries": 8,
+   "depth_charts": 3,
+   "record": "8-6",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "NO": {
+   "roster": 79,
+   "injury_entries": 25,
+   "non_active_injuries": 7,
+   "depth_charts": 3,
+   "record": "4-10",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "NYG": {
+   "roster": 85,
+   "injury_entries": 25,
+   "non_active_injuries": 8,
+   "depth_charts": 3,
+   "record": "8-5-1",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "NYJ": {
+   "roster": 81,
+   "injury_entries": 25,
+   "non_active_injuries": 3,
+   "depth_charts": 3,
+   "record": "5-9",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "PHI": {
+   "roster": 78,
+   "injury_entries": 25,
+   "non_active_injuries": 9,
+   "depth_charts": 3,
+   "record": "4-10",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "PIT": {
+   "roster": 80,
+   "injury_entries": 25,
+   "non_active_injuries": 8,
+   "depth_charts": 3,
+   "record": "8-5-1",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "SEA": {
+   "roster": 84,
+   "injury_entries": 25,
+   "non_active_injuries": 5,
+   "depth_charts": 3,
+   "record": "9-5",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "SF": {
+   "roster": 87,
+   "injury_entries": 25,
+   "non_active_injuries": 4,
+   "depth_charts": 3,
+   "record": "13-1",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "TB": {
+   "roster": 73,
+   "injury_entries": 25,
+   "non_active_injuries": 6,
+   "depth_charts": 3,
+   "record": "5-9",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "TEN": {
+   "roster": 81,
+   "injury_entries": 25,
+   "non_active_injuries": 7,
+   "depth_charts": 3,
+   "record": "3-11",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  },
+  "WSH": {
+   "roster": 81,
+   "injury_entries": 25,
+   "non_active_injuries": 12,
+   "depth_charts": 3,
+   "record": "6-7-1",
+   "fetched_at_ct": "Dec 23, 2026 04:19 PM CT"
+  }
+ }
+}

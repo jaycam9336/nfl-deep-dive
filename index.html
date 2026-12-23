@@ -11,19 +11,29 @@ input{width:100%;padding:16px;font-size:18px;border-radius:12px;border:2px solid
 .note{margin:0 16px 16px;background:#fff3cd;color:#111;padding:12px;border-radius:10px}
 footer{padding:16px;color:#cfe3ff;font-size:13px;line-height:1.5}
 a{color:#69be28}
-</style></head><body>
-<header><h1>🏈 NFL Deep Dive</h1><div class="sub">All 32 teams • Tap a team</div>
-<input id="q" placeholder="Search teams… e.g. Seahawks" aria-label="Search teams"></header>
-<div class="card" style="margin:0 16px 12px;background:#132c4d;padding:14px;border-radius:12px"><a href="league.html" style="font-size:20px;font-weight:800">🏈 NFL Origins — How the league started (1920→today) →</a></div><div class="note" id="note"><b>Loading hub status…</b> ★ = complete hub (depth/injuries, history, draft, records, vs others, playoffs, stats, college where loaded). Other teams open a shell — nothing fabricated.</div>
+</style></head><body data-page="home">
+<link rel="stylesheet" href="preview.css">
+<header><h1 style="display:none">🏈 NFL Deep Dive</h1><div class="sub">All 32 teams • Tap a team</div>
+<input id="q" placeholder="Filter teams… e.g. Seahawks" aria-label="Filter teams"></header>
+
+<div style="padding:0 16px"><a class="btn" href="search.html" style="display:flex;width:100%;font-size:18px;min-height:58px">🔎 Search players, draft picks, records &amp; owners — all 32 teams</a></div>
+<div style="padding:10px 16px 0"><a class="btn" href="matchups.html" style="display:flex;width:100%;font-size:18px;min-height:58px">📊 Matchups &amp; Trends — holiday slate, Week 17, team ranks, player props</a></div>
+<div class="row2" style="padding:10px 16px 0"><a class="btn alt" href="coverage.html">✅ Coverage &amp; verification</a><a class="btn alt" href="league.html">📜 NFL Origins &amp; history</a></div>
+<div id="recentWrap" style="display:none;margin-top:12px"><div class="small" style="padding:0 16px 4px;font-weight:800">Recently viewed teams</div><div class="recent" id="recent"></div></div><div class="note" id="note"><b>Loading hub status…</b> ★ = complete hub (depth/injuries, history, draft, records, vs others, playoffs, stats, college where loaded). Tap ✅ Coverage to see which data is multi-source verified, single-source, or missing.</div>
 <main id="main"></main>
 <footer>Sources: ESPN public API for teams/logos. Times: America/Chicago (Central). Each team data page shows its own sources + last-updated (Central).</footer>
 <script>
 let teams=[], complete=['SEA'];
-Promise.all([fetch('data/teams.json').then(r=>r.json()), fetch('data/status.json').then(r=>r.json()).catch(()=>({complete:['SEA']}))]).then(([d,st])=>{teams=d; complete=st.complete||['SEA']; note.innerHTML=`<b>${complete.length} of 32 hubs complete</b> — ★ marked teams have full data. Others are shells, nothing fabricated. Status generated: ${st.generated_ct||'v1'}`; render('')});
+Promise.all([fetch('data/teams.json').then(r=>r.json()), fetch('data/status.json').then(r=>r.json()).catch(()=>({complete:['SEA']}))]).then(([d,st])=>{teams=d; complete=st.complete||['SEA']; note.innerHTML=`<b>${complete.length} of 32 hubs complete</b> — ★ marked teams have full data. Tap ✅ Coverage to see which data is multi-source verified, single-source, or missing. Status generated: ${st.generated_ct||'v1'}`; render('')});
 q.oninput=e=>render(e.target.value.toLowerCase());
 // ESPN ids grouped manually by conference/division from known NFL structure, names from ESPN
 const conf={"ARI":"NFC West","ATL":"NFC South","BAL":"AFC North","BUF":"AFC East","CAR":"NFC South","CHI":"NFC North","CIN":"AFC North","CLE":"AFC North","DAL":"NFC East","DEN":"AFC West","DET":"NFC North","GB":"NFC North","HOU":"AFC South","IND":"AFC South","JAX":"AFC South","KC":"AFC West","LV":"AFC West","LAC":"AFC West","LAR":"NFC West","MIA":"AFC East","MIN":"NFC North","NE":"AFC East","NO":"NFC South","NYG":"NFC East","NYJ":"AFC East","PHI":"NFC East","PIT":"AFC North","SF":"NFC West","SEA":"NFC West","TB":"NFC South","TEN":"AFC South","WSH":"NFC East"};
 function render(f){main.innerHTML='';let groups={};teams.filter(t=>t.name.toLowerCase().includes(f)||t.abbr.toLowerCase().includes(f)).forEach(t=>{let c=conf[t.abbr]||'NFL';(groups[c]=groups[c]||[]).push(t)});
 Object.keys(groups).sort().forEach(c=>{main.innerHTML+=`<h2 class="conf">${c}</h2><div class="grid">${groups[c].map(t=>`<a class="team" href="team.html?abbr=${t.abbr}&id=${t.id}&name=${encodeURIComponent(t.name)}"><img src="${t.logo}" alt=""><span>${t.name}</span><small>${t.abbr}${complete.includes(t.abbr)?' • ★ Complete hub':''}</small></a>`).join('')}</div>`});
 if(!Object.keys(groups).length) main.innerHTML='<p style="padding:16px">No teams match.</p>'}
-</script></body></html>
+</script><script src="preview.js"></script>
+<script>
+fetch('data/teams.json').then(r=>r.json()).then(ts=>{ const by=Object.fromEntries(ts.map(t=>[t.abbr,t])); const rec=(window.nddRecent?nddRecent.get():[]).filter(a=>by[a]);
+ if(rec.length){ recentWrap.style.display='block'; recent.innerHTML=rec.map(a=>`<a href="team.html?abbr=${a}&id=${by[a].id}&name=${encodeURIComponent(by[a].name)}"><img src="${by[a].logo}" alt="">${by[a].short||by[a].name}</a>`).join(''); } });
+</script>
+</body></html>

@@ -1,0 +1,2215 @@
+{
+ "source": "Franchise record book compiled from StatMuse, cross-checked against The Football Database (footballdb.com career/season leader tables) and nflverse stats_player_week (1999–2026, regular season, playoffs, single games and streaks); team streaks/records computed from FiveThirtyEight, Spreadspoke and nflverse game results and checked against Wikipedia season records. Each record is tagged verified_multi_source or single_source_statmuse.",
+ "last_updated_ct": "Dec 23, 2026 12:56 PM CT",
+ "franchise_note": "Unified franchise: New York Titans (1960–62 AFL), New York Jets (1963–present). AFL stats officially recognized.",
+ "text_format": "Record text reformatted to 'Label: Player, value (season/date)' without changing any numbers. Original StatMuse sentence kept in 'statmuse_text'.",
+ "verification_summary": {
+  "total_records": 74,
+  "verified_multi_source": 52,
+  "single_source_statmuse": 22,
+  "upgraded_in_this_pass": 24,
+  "disagreements": 1
+ },
+ "disagreements": [
+  {
+   "team": "NYJ",
+   "record": "Most forced fumbles, career (official since 1994)",
+   "statmuse": "John Abraham 17",
+   "other_source": "nflverse John Abraham 19 (regular-season career totals 1999–2026)",
+   "handling": "nflverse shows a higher value. Kept StatMuse value; flagged for review."
+  }
+ ],
+ "records": [
+  {
+   "section": "Passing",
+   "text": "Most passing yards, career: Joe Namath, 27,057",
+   "statmuse_text": "Joe Namath has the most career passing yards for the Jets, with 27,057 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passing leaders (footballdb.com/teams/nfl/.../leaders/career-passing-yards)"
+   ],
+   "holders": [
+    "Joe Namath"
+   ],
+   "value": 27057,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Joe Namath"
+     ],
+     "value": 27057.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, career: Joe Namath, 170",
+   "statmuse_text": "Joe Namath has the most career passing touchdowns for the Jets, with 170 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-passing-touchdowns)"
+   ],
+   "holders": [
+    "Joe Namath"
+   ],
+   "value": 170,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Joe Namath"
+     ],
+     "value": 170.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, season: Joe Namath, 4,007 (1967)",
+   "statmuse_text": "Joe Namath has the most passing yards for the Jets in a season, with 4,007 yards in 1967.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passing leaders (footballdb.com/teams/nfl/.../leaders/season-passing-yards)"
+   ],
+   "holders": [
+    "Joe Namath"
+   ],
+   "value": 4007,
+   "season": [
+    "1967"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Joe Namath"
+     ],
+     "value": 4007.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, season: Ryan Fitzpatrick, 31 (2015)",
+   "statmuse_text": "Ryan Fitzpatrick has the most passing touchdowns for the Jets in a season, with 31 touchdowns in 2015.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-passing-touchdowns)"
+   ],
+   "holders": [
+    "Ryan Fitzpatrick"
+   ],
+   "value": 31,
+   "season": [
+    "2015"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ryan Fitzpatrick"
+     ],
+     "value": 31.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, game: Brett Favre and Joe Namath (tied), 6",
+   "statmuse_text": "Brett Favre and Joe Namath are tied for the most passing touchdowns for the Jets in a game, with 6 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Brett Favre",
+    "Joe Namath"
+   ],
+   "value": 6,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Brett Favre"
+     ],
+     "value": 6.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, game: Joe Namath, 496 (1972-09-24, vs Baltimore Colts)",
+   "statmuse_text": "Joe Namath has the most passing yards for the Jets in a game, with 496 yards against the Baltimore Colts on September 24, 1972.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Joe Namath"
+   ],
+   "value": 496,
+   "dates": [
+    "1972-09-24"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Vinny Testaverde"
+     ],
+     "value_1999plus": 481.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Joe Namath",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 496.0,
+     "text": "Joe Namath threw for a career-high 496 yards during the New York Jets 44-34 win against the Baltimore Colts on September 24, 1972."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Joe Namath player page, career highs (footballdb.com/players/joe-namath-namatjo01)",
+     "player": "Joe Namath",
+     "value": 496.0,
+     "text": "Joe Namath threw for a career-high 496 yards during the New York Jets 44-34 win against the Baltimore Colts on September 24, 1972.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, career: Joe Namath, 3,655",
+   "statmuse_text": "Joe Namath has the most career passing attempts for the Jets, with 3,655 attempts.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career pass attempts leaders (footballdb.com/teams/nfl/.../leaders/career-passing-attempts)"
+   ],
+   "holders": [
+    "Joe Namath"
+   ],
+   "value": 3655,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Joe Namath"
+     ],
+     "value": 3655.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, career: Ken O'Brien, 2,039",
+   "statmuse_text": "Ken O'Brien has the most career completions for the Jets, with 2,039 completions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career pass completions leaders (footballdb.com/teams/nfl/.../leaders/career-passing-completions)"
+   ],
+   "holders": [
+    "Ken O'Brien"
+   ],
+   "value": 2039,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ken O'Brien"
+     ],
+     "value": 2039.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, season: Vinny Testaverde, 590 (2000)",
+   "statmuse_text": "Vinny Testaverde has the most pass attempts for the Jets in a season, with 590 attempts in 2000.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season pass attempts leaders (footballdb.com/teams/nfl/.../leaders/season-passing-attempts)"
+   ],
+   "holders": [
+    "Vinny Testaverde"
+   ],
+   "value": 590,
+   "season": [
+    "2000"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Vinny Testaverde"
+     ],
+     "value": 590.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, game: Vinny Testaverde and Richard Todd (tied), 42",
+   "statmuse_text": "Vinny Testaverde and Richard Todd are tied for the most completions for the Jets in a game, with 42 completions.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Vinny Testaverde",
+    "Richard Todd"
+   ],
+   "value": 42,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Joe Flacco",
+      "Mike White"
+     ],
+     "value_1999plus": 37.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Vinny Testaverde",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 42.0,
+     "text": "Vinny Testaverde completed a career-high 42 passes during the New York Jets 32-31 win against the Seattle Seahawks on December 6, 1998."
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Richard Todd",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 42.0,
+     "text": "Richard Todd completed a career-high 42 passes during the New York Jets 37-27 loss against the San Francisco 49ers on September 21, 1980."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Vinny Testaverde player page, career highs (footballdb.com/players/vinny-testaverde-testavi01)",
+     "player": "Vinny Testaverde",
+     "value": 42.0,
+     "text": "Vinny Testaverde completed a career-high 42 passes during the New York Jets 32-31 win against the Seattle Seahawks on December 6, 1998.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    },
+    {
+     "source": "The Football Database — Richard Todd player page, career highs (footballdb.com/players/richard-todd-toddri01)",
+     "player": "Richard Todd",
+     "value": 42.0,
+     "text": "Richard Todd completed a career-high 42 passes during the New York Jets 37-27 loss against the San Francisco 49ers on September 21, 1980.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, season: Aaron Rodgers, 368 (2024)",
+   "statmuse_text": "Aaron Rodgers has made the most completions for the Jets in a season, with 368 completions in 2024.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season pass completions leaders (footballdb.com/teams/nfl/.../leaders/season-passing-completions)"
+   ],
+   "holders": [
+    "Aaron Rodgers"
+   ],
+   "value": 368,
+   "season": [
+    "2024"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Aaron Rodgers"
+     ],
+     "value": 368.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, game: Vinny Testaverde, 69 (2000-12-24, vs Ravens)",
+   "statmuse_text": "Vinny Testaverde has made the most passing attempts for the Jets in a game, with 69 attempts against the Ravens on December 24, 2000.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Vinny Testaverde"
+   ],
+   "value": 69,
+   "dates": [
+    "2000-12-24"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Vinny Testaverde"
+     ],
+     "value": 69.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passes intercepted, career: Joe Namath, 215",
+   "statmuse_text": "Joe Namath has the most career intercepted passes for the Jets, with 215 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passes intercepted leaders (footballdb.com/teams/nfl/.../leaders/career-passing-interceptions)"
+   ],
+   "holders": [
+    "Joe Namath"
+   ],
+   "value": 215,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Joe Namath"
+     ],
+     "value": 215.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passes intercepted, season: Richard Todd and Al Dorow (tied), 30",
+   "statmuse_text": "Richard Todd and Al Dorow are tied for the most intercepted passes for the Jets in a season, with 30 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passes intercepted leaders (footballdb.com/teams/nfl/.../leaders/season-passing-interceptions)"
+   ],
+   "holders": [
+    "Richard Todd",
+    "Al Dorow"
+   ],
+   "value": 30,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Al Dorow",
+      "Richard Todd"
+     ],
+     "value": 30.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Vinny Testaverde"
+     ],
+     "value_1999plus": 25.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, career: Curtis Martin, 10,302",
+   "statmuse_text": "Curtis Martin has rushed for the most career yards for the Jets, with 10,302 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-yards)"
+   ],
+   "holders": [
+    "Curtis Martin"
+   ],
+   "value": 10302,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Curtis Martin"
+     ],
+     "value": 10302.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, season: Curtis Martin, 1,697 (2004)",
+   "statmuse_text": "Curtis Martin has the most rushing yards for the Jets in a season, with 1,697 yards in 2004.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-yards)"
+   ],
+   "holders": [
+    "Curtis Martin"
+   ],
+   "value": 1697,
+   "season": [
+    "2004"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Curtis Martin"
+     ],
+     "value": 1697.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, career: Curtis Martin, 58",
+   "statmuse_text": "Curtis Martin has the most career rushing touchdowns for the Jets, with 58 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-touchdowns)"
+   ],
+   "holders": [
+    "Curtis Martin"
+   ],
+   "value": 58,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Curtis Martin"
+     ],
+     "value": 58.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, game: Isaiah Crowell, 219 (2018-10-07, vs Broncos)",
+   "statmuse_text": "Isaiah Crowell has rushed for the most yards for the Jets in a game, with 219 yards against the Broncos on October 7, 2018.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Isaiah Crowell"
+   ],
+   "value": 219,
+   "dates": [
+    "2018-10-07"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Isaiah Crowell"
+     ],
+     "value": 219.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, season: Thomas Jones, 14 (2009)",
+   "statmuse_text": "Thomas Jones has the most rushing touchdowns for the Jets in a season, with 14 touchdowns in 2009.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-touchdowns)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Thomas Jones"
+   ],
+   "value": 14,
+   "season": [
+    "2009"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Thomas Jones"
+     ],
+     "value": 14.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Thomas Jones"
+     ],
+     "value": 14.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, career: Curtis Martin, 2,560",
+   "statmuse_text": "Curtis Martin has the most career rush attempts for the Jets, with 2,560 carries.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing attempts leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-attempts)"
+   ],
+   "holders": [
+    "Curtis Martin"
+   ],
+   "value": 2560,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Curtis Martin"
+     ],
+     "value": 2560.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, game: 8 players (Matt Forte, Shonn Greene, and Thomas Jones, ...), 3 (2016-09-15 / 2012-10-14 / 2011-12-04 / 2008-11-09)",
+   "statmuse_text": "8 players are tied for the most rushing touchdowns for the Jets in a game, with 3 touchdowns. The first three are Matt Forte on September 15, 2016, Shonn Greene on October 14, 2012 and on December 4, 2011 and Thomas Jones on November 9, 2008.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "8 players",
+    "Matt Forte",
+    "Shonn Greene",
+    "and Thomas Jones"
+   ],
+   "value": 3,
+   "dates": [
+    "2016-09-15",
+    "2012-10-14",
+    "2011-12-04",
+    "2008-11-09"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Curtis Martin",
+      "Matt Forte",
+      "Shonn Greene",
+      "Thomas Jones"
+     ],
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, season: Curtis Martin, 371 (2004)",
+   "statmuse_text": "Curtis Martin has the most carries for the Jets in a season, with 371 carries in 2004.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing attempts leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-attempts)"
+   ],
+   "holders": [
+    "Curtis Martin"
+   ],
+   "value": 371,
+   "season": [
+    "2004"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Curtis Martin"
+     ],
+     "value": 371.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, career: Don Maynard, 627",
+   "statmuse_text": "Don Maynard has made the most career receptions for the Jets, with 627 receptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receptions leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-receptions)"
+   ],
+   "holders": [
+    "Don Maynard"
+   ],
+   "value": 627,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Don Maynard"
+     ],
+     "value": 627.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, season: Brandon Marshall, 109 (2015)",
+   "statmuse_text": "Brandon Marshall has made the most catches for the Jets in a season, with 109 receptions in 2015.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receptions leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-receptions)"
+   ],
+   "holders": [
+    "Brandon Marshall"
+   ],
+   "value": 109,
+   "season": [
+    "2015"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Brandon Marshall"
+     ],
+     "value": 109.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, game: Clark Gaines, 17 (1980-09-21, vs 49ers)",
+   "statmuse_text": "Clark Gaines has the most catches for the Jets in a game, with 17 catches against the 49ers on September 21, 1980.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Wikipedia — Clark Gaines (article text)"
+   ],
+   "holders": [
+    "Clark Gaines"
+   ],
+   "value": 17,
+   "dates": [
+    "1980-09-21"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Jamison Crowder"
+     ],
+     "value_1999plus": 14.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Clark Gaines",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 17.0,
+     "text": "Clark Gaines caught a career-high 17 passes during the New York Jets 37-27 loss against the San Francisco 49ers on September 21, 1980."
+    },
+    {
+     "source": "Wikipedia player article",
+     "player": "Clark Gaines",
+     "result": "match (prose states the franchise record)",
+     "sentence": "On September 21, 1980, Gaines broke a Jets franchise record with 17 catches in a single game against the San Francisco 49ers, a franchise record that still stands."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Clark Gaines player page, career highs (footballdb.com/players/clark-gaines-gainecl01)",
+     "player": "Clark Gaines",
+     "value": 17.0,
+     "text": "Clark Gaines caught a career-high 17 passes during the New York Jets 37-27 loss against the San Francisco 49ers on September 21, 1980.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "upgraded_by": "second-pass cross-check (FootballDB player pages / Wikipedia player articles)"
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, career: Don Maynard, 11,732",
+   "statmuse_text": "Don Maynard has the most career receiving yards for the Jets, with 11,732.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receiving leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-yards)"
+   ],
+   "holders": [
+    "Don Maynard"
+   ],
+   "value": 11732,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Don Maynard"
+     ],
+     "value": 11732.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, game: Adrian Murrell and Johnny Hector (tied), 40",
+   "statmuse_text": "Adrian Murrell and Johnny Hector are tied for the most carries for the Jets in a game, with 40 carries.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Adrian Murrell",
+    "Johnny Hector"
+   ],
+   "value": 40,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Curtis Martin"
+     ],
+     "value_1999plus": 38.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Adrian Murrell",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 40.0,
+     "text": "Adrian Murrell rushed the ball a career-high 40 times during the New York Jets 31-14 win against the Cincinnati Bengals on September 28, 1997."
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Johnny Hector",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 40.0,
+     "text": "Johnny Hector rushed the ball a career-high 40 times during the New York Jets 31-24 win against the New England Patriots on October 12, 1986."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Adrian Murrell player page, career highs (footballdb.com/players/adrian-murrell-murread01)",
+     "player": "Adrian Murrell",
+     "value": 40.0,
+     "text": "Adrian Murrell rushed the ball a career-high 40 times during the New York Jets 31-14 win against the Cincinnati Bengals on September 28, 1997.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    },
+    {
+     "source": "The Football Database — Johnny Hector player page, career highs (footballdb.com/players/johnny-hector-hectojo01)",
+     "player": "Johnny Hector",
+     "value": 40.0,
+     "text": "Johnny Hector rushed the ball a career-high 40 times during the New York Jets 31-24 win against the New England Patriots on October 12, 1986.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, game: Don Maynard, 228 (1968-11-17, vs Oakland Raiders)",
+   "statmuse_text": "Don Maynard has the most receiving yards for the Jets in a game, with 228 against the Oakland Raiders on November 17, 1968.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Don Maynard"
+   ],
+   "value": 228,
+   "dates": [
+    "1968-11-17"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Eric Decker"
+     ],
+     "value_1999plus": 221.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Don Maynard",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 228.0,
+     "text": "Don Maynard gained a career-high 228 receiving yards during the New York Jets 43-32 loss against the Oakland Raiders on November 17, 1968."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Don Maynard player page, career highs (footballdb.com/players/don-maynard-maynado01)",
+     "player": "Don Maynard",
+     "value": 228.0,
+     "text": "Don Maynard gained a career-high 228 receiving yards during the New York Jets 43-32 loss against the Oakland Raiders on November 17, 1968.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, career: Don Maynard, 88",
+   "statmuse_text": "Don Maynard has the most career receiving touchdowns for the Jets, with 88 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receiving touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-touchdowns)"
+   ],
+   "holders": [
+    "Don Maynard"
+   ],
+   "value": 88,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Don Maynard"
+     ],
+     "value": 88.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, season: Brandon Marshall, 1,502 (2015)",
+   "statmuse_text": "Brandon Marshall has the most receiving yards for the Jets in a season, with 1,502 in 2015.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receiving leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-yards)"
+   ],
+   "holders": [
+    "Brandon Marshall"
+   ],
+   "value": 1502,
+   "season": [
+    "2015"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Brandon Marshall"
+     ],
+     "value": 1502.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, season: Brandon Marshall, Don Maynard and Art Powell (tied), 14",
+   "statmuse_text": "Brandon Marshall, Don Maynard and Art Powell are tied for the most receiving touchdowns for the Jets in a season, with 14 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receiving touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-touchdowns)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Brandon Marshall",
+    "Don Maynard",
+    "Art Powell"
+   ],
+   "value": 14,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Brandon Marshall",
+      "Don Maynard",
+      "Art Powell"
+     ],
+     "value": 14.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Brandon Marshall"
+     ],
+     "value": 14.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most points scored, career: Pat Leahy, 1,470",
+   "statmuse_text": "Pat Leahy has put up the most career points for the Jets, with 1,470 points.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career scoring (points) leaders (footballdb.com/teams/nfl/.../leaders/career-scoring-points)"
+   ],
+   "holders": [
+    "Pat Leahy"
+   ],
+   "value": 1470,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Pat Leahy"
+     ],
+     "value": 1470.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, game: Wesley Walker, 4 (1986-09-21, vs Dolphins)",
+   "statmuse_text": "Wesley Walker has scored the most receiving touchdowns for the Jets in a game, with 4 touchdowns against the Dolphins on September 21, 1986.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Wesley Walker"
+   ],
+   "value": 4,
+   "dates": [
+    "1986-09-21"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Laveranues Coles",
+      "Plaxico Burress",
+      "Santana Moss"
+     ],
+     "value_1999plus": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most points scored, season: Jim Turner, 145 (1968)",
+   "statmuse_text": "Jim Turner has scored the most points for the Jets in a season, with 145 points in 1968.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season scoring (points) leaders (footballdb.com/teams/nfl/.../leaders/season-scoring-points)"
+   ],
+   "holders": [
+    "Jim Turner"
+   ],
+   "value": 145,
+   "season": [
+    "1968"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jim Turner"
+     ],
+     "value": 145.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most total touchdowns, career: Don Maynard, 88",
+   "statmuse_text": "Don Maynard has gotten the most career total touchdowns for the Jets, with 88 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career total touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-scoring-touchdowns)"
+   ],
+   "holders": [
+    "Don Maynard"
+   ],
+   "value": 88,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Don Maynard"
+     ],
+     "value": 88.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Curtis Martin"
+     ],
+     "value_1999plus": 54.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most total touchdowns, season: Thomas Jones, 15 (2008)",
+   "statmuse_text": "Thomas Jones has the most total touchdowns for the Jets in a season, with 15 touchdowns in 2008.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season total touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-scoring-touchdowns)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Thomas Jones"
+   ],
+   "value": 15,
+   "season": [
+    "2008"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Thomas Jones"
+     ],
+     "value": 15.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Thomas Jones"
+     ],
+     "value": 15.0
+    }
+   ]
+  },
+  {
+   "section": "Kicking",
+   "text": "Most field goals made, career: Pat Leahy, 304",
+   "statmuse_text": "Pat Leahy has the most career field goals for the Jets, with 304 field goals.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career field goals made leaders (footballdb.com/teams/nfl/.../leaders/career-fieldgoals-made)"
+   ],
+   "holders": [
+    "Pat Leahy"
+   ],
+   "value": 304,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Pat Leahy"
+     ],
+     "value": 304.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Nick Folk"
+     ],
+     "value_1999plus": 203.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, career (official since 1982): Mark Gastineau, 74",
+   "statmuse_text": "Mark Gastineau has the most career sacks for the Jets, with 74 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career defensive sacks leaders (footballdb.com/teams/nfl/.../leaders/career-defense-sacks)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Mark Gastineau"
+   ],
+   "value": 74,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Mark Gastineau"
+     ],
+     "value": 74.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Shaun Ellis"
+     ],
+     "value_1999plus": 68.5
+    }
+   ]
+  },
+  {
+   "section": "Kicking",
+   "text": "Most field goals made, season: Jason Sanders, 37",
+   "statmuse_text": "Jason Sanders has kicked the most field goals for the Jets in a season, with 37 field goals this season.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season field goals made leaders (footballdb.com/teams/nfl/.../leaders/season-fieldgoals-made)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Jason Sanders"
+   ],
+   "value": 37,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jason Sanders"
+     ],
+     "value": 37.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Jason Sanders"
+     ],
+     "value": 37.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, season (official since 1982): Mark Gastineau, 22 (1984)",
+   "statmuse_text": "Mark Gastineau has the most sacks for the Jets in a season, with 22 sacks in 1984.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season defensive sacks leaders (footballdb.com/teams/nfl/.../leaders/season-defense-sacks)"
+   ],
+   "holders": [
+    "Mark Gastineau"
+   ],
+   "value": 22,
+   "season": [
+    "1984"
+   ],
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Mark Gastineau"
+     ],
+     "value": 22.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "David Bailey",
+      "John Abraham"
+     ],
+     "value_1999plus": 13.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, career: Bill Baird, 34",
+   "statmuse_text": "Bill Baird has caught the most career interceptions for the Jets, with 34 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career defensive interceptions leaders (footballdb.com/teams/nfl/.../leaders/career-defense-interceptions)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Bill Baird"
+   ],
+   "value": 34,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Bill Baird"
+     ],
+     "value": 34.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Darrelle Revis"
+     ],
+     "value_1999plus": 25.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, game (official since 1982): Will McDonald IV, John Abraham and Mark Gastineau (tied), 4",
+   "statmuse_text": "Will McDonald IV, John Abraham and Mark Gastineau are tied for the most sacks for the Jets in a game, with 4 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Will McDonald IV",
+    "John Abraham",
+    "Mark Gastineau"
+   ],
+   "value": 4,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "John Abraham",
+      "Will McDonald IV"
+     ],
+     "value": 4.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, season: Dainard Paulson, 12 (1964)",
+   "statmuse_text": "Dainard Paulson has made the most interceptions for the Jets in a season, with 12 interceptions in 1964.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season defensive interceptions leaders (footballdb.com/teams/nfl/.../leaders/season-defense-interceptions)"
+   ],
+   "holders": [
+    "Dainard Paulson"
+   ],
+   "value": 12,
+   "season": [
+    "1964"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Dainard Paulson"
+     ],
+     "value": 12.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Ty Law"
+     ],
+     "value_1999plus": 10.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, game: 9 players (Jordan Whitehead, Ty Law, Marcus Coleman, ...), 3 (2023-09-11 / 2006-01-01 / 2000-10-23)",
+   "statmuse_text": "9 players are tied for the most interceptions for the Jets in a game, with 3 interceptions. The first three are Jordan Whitehead on September 11, 2023, Ty Law on January 1, 2006 and Marcus Coleman on October 23, 2000.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "9 players",
+    "Jordan Whitehead",
+    "Ty Law",
+    "Marcus Coleman"
+   ],
+   "value": 3,
+   "dates": [
+    "2023-09-11",
+    "2006-01-01",
+    "2000-10-23"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Jordan Whitehead",
+      "Marcus Coleman",
+      "Ty Law"
+     ],
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, career (official since 1994): David Harris, 1,088",
+   "statmuse_text": "David Harris has the most career combined tackles for the Jets, with 1,088 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "David Harris"
+   ],
+   "value": 1088,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "David Harris"
+     ],
+     "value": 963.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "David Harris",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 1088.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — David Harris player page, regular-season stats (footballdb.com/players/david-harris-harrida02)",
+     "player": "David Harris",
+     "value": 1088.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, season (official since 1994): Jonathan Vilma, 173 (2005)",
+   "statmuse_text": "Jonathan Vilma has the most combined tackles for the Jets in a season, with 173 tackles in 2005.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Jonathan Vilma"
+   ],
+   "value": 173,
+   "season": [
+    "2005"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Jamien Sherwood"
+     ],
+     "value": 151.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, game (official since 1994): David Harris, 24 (2007-11-04, vs Washington Redskins)",
+   "statmuse_text": "David Harris has the most combined tackles for the Jets in a game, with 24 tackles against the Washington Redskins on November 4, 2007.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "David Harris"
+   ],
+   "value": 24,
+   "dates": [
+    "2007-11-04"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Jamien Sherwood"
+     ],
+     "value": 17.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most forced fumbles, career (official since 1994): John Abraham, 17",
+   "statmuse_text": "John Abraham has the most career forced fumbles for the Jets, with 17 forced fumbles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "John Abraham"
+   ],
+   "value": 17,
+   "notes": [
+    "Forced fumbles became an official NFL statistic in 1994."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "higher value in nflverse",
+     "leader": [
+      "John Abraham"
+     ],
+     "value": 19.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "John Abraham",
+     "result": "value differs",
+     "value": 19.0
+    }
+   ],
+   "disagreements": [
+    {
+     "team": "NYJ",
+     "record": "Most forced fumbles, career (official since 1994)",
+     "statmuse": "John Abraham 17",
+     "other_source": "nflverse John Abraham 19 (regular-season career totals 1999–2026)",
+     "handling": "nflverse shows a higher value. Kept StatMuse value; flagged for review."
+    }
+   ],
+   "player_page_notes": [
+    {
+     "player": "John Abraham",
+     "statmuse": 17,
+     "footballdb_player_page": 19.0,
+     "note": "Player-page total differs from the listed record (possible stat-definition or playoff-coverage difference). Not treated as a confirmed disagreement."
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most forced fumbles, season (official since 1994): David Bailey and John Abraham (tied), 6",
+   "statmuse_text": "David Bailey and John Abraham are tied for the most forced fumbles for the Jets in a season, with 6 forced fumbles.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "David Bailey",
+    "John Abraham"
+   ],
+   "value": 6,
+   "notes": [
+    "Forced fumbles became an official NFL statistic in 1994."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "David Bailey",
+      "John Abraham"
+     ],
+     "value": 6.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most solo tackles, career (official since 1994): David Harris, 710",
+   "statmuse_text": "David Harris has the most career tackles for the Jets, with 710 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "David Harris"
+   ],
+   "value": 710,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "David Harris"
+     ],
+     "value": 584.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "David Harris",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 710.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — David Harris player page, regular-season stats (footballdb.com/players/david-harris-harrida02)",
+     "player": "David Harris",
+     "value": 710.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing yards, playoffs: Chad Pennington, 1,166",
+   "statmuse_text": "Chad Pennington has the most career passing yards for the Jets in the playoffs, with 1,166 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Chad Pennington"
+   ],
+   "value": 1166,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Chad Pennington"
+     ],
+     "value": 1166.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing yards, playoff game: Richard Todd, 377 (1981-12-27, vs Bills)",
+   "statmuse_text": "Richard Todd has the most passing yards for the Jets in a playoff game, with 377 yards in the 1981 AFC Wild Card game against the Bills on December 27, 1981.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Richard Todd"
+   ],
+   "value": 377,
+   "dates": [
+    "1981-12-27"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Chad Pennington"
+     ],
+     "value_1999plus": 300.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most solo tackles, season (official since 1994): Jonathan Vilma, 128 (2005)",
+   "statmuse_text": "Jonathan Vilma has the most tackles for the Jets in a season, with 128 tackles in 2005.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Jonathan Vilma"
+   ],
+   "value": 128,
+   "season": [
+    "2005"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Demario Davis"
+     ],
+     "value": 93.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing touchdowns, playoffs: Mark Sanchez, 9",
+   "statmuse_text": "Mark Sanchez has the most career passing touchdowns for the Jets in the playoffs, with 9 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Mark Sanchez"
+   ],
+   "value": 9,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Mark Sanchez"
+     ],
+     "value": 9.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing yards, playoffs: Freeman McNeil, 632",
+   "statmuse_text": "Freeman McNeil has rushed for the most career yards for the Jets in the playoffs, with 632 yards.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Freeman McNeil"
+   ],
+   "value": 632,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Shonn Greene"
+     ],
+     "value_1999plus": 502.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Freeman McNeil",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 632.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Freeman McNeil player page, postseason stats (footballdb.com/players/freeman-mcneil-mcneifr01)",
+     "player": "Freeman McNeil",
+     "value": 632.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing yards, playoff game: Freeman McNeil, 202 (1983-01-09, vs Bengals)",
+   "statmuse_text": "Freeman McNeil has rushed for the most yards for the Jets in a playoff game, with 202 yards in the 1982 AFC Wild Card game against the Bengals on January 9, 1983.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Freeman McNeil"
+   ],
+   "value": 202,
+   "dates": [
+    "1983-01-09"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Shonn Greene"
+     ],
+     "value_1999plus": 135.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing touchdowns, playoffs: Shonn Greene, Curtis Martin and Freeman McNeil (tied), 3",
+   "statmuse_text": "Shonn Greene, Curtis Martin and Freeman McNeil are tied for the most career rushing touchdowns for the Jets in the playoffs, with 3 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Shonn Greene",
+    "Curtis Martin",
+    "Freeman McNeil"
+   ],
+   "value": 3,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Shonn Greene"
+     ],
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receptions, playoffs: Jerricho Cotchery, 30",
+   "statmuse_text": "Jerricho Cotchery has made the most career receptions for the Jets in the playoffs, with 30 catches.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Jerricho Cotchery"
+   ],
+   "value": 30,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Jerricho Cotchery"
+     ],
+     "value": 30.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving yards, playoffs: Wesley Walker, 486",
+   "statmuse_text": "Wesley Walker has the most career receiving yards for the Jets in the playoffs, with 486.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Wesley Walker"
+   ],
+   "value": 486,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Jerricho Cotchery"
+     ],
+     "value_1999plus": 440.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Wesley Walker",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 486.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Wesley Walker player page, postseason stats (footballdb.com/players/wesley-walker-walkewe01)",
+     "player": "Wesley Walker",
+     "value": 486.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving yards, playoff game: Wesley Walker, 169 (1983-01-15, vs Los Angeles Raiders)",
+   "statmuse_text": "Wesley Walker has the most receiving yards for the Jets in a playoff game, with 169 in the 1982 AFC divisional game against the Los Angeles Raiders on January 15, 1983.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Wesley Walker"
+   ],
+   "value": 169,
+   "dates": [
+    "1983-01-15"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Laveranues Coles"
+     ],
+     "value_1999plus": 123.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving touchdowns, playoffs: Dustin Keller and Wesley Walker (tied), 3",
+   "statmuse_text": "Dustin Keller and Wesley Walker are tied for the most career receiving touchdowns for the Jets in the playoffs, with 3 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Dustin Keller",
+    "Wesley Walker"
+   ],
+   "value": 3,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Dustin Keller"
+     ],
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Defense",
+   "text": "Most interceptions, playoffs: Greg Buttle, 3",
+   "statmuse_text": "Greg Buttle has made the most career interceptions for the Jets in the playoffs, with 3 interceptions.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Greg Buttle"
+   ],
+   "value": 3,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Damien Robinson",
+      "Darrelle Revis",
+      "Reggie Tongue"
+     ],
+     "value_1999plus": 2.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Greg Buttle",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 3.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Greg Buttle player page, postseason stats (footballdb.com/players/greg-buttle-buttlgr01)",
+     "player": "Greg Buttle",
+     "value": 3.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Defense",
+   "text": "Most sacks, playoffs (official since 1982): Mark Gastineau, 7.5",
+   "statmuse_text": "Mark Gastineau has the most career sacks for the Jets in the playoffs, with 7.5 sacks.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Mark Gastineau"
+   ],
+   "value": 7.5,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Calvin Pace",
+      "Shaun Ellis"
+     ],
+     "value_1999plus": 3.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Mark Gastineau",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 7.5
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Mark Gastineau player page, postseason stats (footballdb.com/players/mark-gastineau-gastima01)",
+     "player": "Mark Gastineau",
+     "value": 7.5,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a passing touchdown: Al Dorow and Vinny Testaverde (tied), 19 consecutive games",
+   "statmuse_text": "Al Dorow and Vinny Testaverde are tied for the longest streak of 1+ passing touchdowns since 1950 at 19 consecutive appearances.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Al Dorow",
+    "Vinny Testaverde"
+   ],
+   "value": 19,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 11,
+     "reg_holders": [
+      "Ryan Fitzpatrick"
+     ],
+     "incl_post_best": 11
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a rushing touchdown: Emerson Boozer and Tony Paige (tied), 6 consecutive games",
+   "statmuse_text": "Emerson Boozer and Tony Paige are tied for the longest streak of 1+ rushing touchdowns since 1960 at 6 consecutive appearances.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Emerson Boozer",
+    "Tony Paige"
+   ],
+   "value": 6,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 5,
+     "reg_holders": [
+      "Curtis Martin"
+     ],
+     "incl_post_best": 5
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a sack (since 1982): Shaun Ellis, 8 consecutive games (2002-12-29 to 2003-10-26)",
+   "statmuse_text": "Shaun Ellis has the longest streak of 1+ sacks since 1982 at 8 consecutive appearances from December 29, 2002 to October 26, 2003. The streak ended on November 2, 2003 vs New York Giants with 0.5 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "Shaun Ellis"
+   ],
+   "value": 8,
+   "dates": [
+    "2002-12-29",
+    "2003-10-26"
+   ],
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "Shaun Ellis"
+     ],
+     "value": 8,
+     "span": {
+      "Shaun Ellis": [
+       "2002-12-29",
+       "2003-10-26"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with an interception: Randy Beverly, 6 consecutive games (1968-09-22 to 1969-10-26) [player missed 14 team game(s) during the streak]",
+   "statmuse_text": "Randy Beverly has the longest streak of 1+ interceptions since 1960 at 6 consecutive appearances from September 22, 1968 to October 26, 1969, missing 14 team games.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Randy Beverly"
+   ],
+   "value": 6,
+   "dates": [
+    "1968-09-22",
+    "1969-10-26"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 4,
+     "reg_holders": [
+      "Kerry Rhodes"
+     ],
+     "incl_post_best": 4
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a receiving touchdown: Santana Moss, 7 consecutive games (2003-10-12 to 2003-11-23)",
+   "statmuse_text": "Santana Moss has the longest streak of 1+ receiving touchdowns since 1960 at 7 consecutive appearances from October 12, 2003 to November 23, 2003. The streak ended on December 1, 2003 vs Tennessee.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "Santana Moss"
+   ],
+   "value": 7,
+   "dates": [
+    "2003-10-12",
+    "2003-11-23"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "Santana Moss"
+     ],
+     "value": 7,
+     "span": {
+      "Santana Moss": [
+       "2003-10-12",
+       "2003-11-23"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season winning streak: 9 games (1986-09-21 to 1986-11-16)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season home winning streak (non-neutral): 9 games (1968-10-27 to 1969-11-09)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest playoff winning streak: 2 games (1968-12-29 to 1969-01-12)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season losing streak: 13 games (2020-09-13 to 2020-12-13)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Records",
+   "text": "Most points scored, season (regular season): 419 points (1968)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Records",
+   "text": "Most regular-season wins, season: 12-4 (1998)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  }
+ ]
+}

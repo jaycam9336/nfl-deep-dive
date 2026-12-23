@@ -1,8 +1,8 @@
 {
  "meta": {
   "source": "ESPN public API (site.api.espn.com) \u2014 teams, depthcharts, roster, injuries",
-  "fetched_at_ct": "Oct 19, 2026 12:30 AM CT",
-  "fetched_at_utc": "2026-10-19T05:30:09.904108+00:00",
+  "fetched_at_ct": "Dec 23, 2026 04:19 PM CT",
+  "fetched_at_utc": "2026-12-23T22:19:13.034480+00:00",
   "season": "2026"
  },
  "depth": [
@@ -27,7 +27,12 @@
        "rank": null,
        "pos": "LDE",
        "jersey": "94",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-20T02:03Z"
+        }
+       ]
       }
      ]
     },
@@ -49,7 +54,12 @@
        "rank": null,
        "pos": "NT",
        "jersey": "97",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T23:01Z"
+        }
+       ]
       }
      ]
     },
@@ -63,12 +73,7 @@
        "rank": null,
        "pos": "RDE",
        "jersey": "91",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T19:10Z"
-        }
-       ]
+       "injuries": []
       },
       {
        "id": "4426883",
@@ -87,7 +92,7 @@
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-09-08T20:42Z"
+         "date": "2026-12-23T01:26Z"
         }
        ]
       }
@@ -103,7 +108,12 @@
        "rank": null,
        "pos": "WLB",
        "jersey": "15",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T05:15Z"
+        }
+       ]
       },
       {
        "id": "4033234",
@@ -119,12 +129,7 @@
        "rank": null,
        "pos": "WLB",
        "jersey": "51",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T19:00Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -215,12 +220,17 @@
        "injuries": []
       },
       {
-       "id": "4832035",
-       "name": "Davison Igbinosun",
+       "id": "4568703",
+       "name": "Dorian Strong",
        "rank": null,
        "pos": "LCB",
-       "jersey": "21",
-       "injuries": []
+       "jersey": "43",
+       "injuries": [
+        {
+         "status": "Out",
+         "date": "2026-09-08T20:42Z"
+        }
+       ]
       }
      ]
     },
@@ -229,19 +239,19 @@
      "name": "SS",
      "athletes": [
       {
-       "id": "4676004",
-       "name": "Cole Bishop",
+       "id": "4036134",
+       "name": "Amani Hooker",
        "rank": null,
        "pos": "SS",
-       "jersey": "24",
+       "jersey": "22",
        "injuries": []
       },
       {
-       "id": "4036060",
-       "name": "Damar Hamlin",
+       "id": "4044133",
+       "name": "Sam Franklin Jr.",
        "rank": null,
        "pos": "SS",
-       "jersey": "3",
+       "jersey": "28",
        "injuries": []
       },
       {
@@ -259,19 +269,19 @@
      "name": "FS",
      "athletes": [
       {
-       "id": "4034953",
-       "name": "C.J. Gardner-Johnson",
+       "id": "4676004",
+       "name": "Cole Bishop",
        "rank": null,
        "pos": "FS",
-       "jersey": "22",
+       "jersey": "24",
        "injuries": []
       },
       {
-       "id": "4044133",
-       "name": "Sam Franklin Jr.",
+       "id": "4036060",
+       "name": "Damar Hamlin",
        "rank": null,
        "pos": "FS",
-       "jersey": "28",
+       "jersey": "3",
        "injuries": []
       }
      ]
@@ -281,25 +291,20 @@
      "name": "RCB",
      "athletes": [
       {
+       "id": "4832035",
+       "name": "Davison Igbinosun",
+       "rank": null,
+       "pos": "RCB",
+       "jersey": "21",
+       "injuries": []
+      },
+      {
        "id": "4688931",
        "name": "Maxwell Hairston",
        "rank": null,
        "pos": "RCB",
        "jersey": "1",
        "injuries": []
-      },
-      {
-       "id": "4568703",
-       "name": "Dorian Strong",
-       "rank": null,
-       "pos": "RCB",
-       "jersey": "43",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-09-08T20:42Z"
-        }
-       ]
       }
      ]
     },
@@ -308,23 +313,31 @@
      "name": "NB",
      "athletes": [
       {
-       "id": "4401823",
-       "name": "Dee Alford",
-       "rank": null,
-       "pos": "NB",
-       "jersey": "23",
-       "injuries": []
-      },
-      {
        "id": "4596480",
        "name": "Jordan Hancock",
        "rank": null,
        "pos": "NB",
        "jersey": "37",
+       "injuries": []
+      },
+      {
+       "id": "4427348",
+       "name": "Te'Cory Couch",
+       "rank": null,
+       "pos": "NB",
+       "jersey": "33",
+       "injuries": []
+      },
+      {
+       "id": "4401823",
+       "name": "Dee Alford",
+       "rank": null,
+       "pos": "NB",
+       "jersey": "23",
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-09-26T01:05Z"
+         "date": "2026-12-15T19:25Z"
         }
        ]
       }
@@ -387,14 +400,6 @@
        "rank": null,
        "pos": "PR",
        "jersey": "19",
-       "injuries": []
-      },
-      {
-       "id": "4401823",
-       "name": "Dee Alford",
-       "rank": null,
-       "pos": "PR",
-       "jersey": "23",
        "injuries": []
       },
       {
@@ -482,19 +487,6 @@
        "rank": null,
        "pos": "WR1",
        "jersey": "2",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T18:57Z"
-        }
-       ]
-      },
-      {
-       "id": "4242433",
-       "name": "Joshua Palmer",
-       "rank": null,
-       "pos": "WR1",
-       "jersey": "5",
        "injuries": []
       },
       {
@@ -503,10 +495,18 @@
        "rank": null,
        "pos": "WR1",
        "jersey": "14",
+       "injuries": []
+      },
+      {
+       "id": "4242433",
+       "name": "Joshua Palmer",
+       "rank": null,
+       "pos": "WR1",
+       "jersey": "5",
        "injuries": [
         {
-         "status": "Out",
-         "date": "2026-09-08T20:42Z"
+         "status": "Injured Reserve",
+         "date": "2026-12-15T20:18Z"
         }
        ]
       }
@@ -525,11 +525,11 @@
        "injuries": []
       },
       {
-       "id": "4037235",
-       "name": "Greg Dortch",
+       "id": "4683153",
+       "name": "Skyler Bell",
        "rank": null,
        "pos": "WR2",
-       "jersey": "19",
+       "jersey": "13",
        "injuries": []
       }
      ]
@@ -547,11 +547,11 @@
        "injuries": []
       },
       {
-       "id": "4683153",
-       "name": "Skyler Bell",
+       "id": "4037235",
+       "name": "Greg Dortch",
        "rank": null,
        "pos": "WR3",
-       "jersey": "13",
+       "jersey": "19",
        "injuries": []
       }
      ]
@@ -569,17 +569,20 @@
        "injuries": []
       },
       {
+       "id": "4368828",
+       "name": "Tylan Grable",
+       "rank": null,
+       "pos": "LT",
+       "jersey": "68",
+       "injuries": []
+      },
+      {
        "id": "4869533",
        "name": "Jude Bowry",
        "rank": null,
        "pos": "LT",
        "jersey": "74",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T19:00Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -640,6 +643,14 @@
        "injuries": []
       },
       {
+       "id": "3056608",
+       "name": "Austin Corbett",
+       "rank": null,
+       "pos": "RG",
+       "jersey": "63",
+       "injuries": []
+      },
+      {
        "id": "4606712",
        "name": "Ar'maj Reed-Adams",
        "rank": null,
@@ -647,8 +658,8 @@
        "jersey": "60",
        "injuries": [
         {
-         "status": "Out",
-         "date": "2026-10-18T19:00Z"
+         "status": "Injured Reserve",
+         "date": "2026-11-18T01:37Z"
         }
        ]
       }
@@ -708,12 +719,7 @@
        "rank": null,
        "pos": "TE",
        "jersey": "86",
-       "injuries": [
-        {
-         "status": "Questionable",
-         "date": "2026-10-18T22:39Z"
-        }
-       ]
+       "injuries": []
       },
       {
        "id": "3930086",
@@ -737,7 +743,12 @@
        "rank": null,
        "pos": "TE",
        "jersey": "83",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T00:50Z"
+        }
+       ]
       }
      ]
     },
@@ -776,313 +787,323 @@
  ],
  "injuries": [
   {
-   "id": "643158",
-   "name": "Dalton Kincaid",
-   "pos": "TE",
+   "id": "654826",
+   "name": "Greg Rousseau",
+   "pos": "LB",
    "status": "Questionable",
-   "date": "2026-10-18T22:39Z",
-   "shortComment": "Kincaid (ribs) is questionable to return to Sunday's game against the Raiders.",
-   "longComment": "Kincaid was evaluated by trainers in the blue medical tent late in the third quarter before heading to the locker room, where he will undergo further tests to determine whether he can return to Sunday's game. Dawson Knox and Jackson Hawes should both see a bump in offensive snaps for as long as Kincaid is sidelined.",
+   "date": "2026-12-23T05:15Z",
+   "shortComment": "Rousseau (knee) was deemed limited in Tuesday's practice walkthrough and said he's optimistic about returning to action Friday against the Broncos, Sal Capaccio of WGR Sports Radio 550 Buffalo reports.",
+   "longComment": "Rousseau also began last week as a limited participant in a practice walkthrough and didn't end up playing Saturday against Chicago. That was his second straight absence, but it sounds like the veteran edge rusher has a chance to return this weekend in Denver. Rousseau has racked up a career-high and team-leading 12.0 sacks this season, so he'd obviously give Buffalo's pass rush a big boost if he's able to get back on the field Friday.",
    "details": {
     "fantasyStatus": {
      "description": "QUESTIONABLE",
      "abbreviation": "QUESTIONABLE"
     },
-    "type": "Ribs",
-    "location": "Torso",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-11-01"
-   }
-  },
-  {
-   "id": "643153",
-   "name": "Bradley Chubb",
-   "pos": "LB",
-   "status": "Active",
-   "date": "2026-10-18T21:23Z",
-   "shortComment": "Chubb (ribs) has returned to Sunday's game against the Raiders, Jay Skurski of The Buffalo News reports.",
-   "longComment": "Chubb exited the second quarter of the game with a rib injury but was expected to return to the game. The outside linebacker is back in action after a short absence and is playing through the minor injury.",
-   "details": null
-  },
-  {
-   "id": "643115",
-   "name": "Ed Oliver",
-   "pos": "DT",
-   "status": "Out",
-   "date": "2026-10-18T19:10Z",
-   "shortComment": "Oliver (knee) is inactive for Sunday's game against the Raiders.",
-   "longComment": "Oliver will miss a second consecutive game due to the knee injury he sustained during the Bills' Week 4 loss to the Patriots. The defensive tackle will once again be replaced by a mixture of Greg Gaines, DeWayne Carter and T.J. Sanders.",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
     "type": "Knee",
     "location": "Leg",
     "detail": "Not Specified",
     "side": "Not Specified",
-    "returnDate": "2026-11-01"
+    "returnDate": "2026-12-25"
    }
   },
   {
-   "id": "643113",
-   "name": "Dee Alford",
-   "pos": "CB",
-   "status": "Active",
-   "date": "2026-10-18T19:07Z",
-   "shortComment": "Alford (ankle) is active for Sunday's game against the Raiders.",
-   "longComment": "Alford was limited throughout Week 6 prep after missing the Bills' Monday night win over the Rams with an ankle injury. The slot cornerback is back in action and ready to cover Brock Bowers in the slot during Sunday's game against the Raiders.",
-   "details": null
-  },
-  {
-   "id": "643111",
-   "name": "Joshua Palmer",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-18T19:05Z",
-   "shortComment": "Palmer (shoulder) is active for Sunday's game against the Raiders.",
-   "longComment": "Palmer was ruled out ahead of the Bills' Week 5 victory over the Rams due to a shoulder injury. The wide receiver has recovered enough to suit up for a Week 6 matchup with the Raiders, where the Bills will be without No. 1 option DJ Moore (shoulder) once again. Palmer is set to be the No. 3 wide receiver behind Khalil Shakir and Keon Coleman in Sunday's game.",
-   "details": null
-  },
-  {
-   "id": "-2046546",
-   "name": "Ar'maj Reed-Adams",
-   "pos": "G",
-   "status": "Out",
-   "date": "2026-10-18T19:00Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-11-01"
-   }
-  },
-  {
-   "id": "-2046539",
-   "name": "Mike Danna",
-   "pos": "DE",
-   "status": "Out",
-   "date": "2026-10-18T19:00Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-11-01"
-   }
-  },
-  {
-   "id": "-2046538",
-   "name": "Jude Bowry",
-   "pos": "OT",
-   "status": "Out",
-   "date": "2026-10-18T19:00Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-11-01"
-   }
-  },
-  {
-   "id": "-2046531",
-   "name": "T.J. Sanders",
+   "id": "654776",
+   "name": "Zane Durant",
    "pos": "DT",
-   "status": "Active",
-   "date": "2026-10-18T19:00Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "643108",
-   "name": "DJ Moore",
-   "pos": "WR",
-   "status": "Out",
-   "date": "2026-10-18T18:57Z",
-   "shortComment": "Moore (shoulder) is listed as inactive Sunday in Las Vegas.",
-   "longComment": "After sitting out a Week 5 overtime win at the Rams, Moore managed just one limited practice (Friday) this week, and he donned a red non-contact jersey while doing so. Per Joe Buscaglia of The Athletic, Moore again didn't log much activity during pregame warmups for a second straight week, forecasting another absence was likely. With Moore's status now clarified, Khalil Shakir, Keon Coleman and Joshua Palmer (shoulder) should earn most of the WR reps in the Bills offense in Week 6.",
+   "status": "Injured Reserve",
+   "date": "2026-12-23T01:26Z",
+   "shortComment": "The Bills designated Durant (neck) for return from injured reserve Tuesday.",
+   "longComment": "The rookie defensive tackle was placed on injured reserve ahead of Week 1 back in August, but the Bills will now have 21 days to decide whether to activate Durant.",
    "details": {
     "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
+     "description": "IR-R",
+     "abbreviation": "IR-R"
     },
-    "type": "Shoulder - AC Joint",
-    "location": "Arm",
-    "detail": "Sprain",
+    "type": "Neck",
+    "location": "Head",
+    "detail": "Not Specified",
     "side": "Not Specified",
-    "returnDate": "2026-11-01"
+    "returnDate": "2026-12-25"
    }
   },
   {
-   "id": "642746",
-   "name": "Ty Johnson",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-16T22:03Z",
-   "shortComment": "Johnson (hamstring) doesn't have an injury designation for Sunday's game at Las Vegas, Sam Warren of The Athletic reports.",
-   "longComment": "Johnson was a new addition to the injury report this week, listed as limited Wednesday and Thursday before upgrading to full participation Friday. He made a big impact in the Week 5 win at Los Angeles, catching each of his four targets for 72 yards across just 14 snaps (21.9 percent snap share).",
-   "details": null
+   "id": "654754",
+   "name": "Keleki Latu",
+   "pos": "TE",
+   "status": "Questionable",
+   "date": "2026-12-23T00:50Z",
+   "shortComment": "Latu (thumb) did not participate in Tuesday's walkthrough practice.",
+   "longComment": "Latu was unable to play in Saturday's 34-28 win over the Bears due to a thumb injury, which also prevented him from participating in Tuesday's walkthrough session. He'll have two more opportunities to practice in at least a limited capacity ahead of the Bills' Week 16 game against the Broncos on Christmas Day.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Thumb",
+    "location": "Arm",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-25"
+   }
   },
   {
-   "id": "-2042674",
-   "name": "Spencer Brown",
-   "pos": "OT",
-   "status": "Active",
-   "date": "2026-10-16T00:30Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
+   "id": "-2102666",
+   "name": "Greg Gaines",
+   "pos": "DT",
+   "status": "Questionable",
+   "date": "2026-12-22T23:01Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Ankle",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-25"
+   }
   },
   {
-   "id": "642553",
-   "name": "Landon Jackson",
-   "pos": "DE",
-   "status": "Active",
-   "date": "2026-10-15T01:41Z",
-   "shortComment": "Jackson (knee) was a full participant in Wednesday's walkthrough practice.",
-   "longComment": "Jackson missed the Bills' Week 5 overtime win against the Rams due to a knee injury. The defensive end appears to have recovered from the injury after sitting out Week 5 and should be set to suit up for Sunday's game against the Raiders if he can continue to practice in full.",
-   "details": null
-  },
-  {
-   "id": "642391",
+   "id": "654594",
    "name": "Ray Davis",
    "pos": "RB",
    "status": "Active",
-   "date": "2026-10-14T02:57Z",
-   "shortComment": "Davis caught his lone target for 31 yards while adding two carries for two yards and three kickoff returns for 114 yards during the Bills' 37-34 overtime win over the Rams on Monday.",
-   "longComment": "Davis opened Monday's contest in style with a 70-yard return on the opening kickoff that set the Bills up deep in Rams territory, though the Rams defense forced a three-and-out and Buffalo had to settle for a 49-yard field goal. Davis made another big contribution early in the fourth quarter, when he turned a screen pass into a 31-yard gain before being tackled just short of the goal line, which led to a one-yard touchdown run by Josh Allen on the next play. Davis has been limited mostly to work on special teams while mixing in occasionally in the back field. That said, Davis and Ty Johnson could both be in the mix for more offensive touches, given that head coach Joe Brady said Tuesday that \"...at some point there has to be consequences\" in reference to James Cook's fumble issues this season, per Nick Suss of ESPN.com. The Bills will stay on the road for Week 6 against the Raiders on Oct. 18.",
+   "date": "2026-12-22T02:00Z",
+   "shortComment": "Davis turned his lone carry into minus-3 yards and returned his lone kickoff for 29 yards during the Bills' 34-28 win over the Bears on Saturday.",
+   "longComment": "Davis' only carry of the game came early in the third quarter and resulted in a three-yard loss, which led to the Bills punting the ball away two plays later. He's served as the team's RB3 behind James Cook and Ty Johnson for most of the season, and most of Davis' impact this season has come on special teams as a kickoff returner. The Bills will go on the road for their next two games, starting with Week 16 against the Broncos on Christmas Day.",
    "details": null
   },
   {
-   "id": "642343",
-   "name": "Keon Coleman",
-   "pos": "WR",
+   "id": "-2101657",
+   "name": "T.J. Sanders",
+   "pos": "DT",
    "status": "Active",
-   "date": "2026-10-13T23:25Z",
-   "shortComment": "Coleman caught a seven-yard touchdown pass on two targets during the Bills' 37-34 overtime win over the Rams on Monday.",
-   "longComment": "It was a statistically quiet night for Coleman despite the fact that DJ Moore (shoulder) was inactive, but Josh Allen completed only 12 of 19 passes and the Bills got most of their yardage on the ground. Coleman did have catches of 17 and seven yards in the third quarter negated by penalties, but the third-year pro was wide open for his touchdown after two Rams defensive backs collided. Coleman's 45 offensive snaps led all Bills wide receivers, and he has a 15-224-2 receiving line on 18 targets through five regular-season games. The Bills will stay on the road for Week 7 against the Raiders on Sunday, and Coleman's role on offense would shrink if Moore is cleared to return.",
-   "details": null
-  },
-  {
-   "id": "642300",
-   "name": "Khalil Shakir",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-13T05:22Z",
-   "shortComment": "Shakir brought in all three targets for 80 yards in the Bills' 37-34 overtime win over the Rams on Monday night.",
-   "longComment": "On a night when Josh Allen completed just 12 passes, Shakir led the Bills in receiving yards with a figure that marked his second straight 80-yard-plus effort. However, Shakir needed overtime to get there, as he recorded a game-long 57-yard catch and run during Buffalo's first drive of the extra period. Shakir otherwise didn't see much benefit from the absences of DJ Moore and Joshua Palmer due to shoulder injuries, but he is now averaging an impressive 14.2 yards per catch heading into a Week 6 road matchup against the Raiders.",
-   "details": null
-  },
-  {
-   "id": "642294",
-   "name": "Josh Allen",
-   "pos": "QB",
-   "status": "Active",
-   "date": "2026-10-13T04:50Z",
-   "shortComment": "Allen completed 12 of 19 passes for 210 yards with one touchdown and one interception while adding 10 carries for 121 yards and another score and a two-point conversion pass in the Bills' 37-34 overtime win against the Rams on Monday night.",
-   "longComment": "Facing a Rams defense that had forced plenty of inefficiency through the air from both wide receivers and tight ends and operating without both DJ Moore (shoulder) and Joshua Palmer (shoulder), Allen unsurprisingly recorded a season low in completions. However, the prolific signal-caller more than made up for it on the ground with a season-high rushing yardage total, as well as his eighth rushing touchdown of the season. Allen's most crucial runs outside of his one-yard scoring dive early in the fourth quarter came on Buffalo's final drive in overtime, when he rattled off 19- and 13-yard scrambles to move the ball from the Bills' 41-yard line to the Rams' 27-yard line to set up an eventual game-winning field goal from Tyler Bass. Allen also added his seventh passing score of the season late in the third quarter on a seven-yard strike to Keon Coleman, and the two-time All-Pro will next turn his sights to a Week 6 road matchup against the Raiders on Sunday.",
-   "details": null
-  },
-  {
-   "id": "642292",
-   "name": "James Cook III",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-13T04:15Z",
-   "shortComment": "Cook rushed 10 times for 121 yards and a touchdown and brought in his only target for seven yards in the Bills' 37-34 overtime win over the Rams on Monday night. He also committed two fumbles, losing one.",
-   "longComment": "Cook put together another highly efficient night that saw him gain significant chunks of yards on multiple carries, and which featured his fifth rushing touchdown of the season on a 17-yard run in the later portion of the second quarter. However, Cook dodged what would have been a major blemish on his night -- a lost fumble at the Rams' 20-yard line in overtime -- when Josh Allen subsequently mounted a successful game-winning drive following a blocked field goal by Buffalo's special teams. Cook will take 532 rushing yards and an average of 5.6 yards per carry into a Week 6 road matchup against the Raiders on Sunday.",
-   "details": null
-  },
-  {
-   "id": "641808",
-   "name": "Davison Igbinosun",
-   "pos": "CB",
-   "status": "Active",
-   "date": "2026-10-11T03:11Z",
-   "shortComment": "Even with Christian Benford (toe) back from injury, Igbinosun is still expected to have a role in the Bills' secondary for Monday's game against the Rams, Nick Suss of ESPN.com reports.",
-   "longComment": "Igbinosun made his first career start against the Patriots in Week 4 due to the absence of Benford, and the former finished with five tackles (three solo) and one pass defense while playing every single defensive snap. Benford and Maxwell Hairston will serve as Buffalo's starting outside cornerbacks Monday, but head coach Joe Brady is committed to having Igbinosun on the field on defense. The Bills' secondary will have its hands full against the lethal wideout duo of Puka Nacua and Davante Adams.",
-   "details": null
-  },
-  {
-   "id": "641756",
-   "name": "Christian Benford",
-   "pos": "CB",
-   "status": "Active",
-   "date": "2026-10-10T19:17Z",
-   "shortComment": "Benford (toe) does not carry an injury designation into Monday night's game against the Rams, Joe Buscaglia of The Athletic reports.",
-   "longComment": "Benford has been given the green light to return from a one-game absence due to a toe injury that he sustained during the Bills' Week 3 win over the Chargers. He'll resume his starting spot at outside cornerback, and while rookie first-rounder Maxwell Hairston will start opposite Benford, rookie second-rounder Davison Igbinosun will also be involved in the Bills' secondary, per Nick Suss of ESPN.com.",
-   "details": null
-  },
-  {
-   "id": "641750",
-   "name": "Skyler Bell",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-10T18:14Z",
-   "shortComment": "Bell will make his NFL regular-season debut against the Rams on Monday due to the absence of Joshua Palmer (shoulder), Cameron Wolfe of NFL Network reports.",
-   "longComment": "Bell has been a healthy scratch for each of the Bills' first four games of the regular season. However, he's expected to absorb Palmer's reps during Monday's game, and Bell could take on an even larger role if DJ Moore (shoulder) is also ruled out. Khalil Shakir, Keon Coleman and tight end Dalton Kincaid figure to be Josh Allen's go-to pass catchers if Moore cannot play, but Bell will at least be in the mix for targets in his NFL debut.",
-   "details": null
-  },
-  {
-   "id": "641337",
-   "name": "Greg Rousseau",
-   "pos": "LB",
-   "status": "Active",
-   "date": "2026-10-08T01:09Z",
-   "shortComment": "Rousseau logged four tackles (two solo) and two passes defensed in the Bills' 29-26 loss to the Patriots on Sunday.",
-   "longComment": "Rousseau notched 2.0 sacks in each of the first three games of the 2026 regular season. The outside linebacker's historic streak concluded in Week 4, when he was unable to log any sacks over 81 percent of the Bills' defensive snaps. The Bills' lack of defensive pressure against quarterback Drake Maye was a key component in the outcome of the early-season divisional matchup.",
-   "details": null
-  },
-  {
-   "id": "641019",
-   "name": "Dawson Knox",
-   "pos": "TE",
-   "status": "Active",
-   "date": "2026-10-06T02:41Z",
-   "shortComment": "Knox caught both of his targets for 13 yards in the Bills' 29-26 loss to the Patriots on Sunday.",
-   "longComment": "Knox was on the field frequently in 12-personnel packages during Sunday's contest but saw only two targets. The tight end likely will see the field more as the Bills lean back into 13-personnel packages to utilize Dalton Kincaid more in Week 5.",
-   "details": null
-  },
-  {
-   "id": "-2028247",
-   "name": "Jalon Kilgore",
-   "pos": "S",
-   "status": "Active",
-   "date": "2026-10-05T18:30Z",
+   "date": "2026-12-21T17:04Z",
    "shortComment": "",
    "longComment": "",
    "details": null
   },
   {
-   "id": "640818",
+   "id": "-2101658",
+   "name": "Skyler Bell",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T17:04Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2101659",
+   "name": "Jude Bowry",
+   "pos": "OT",
+   "status": "Active",
+   "date": "2026-12-21T17:04Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2101660",
+   "name": "Jalon Kilgore",
+   "pos": "S",
+   "status": "Active",
+   "date": "2026-12-21T17:04Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "654188",
+   "name": "Dawson Knox",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-20T16:23Z",
+   "shortComment": "Knox failed to haul in his lone target during the Bills' 34-28 win over the Bears on Saturday.",
+   "longComment": "Knox's 38 offensive snaps were more than fellow tight ends Dalton Kincaid (35) and Jackson Hawes (25), but Knox saw only one target from Josh Allen in the third quarter, and that pass fell incomplete. It's the second time in four games that Knox has not caught a pass, and he has logged more than two receptions only once across 14 games. He'll bring a 19-143-1 receiving line on 30 targets into the Bills' Week 16 road tilt against the Broncos on Christmas Day.",
+   "details": null
+  },
+  {
+   "id": "654186",
+   "name": "Ty Johnson",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-20T16:19Z",
+   "shortComment": "Johnson brought in both of his targets for 24 yards during the Bills' 34-28 win over the Bears on Saturday.",
+   "longComment": "Johnson wasn't targeted until midway through the third quarter, but he connected with Josh Allen on a crucial 15-yard pass that gave the Bills a first down, with the drive ending 10 plays later on a four-yard touchdown pass from Allen to DJ Moore. Johnson was called for a taunting penalty early in the fourth, but he made up for it with a nine-yard catch later in the quarter to extend Buffalo's drive and allowed the team to run the clock down before Tyler Bass connected on a 45-yard field goal. James Cook is the unquestioned leader of the Bills' backfield, but Johnson has been the team's go-to back on third downs and passing situations this season. Buffalo will hit the road to face Denver on Christmas Day.",
+   "details": null
+  },
+  {
+   "id": "654185",
    "name": "Tyler Bass",
    "pos": "PK",
    "status": "Active",
-   "date": "2026-10-05T02:01Z",
-   "shortComment": "Bass went 2-for-2 on field-goal attempts and made both of his PATs during Sunday's 29-26 loss to the Patriots.",
-   "longComment": "Bass made multiple field goals in a contest for the first time since Week 1, converting a 27-yard attempt in the second quarter before adding a 38-yarder in the fourth quarter. The kicker has yet to attempt a kick from 50-plus yards this season, but he has has gone a perfect 6-for-6 on field-goal tries over the first four contests of the year.",
+   "date": "2026-12-20T16:14Z",
+   "shortComment": "Bass made both of his field-goal attempts and converted two of his three PATs in the Bills' 34-28 win over the Bears on Saturday.",
+   "longComment": "Bass made 37- and 45-yard field goals in the contest but failed to secure the PAT on the Bills' first touchdown of the game. This marks three PATs in two weeks that Bass has missed, moving him to 39-for-44 through 15 weeks this season despite being 34-for-35 heading into Week 14",
+   "details": null
+  },
+  {
+   "id": "654179",
+   "name": "Keon Coleman",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-20T15:42Z",
+   "shortComment": "Coleman caught three of six targets for 23 yards and a touchdown during the Bills' 34-28 win over the Bears on Saturday.",
+   "longComment": "Coleman finished fourth on the Bills in receiving yards, as most of Josh Allen's 296 passing yards went to Khalil Shakir (130 yards on five catches) and DJ Moore (113 yards on six receptions). Coleman did finish second on the team in targets, and he connected with Allen on a quick slant for a 10-yard touchdown pass late in the fourth quarter to give Buffalo a 31-21 lead. It was the fourth touchdown catch of the season for Coleman and first since Week 6 against the Raiders, and it was his first game with at least three receptions since Week 9 against the Vikings. He's a distant WR3 on the depth chart behind Moore and Shakir, and through 13 games, Coleman has a 30-370-4 receiving line on 51 targets. The Bills will travel to Denver to face the Broncos on Christmas Day, and a win would bring Buffalo closer to locking up the No. 1 seed in the AFC.",
+   "details": null
+  },
+  {
+   "id": "654178",
+   "name": "Dalton Kincaid",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-20T15:36Z",
+   "shortComment": "Kincaid caught one of four targets for six yards during the Bills' 34-28 win over the Bears on Saturday.",
+   "longComment": "It was the third time in 13 games that Kincaid was held to only one catch and logged less than 10 yards, as Josh Allen tossed most of his 17 completed passes to Khalil Shakir (5-130-1 receiving line), DJ Moore (6-113-2) and Keon Coleman (3-23-1). Kincaid has caught five or more passes only three times this season, with all of those instances taking place in the first six weeks. He'll take a 43-585-3 receiving line on 59 targets into the Bills' Week 16 road tilt against the Broncos on Christmas Day.",
+   "details": null
+  },
+  {
+   "id": "654168",
+   "name": "Khalil Shakir",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-20T06:46Z",
+   "shortComment": "Shakir hauled in all five of his targets for 130 yards and one touchdown and rushed once for 10 yards during Saturday's 34-28 win against the Bears.",
+   "longComment": "After fellow WR DJ Moore reached 109 receiving yards in the first half, Shakir did his part after halftime, recording three catches of 30-plus yards. Among them were a 50-yarder early in the fourth quarter to flip the field in Buffalo's favor, and he finished off that same drive with a 36-yard touchdown. Saturday's performance marked a season high in receiving yards for Shakir, and he's now recorded a TD in three consecutive contests. He'll look to keep things rolling in a Christmas Day showdown at Denver this Friday.",
+   "details": null
+  },
+  {
+   "id": "654164",
+   "name": "DJ Moore",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-20T05:37Z",
+   "shortComment": "Moore secured six of eight targets for 113 yards and two touchdowns in the Bills' 34-28 win over the Bears on Saturday.",
+   "longComment": "Moore led his squad in receptions and targets on the night, while his receiving yardage total served as a new season high. The veteran wideout also recorded multiple touchdown catches for the first time as a member of the Bills, playing an integral role in Buffalo's comeback from a 14-0 deficit with 22- and four-yard scoring grabs in the first and third quarters, respectively. Moore now has at least 90 receiving yards in four of the last six games and five of his seven TDs on the season over the entirety of that span heading into a Week 16 road matchup against the Broncos on Christmas Day.",
+   "details": null
+  },
+  {
+   "id": "654162",
+   "name": "James Cook III",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-20T05:26Z",
+   "shortComment": "Cook rushed 20 times for 115 yards in the Bills' 34-28 win over the Bears on Saturday.",
+   "longComment": "Cook was having a relatively quiet evening until he broke out for his game-long 48-yard run just past the midway point of the fourth quarter to set Buffalo up at the Bears' 22-yard line. In the process, Cook locked in his seventh 100-yard effort of the season, and he averaged over 5.7 yards per carry for sixth time on the campaign. Cook is up to a career-high 1,441 rushing yards and 13 rush TDs heading into a tough Week 16 road matchup against the Broncos on Christmas Day. On a negative note, Cook failed to run for a score after doing so in 12 straight games, which will finish tied as an all-time in-season record shared by Hall of Famers John Riggins (1983) and LaDainian Tomlinson (2004).",
+   "details": null
+  },
+  {
+   "id": "654159",
+   "name": "Josh Allen",
+   "pos": "QB",
+   "status": "Active",
+   "date": "2026-12-20T05:14Z",
+   "shortComment": "Allen completed 17 of 28 passes for 296 yards with four touchdowns and one interception while adding seven rushes for 47 yards in the Bills' 34-28 win over the Bears on Saturday. He added a two-point conversion run.",
+   "longComment": "Allen began the Bills' comeback from an early 14-0 deficit by capping off a late first-quarter drive with a 22-yard touchdown pass to DJ Moore. He'd go back to Moore from four yards out late in the third quarter and added a two-point conversion run after the score, and the prolific signal-caller capped off the night with 36- and 10-yard scoring strikes to Khalil Shakir and Keon Coleman, respectively. Allen's one pick came at the Bears' 10-yard line with 25 seconds remaining in the first half, but it didn't lead to any Chicago points. Allen has back-to-back four-touchdown tallies through the air and 3,377 passing yards to go along with 499 rushing yards heading into a Week 16 road showdown with the Broncos on Christmas Day.",
+   "details": null
+  },
+  {
+   "id": "654139",
+   "name": "Landon Jackson",
+   "pos": "DE",
+   "status": "Questionable",
+   "date": "2026-12-20T02:03Z",
+   "shortComment": "Jackson (concussion) has been ruled out for the rest of Saturday's game against Chicago.",
+   "longComment": "Jackson injured his head in the first quarter, and the second-year pro has been diagnosed by the medical staff with a concussion. He'll have to progress through and clear the league's five-step protocol in order to be available for the Bills' Week 16 tilt against the Broncos on Christmas Day. Greg Gaines and DeWayne Carter will see more defensive snaps for the rest of Saturday's game in Jackson's absence.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Concussion",
+    "location": "Head",
+    "detail": "Concussion",
+    "side": "Not Specified",
+    "returnDate": "2026-12-25"
+   }
+  },
+  {
+   "id": "653398",
+   "name": "Te'Cory Couch",
+   "pos": "CB",
+   "status": "Active",
+   "date": "2026-12-15T20:38Z",
+   "shortComment": "The Bills signed Couch to the active roster Tuesday.",
+   "longComment": "Couch has appeared in four games for Buffalo this season, splitting time on the active roster and the practice squad. With Dee Alford (forearm) landing on IR, Couch is set to be extra depth at cornerback for the team going forward.",
+   "details": null
+  },
+  {
+   "id": "653396",
+   "name": "Joshua Palmer",
+   "pos": "WR",
+   "status": "Injured Reserve",
+   "date": "2026-12-15T20:18Z",
+   "shortComment": "Bills head coach Joe Brady said Tuesday that Palmer (hamstring) won't be designated for return from injured reserve in Week 15, Matt Parrino of The Syracuse Post-Standard reports.",
+   "longComment": "Buffalo will hold off at least one more week before potentially opening Palmer's 21-day practice window, giving the veteran wideout more time to recover from the right hamstring injury that has kept him from playing since Week 8. Before landing on IR, Palmer had been a tertiary part of the Buffalo passing game, contributing four receptions for 117 yards and two touchdowns on 12 targets over his six appearances. Tyrell Shavers has made his 2026 debut since Palmer headed to IR, so Palmer could find himself down another spot in the pecking order at receiver if he's eventually restored to the 53-man roster.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR",
+     "abbreviation": "IR"
+    },
+    "type": "Hamstring",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Right",
+    "returnDate": "2027-01-03"
+   }
+  },
+  {
+   "id": "653388",
+   "name": "Dee Alford",
+   "pos": "CB",
+   "status": "Injured Reserve",
+   "date": "2026-12-15T19:25Z",
+   "shortComment": "The Bills placed Alford (forearm) on injured reserve Tuesday.",
+   "longComment": "Alford underwent season-ending surgery Monday after fracturing his right forearm and wrist in Sunday's 40-37 win over Green Bay. The 29-year-old had been serving as the Bills' top slot corner this season, recording 24 tackles (10 solo), five pass breakups one interception in 11 games. With Alford out, Jordan Hancock and Te'Cory Couch are likely to serve as his primary replacements in the Buffalo secondary.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR",
+     "abbreviation": "IR"
+    },
+    "type": "Forearm",
+    "location": "Arm",
+    "detail": "Surgery",
+    "side": "Right",
+    "returnDate": "2027-02-15"
+   }
+  },
+  {
+   "id": "653372",
+   "name": "Tyrell Shavers",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-15T05:59Z",
+   "shortComment": "Shavers brought in a 10-yard catch for a touchdown on his lone target during Sunday's 40-37 victory against Green Bay.",
+   "longComment": "Shavers connected with Josh Allen for a 10-yard score midway through the fourth quarter to help the Bills mount a comeback win. That made the performance a successful one for Shavers -- despite the fact that he saw very little volume -- as he continues to round into form after missing almost a year due to a torn ACL. Shavers has two catches for 20 yards on six targets through four games this season, and his key TD versus the Packers isn't going to boost him into fantasy relevance for Saturday's Week 15 clash against Chicago.",
+   "details": null
+  },
+  {
+   "id": "653161",
+   "name": "Connor McGovern",
+   "pos": "C",
+   "status": "Active",
+   "date": "2026-12-14T03:32Z",
+   "shortComment": "McGovern (ribs) returned to Sunday's game against the Packers, Sal Capaccio of WGR Sports Radio 550 Buffalo reports.",
+   "longComment": "McGovern was being evaluated by medical staff for a rib injury that he sustained in the second quarter. However, the veteran center was cleared to return for the third quarter, so Lloyd Cushenberry is back on the sidelines.",
+   "details": null
+  },
+  {
+   "id": "652426",
+   "name": "Ed Oliver",
+   "pos": "DT",
+   "status": "Active",
+   "date": "2026-12-10T04:05Z",
+   "shortComment": "Oliver recorded six tackles (three solo), including 1.5 sacks, in Sunday's loss to the Patriots.",
+   "longComment": "Oliver played 41 of 64 defensive snaps in the defeat but had easily his most productive game of the season. He's dealt with hip, knee and oblique issues this season, limiting him to nine games and causing him to miss parts of others. On the year, Oliver has 22 tackles (10 solo), including 2.0 sacks, and a fumble recovery on 317 defensive snaps.",
    "details": null
   }
  ],
@@ -1145,12 +1166,7 @@
    "weight": "314 lbs",
    "age": 23,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T19:00Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4030899",
@@ -1196,7 +1212,7 @@
    "jersey": "63",
    "height": "6' 4\"",
    "weight": "306 lbs",
-   "age": 30,
+   "age": 31,
    "status": "Active",
    "injuries": []
   },
@@ -1208,7 +1224,7 @@
    "jersey": "53",
    "height": "6' 4\"",
    "weight": "315 lbs",
-   "age": 28,
+   "age": 29,
    "status": "Active",
    "injuries": []
   },
@@ -1220,7 +1236,7 @@
    "jersey": "7",
    "height": "5' 8\"",
    "weight": "211 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Active",
    "injuries": []
   },
@@ -1268,7 +1284,7 @@
    "jersey": "85",
    "height": "6' 4\"",
    "weight": "253 lbs",
-   "age": 25,
+   "age": 26,
    "status": "Active",
    "injuries": []
   },
@@ -1294,12 +1310,7 @@
    "weight": "246 lbs",
    "age": 27,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Questionable",
-     "date": "2026-10-18T22:39Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "3930086",
@@ -1309,7 +1320,7 @@
    "jersey": "88",
    "height": "6' 4\"",
    "weight": "254 lbs",
-   "age": 29,
+   "age": 30,
    "status": "Active",
    "injuries": []
   },
@@ -1323,7 +1334,12 @@
    "weight": "249 lbs",
    "age": 24,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-23T00:50Z"
+    }
+   ]
   },
   {
    "id": "4033748",
@@ -1333,7 +1349,7 @@
    "jersey": "66",
    "height": "6' 6\"",
    "weight": "318 lbs",
-   "age": 28,
+   "age": 29,
    "status": "Active",
    "injuries": []
   },
@@ -1347,41 +1363,7 @@
    "weight": "213 lbs",
    "age": 29,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T18:57Z"
-    }
-   ]
-  },
-  {
-   "id": "4242433",
-   "name": "Joshua Palmer",
-   "pos": "WR",
-   "posGroup": "offense",
-   "jersey": "5",
-   "height": "6' 1\"",
-   "weight": "210 lbs",
-   "age": 27,
-   "status": "Active",
    "injuries": []
-  },
-  {
-   "id": "4606712",
-   "name": "Ar'maj Reed-Adams",
-   "pos": "G",
-   "posGroup": "offense",
-   "jersey": "60",
-   "height": "6' 5\"",
-   "weight": "314 lbs",
-   "age": 24,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T19:00Z"
-    }
-   ]
   },
   {
    "id": "4373678",
@@ -1396,6 +1378,18 @@
    "injuries": []
   },
   {
+   "id": "4241476",
+   "name": "Tyrell Shavers",
+   "pos": "WR",
+   "posGroup": "offense",
+   "jersey": "14",
+   "height": "6' 4\"",
+   "weight": "211 lbs",
+   "age": 27,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "4428696",
    "name": "O'Cyrus Torrence",
    "pos": "G",
@@ -1404,18 +1398,6 @@
    "height": "6' 5\"",
    "weight": "330 lbs",
    "age": 26,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4401823",
-   "name": "Dee Alford",
-   "pos": "CB",
-   "posGroup": "defense",
-   "jersey": "23",
-   "height": "5' 11\"",
-   "weight": "180 lbs",
-   "age": 28,
    "status": "Active",
    "injuries": []
   },
@@ -1463,7 +1445,7 @@
    "jersey": "24",
    "height": "6' 2\"",
    "weight": "206 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Active",
    "injuries": []
   },
@@ -1475,7 +1457,7 @@
    "jersey": "90",
    "height": "6' 2\"",
    "weight": "302 lbs",
-   "age": 25,
+   "age": 26,
    "status": "Active",
    "injuries": []
   },
@@ -1501,12 +1483,7 @@
    "weight": "185 lbs",
    "age": 27,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Questionable",
-     "date": "2026-10-04T18:51Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "3915487",
@@ -1516,14 +1493,9 @@
    "jersey": "51",
    "height": "6' 2\"",
    "weight": "261 lbs",
-   "age": 28,
+   "age": 29,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T19:00Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4594321",
@@ -1546,7 +1518,7 @@
    "height": "6' 3\"",
    "weight": "210 lbs",
    "age": 30,
-   "status": "Active",
+   "status": "News",
    "injuries": []
   },
   {
@@ -1559,19 +1531,12 @@
    "weight": "312 lbs",
    "age": 30,
    "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4034953",
-   "name": "C.J. Gardner-Johnson",
-   "pos": "S",
-   "posGroup": "defense",
-   "jersey": "22",
-   "height": "5' 11\"",
-   "weight": "208 lbs",
-   "age": 28,
-   "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T23:01Z"
+    }
+   ]
   },
   {
    "id": "4688931",
@@ -1598,6 +1563,18 @@
    "injuries": []
   },
   {
+   "id": "4596480",
+   "name": "Jordan Hancock",
+   "pos": "CB",
+   "posGroup": "defense",
+   "jersey": "37",
+   "height": "6' 0\"",
+   "weight": "195 lbs",
+   "age": 23,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "4033234",
    "name": "Michael Hoecht",
    "pos": "DE",
@@ -1606,6 +1583,18 @@
    "height": "6' 4\"",
    "weight": "264 lbs",
    "age": 29,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4036134",
+   "name": "Amani Hooker",
+   "pos": "S",
+   "posGroup": "defense",
+   "jersey": "22",
+   "height": "5' 11\"",
+   "weight": "210 lbs",
+   "age": 28,
    "status": "Active",
    "injuries": []
   },
@@ -1631,7 +1620,12 @@
    "weight": "264 lbs",
    "age": 23,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-20T02:03Z"
+    }
+   ]
   },
   {
    "id": "5076951",
@@ -1653,14 +1647,9 @@
    "jersey": "91",
    "height": "6' 1\"",
    "weight": "287 lbs",
-   "age": 28,
+   "age": 29,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T19:10Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4870886",
@@ -1684,7 +1673,12 @@
    "weight": "266 lbs",
    "age": 26,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-23T05:15Z"
+    }
+   ]
   },
   {
    "id": "4684527",
@@ -1711,6 +1705,18 @@
    "injuries": []
   },
   {
+   "id": "2978313",
+   "name": "Shaq Thompson",
+   "pos": "LB",
+   "posGroup": "defense",
+   "jersey": "45",
+   "height": "6' 0\"",
+   "weight": "230 lbs",
+   "age": 32,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "4831989",
    "name": "Deone Walker",
    "pos": "DT",
@@ -1719,18 +1725,6 @@
    "height": "6' 7\"",
    "weight": "331 lbs",
    "age": 22,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4682749",
-   "name": "Kani Walker",
-   "pos": "CB",
-   "posGroup": "defense",
-   "jersey": "41",
-   "height": "6' 2\"",
-   "weight": "204 lbs",
-   "age": 23,
    "status": "Active",
    "injuries": []
   },
@@ -1783,6 +1777,23 @@
    "injuries": []
   },
   {
+   "id": "4401823",
+   "name": "Dee Alford",
+   "pos": "CB",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "23",
+   "height": "5' 11\"",
+   "weight": "180 lbs",
+   "age": 29,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-12-15T19:25Z"
+    }
+   ]
+  },
+  {
    "id": "4685347",
    "name": "Zane Durant",
    "pos": "DT",
@@ -1795,41 +1806,41 @@
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-09-08T20:42Z"
+     "date": "2026-12-23T01:26Z"
     }
    ]
   },
   {
-   "id": "4596480",
-   "name": "Jordan Hancock",
-   "pos": "CB",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "37",
-   "height": "6' 0\"",
-   "weight": "195 lbs",
-   "age": 23,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-09-26T01:05Z"
-    }
-   ]
-  },
-  {
-   "id": "4241476",
-   "name": "Tyrell Shavers",
+   "id": "4242433",
+   "name": "Joshua Palmer",
    "pos": "WR",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "14",
-   "height": "6' 4\"",
-   "weight": "211 lbs",
+   "jersey": "5",
+   "height": "6' 1\"",
+   "weight": "210 lbs",
    "age": 27,
    "status": "Day-To-Day",
    "injuries": [
     {
-     "status": "Out",
-     "date": "2026-09-08T20:42Z"
+     "status": "Injured Reserve",
+     "date": "2026-12-15T20:18Z"
+    }
+   ]
+  },
+  {
+   "id": "4606712",
+   "name": "Ar'maj Reed-Adams",
+   "pos": "G",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "60",
+   "height": "6' 5\"",
+   "weight": "314 lbs",
+   "age": 25,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-11-18T01:37Z"
     }
    ]
   },
@@ -1851,14 +1862,14 @@
    ]
   },
   {
-   "id": "4039034",
-   "name": "Shane Buechele",
-   "pos": "QB",
+   "id": "4426498",
+   "name": "Nick Broeker",
+   "pos": "G",
    "posGroup": "practiceSquad",
-   "jersey": "6",
-   "height": "6' 0\"",
-   "weight": "210 lbs",
-   "age": 28,
+   "jersey": "65",
+   "height": "6' 4\"",
+   "weight": "305 lbs",
+   "age": 26,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -1894,7 +1905,7 @@
    "jersey": "89",
    "height": "6' 1\"",
    "weight": "198 lbs",
-   "age": 24,
+   "age": 25,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -1911,30 +1922,6 @@
    "injuries": []
   },
   {
-   "id": "2979591",
-   "name": "Austin Johnson",
-   "pos": "DT",
-   "posGroup": "practiceSquad",
-   "jersey": "93",
-   "height": "6' 4\"",
-   "weight": "314 lbs",
-   "age": 32,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "5143279",
-   "name": "Anthony Kendall",
-   "pos": "CB",
-   "posGroup": "practiceSquad",
-   "jersey": "30",
-   "height": "5' 10\"",
-   "weight": "188 lbs",
-   "age": 26,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
    "id": "4875767",
    "name": "Brock Lampe",
    "pos": "FB",
@@ -1943,18 +1930,6 @@
    "height": "6' 1\"",
    "weight": "249 lbs",
    "age": 23,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4427843",
-   "name": "Chase Lundt",
-   "pos": "OT",
-   "posGroup": "practiceSquad",
-   "jersey": "77",
-   "height": "6' 7\"",
-   "weight": "304 lbs",
-   "age": 26,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -1983,6 +1958,18 @@
    "injuries": []
   },
   {
+   "id": "4428232",
+   "name": "Dell Pettus",
+   "pos": "S",
+   "posGroup": "practiceSquad",
+   "jersey": "31",
+   "height": "5' 11\"",
+   "weight": "200 lbs",
+   "age": 25,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
    "id": "3122168",
    "name": "Trent Sherfield",
    "pos": "WR",
@@ -2007,26 +1994,50 @@
    "injuries": []
   },
   {
-   "id": "2978313",
-   "name": "Shaq Thompson",
-   "pos": "LB",
+   "id": "4371946",
+   "name": "Reese Taylor",
+   "pos": "CB",
    "posGroup": "practiceSquad",
-   "jersey": "45",
-   "height": "6' 0\"",
-   "weight": "230 lbs",
-   "age": 32,
+   "jersey": null,
+   "height": "5' 9\"",
+   "weight": "188 lbs",
+   "age": 27,
    "status": "Practice Squad",
    "injuries": []
   },
   {
-   "id": "4428932",
-   "name": "A.J. Woods",
-   "pos": "CB",
+   "id": "4360175",
+   "name": "Clayton Tune",
+   "pos": "QB",
    "posGroup": "practiceSquad",
    "jersey": null,
+   "height": "6' 3\"",
+   "weight": "220 lbs",
+   "age": 27,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4682749",
+   "name": "Kani Walker",
+   "pos": "CB",
+   "posGroup": "practiceSquad",
+   "jersey": "41",
+   "height": "6' 2\"",
+   "weight": "204 lbs",
+   "age": 23,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "3042717",
+   "name": "Tre'Davious White",
+   "pos": "CB",
+   "posGroup": "practiceSquad",
+   "jersey": "27",
    "height": "5' 11\"",
-   "weight": "195 lbs",
-   "age": 25,
+   "weight": "192 lbs",
+   "age": 31,
    "status": "Practice Squad",
    "injuries": []
   }

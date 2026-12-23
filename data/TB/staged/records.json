@@ -1,0 +1,2105 @@
+{
+ "source": "Franchise record book compiled from StatMuse, cross-checked against The Football Database (footballdb.com career/season leader tables) and nflverse stats_player_week (1999–2026, regular season, playoffs, single games and streaks); team streaks/records computed from FiveThirtyEight, Spreadspoke and nflverse game results and checked against Wikipedia season records. Each record is tagged verified_multi_source or single_source_statmuse.",
+ "last_updated_ct": "Dec 23, 2026 12:56 PM CT",
+ "franchise_note": "Founded 1976.",
+ "text_format": "Record text reformatted to 'Label: Player, value (season/date)' without changing any numbers. Original StatMuse sentence kept in 'statmuse_text'.",
+ "verification_summary": {
+  "total_records": 74,
+  "verified_multi_source": 63,
+  "single_source_statmuse": 11,
+  "upgraded_in_this_pass": 32,
+  "disagreements": 0
+ },
+ "disagreements": [],
+ "records": [
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, season: Tom Brady, 43 (2021)",
+   "statmuse_text": "Tom Brady has the most passing touchdowns for the Buccaneers in a season, with 43 touchdowns in 2021.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-passing-touchdowns)"
+   ],
+   "holders": [
+    "Tom Brady"
+   ],
+   "value": 43,
+   "season": [
+    "2021"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Tom Brady"
+     ],
+     "value": 43.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, career: Jameis Winston, 19,737",
+   "statmuse_text": "Jameis Winston has the most career passing yards for the Buccaneers, with 19,737 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passing leaders (footballdb.com/teams/nfl/.../leaders/career-passing-yards)"
+   ],
+   "holders": [
+    "Jameis Winston"
+   ],
+   "value": 19737,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jameis Winston"
+     ],
+     "value": 19737.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, career: Jameis Winston, 121",
+   "statmuse_text": "Jameis Winston has the most career passing touchdowns for the Buccaneers, with 121 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-passing-touchdowns)"
+   ],
+   "holders": [
+    "Jameis Winston"
+   ],
+   "value": 121,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jameis Winston"
+     ],
+     "value": 121.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, game: 6 players (Baker Mayfield, Tom Brady, and Jameis Winston, ...), 5 (2024-12-29 / 2021-10-10 / 2021-09-19 / 2020-10-04 / 2015-11-22)",
+   "statmuse_text": "6 players are tied for the most passing touchdowns for the Buccaneers in a game, with 5 touchdowns. The first three are Baker Mayfield on December 29, 2024, Tom Brady on October 10, 2021, on September 19, 2021 and on October 4, 2020 and Jameis Winston on November 22, 2015.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "6 players",
+    "Baker Mayfield",
+    "Tom Brady",
+    "and Jameis Winston"
+   ],
+   "value": 5,
+   "dates": [
+    "2024-12-29",
+    "2021-10-10",
+    "2021-09-19",
+    "2020-10-04",
+    "2015-11-22"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Baker Mayfield",
+      "Brad Johnson",
+      "Jameis Winston",
+      "Josh Freeman",
+      "Tom Brady"
+     ],
+     "value": 5.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, game: Doug Williams, 486 (1980-11-16, vs Vikings)",
+   "statmuse_text": "Doug Williams has the most passing yards for the Buccaneers in a game, with 486 yards against the Vikings on November 16, 1980.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Doug Williams"
+   ],
+   "value": 486,
+   "dates": [
+    "1980-11-16"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Jameis Winston"
+     ],
+     "value_1999plus": 458.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Doug Williams",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 486.0,
+     "text": "Doug Williams threw for a career-high 486 yards during the Tampa Bay Buccaneers 38-30 loss against the Minnesota Vikings on November 16, 1980."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Doug Williams player page, career highs (footballdb.com/players/doug-williams-willido02)",
+     "player": "Doug Williams",
+     "value": 486.0,
+     "text": "Doug Williams threw for a career-high 486 yards during the Tampa Bay Buccaneers 38-30 loss against the Minnesota Vikings on November 16, 1980.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, season: Tom Brady, 5,316 (2021)",
+   "statmuse_text": "Tom Brady has the most passing yards for the Buccaneers in a season, with 5,316 yards in 2021.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passing leaders (footballdb.com/teams/nfl/.../leaders/season-passing-yards)"
+   ],
+   "holders": [
+    "Tom Brady"
+   ],
+   "value": 5316,
+   "season": [
+    "2021"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Tom Brady"
+     ],
+     "value": 5316.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, career: Jameis Winston, 1,563",
+   "statmuse_text": "Jameis Winston has made the most career completions for the Buccaneers, with 1,563 completions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career pass completions leaders (footballdb.com/teams/nfl/.../leaders/career-passing-completions)"
+   ],
+   "holders": [
+    "Jameis Winston"
+   ],
+   "value": 1563,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jameis Winston"
+     ],
+     "value": 1563.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, season: Tom Brady, 733 (2022)",
+   "statmuse_text": "Tom Brady has made the most passing attempts for the Buccaneers in a season, with 733 attempts in 2022.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season pass attempts leaders (footballdb.com/teams/nfl/.../leaders/season-passing-attempts)"
+   ],
+   "holders": [
+    "Tom Brady"
+   ],
+   "value": 733,
+   "season": [
+    "2022"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Tom Brady"
+     ],
+     "value": 733.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, season: Tom Brady, 490 (2022)",
+   "statmuse_text": "Tom Brady has made the most completions for the Buccaneers in a season, with 490 completions in 2022.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season pass completions leaders (footballdb.com/teams/nfl/.../leaders/season-passing-completions)"
+   ],
+   "holders": [
+    "Tom Brady"
+   ],
+   "value": 490,
+   "season": [
+    "2022"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Tom Brady"
+     ],
+     "value": 490.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, career: Jameis Winston, 2,548",
+   "statmuse_text": "Jameis Winston has the most career pass attempts for the Buccaneers, with 2,548 attempts.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career pass attempts leaders (footballdb.com/teams/nfl/.../leaders/career-passing-attempts)"
+   ],
+   "holders": [
+    "Jameis Winston"
+   ],
+   "value": 2548,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jameis Winston"
+     ],
+     "value": 2548.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, game: Tom Brady, 41 (2021-09-26, vs Rams)",
+   "statmuse_text": "Tom Brady has made the most completions for the Buccaneers in a game, with 41 completions against the Rams on September 26, 2021.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Tom Brady"
+   ],
+   "value": 41,
+   "dates": [
+    "2021-09-26"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Tom Brady"
+     ],
+     "value": 41.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, game: Brian Griese, 67 (2008-09-21, vs Bears)",
+   "statmuse_text": "Brian Griese has the most pass attempts for the Buccaneers in a game, with 67 attempts against the Bears on September 21, 2008.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Brian Griese"
+   ],
+   "value": 67,
+   "dates": [
+    "2008-09-21"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Brian Griese"
+     ],
+     "value": 67.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passes intercepted, career: Vinny Testaverde, 112",
+   "statmuse_text": "Vinny Testaverde has the most career interceptions for the Buccaneers, with 112 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passes intercepted leaders (footballdb.com/teams/nfl/.../leaders/career-passing-interceptions)"
+   ],
+   "holders": [
+    "Vinny Testaverde"
+   ],
+   "value": 112,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Vinny Testaverde"
+     ],
+     "value": 112.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passes intercepted, season: Vinny Testaverde, 35 (1988)",
+   "statmuse_text": "Vinny Testaverde has the most interceptions for the Buccaneers in a season, with 35 interceptions in 1988.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passes intercepted leaders (footballdb.com/teams/nfl/.../leaders/season-passing-interceptions)"
+   ],
+   "holders": [
+    "Vinny Testaverde"
+   ],
+   "value": 35,
+   "season": [
+    "1988"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Vinny Testaverde"
+     ],
+     "value": 35.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Jameis Winston"
+     ],
+     "value_1999plus": 30.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, career: James Wilder, 5,957",
+   "statmuse_text": "James Wilder has the most career rushing yards for the Buccaneers, with 5,957 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-yards)"
+   ],
+   "holders": [
+    "James Wilder"
+   ],
+   "value": 5957,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "James Wilder"
+     ],
+     "value": 5957.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, game: Doug Martin, 251 (2012-11-04, vs Oakland Raiders)",
+   "statmuse_text": "Doug Martin has rushed for the most yards for the Buccaneers in a game, with 251 yards against the Oakland Raiders on November 4, 2012.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Doug Martin"
+   ],
+   "value": 251,
+   "dates": [
+    "2012-11-04"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Doug Martin"
+     ],
+     "value": 251.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, season: James Wilder, 1,544 (1984)",
+   "statmuse_text": "James Wilder has rushed for the most yards for the Buccaneers in a season, with 1,544 yards in 1984.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-yards)"
+   ],
+   "holders": [
+    "James Wilder"
+   ],
+   "value": 1544,
+   "season": [
+    "1984"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "James Wilder"
+     ],
+     "value": 1544.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, career: Mike Alstott, 58",
+   "statmuse_text": "Mike Alstott has the most career rushing touchdowns for the Buccaneers, with 58 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-touchdowns)"
+   ],
+   "holders": [
+    "Mike Alstott"
+   ],
+   "value": 58,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Mike Alstott"
+     ],
+     "value": 58.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, season: James Wilder, 13 (1984)",
+   "statmuse_text": "James Wilder has scored the most rushing touchdowns for the Buccaneers in a season, with 13 touchdowns in 1984.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-touchdowns)"
+   ],
+   "holders": [
+    "James Wilder"
+   ],
+   "value": 13,
+   "season": [
+    "1984"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "James Wilder"
+     ],
+     "value": 13.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Doug Martin"
+     ],
+     "value_1999plus": 11.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, game: Doug Martin, 4 (2012-11-04, vs Oakland Raiders)",
+   "statmuse_text": "Doug Martin has scored the most rushing touchdowns for the Buccaneers in a game, with 4 touchdowns against the Oakland Raiders on November 4, 2012.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Doug Martin"
+   ],
+   "value": 4,
+   "dates": [
+    "2012-11-04"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Doug Martin"
+     ],
+     "value": 4.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, season: James Wilder, 407 (1984)",
+   "statmuse_text": "James Wilder has the most carries for the Buccaneers in a season, with 407 rush attempts in 1984.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing attempts leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-attempts)"
+   ],
+   "holders": [
+    "James Wilder"
+   ],
+   "value": 407,
+   "season": [
+    "1984"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "James Wilder"
+     ],
+     "value": 407.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, career: James Wilder, 1,575",
+   "statmuse_text": "James Wilder has the most career rush attempts for the Buccaneers, with 1,575 carries.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing attempts leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-attempts)"
+   ],
+   "holders": [
+    "James Wilder"
+   ],
+   "value": 1575,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "James Wilder"
+     ],
+     "value": 1575.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, career: Mike Evans, 866",
+   "statmuse_text": "Mike Evans has made the most career catches for the Buccaneers, with 866 catches.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receptions leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-receptions)"
+   ],
+   "holders": [
+    "Mike Evans"
+   ],
+   "value": 866,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Mike Evans"
+     ],
+     "value": 866.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, game: James Wilder, 43 (1984-09-30, vs Packers)",
+   "statmuse_text": "James Wilder has the most carries for the Buccaneers in a game, with 43 carries against the Packers on September 30, 1984.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "James Wilder"
+   ],
+   "value": 43,
+   "dates": [
+    "1984-09-30"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Cadillac Williams"
+     ],
+     "value_1999plus": 37.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "James Wilder",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 43.0,
+     "text": "James Wilder rushed the ball a career-high 43 times during the Tampa Bay Buccaneers 30-27 win against the Green Bay Packers on September 30, 1984."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — James Wilder player page, career highs (footballdb.com/players/james-wilder-wildeja01)",
+     "player": "James Wilder",
+     "value": 43.0,
+     "text": "James Wilder rushed the ball a career-high 43 times during the Tampa Bay Buccaneers 30-27 win against the Green Bay Packers on September 30, 1984.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, career: Mike Evans, 13,052",
+   "statmuse_text": "Mike Evans has the most career receiving yards for the Buccaneers, with 13,052.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receiving leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-yards)"
+   ],
+   "holders": [
+    "Mike Evans"
+   ],
+   "value": 13052,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Mike Evans"
+     ],
+     "value": 13052.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, season: Mike Evans, 1,524 (2018)",
+   "statmuse_text": "Mike Evans has the most receiving yards for the Buccaneers in a season, with 1,524 in 2018.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receiving leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-yards)"
+   ],
+   "holders": [
+    "Mike Evans"
+   ],
+   "value": 1524,
+   "season": [
+    "2018"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Mike Evans"
+     ],
+     "value": 1524.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, game: Chris Godwin Jr., 15 (2021-12-05, vs Falcons)",
+   "statmuse_text": "Chris Godwin Jr. has made the most receptions for the Buccaneers in a game, with 15 catches against the Falcons on December 5, 2021.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Chris Godwin Jr."
+   ],
+   "value": 15,
+   "dates": [
+    "2021-12-05"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Chris Godwin Jr."
+     ],
+     "value": 15.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, career: Mike Evans, 108",
+   "statmuse_text": "Mike Evans has the most career receiving touchdowns for the Buccaneers, with 108 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receiving touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-touchdowns)"
+   ],
+   "holders": [
+    "Mike Evans"
+   ],
+   "value": 108,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Mike Evans"
+     ],
+     "value": 108.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, season: Keyshawn Johnson, 106 (2001)",
+   "statmuse_text": "Keyshawn Johnson has the most catches for the Buccaneers in a season, with 106 catches in 2001.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receptions leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-receptions)"
+   ],
+   "holders": [
+    "Keyshawn Johnson"
+   ],
+   "value": 106,
+   "season": [
+    "2001"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Keyshawn Johnson"
+     ],
+     "value": 106.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, game: Vincent Jackson, 216 (2012-10-21, vs Saints)",
+   "statmuse_text": "Vincent Jackson has the most receiving yards for the Buccaneers in a game, with 216 against the Saints on October 21, 2012.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Vincent Jackson"
+   ],
+   "value": 216,
+   "dates": [
+    "2012-10-21"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Vincent Jackson"
+     ],
+     "value": 216.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, season: Mike Evans, 14 (2021)",
+   "statmuse_text": "Mike Evans has the most receiving touchdowns for the Buccaneers in a season, with 14 touchdowns in 2021.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receiving touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-touchdowns)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Mike Evans"
+   ],
+   "value": 14,
+   "season": [
+    "2021"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Mike Evans"
+     ],
+     "value": 14.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Mike Evans"
+     ],
+     "value": 14.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, game: Jimmie Giles, 4 (1985-10-20, vs Dolphins)",
+   "statmuse_text": "Jimmie Giles has scored the most receiving touchdowns for the Buccaneers in a game, with 4 touchdowns against the Dolphins on October 20, 1985.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Jimmie Giles"
+   ],
+   "value": 4,
+   "dates": [
+    "1985-10-20"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Breshad Perriman",
+      "Mike Evans"
+     ],
+     "value_1999plus": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most points scored, season: Chase McLaughlin, 144 (2024)",
+   "statmuse_text": "Chase McLaughlin has the most points for the Buccaneers in a season, with 144 points in 2024.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season scoring (points) leaders (footballdb.com/teams/nfl/.../leaders/season-scoring-points)"
+   ],
+   "holders": [
+    "Chase McLaughlin"
+   ],
+   "value": 144,
+   "season": [
+    "2024"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Chase McLaughlin"
+     ],
+     "value": 144.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most total touchdowns, career: Mike Evans, 109",
+   "statmuse_text": "Mike Evans has the most career total touchdowns for the Buccaneers, with 109 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career total touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-scoring-touchdowns)",
+    "Computed from nflverse stats_player_week (regular-season career totals 1999–2026)"
+   ],
+   "holders": [
+    "Mike Evans"
+   ],
+   "value": 109,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Mike Evans"
+     ],
+     "value": 109.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Mike Evans"
+     ],
+     "value": 109.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most total touchdowns, season: Mike Evans, 14 (2021)",
+   "statmuse_text": "Mike Evans has gotten the most total touchdowns for the Buccaneers in a season, with 14 touchdowns in 2021.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season total touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-scoring-touchdowns)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Mike Evans"
+   ],
+   "value": 14,
+   "season": [
+    "2021"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Mike Evans"
+     ],
+     "value": 14.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Mike Evans"
+     ],
+     "value": 14.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most points scored, career: Mike Evans, 662",
+   "statmuse_text": "Mike Evans has put up the most career points for the Buccaneers, with 662 points.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career scoring (points) leaders (footballdb.com/teams/nfl/.../leaders/career-scoring-points)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Mike Evans"
+   ],
+   "value": 662,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Mike Evans"
+     ],
+     "value": 662.0
+    }
+   ]
+  },
+  {
+   "section": "Kicking",
+   "text": "Most field goals made, career: Martin Gramatica, 137",
+   "statmuse_text": "Martin Gramatica has the most career field goals for the Buccaneers, with 137 field goals.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career field goals made leaders (footballdb.com/teams/nfl/.../leaders/career-fieldgoals-made)",
+    "Computed from nflverse stats_player_week (regular-season career totals 1999–2026)"
+   ],
+   "holders": [
+    "Martin Gramatica"
+   ],
+   "value": 137,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Martin Gramatica"
+     ],
+     "value": 137.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Martin Gramatica"
+     ],
+     "value": 137.0
+    }
+   ]
+  },
+  {
+   "section": "Kicking",
+   "text": "Most field goals made, season: Chase McLaughlin, Matt Bryant and Martin Gramatica (tied), 32",
+   "statmuse_text": "Chase McLaughlin, Matt Bryant and Martin Gramatica are tied for the most field goals for the Buccaneers in a season, with 32 field goals.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season field goals made leaders (footballdb.com/teams/nfl/.../leaders/season-fieldgoals-made)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Chase McLaughlin",
+    "Matt Bryant",
+    "Martin Gramatica"
+   ],
+   "value": 32,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Matt Bryant",
+      "Martin Gramatica",
+      "Chase McLaughlin"
+     ],
+     "value": 32.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Chase McLaughlin",
+      "Martin Gramatica",
+      "Matt Bryant"
+     ],
+     "value": 32.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, career (official since 1982): Warren Sapp, 77",
+   "statmuse_text": "Warren Sapp has the most career sacks for the Buccaneers, with 77 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career defensive sacks leaders (footballdb.com/teams/nfl/.../leaders/career-defense-sacks)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Warren Sapp"
+   ],
+   "value": 77,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Warren Sapp"
+     ],
+     "value": 77.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Simeon Rice"
+     ],
+     "value_1999plus": 69.5
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, career: Ronde Barber, 47",
+   "statmuse_text": "Ronde Barber has caught the most career interceptions for the Buccaneers, with 47 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career defensive interceptions leaders (footballdb.com/teams/nfl/.../leaders/career-defense-interceptions)"
+   ],
+   "holders": [
+    "Ronde Barber"
+   ],
+   "value": 47,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ronde Barber"
+     ],
+     "value": 47.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Ronde Barber"
+     ],
+     "value_1999plus": 45.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, season (official since 1982): Shaquil Barrett, 19.5 (2019)",
+   "statmuse_text": "Shaquil Barrett has the most sacks for the Buccaneers in a season, with 19.5 sacks in 2019.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season defensive sacks leaders (footballdb.com/teams/nfl/.../leaders/season-defense-sacks)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Shaquil Barrett"
+   ],
+   "value": 19.5,
+   "season": [
+    "2019"
+   ],
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Shaquil Barrett"
+     ],
+     "value": 19.5
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Shaquil Barrett"
+     ],
+     "value": 19.5
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, season: Ronde Barber, 10 (2001)",
+   "statmuse_text": "Ronde Barber has caught the most interceptions for the Buccaneers in a season, with 10 interceptions in 2001.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season defensive interceptions leaders (footballdb.com/teams/nfl/.../leaders/season-defense-interceptions)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Ronde Barber"
+   ],
+   "value": 10,
+   "season": [
+    "2001"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ronde Barber"
+     ],
+     "value": 10.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Ronde Barber"
+     ],
+     "value": 10.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, game (official since 1982): Shaquil Barrett, Simeon Rice and Marcus Jones (tied), 4",
+   "statmuse_text": "Shaquil Barrett, Simeon Rice and Marcus Jones are tied for the most sacks for the Buccaneers in a game, with 4 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Shaquil Barrett",
+    "Simeon Rice",
+    "Marcus Jones"
+   ],
+   "value": 4,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Marcus Jones",
+      "Shaquil Barrett",
+      "Simeon Rice"
+     ],
+     "value": 4.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, game: Andrew Adams, Aqib Talib and Ronde Barber (tied), 3",
+   "statmuse_text": "Andrew Adams, Aqib Talib and Ronde Barber are tied for the most interceptions for the Buccaneers in a game, with 3 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Andrew Adams",
+    "Aqib Talib",
+    "Ronde Barber"
+   ],
+   "value": 3,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Andrew Adams",
+      "Aqib Talib",
+      "Ronde Barber"
+     ],
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most solo tackles, career (official since 1994): Lavonte David, 1,172",
+   "statmuse_text": "Lavonte David has made the most career tackles for the Buccaneers, with 1,172 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Lavonte David"
+   ],
+   "value": 1172,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Lavonte David"
+     ],
+     "value": 1033.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Lavonte David",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 1172.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Lavonte David player page, regular-season stats (footballdb.com/players/lavonte-david-davidla01)",
+     "player": "Lavonte David",
+     "value": 1172.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, season (official since 1994): Lavonte David, 147 (2015)",
+   "statmuse_text": "Lavonte David has the most combined tackles for the Buccaneers in a season, with 147 tackles in 2015.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Lavonte David"
+   ],
+   "value": 147,
+   "season": [
+    "2015"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Lavonte David"
+     ],
+     "value": 136.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Lavonte David",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 147.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Lavonte David player page, regular-season stats (footballdb.com/players/lavonte-david-davidla01)",
+     "player": "Lavonte David",
+     "value": 147.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, career (official since 1994): Lavonte David, 1,716",
+   "statmuse_text": "Lavonte David has the most career combined tackles for the Buccaneers, with 1,716 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Lavonte David"
+   ],
+   "value": 1716,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Lavonte David"
+     ],
+     "value": 1577.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Lavonte David",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 1716.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Lavonte David player page, regular-season stats (footballdb.com/players/lavonte-david-davidla01)",
+     "player": "Lavonte David",
+     "value": 1716.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, game (official since 1994): Kwon Alexander, 21 (2016-12-18, vs Cowboys)",
+   "statmuse_text": "Kwon Alexander has the most combined tackles for the Buccaneers in a game, with 21 tackles against the Cowboys on December 18, 2016.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Kwon Alexander"
+   ],
+   "value": 21,
+   "dates": [
+    "2016-12-18"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Kwon Alexander"
+     ],
+     "value": 21.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most forced fumbles, career (official since 1994): Lavonte David, 33",
+   "statmuse_text": "Lavonte David has the most career forced fumbles for the Buccaneers, with 33 forced fumbles.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season career totals 1999–2026)"
+   ],
+   "holders": [
+    "Lavonte David"
+   ],
+   "value": 33,
+   "notes": [
+    "Forced fumbles became an official NFL statistic in 1994."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Lavonte David"
+     ],
+     "value": 33.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing yards, playoffs: Tom Brady, 2,012",
+   "statmuse_text": "Tom Brady has the most career passing yards for the Buccaneers in the playoffs, with 2,012 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Tom Brady"
+   ],
+   "value": 2012,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Tom Brady"
+     ],
+     "value": 2012.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most forced fumbles, season (official since 1994): Stylez G. White, 7 (2007) (rookie season)",
+   "statmuse_text": "Stylez G. White has the most forced fumbles for the Buccaneers in his rookie season in 2007, with 7 forced fumbles.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Stylez G. White"
+   ],
+   "value": 7,
+   "season": [
+    "2007"
+   ],
+   "notes": [
+    "Forced fumbles became an official NFL statistic in 1994."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Stylez White"
+     ],
+     "value": 7.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing touchdowns, playoffs: Tom Brady, 15",
+   "statmuse_text": "Tom Brady has the most career passing touchdowns for the Buccaneers in the playoffs, with 15 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Tom Brady"
+   ],
+   "value": 15,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Tom Brady"
+     ],
+     "value": 15.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing yards, playoff game: Tom Brady, 381 (2021-01-09, vs Washington Football Team)",
+   "statmuse_text": "Tom Brady has the most passing yards for the Buccaneers in a playoff game, with 381 yards in the 2020 NFC Wild Card game against the Washington Football Team on January 9, 2021.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff games 1999–2026)"
+   ],
+   "holders": [
+    "Tom Brady"
+   ],
+   "value": 381,
+   "dates": [
+    "2021-01-09"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Tom Brady"
+     ],
+     "value": 381.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most solo tackles, season (official since 1994): Lavonte David, 112 (2012) (rookie season)",
+   "statmuse_text": "Lavonte David has the most tackles for the Buccaneers in his rookie season in 2012, with 112 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Lavonte David"
+   ],
+   "value": 112,
+   "season": [
+    "2012"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Derrick Brooks"
+     ],
+     "value": 103.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Lavonte David",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 112.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Lavonte David player page, regular-season stats (footballdb.com/players/lavonte-david-davidla01)",
+     "player": "Lavonte David",
+     "value": 112.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing touchdowns, playoffs: Mike Alstott, 7",
+   "statmuse_text": "Mike Alstott has scored the most career rushing touchdowns for the Buccaneers in the playoffs, with 7 touchdowns.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Mike Alstott"
+   ],
+   "value": 7,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Leonard Fournette",
+      "Mike Alstott"
+     ],
+     "value_1999plus": 5.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Mike Alstott",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 7.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Mike Alstott player page, postseason stats (footballdb.com/players/mike-alstott-alstomi01)",
+     "player": "Mike Alstott",
+     "value": 7.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receptions, playoffs: Mike Evans, 52",
+   "statmuse_text": "Mike Evans has made the most career catches for the Buccaneers in the playoffs, with 52 receptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Mike Evans"
+   ],
+   "value": 52,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Mike Evans"
+     ],
+     "value": 52.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving yards, playoffs: Mike Evans, 801",
+   "statmuse_text": "Mike Evans has the most career receiving yards for the Buccaneers in the playoffs, with 801.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Mike Evans"
+   ],
+   "value": 801,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Mike Evans"
+     ],
+     "value": 801.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing yards, playoffs: Leonard Fournette, 362",
+   "statmuse_text": "Leonard Fournette has rushed for the most career yards for the Buccaneers in the playoffs, with 362 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Leonard Fournette"
+   ],
+   "value": 362,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Leonard Fournette"
+     ],
+     "value": 362.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing yards, playoff game: Ricky Bell, 142 (1979-12-29, vs Eagles)",
+   "statmuse_text": "Ricky Bell has rushed for the most yards for the Buccaneers in a playoff game, with 142 yards in the 1979 NFC divisional game against the Eagles on December 29, 1979.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Ricky Bell"
+   ],
+   "value": 142,
+   "dates": [
+    "1979-12-29"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Michael Pittman"
+     ],
+     "value_1999plus": 124.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving yards, playoff game: Mike Evans, 147 (2024-01-21, vs Lions)",
+   "statmuse_text": "Mike Evans has the most receiving yards for the Buccaneers in a playoff game, with 147 in the 2023 NFC divisional game against the Lions on January 21, 2024.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff games 1999–2026)"
+   ],
+   "holders": [
+    "Mike Evans"
+   ],
+   "value": 147,
+   "dates": [
+    "2024-01-21"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Mike Evans"
+     ],
+     "value": 147.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Defense",
+   "text": "Most sacks, playoffs (official since 1982): Simeon Rice, 7",
+   "statmuse_text": "Simeon Rice has the most career sacks for the Buccaneers in the playoffs, with 7 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Simeon Rice"
+   ],
+   "value": 7,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Simeon Rice"
+     ],
+     "value": 7.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving touchdowns, playoffs: Mike Evans, 6",
+   "statmuse_text": "Mike Evans has scored the most career receiving touchdowns for the Buccaneers in the playoffs, with 6 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Mike Evans"
+   ],
+   "value": 6,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Mike Evans"
+     ],
+     "value": 6.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Defense",
+   "text": "Most interceptions, playoffs: 4 players (Sean Murphy-Bunting, Dwight Smith, Dexter Jackson, ...), 3",
+   "statmuse_text": "4 players are tied for the most career interceptions for the Buccaneers in the playoffs, with 3 interceptions. The first three are Sean Murphy-Bunting, Dwight Smith and Dexter Jackson.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "4 players",
+    "Sean Murphy-Bunting",
+    "Dwight Smith",
+    "Dexter Jackson"
+   ],
+   "value": 3,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Dexter Jackson",
+      "Dwight Smith",
+      "Sean Murphy-Bunting"
+     ],
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a passing touchdown: Josh Freeman, 15 consecutive games (2010-10-10 to 2011-09-18)",
+   "statmuse_text": "Josh Freeman has the longest streak of 1+ passing touchdowns since 1950 at 15 consecutive appearances from October 10, 2010 to September 18, 2011. The streak ended on September 25, 2011 vs Atlanta.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "Josh Freeman"
+   ],
+   "value": 15,
+   "dates": [
+    "2010-10-10",
+    "2011-09-18"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "Josh Freeman"
+     ],
+     "value": 15,
+     "span": {
+      "Josh Freeman": [
+       "2010-10-10",
+       "2011-09-18"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a rushing touchdown: Earnest Graham, 6 consecutive games (2007-11-04 to 2007-12-16)",
+   "statmuse_text": "Earnest Graham has the longest streak of 1+ rushing touchdowns since 1960 at 6 consecutive appearances from November 4, 2007 to December 16, 2007. The streak ended on December 23, 2007 at San Francisco.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "Earnest Graham"
+   ],
+   "value": 6,
+   "dates": [
+    "2007-11-04",
+    "2007-12-16"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "Earnest Graham"
+     ],
+     "value": 6,
+     "span": {
+      "Earnest Graham": [
+       "2007-11-04",
+       "2007-12-16"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with an interception: Harry Hamilton, 4 consecutive games (1988-11-06 to 1988-11-27)",
+   "statmuse_text": "Harry Hamilton has the longest streak of 1+ interceptions since 1960 at 4 consecutive appearances from November 6, 1988 to November 27, 1988. The streak ended on December 4, 1988 vs Buffalo.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Harry Hamilton"
+   ],
+   "value": 4,
+   "dates": [
+    "1988-11-06",
+    "1988-11-27"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 4,
+     "reg_holders": [
+      "Derrick Brooks"
+     ],
+     "incl_post_best": 3
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a receiving touchdown: Mike Evans, 6 consecutive games (2019-12-08 to 2020-10-08) [player missed 3 team game(s) during the streak]",
+   "statmuse_text": "Mike Evans has the longest streak of 1+ receiving touchdowns since 1960 at 6 consecutive appearances from December 8, 2019 to October 8, 2020, missing 3 team games. The streak ended on October 18, 2020 vs Green Bay.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "Mike Evans"
+   ],
+   "value": 6,
+   "dates": [
+    "2019-12-08",
+    "2020-10-08"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "Mike Evans"
+     ],
+     "value": 6,
+     "span": {
+      "Mike Evans": [
+       "2019-12-08",
+       "2020-10-08"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a sack (since 1982): Simeon Rice and Jason Pierre-Paul (tied), 6 consecutive appearances",
+   "statmuse_text": "Simeon Rice and Jason Pierre-Paul are tied for the longest observed streak of 1+ sacks since 1982 at 6 consecutive appearances.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "parse_note": "StatMuse text could not be reformatted automatically; original wording kept.",
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals.",
+    "StatMuse calls this the longest 'observed' streak; it may still be active."
+   ],
+   "cross_checks": [],
+   "text_note": "StatMuse calls this the 'longest observed streak'. Tidied wording only; numbers unchanged.",
+   "holders": [
+    "Simeon Rice",
+    "Jason Pierre-Paul"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season winning streak: 6 games (1996-12-22 to 1997-09-28)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season home winning streak (non-neutral): 8 games (1996-10-13 to 1997-09-28)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest playoff winning streak: 5 games (2021-01-09 to 2022-01-16)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season losing streak: 26 games (1976-09-12 to 1977-12-04)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Records",
+   "text": "Most points scored, season (regular season): 511 points (2021)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Records",
+   "text": "Most regular-season wins, season: 13-4 (2021)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  }
+ ]
+}

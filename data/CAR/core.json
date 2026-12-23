@@ -1,8 +1,8 @@
 {
  "meta": {
   "source": "ESPN public API (site.api.espn.com) \u2014 teams, depthcharts, roster, injuries",
-  "fetched_at_ct": "Oct 19, 2026 12:30 AM CT",
-  "fetched_at_utc": "2026-10-19T05:30:09.904108+00:00",
+  "fetched_at_ct": "Dec 23, 2026 04:19 PM CT",
+  "fetched_at_utc": "2026-12-23T22:19:13.034480+00:00",
   "season": "2026"
  },
  "depth": [
@@ -44,6 +44,14 @@
        "injuries": []
       },
       {
+       "id": "4372518",
+       "name": "Bobby Brown III",
+       "rank": null,
+       "pos": "NT",
+       "jersey": "97",
+       "injuries": []
+      },
+      {
        "id": "4687513",
        "name": "Cam Jackson",
        "rank": null,
@@ -71,25 +79,12 @@
        "injuries": []
       },
       {
-       "id": "4372518",
-       "name": "Bobby Brown III",
-       "rank": null,
-       "pos": "RDE",
-       "jersey": "97",
-       "injuries": []
-      },
-      {
        "id": "4431077",
        "name": "TeRah Edwards",
        "rank": null,
        "pos": "RDE",
        "jersey": "93",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:44Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -103,7 +98,12 @@
        "rank": null,
        "pos": "WLB",
        "jersey": "91",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T12:23Z"
+        }
+       ]
       },
       {
        "id": "3917016",
@@ -112,19 +112,6 @@
        "pos": "WLB",
        "jersey": "52",
        "injuries": []
-      },
-      {
-       "id": "4714157",
-       "name": "Thomas Incoom",
-       "rank": null,
-       "pos": "WLB",
-       "jersey": "48",
-       "injuries": [
-        {
-         "status": "Questionable",
-         "date": "2026-10-18T19:20Z"
-        }
-       ]
       },
       {
        "id": "4833355",
@@ -151,14 +138,19 @@
        "rank": null,
        "pos": "LILB",
        "jersey": "55",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Doubtful",
+         "date": "2026-12-22T12:23Z"
+        }
+       ]
       },
       {
-       "id": "4035232",
-       "name": "Tyrel Dodson",
+       "id": "4875592",
+       "name": "Jackson Kuwatch",
        "rank": null,
        "pos": "LILB",
-       "jersey": "33",
+       "jersey": "46",
        "injuries": []
       },
       {
@@ -167,12 +159,7 @@
        "rank": null,
        "pos": "LILB",
        "jersey": "54",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-08-31T23:05Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -189,11 +176,11 @@
        "injuries": []
       },
       {
-       "id": "4875592",
-       "name": "Jackson Kuwatch",
+       "id": "4035232",
+       "name": "Tyrel Dodson",
        "rank": null,
        "pos": "RILB",
-       "jersey": "46",
+       "jersey": "33",
        "injuries": []
       }
      ]
@@ -217,6 +204,14 @@
        "pos": "SLB",
        "jersey": "3",
        "injuries": []
+      },
+      {
+       "id": "4714157",
+       "name": "Thomas Incoom",
+       "rank": null,
+       "pos": "SLB",
+       "jersey": "48",
+       "injuries": []
       }
      ]
     },
@@ -225,23 +220,31 @@
      "name": "LCB",
      "athletes": [
       {
+       "id": "5151083",
+       "name": "Will Lee III",
+       "rank": null,
+       "pos": "LCB",
+       "jersey": "24",
+       "injuries": []
+      },
+      {
+       "id": "4240595",
+       "name": "Marco Wilson",
+       "rank": null,
+       "pos": "LCB",
+       "jersey": "35",
+       "injuries": []
+      },
+      {
        "id": "4244607",
        "name": "Akayleb Evans",
        "rank": null,
        "pos": "LCB",
        "jersey": "29",
-       "injuries": []
-      },
-      {
-       "id": "3917853",
-       "name": "Mike Jackson",
-       "rank": null,
-       "pos": "LCB",
-       "jersey": "2",
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-09-30T19:44Z"
+         "date": "2026-10-30T00:13Z"
         }
        ]
       }
@@ -260,11 +263,11 @@
        "injuries": []
       },
       {
-       "id": "4566384",
-       "name": "Zakee Wheatley",
+       "id": "4429110",
+       "name": "Lathan Ransom",
        "rank": null,
        "pos": "SS",
-       "jersey": "38",
+       "jersey": "22",
        "injuries": []
       }
      ]
@@ -274,6 +277,14 @@
      "name": "FS",
      "athletes": [
       {
+       "id": "4566384",
+       "name": "Zakee Wheatley",
+       "rank": null,
+       "pos": "FS",
+       "jersey": "20",
+       "injuries": []
+      },
+      {
        "id": "3116179",
        "name": "Nick Scott",
        "rank": null,
@@ -282,20 +293,17 @@
        "injuries": []
       },
       {
-       "id": "4429110",
-       "name": "Lathan Ransom",
-       "rank": null,
-       "pos": "FS",
-       "jersey": "22",
-       "injuries": []
-      },
-      {
        "id": "4035462",
        "name": "Isaiah Simmons",
        "rank": null,
        "pos": "FS",
        "jersey": "27",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-11-22T00:57Z"
+        }
+       ]
       }
      ]
     },
@@ -304,19 +312,19 @@
      "name": "RCB",
      "athletes": [
       {
-       "id": "5151083",
-       "name": "Will Lee III",
+       "id": "3917853",
+       "name": "Mike Jackson",
        "rank": null,
        "pos": "RCB",
-       "jersey": "24",
+       "jersey": "2",
        "injuries": []
       },
       {
-       "id": "4032200",
-       "name": "Robert Rochell",
+       "id": "5225251",
+       "name": "Malcolm DeWalt IV",
        "rank": null,
        "pos": "RCB",
-       "jersey": "38",
+       "jersey": "36",
        "injuries": []
       }
      ]
@@ -342,7 +350,7 @@
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-09-30T15:25Z"
+         "date": "2026-12-21T20:48Z"
         }
        ]
       }
@@ -408,35 +416,11 @@
        "injuries": []
       },
       {
-       "id": "4212909",
-       "name": "David Moore",
-       "rank": null,
-       "pos": "PR",
-       "jersey": "83",
-       "injuries": []
-      },
-      {
        "id": "4695883",
        "name": "Jalen Coker",
        "rank": null,
        "pos": "PR",
        "jersey": "18",
-       "injuries": []
-      },
-      {
-       "id": "4567096",
-       "name": "John Metchie III",
-       "rank": null,
-       "pos": "PR",
-       "jersey": "13",
-       "injuries": []
-      },
-      {
-       "id": "4241416",
-       "name": "Chuba Hubbard",
-       "rank": null,
-       "pos": "PR",
-       "jersey": "30",
        "injuries": []
       },
       {
@@ -448,7 +432,7 @@
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-10-03T20:15Z"
+         "date": "2026-12-17T17:28Z"
         }
        ]
       }
@@ -459,19 +443,19 @@
      "name": "KR",
      "athletes": [
       {
+       "id": "4709392",
+       "name": "Anthony Tyus III",
+       "rank": null,
+       "pos": "KR",
+       "jersey": "34",
+       "injuries": []
+      },
+      {
        "id": "4685350",
        "name": "Trevor Etienne",
        "rank": null,
        "pos": "KR",
        "jersey": "23",
-       "injuries": []
-      },
-      {
-       "id": "4212909",
-       "name": "David Moore",
-       "rank": null,
-       "pos": "KR",
-       "jersey": "83",
        "injuries": []
       },
       {
@@ -483,14 +467,6 @@
        "injuries": []
       },
       {
-       "id": "4241416",
-       "name": "Chuba Hubbard",
-       "rank": null,
-       "pos": "KR",
-       "jersey": "30",
-       "injuries": []
-      },
-      {
        "id": "4430034",
        "name": "Xavier Legette",
        "rank": null,
@@ -499,7 +475,7 @@
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-10-03T20:15Z"
+         "date": "2026-12-17T17:28Z"
         }
        ]
       }
@@ -537,25 +513,12 @@
        "injuries": []
       },
       {
-       "id": "4567096",
-       "name": "John Metchie III",
+       "id": "4360763",
+       "name": "Brycen Tremayne",
        "rank": null,
        "pos": "WR1",
-       "jersey": "13",
+       "jersey": "87",
        "injuries": []
-      },
-      {
-       "id": "5091739",
-       "name": "Chris Brazzell II",
-       "rank": null,
-       "pos": "WR1",
-       "jersey": "19",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-07-31T18:57Z"
-        }
-       ]
       }
      ]
     },
@@ -572,12 +535,17 @@
        "injuries": []
       },
       {
-       "id": "4212909",
-       "name": "David Moore",
+       "id": "4430034",
+       "name": "Xavier Legette",
        "rank": null,
        "pos": "WR2",
-       "jersey": "83",
-       "injuries": []
+       "jersey": "17",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-17T17:28Z"
+        }
+       ]
       }
      ]
     },
@@ -586,23 +554,23 @@
      "name": "WR3",
      "athletes": [
       {
-       "id": "4360763",
-       "name": "Brycen Tremayne",
+       "id": "4567096",
+       "name": "John Metchie III",
        "rank": null,
        "pos": "WR3",
-       "jersey": "87",
+       "jersey": "13",
        "injuries": []
       },
       {
-       "id": "4430034",
-       "name": "Xavier Legette",
+       "id": "5091739",
+       "name": "Chris Brazzell II",
        "rank": null,
        "pos": "WR3",
-       "jersey": "17",
+       "jersey": "19",
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-10-03T20:15Z"
+         "date": "2026-07-31T18:57Z"
         }
        ]
       }
@@ -629,19 +597,6 @@
        "injuries": []
       },
       {
-       "id": "4683506",
-       "name": "Albert Reese IV",
-       "rank": null,
-       "pos": "LT",
-       "jersey": "76",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:44Z"
-        }
-       ]
-      },
-      {
        "id": "4427132",
        "name": "Ikem Ekwonu",
        "rank": null,
@@ -650,7 +605,7 @@
        "injuries": [
         {
          "status": "Out",
-         "date": "2026-10-06T01:04Z"
+         "date": "2026-12-22T01:42Z"
         }
        ]
       },
@@ -663,7 +618,7 @@
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-09-01T23:48Z"
+         "date": "2026-11-25T02:01Z"
         }
        ]
       }
@@ -674,11 +629,19 @@
      "name": "LG",
      "athletes": [
       {
-       "id": "4362647",
-       "name": "Damien Lewis",
+       "id": "3917592",
+       "name": "Robert Hunt",
        "rank": null,
        "pos": "LG",
-       "jersey": "68",
+       "jersey": "50",
+       "injuries": []
+      },
+      {
+       "id": "4696902",
+       "name": "Torricelli Simpkins III",
+       "rank": null,
+       "pos": "LG",
+       "jersey": "65",
        "injuries": []
       },
       {
@@ -688,19 +651,6 @@
        "pos": "LG",
        "jersey": "67",
        "injuries": []
-      },
-      {
-       "id": "4696902",
-       "name": "Torricelli Simpkins III",
-       "rank": null,
-       "pos": "LG",
-       "jersey": "65",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:44Z"
-        }
-       ]
       }
      ]
     },
@@ -714,6 +664,14 @@
        "rank": null,
        "pos": "C",
        "jersey": "77",
+       "injuries": []
+      },
+      {
+       "id": "4696902",
+       "name": "Torricelli Simpkins III",
+       "rank": null,
+       "pos": "C",
+       "jersey": "65",
        "injuries": []
       },
       {
@@ -731,11 +689,24 @@
      "name": "RG",
      "athletes": [
       {
-       "id": "3917592",
-       "name": "Robert Hunt",
+       "id": "4362647",
+       "name": "Damien Lewis",
        "rank": null,
        "pos": "RG",
-       "jersey": "50",
+       "jersey": "68",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T20:37Z"
+        }
+       ]
+      },
+      {
+       "id": "4696902",
+       "name": "Torricelli Simpkins III",
+       "rank": null,
+       "pos": "RG",
+       "jersey": "65",
        "injuries": []
       },
       {
@@ -755,7 +726,7 @@
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-09-01T23:48Z"
+         "date": "2026-11-25T02:01Z"
         }
        ]
       }
@@ -766,25 +737,12 @@
      "name": "RT",
      "athletes": [
       {
-       "id": "2973051",
-       "name": "Taylor Moton",
-       "rank": null,
-       "pos": "RT",
-       "jersey": "72",
-       "injuries": []
-      },
-      {
        "id": "4870694",
        "name": "Monroe Freeling",
        "rank": null,
        "pos": "RT",
        "jersey": "57",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T16:35Z"
-        }
-       ]
+       "injuries": []
       },
       {
        "id": "4034962",
@@ -795,15 +753,15 @@
        "injuries": []
       },
       {
-       "id": "4683506",
-       "name": "Albert Reese IV",
+       "id": "2973051",
+       "name": "Taylor Moton",
        "rank": null,
        "pos": "RT",
-       "jersey": "76",
+       "jersey": "72",
        "injuries": [
         {
-         "status": "Out",
-         "date": "2026-10-18T15:44Z"
+         "status": "Injured Reserve",
+         "date": "2026-10-26T23:15Z"
         }
        ]
       }
@@ -835,12 +793,7 @@
        "rank": null,
        "pos": "QB",
        "jersey": "16",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T16:10Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -862,7 +815,12 @@
        "rank": null,
        "pos": "TE",
        "jersey": "88",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T20:52Z"
+        }
+       ]
       },
       {
        "id": "4683243",
@@ -873,23 +831,23 @@
        "injuries": []
       },
       {
-       "id": "4034948",
-       "name": "Feleipe Franks",
-       "rank": null,
-       "pos": "TE",
-       "jersey": "81",
-       "injuries": []
-      },
-      {
        "id": "4431588",
        "name": "Ja'Tavion Sanders",
        "rank": null,
        "pos": "TE",
        "jersey": "0",
+       "injuries": []
+      },
+      {
+       "id": "4034948",
+       "name": "Feleipe Franks",
+       "rank": null,
+       "pos": "TE",
+       "jersey": "81",
        "injuries": [
         {
-         "status": "Out",
-         "date": "2026-10-18T16:06Z"
+         "status": "Injured Reserve",
+         "date": "2026-12-20T00:55Z"
         }
        ]
       }
@@ -908,17 +866,12 @@
        "injuries": []
       },
       {
-       "id": "4239934",
-       "name": "AJ Dillon",
+       "id": "4678008",
+       "name": "Jonathon Brooks",
        "rank": null,
        "pos": "RB",
-       "jersey": "28",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:44Z"
-        }
-       ]
+       "jersey": "25",
+       "injuries": []
       },
       {
        "id": "4685350",
@@ -935,19 +888,6 @@
        "pos": "RB",
        "jersey": "34",
        "injuries": []
-      },
-      {
-       "id": "4678008",
-       "name": "Jonathon Brooks",
-       "rank": null,
-       "pos": "RB",
-       "jersey": "25",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-10-15T18:28Z"
-        }
-       ]
       }
      ]
     }
@@ -956,333 +896,133 @@
  ],
  "injuries": [
   {
-   "id": "643234",
+   "id": "654881",
    "name": "Darren Waller",
    "pos": "TE",
-   "status": "Active",
-   "date": "2026-10-19T02:57Z",
-   "shortComment": "Waller failed to catch either of his two targets in Sunday's 25-14 win over the Eagles.",
-   "longComment": "Waller dealt with a toe injury during the practice week and ended up playing behind both Tommy Tremble and Mitchell Evans in this one, as Tremble was the big producer in the box score, catching a pair of red-zone touchdowns. Waller is one of the many touchdown-or-bust fantasy options at the tight end position.",
-   "details": null
-  },
-  {
-   "id": "643183",
-   "name": "Tommy Tremble",
-   "pos": "TE",
-   "status": "Active",
-   "date": "2026-10-19T00:35Z",
-   "shortComment": "Tremble caught all four targets for 46 yards and two touchdowns in Sunday's 25-14 win over the Eagles.",
-   "longComment": "Tremble played 54 snaps to Mitchell Evans' 43 and Darren Waller's 36, and Tremble ran the most routes of the trio. His touchdowns were both of the red-zone variety, as he scored from 12 and 19 yards out. The tight end entered Sunday with 11 catches for 82 yards on 15 targets, so he's not worth chasing in fantasy ahead of next Sunday's date with the Bucs.",
-   "details": null
-  },
-  {
-   "id": "643124",
-   "name": "Jaelan Phillips",
-   "pos": "LB",
-   "status": "Active",
-   "date": "2026-10-18T19:23Z",
-   "shortComment": "Phillips (hamstring) has returned to Sunday's game against the Eagles, Kassidy Hill of the Panthers' official site reports.",
-   "longComment": "Phillips exited the first half of Sunday's game with a hamstring injury before returning in the third quarter. The weakside linebacker's replacement, Thomas Incoom (calf), exited the game shortly after Phillips and has been ruled out.",
-   "details": null
-  },
-  {
-   "id": "643123",
-   "name": "Thomas Incoom",
-   "pos": "LB",
    "status": "Questionable",
-   "date": "2026-10-18T19:20Z",
-   "shortComment": "Incoom (calf) has been ruled out for the remainder of Sunday's game against the Eagles, Kassidy Hill of the Panthers' official site reports.",
-   "longComment": "Incoom sustained a calf injury quickly after taking over for Jaelan Phillips (hamstring) during Sunday's game. The reserve linebacker will not return to the contest, but Phillips already has resumed his role as the primary weakside linebacker.",
+   "date": "2026-12-23T20:52Z",
+   "shortComment": "Carolina listed Waller (knee) as a non-participant in Wednesday's practice.",
+   "longComment": "A spectator for five consecutive practices, Waller doesn't appear to be setting himself up for a return to the lineup Sunday versus the Steelers. While Waller has been sidelined for the past two games, starting tight end Tommy Tremble has picked up more snaps and has taken on a heightened profile in the Carolina passing attack. Between those contests, Tremble recorded 11 receptions for 137 yards and three touchdowns on 14 targets.",
    "details": {
     "fantasyStatus": {
      "description": "QUESTIONABLE",
      "abbreviation": "QUESTIONABLE"
     },
-    "type": "Calf",
-    "location": "Leg",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "643059",
-   "name": "Damien Lewis",
-   "pos": "G",
-   "status": "Active",
-   "date": "2026-10-18T16:42Z",
-   "shortComment": "Lewis (elbow) is active for Sunday's game against the Eagles, Darin Gantt of the Panthers' official site reports.",
-   "longComment": "Lewis was diagnosed with a UCL tear in his elbow following the Panthers' Week 3 loss to the Browns. He was sidelined for Week 4 against the Lions, but with extra rest thanks to the Week 5 bye, Lewis has been cleared to return for Sunday's game. He'll reclaim his starting role at left guard from Corey Bullock.",
-   "details": null
-  },
-  {
-   "id": "643057",
-   "name": "Taylor Moton",
-   "pos": "OT",
-   "status": "Active",
-   "date": "2026-10-18T16:38Z",
-   "shortComment": "Moton (illness) is active for Sunday's game against the Eagles, Darin Gantt of the Panthers' official site reports.",
-   "longComment": "Moton was activated from the reserve/non-football illness list Saturday, and he's been cleared to make his 2026 debut Sunday after fully recovering from blood clots in his lungs. He figures to start at right tackle Sunday, especially with Monroe Freeling (knee) inactive.",
-   "details": null
-  },
-  {
-   "id": "643054",
-   "name": "Monroe Freeling",
-   "pos": "OT",
-   "status": "Out",
-   "date": "2026-10-18T16:35Z",
-   "shortComment": "Freeling (knee) is inactive for Sunday's game against the Eagles, Darin Gantt of the Panthers' official site reports.",
-   "longComment": "Freeling drew the doubtful tag for Week 6 due to a knee injury he sustained against the Lions in Week 4. He won't be available for Sunday's game, but Taylor Moton (illness) has been cleared to play and will serve as the Panthers' starting right tackle. Moton's next opportunity to play is Week 7 against the Buccaneers on Sunday, Oct. 25.",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
     "type": "Knee",
     "location": "Leg",
-    "detail": "Not Specified",
+    "detail": "Soreness",
     "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "returnDate": "2026-12-27"
    }
   },
   {
-   "id": "643043",
-   "name": "Tershawn Wharton",
-   "pos": "DT",
-   "status": "Active",
-   "date": "2026-10-18T16:21Z",
-   "shortComment": "Wharton (neck) is active for Sunday's game against the Eagles, Darin Gantt of the Panthers' official site reports.",
-   "longComment": "Wharton opened the regular season on the reserve/PUP list while recovering from neck surgery that he underwent in May. He was activated from the PUP list Saturday, and the seventh-year pro has been cleared to make his 2026 debut Sunday.",
-   "details": null
-  },
-  {
-   "id": "643039",
-   "name": "Trevor Etienne",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-18T16:16Z",
-   "shortComment": "Etienne (ankle) is active for Sunday's game against the Eagles, Darin Gantt of the Panthers' official site reports.",
-   "longComment": "Etienne was activated from injured reserve Saturday, and the second-year running back has been cleared to make his 2026 debut Sunday after missing the first four games of the regular season due to an ankle injury. He could operate as the Panthers' RB2 behind Chuba Hubbard, given the absences of both AJ Dillon (ankle) and Jonathon Brooks (abdomen, IR).",
-   "details": null
-  },
-  {
-   "id": "643034",
-   "name": "Haynes King",
-   "pos": "QB",
-   "status": "Out",
-   "date": "2026-10-18T16:10Z",
-   "shortComment": "King (coach's decision) is inactive but will be the emergency third quarterback against the Eagles on Sunday, Darin Gantt of the Panthers' official site reports.",
-   "longComment": "As the emergency third quarterback, King is not allowed to play Sunday unless both Bryce Young and Kenny Pickett leave the game due to injury, illness or ejection. King has yet to appear in a regular-season game in 2026.",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "643029",
-   "name": "Ja'Tavion Sanders",
-   "pos": "TE",
-   "status": "Out",
-   "date": "2026-10-18T16:06Z",
-   "shortComment": "Sanders (coach's decision) is inactive against the Eagles on Sunday, Darin Gantt of the Panthers' official site reports.",
-   "longComment": "Sanders, a fourth-round selection of the Panthers in the 2024 NFL Draft, has been a healthy scratch in every single regular-season game so far in 2026. His next chance to play is Week 7 against the Buccaneers on Sunday, Oct. 25, but it's hard to see Sanders suiting up for that contest unless a Panthers tight end is unavailable.",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045569",
-   "name": "Albert Reese IV",
-   "pos": "OT",
-   "status": "Out",
-   "date": "2026-10-18T15:44Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045571",
-   "name": "Torricelli Simpkins III",
+   "id": "-2103016",
+   "name": "Damien Lewis",
    "pos": "G",
-   "status": "Out",
-   "date": "2026-10-18T15:44Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
+   "status": "Questionable",
+   "date": "2026-12-23T20:37Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
    "details": {
     "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045561",
-   "name": "TeRah Edwards",
-   "pos": "DT",
-   "status": "Out",
-   "date": "2026-10-18T15:44Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045560",
-   "name": "AJ Dillon",
-   "pos": "RB",
-   "status": "Out",
-   "date": "2026-10-18T15:44Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
     },
     "type": "Ankle",
     "location": "Leg",
     "detail": "Not Specified",
-    "side": "Right",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "642574",
-   "name": "Jonathon Brooks",
-   "pos": "RB",
-   "status": "Injured Reserve",
-   "date": "2026-10-15T18:28Z",
-   "shortComment": "Brooks (core) was seen jogging at practice Thursday, Sheena Quick of Fox Sports Radio 1340 reports.",
-   "longComment": "Brooks appears to be making incremental progress in his recovery from core muscle surgery, though he wasn't in uniform Thursday and has yet to be cleared for participation in practice drills while he remains on injured reserve. The 2024 second-round pick has suited up for just five of a possible 38 regular-season games in his career and will miss a minimum of two additional games before he's eligible to return, though his absence could linger beyond then. Chuba Hubbard has worked as the clear lead back for the Panthers, with AJ Dillon (ankle) siphoning off less work than Brooks had been prior to getting hurt.",
-   "details": {
-    "fantasyStatus": {
-     "description": "IR",
-     "abbreviation": "IR"
-    },
-    "type": "Abdomen",
-    "location": "Torso",
-    "detail": "Surgery",
     "side": "Not Specified",
-    "returnDate": "2026-11-08"
+    "returnDate": "2026-12-27"
    }
   },
   {
-   "id": "642424",
-   "name": "Jalen Coker",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-14T20:11Z",
-   "shortComment": "Coker (quadriceps) was listed as a full participant on the Panthers' estimated injury report Wednesday, Darin Gantt of the Panthers' official site reports.",
-   "longComment": "Coker sat out Week 4 against the Lions due to a quadriceps injury that he sustained Week 3 at Cleveland, but after a Week 5 bye, he opened this week with an 'FP' listing, indicating he's put the issue behind him. Through parts of three games this season, he's displayed a strong rapport with QB Bryce Young, putting together an 18-222-2 line on 22 targets.",
-   "details": null
-  },
-  {
-   "id": "642365",
-   "name": "Cam Jackson",
-   "pos": "DT",
-   "status": "Injured Reserve",
-   "date": "2026-10-14T01:16Z",
-   "shortComment": "The Panthers placed Jackson (shoulder) on injured reserve Tuesday, Darin Gantt of the team's official site reports.",
-   "longComment": "Jackson will miss the remainder of the campaign after undergoing shoulder surgery. He was also nursing a knee injury and will now shift his focus to getting healthy for the 2027 campaign.",
-   "details": {
-    "fantasyStatus": {
-     "description": "IR",
-     "abbreviation": "IR"
-    },
-    "type": "Shoulder",
-    "location": "Arm",
-    "detail": "Surgery",
-    "side": "Not Specified",
-    "returnDate": "2027-02-15"
-   }
-  },
-  {
-   "id": "641155",
-   "name": "Devin Lloyd",
-   "pos": "LB",
-   "status": "Active",
-   "date": "2026-10-07T02:41Z",
-   "shortComment": "Lloyd recorded nine total tackles (five solo) during Sunday night's 32-26 win against Detroit.",
-   "longComment": "Lloyd was on the field for all 71 of the Panthers' defensive snaps in his return to action after missing Week 3 with a calf injury. The linebacker finished second on the team in takedowns behind cornerback Akayleb Evans (11), notching at least nine tackles for his third straight game. Lloyd has now compiled 31 total tackles (21 solo), including 1.0 sacks, and added two interceptions and a defensive touchdown over his first three regular-season contests with Carolina.",
-   "details": null
-  },
-  {
-   "id": "641153",
-   "name": "Akayleb Evans",
-   "pos": "CB",
-   "status": "Active",
-   "date": "2026-10-07T02:31Z",
-   "shortComment": "Evans recorded 11 total tackles (nine solo) and a pass defensed during Sunday night's 32-26 win over the Lions.",
-   "longComment": "Evans stepped into a starting role at cornerback after Mike Jackson (groin) and Jaycee Horn (quadriceps) were both placed on injured reserve. The 27-year-old led the team in takedowns, and he'll likely operate in a starting role again Week 6 against the Eagles.",
-   "details": null
-  },
-  {
-   "id": "641028",
+   "id": "654812",
    "name": "Brycen Tremayne",
    "pos": "WR",
    "status": "Active",
-   "date": "2026-10-06T03:00Z",
-   "shortComment": "Tremayne caught two of three passes for 32 yards during Sunday's 32-26 win over the Lions.",
-   "longComment": "Tremayne actually led all Panthers wide receivers with 69 offensive snaps, and that extra playing time was largely due to the absence of Jalen Coker (quadriceps). Even with the elevated snap count, Sunday's game was the Tetairoa McMillan show, with the second-year wideout finishing with a 14-192-2 line on 16 targets. After not seeing a target from Bryce Young in the first two games of the season, Tremayne has turned nine targets into six catches for 115 yards over the Panthers' last two contests. Carolina is on a bye for Week 5, and Tremayne's role likely will shrink against the Eagles in Week 6 if Coker is cleared to return.",
+   "date": "2026-12-23T02:41Z",
+   "shortComment": "Tremayne caught one pass for six yards on one target in Sunday's 45-20 win over the Bengals.",
+   "longComment": "With Darren Waller (knee) inactive, the Panthers used fewer three-tight-end sets, which allowed Tremayne and John Metchie to see more action on offense behind Tetairoa McMillan and Jalen Coker. Tremayne logged 23 of 72 offensive snaps as the WR4 and registered his first catch since Week 11 against the Ravens. Through 14 games this season, Tremayne has nine catches for 138 yards on 16 targets on 35 percent of the offensive snaps.",
    "details": null
   },
   {
-   "id": "641006",
-   "name": "John Metchie III",
-   "pos": "WR",
+   "id": "654811",
+   "name": "Trevor Etienne",
+   "pos": "RB",
    "status": "Active",
-   "date": "2026-10-06T02:21Z",
-   "shortComment": "Metchie caught three of five targets for 37 yards during the Panthers' 32-26 win over the Lions on Sunday.",
-   "longComment": "Metchie worked with the first-team offense during Week 4 prep while Jalen Coker was nursing a quadriceps injury, and with the latter inactive for Sunday night's game, Metchie ended the contest with the third-most targets on the Panthers behind Tetairoa McMillan (16) and tight end Darren Waller (six). Carolina will be on a bye for Week 5 before hitting the road for Week 6 against Philadelphia on Sunday, Oct. 18. That gives Coker more time to recover from his health concern, and if he's cleared to play the Eagles, then Metchie would move back to a rotational role on offense.",
+   "date": "2026-12-23T02:32Z",
+   "shortComment": "Etienne rushed one time for one yard in Sunday's 45-20 win over the Bengals.",
+   "longComment": "With Carolina blowing out Cincinnati, Etienne played four offensive snaps, his first action on offense since Week 12 against the Bucs, which was also a game the Panthers won by multiple scores. Etienne has shown very little on offense across 10 appearances this season, rushing 22 times for 43 yards and catching five passes for 33 yards on five targets. Etienne returned four kickoffs for 104 yards and one punt for 17 yards against the Bengals.",
    "details": null
   },
   {
-   "id": "640972",
+   "id": "-2102333",
+   "name": "Devin Lloyd",
+   "pos": "LB",
+   "status": "Doubtful",
+   "date": "2026-12-22T12:23Z",
+   "shortComment": "doubtful",
+   "longComment": "doubtful",
+   "details": {
+    "fantasyStatus": {
+     "description": "DOUBTFUL",
+     "abbreviation": "DOUBTFUL"
+    },
+    "type": "Groin",
+    "location": "Groin",
+    "detail": "Strain",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "-2102322",
+   "name": "Patrick Jones II",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-22T12:23Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Ankle",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "654634",
+   "name": "Mitchell Evans",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-22T03:31Z",
+   "shortComment": "Evans caught all of his three targets for 19 yards during Sunday's 45-20 win versus the Bengals.",
+   "longComment": "With veteran Darren Waller (knee) out again, Evans saw another expanded role in Week 15, and he's now caught three-plus passes in three of his last five games. With that said, Evans' role would probably shrink significantly if Waller returns to action for a Week 16 matchup against the Steelers.",
+   "details": null
+  },
+  {
+   "id": "654622",
+   "name": "Ryan Fitzgerald",
+   "pos": "PK",
+   "status": "Active",
+   "date": "2026-12-22T02:57Z",
+   "shortComment": "Fitzgerald made his only field-goal attempt and went 6-for-6 on extra-point tries during Sunday's 45-20 win over the Bengals.",
+   "longComment": "Fitzgerald was limited to just one field-goal try for the fourth straight week, nailing a 44-yard kick in the second quarter. The Panthers have averaged 37.4 points per game since Week 11, and Fitzgerald likely will be busy again in Week 16 against the Steelers.",
+   "details": null
+  },
+  {
+   "id": "654588",
    "name": "Ikem Ekwonu",
    "pos": "OT",
    "status": "Out",
-   "date": "2026-10-06T01:04Z",
-   "shortComment": "Coach Dave Canales said Monday that Ekwonu (knee) is still a considerable time away from returning to action, Mike Kaye of ESPN reports.",
-   "longComment": "Ekwonu was placed on the Panthers' reserve/PUP list prior to the start of the regular season, as he was still recovering from the ruptured patellar tendon he suffered during the Panthers' wild-card loss against the Rams last postseason, and there's no indication at this point that he's nearing a return. With rookie first-rounder Monroe Freeling now dealing with a knee issue, Stone Forsythe could be called upon to start at right tackle for the Panthers in Week 6 after their bye in Week 5.",
+   "date": "2026-12-22T01:42Z",
+   "shortComment": "Ekwonu (knee) could be activated from the reserve/PUP list for Sunday's game against the Steelers, Mike Kaye of ESPN.com reports.",
+   "longComment": "Ekwonu remains on the reserve/PUP list due to the torn patellar tendon he sustained in January. The left tackle could be designated to return for Wednesday's practice and activated ahead of Sunday's game against the Steelers as the Panthers fight for the No. 3 seed in the NFC.",
    "details": {
     "fantasyStatus": {
      "description": "PUP-R",
@@ -1292,31 +1032,213 @@
     "location": "Leg",
     "detail": "Surgery",
     "side": "Right",
-    "returnDate": "2026-11-08"
+    "returnDate": "2026-12-27"
    }
   },
   {
-   "id": "640875",
-   "name": "Ryan Fitzgerald",
-   "pos": "PK",
+   "id": "654518",
+   "name": "Jaycee Horn",
+   "pos": "CB",
+   "status": "Injured Reserve",
+   "date": "2026-12-21T20:48Z",
+   "shortComment": "Head coach Dave Canales said Monday that Horn (quadriceps) looks ready to return in Week 16, Mike Kaye of ESPN.com reports.",
+   "longComment": "The Panthers designated Horn to return from injured reserve on Dec. 16, but he was inactive in Week 15. It appears the 27-year-old is trending toward making a return in Week 16 against the Steelers if he puts in another productive and setback-free week of practice.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR-R",
+     "abbreviation": "IR-R"
+    },
+    "type": "Quadriceps",
+    "location": "Leg",
+    "detail": "Strain",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "-2101667",
+   "name": "TeRah Edwards",
+   "pos": "DT",
    "status": "Active",
-   "date": "2026-10-05T16:08Z",
-   "shortComment": "Fitzgerald connected on both of his field-goal tries and two of his four point-after attempts in Sunday's 32-26 win over the Lions.",
-   "longComment": "Though his successful field goals of 33 and 47 yards helped provide the Panthers with enough cushion in the win, Fitzgerald's misfires on extra points following touchdowns in the second and third quarters could begin to cost him some job security. His first miss struck the right upright, while his second miss wasn't particularly close after he shanked the kick wide right. Fitzgerald has now missed three of his 13 extra-point tries on the season, after going 27-for-30 on those attempts as a rookie in 2025.",
+   "date": "2026-12-21T17:05Z",
+   "shortComment": "",
+   "longComment": "",
    "details": null
   },
   {
-   "id": "640853",
+   "id": "-2101669",
+   "name": "Sam Hecht",
+   "pos": "C",
+   "status": "Active",
+   "date": "2026-12-21T17:05Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "654487",
+   "name": "Kenny Pickett",
+   "pos": "QB",
+   "status": "Active",
+   "date": "2026-12-21T15:37Z",
+   "shortComment": "Pickett took the field for the Panthers' final eight offensive snaps of Sunday's 45-20 win over the Bengals, completing his lone pass attempt for 17 yards while losing two yards on two kneeldowns.",
+   "longComment": "With the game well in hand late in the fourth quarter, Carolina kept starting quarterback Bryce Young on the bench for the rest of the contest and let Pickett direct the offense for the final two possessions. Pickett has now made four appearances on the season, all of which have come at the tail end of blowout wins or losses. Altogether, Pickett has completed four of six pass attempts for 64 yards while adding 33 yards on the ground.",
+   "details": null
+  },
+  {
+   "id": "654474",
+   "name": "Jalen Coker",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T05:18Z",
+   "shortComment": "Coker caught three of four targets for 18 yards during Sunday's 45-20 win over the Bengals.",
+   "longComment": "Coker continued his recent pattern of alternating strong and poor performances, following up his eight catches for 90 yards in Week 14 with a disappointing stat line Sunday. The wide receiver finished tied for fourth on the team in targets with John Metchie, and he has now compiled fewer than 50 receiving yards in three of the last five weeks and eight times overall in the 13 contests that he's played in this year.",
+   "details": null
+  },
+  {
+   "id": "654447",
+   "name": "Jonathon Brooks",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-21T03:38Z",
+   "shortComment": "Brooks rushed 10 times for 45 yards during Sunday's 45-20 win over the Bengals.",
+   "longComment": "Brooks was expected to see an increase in workload in Week 15, but he registered exactly 10 touches for the second straight week. The running back will continue to operate as a distant No. 2 option in the Panthers' backfield behind starter Chuba Hubbard in Week 16 against the Steelers, and as a result, Brooks will remain an unattractive fantasy option.",
+   "details": null
+  },
+  {
+   "id": "654417",
+   "name": "John Metchie III",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T02:07Z",
+   "shortComment": "Metchie caught three of four targets for 83 yards and a touchdown during Sunday's 45-20 win over the Bengals.",
+   "longComment": "Metchie put together his best performance of the year, matching his season high in catches, while his 83 receiving yards were his highest total in a game this season. The wide receiver's biggest moment of the game came in the fourth quarter when he was able to reel in a short pass from quarterback Bryce Young and take it all the way to the end zone for a 36-yard score. Metchie has now caught 22 of 33 targets for 273 yards and two touchdowns over 13 contests so far during the 2026 campaign.",
+   "details": null
+  },
+  {
+   "id": "654405",
+   "name": "Tommy Tremble",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-21T01:48Z",
+   "shortComment": "Tremble secured six of seven targets for 50 yards and a touchdown in the Panthers' 45-20 win over the Bengals on Sunday.",
+   "longComment": "Darren Waller (knee) sat out a second straight game, leaving Tremble in the lead pass-catching role at tight end once again. Tremble capitalized on the opportunity for the second time in as many weeks, making an impressively difficult five-yard touchdown grab with just two seconds remaining in the first half. Tremble led the Panthers in receptions and targets as well, and he's riding a productive three-game stretch during which he's mustered a 15-177-3 line into a Week 16 road matchup against the Steelers next Sunday.",
+   "details": null
+  },
+  {
+   "id": "654366",
+   "name": "Chuba Hubbard",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-21T00:01Z",
+   "shortComment": "Hubbard rushed 19 times for 100 yards and two touchdowns and brought in three of five targets for 10 yards in the Panthers' 45-20 win over the Bengals on Sunday.",
+   "longComment": "Hubbard got to the century mark on the ground despite the Panthers' air attack's prolific day, recording his fourth 100-yard effort in the last five games and sixth of the season overall. He also rang up multiple TDs on the ground for the fifth time in the last six games, recording his fourth and fifth scores in the last pair of contests with three- and 14-yard runs. Hubbard is up to a  career-high 1,354 rushing yards and 17 touchdowns heading into next Sunday's Week 16 road matchup against the Steelers.",
+   "details": null
+  },
+  {
+   "id": "654353",
    "name": "Bryce Young",
    "pos": "QB",
    "status": "Active",
-   "date": "2026-10-05T04:20Z",
-   "shortComment": "Young completed 29 of 41 passes for 329 yards and two touchdowns while rushing three times for three yards in Sunday's 32-26 win over the Lions.",
-   "longComment": "Young found Tetairoa McMillan for touchdown passes of 32 and 10 yards as they connected 14 times for 192 yards in the absence of Jalen Coker (quadriceps) and Xavier Legette (knee), the latter of whom is on IR. Young cooled off in the fourth quarter after leading the Panthers to a 29-19 advantage through three, but Carolina held on for its second win of the season. The 2023 first overall pick is off to a stellar start in 2026, with 1,268 passing yards and a 9:2 TD:INT through four games. Young and the Panthers will be on bye in Week 5 before facing Philadelphia in Week 6.",
+   "date": "2026-12-20T23:45Z",
+   "shortComment": "Young completed 23 of 31 passes for 340 yards with four touchdowns and no interceptions and rushed once for nine yards in the Panthers' 45-20 win over the Bengals on Sunday.",
+   "longComment": "Young set the tone for the Panthers' prolific division-clinching victory with 56- and 36-yard TD passes to Tetairoa McMillan in the first 11 minutes of the game. The 2023 first overall pick added a five-yard scoring strike to Tommy Tremble just before halftime, and he added an exclamation point to the rout with a 36-yard touchdown to John Metchie in the fourth quarter. Young has back-to-back four-TD tallies and multiple touchdown passes in five consecutive games overall heading into a Week 16 road matchup against the Steelers next Sunday.",
+   "details": null
+  },
+  {
+   "id": "654349",
+   "name": "Tetairoa McMillan",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-20T23:36Z",
+   "shortComment": "McMillan brought in five of six targets for 171 yards and two touchdowns in the Panthers' 45-20 win over the Bengals on Sunday.",
+   "longComment": "McMillan's team-high yardage total was partly fueled by his 56-yard touchdown grab less than five minutes into the game, and the second-year star added a 36-yard TD catch with just over four minutes remaining in the opening period. McMillan then posted a 44-yard reception on the first play of the second quarter, and his other two grabs went for 19 and 16 yards, making it a day replete with chunk gains. Having played an integral role in the Panthers securing their second straight NFC South crown, the 2025 first-round pick will now take a 76-1,144-8 line into a Week 16 road matchup with the Steelers next Sunday.",
+   "details": null
+  },
+  {
+   "id": "654215",
+   "name": "Haynes King",
+   "pos": "QB",
+   "status": "Active",
+   "date": "2026-12-20T17:07Z",
+   "shortComment": "King (coach's decision) is inactive but will serve as the emergency third quarterback against the Bengals, Darin Gantt of the Panthers' official site  reports.",
+   "longComment": "King will act as the emergency quarterback behind Bryce Young and backup Kenny Pickett. The 25-year-old can only enter the game if both players ahead of him exit due to injury, illness or ejection.",
+   "details": null
+  },
+  {
+   "id": "654115",
+   "name": "Feleipe Franks",
+   "pos": "TE",
+   "status": "Injured Reserve",
+   "date": "2026-12-20T00:55Z",
+   "shortComment": "The Panthers placed Franks (wrist) on injured reserve Saturday, Darin Gantt of the team's official site reports.",
+   "longComment": "Franks' placement on injured reserve means he will miss the last four games of the regular season, although he would be eligible to return for the wild-card round of the playoffs if the Panthers qualify and begin in that round. Franks' absence means more offensive snaps are available for both Mitchell Evans and Ja'Tavion Sanders, especially if Darren Waller (knee) doesn't play Sunday against the Bengals.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR",
+     "abbreviation": "IR"
+    },
+    "type": "Wrist",
+    "location": "Arm",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2027-01-16"
+   }
+  },
+  {
+   "id": "653917",
+   "name": "Derrick Brown",
+   "pos": "DT",
+   "status": "Active",
+   "date": "2026-12-18T22:17Z",
+   "shortComment": "Brown (calf) does not carry an injury designation into Sunday's game against Cincinnati.",
+   "longComment": "Brown's practice reps were limited all week due to a calf injury, but he's progressed enough in his recovery to be cleared by medical staff to play Sunday. The seventh-year pro has 44 tackles (24 solo), including 2.0 sacks, and seven pass defenses across 13 games this season.",
+   "details": null
+  },
+  {
+   "id": "653693",
+   "name": "Xavier Legette",
+   "pos": "WR",
+   "status": "Injured Reserve",
+   "date": "2026-12-17T17:28Z",
+   "shortComment": "Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site reports.",
+   "longComment": "Legette is in the midst of his second IR stint of the season, with Carolina deactivating him Dec. 2 after he struggled to bounce back from the knee injury that sidelined him from Weeks 3 through 9. The third-year wideout would have been eligible for activation beginning in Week 17, but the Panthers' decision to bring back Horn means that Legette will have to wait until the postseason to potentially play again. If the Panthers secure a playoff spot, they'll be able to designate two more players for return from IR at any point during the postseason.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR",
+     "abbreviation": "IR"
+    },
+    "type": "Knee",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2027-01-16"
+   }
+  },
+  {
+   "id": "652917",
+   "name": "Ja'Tavion Sanders",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-13T17:32Z",
+   "shortComment": "Sanders is active for Sunday's game against the Saints, Alex Zietlow of The Charlotte Observer reports.",
+   "longComment": "Sanders has been a healthy scratch for all but two of the Panthers' games in 2026. The reserve tight end now gets a chance to suit up due to the injury to Darren Waller (knee).",
    "details": null
   }
  ],
  "roster": [
+  {
+   "id": "4678008",
+   "name": "Jonathon Brooks",
+   "pos": "RB",
+   "posGroup": "offense",
+   "jersey": "25",
+   "height": "6' 0\"",
+   "weight": "207 lbs",
+   "age": 23,
+   "status": "Active",
+   "injuries": []
+  },
   {
    "id": "4576075",
    "name": "Corey Bullock",
@@ -1325,7 +1247,7 @@
    "jersey": "67",
    "height": "6' 3\"",
    "weight": "320 lbs",
-   "age": 24,
+   "age": 25,
    "status": "Active",
    "injuries": []
   },
@@ -1337,26 +1259,9 @@
    "jersey": "18",
    "height": "6' 3\"",
    "weight": "215 lbs",
-   "age": 24,
+   "age": 25,
    "status": "Active",
    "injuries": []
-  },
-  {
-   "id": "4239934",
-   "name": "AJ Dillon",
-   "pos": "RB",
-   "posGroup": "offense",
-   "jersey": "28",
-   "height": "6' 0\"",
-   "weight": "247 lbs",
-   "age": 28,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:44Z"
-    }
-   ]
   },
   {
    "id": "4685350",
@@ -1407,18 +1312,6 @@
    "injuries": []
   },
   {
-   "id": "4034948",
-   "name": "Feleipe Franks",
-   "pos": "TE",
-   "posGroup": "offense",
-   "jersey": "81",
-   "height": "6' 6\"",
-   "weight": "228 lbs",
-   "age": 28,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "4870694",
    "name": "Monroe Freeling",
    "pos": "OT",
@@ -1428,12 +1321,7 @@
    "weight": "315 lbs",
    "age": 22,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T16:35Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4874515",
@@ -1481,12 +1369,7 @@
    "weight": "212 lbs",
    "age": 25,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T16:10Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4362647",
@@ -1498,7 +1381,12 @@
    "weight": "327 lbs",
    "age": 29,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-23T20:37Z"
+    }
+   ]
   },
   {
    "id": "4685472",
@@ -1521,30 +1409,6 @@
    "height": "5' 11\"",
    "weight": "187 lbs",
    "age": 26,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4212909",
-   "name": "David Moore",
-   "pos": "WR",
-   "posGroup": "offense",
-   "jersey": "83",
-   "height": "6' 0\"",
-   "weight": "220 lbs",
-   "age": 31,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "2973051",
-   "name": "Taylor Moton",
-   "pos": "OT",
-   "posGroup": "offense",
-   "jersey": "72",
-   "height": "6' 5\"",
-   "weight": "325 lbs",
-   "age": 32,
    "status": "Active",
    "injuries": []
   },
@@ -1573,23 +1437,6 @@
    "injuries": []
   },
   {
-   "id": "4683506",
-   "name": "Albert Reese IV",
-   "pos": "OT",
-   "posGroup": "offense",
-   "jersey": "76",
-   "height": "6' 7\"",
-   "weight": "330 lbs",
-   "age": 24,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:44Z"
-    }
-   ]
-  },
-  {
    "id": "4431588",
    "name": "Ja'Tavion Sanders",
    "pos": "TE",
@@ -1599,12 +1446,7 @@
    "weight": "252 lbs",
    "age": 23,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T16:06Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4696902",
@@ -1616,12 +1458,7 @@
    "weight": "312 lbs",
    "age": 24,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:44Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4360763",
@@ -1631,7 +1468,7 @@
    "jersey": "87",
    "height": "6' 4\"",
    "weight": "212 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Active",
    "injuries": []
   },
@@ -1681,7 +1518,12 @@
    "weight": "245 lbs",
    "age": 34,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-23T20:52Z"
+    }
+   ]
   },
   {
    "id": "4685720",
@@ -1720,13 +1562,25 @@
    "injuries": []
   },
   {
+   "id": "5225251",
+   "name": "Malcolm DeWalt IV",
+   "pos": "CB",
+   "posGroup": "defense",
+   "jersey": "36",
+   "height": "6' 2\"",
+   "weight": "190 lbs",
+   "age": 24,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "4035232",
    "name": "Tyrel Dodson",
    "pos": "LB",
    "posGroup": "defense",
    "jersey": "33",
    "height": "6' 0\"",
-   "weight": "237 lbs",
+   "weight": "242 lbs",
    "age": 28,
    "status": "Active",
    "injuries": []
@@ -1740,23 +1594,6 @@
    "height": "6' 2\"",
    "weight": "305 lbs",
    "age": 25,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:44Z"
-    }
-   ]
-  },
-  {
-   "id": "4244607",
-   "name": "Akayleb Evans",
-   "pos": "CB",
-   "posGroup": "defense",
-   "jersey": "29",
-   "height": "6' 2\"",
-   "weight": "198 lbs",
-   "age": 27,
    "status": "Active",
    "injuries": []
   },
@@ -1785,6 +1622,18 @@
    "injuries": []
   },
   {
+   "id": "4360773",
+   "name": "Nick Hampton",
+   "pos": "LB",
+   "posGroup": "defense",
+   "jersey": "39",
+   "height": "6' 3\"",
+   "weight": "235 lbs",
+   "age": 26,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "4431551",
    "name": "Lee Hunter",
    "pos": "DT",
@@ -1806,12 +1655,19 @@
    "weight": "265 lbs",
    "age": 27,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Questionable",
-     "date": "2026-10-18T19:20Z"
-    }
-   ]
+   "injuries": []
+  },
+  {
+   "id": "3917853",
+   "name": "Mike Jackson",
+   "pos": "CB",
+   "posGroup": "defense",
+   "jersey": "2",
+   "height": "6' 1\"",
+   "weight": "210 lbs",
+   "age": 29,
+   "status": "Active",
+   "injuries": []
   },
   {
    "id": "4036063",
@@ -1823,7 +1679,12 @@
    "weight": "264 lbs",
    "age": 28,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T12:23Z"
+    }
+   ]
   },
   {
    "id": "4875592",
@@ -1859,6 +1720,23 @@
    "weight": "235 lbs",
    "age": 28,
    "status": "Active",
+   "injuries": [
+    {
+     "status": "Doubtful",
+     "date": "2026-12-22T12:23Z"
+    }
+   ]
+  },
+  {
+   "id": "4880613",
+   "name": "Bam Martin-Scott",
+   "pos": "LB",
+   "posGroup": "defense",
+   "jersey": "54",
+   "height": "6' 2\"",
+   "weight": "231 lbs",
+   "age": 26,
+   "status": "Active",
    "injuries": []
   },
   {
@@ -1870,18 +1748,6 @@
    "height": "6' 2\"",
    "weight": "202 lbs",
    "age": 27,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4034959",
-   "name": "Jeremiah Moon",
-   "pos": "LB",
-   "posGroup": "defense",
-   "jersey": "56",
-   "height": "6' 5\"",
-   "weight": "247 lbs",
-   "age": 28,
    "status": "Active",
    "injuries": []
   },
@@ -1922,18 +1788,6 @@
    "injuries": []
   },
   {
-   "id": "4032200",
-   "name": "Robert Rochell",
-   "pos": "CB",
-   "posGroup": "defense",
-   "jersey": "38",
-   "height": "6' 2\"",
-   "weight": "195 lbs",
-   "age": 28,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "3116179",
    "name": "Nick Scott",
    "pos": "S",
@@ -1942,18 +1796,6 @@
    "height": "5' 11\"",
    "weight": "200 lbs",
    "age": 31,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4035462",
-   "name": "Isaiah Simmons",
-   "pos": "S",
-   "posGroup": "defense",
-   "jersey": "27",
-   "height": "6' 4\"",
-   "weight": "232 lbs",
-   "age": 28,
    "status": "Active",
    "injuries": []
   },
@@ -1998,10 +1840,22 @@
    "name": "Zakee Wheatley",
    "pos": "S",
    "posGroup": "defense",
-   "jersey": "38",
+   "jersey": "20",
    "height": "6' 3\"",
    "weight": "203 lbs",
    "age": 24,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4240595",
+   "name": "Marco Wilson",
+   "pos": "CB",
+   "posGroup": "defense",
+   "jersey": "35",
+   "height": "5' 11\"",
+   "weight": "191 lbs",
+   "age": 27,
    "status": "Active",
    "injuries": []
   },
@@ -2049,29 +1903,12 @@
    "jersey": "19",
    "height": "6' 4\"",
    "weight": "198 lbs",
-   "age": 22,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-07-31T18:57Z"
-    }
-   ]
-  },
-  {
-   "id": "4678008",
-   "name": "Jonathon Brooks",
-   "pos": "RB",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "25",
-   "height": "6' 0\"",
-   "weight": "207 lbs",
    "age": 23,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-15T18:28Z"
+     "date": "2026-07-31T18:57Z"
     }
    ]
   },
@@ -2088,7 +1925,7 @@
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-09-01T23:48Z"
+     "date": "2026-11-25T02:01Z"
     }
    ]
   },
@@ -2100,12 +1937,46 @@
    "jersey": "79",
    "height": "6' 4\"",
    "weight": "320 lbs",
-   "age": 25,
+   "age": 26,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Out",
-     "date": "2026-10-06T01:04Z"
+     "date": "2026-12-22T01:42Z"
+    }
+   ]
+  },
+  {
+   "id": "4244607",
+   "name": "Akayleb Evans",
+   "pos": "CB",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "29",
+   "height": "6' 2\"",
+   "weight": "198 lbs",
+   "age": 27,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-10-30T00:13Z"
+    }
+   ]
+  },
+  {
+   "id": "4034948",
+   "name": "Feleipe Franks",
+   "pos": "TE",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "81",
+   "height": "6' 6\"",
+   "weight": "228 lbs",
+   "age": 28,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-12-20T00:55Z"
     }
    ]
   },
@@ -2117,12 +1988,12 @@
    "jersey": "8",
    "height": "6' 1\"",
    "weight": "200 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-09-30T15:25Z"
+     "date": "2026-12-21T20:48Z"
     }
    ]
   },
@@ -2144,23 +2015,6 @@
    ]
   },
   {
-   "id": "3917853",
-   "name": "Mike Jackson",
-   "pos": "CB",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "2",
-   "height": "6' 1\"",
-   "weight": "210 lbs",
-   "age": 29,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-09-30T19:44Z"
-    }
-   ]
-  },
-  {
    "id": "4430034",
    "name": "Xavier Legette",
    "pos": "WR",
@@ -2173,24 +2027,24 @@
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-03T20:15Z"
+     "date": "2026-12-17T17:28Z"
     }
    ]
   },
   {
-   "id": "4880613",
-   "name": "Bam Martin-Scott",
-   "pos": "LB",
+   "id": "2973051",
+   "name": "Taylor Moton",
+   "pos": "OT",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "54",
-   "height": "6' 2\"",
-   "weight": "231 lbs",
-   "age": 26,
+   "jersey": "72",
+   "height": "6' 5\"",
+   "weight": "325 lbs",
+   "age": 32,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-08-31T23:05Z"
+     "date": "2026-10-26T23:15Z"
     }
    ]
   },
@@ -2212,6 +2066,47 @@
    ]
   },
   {
+   "id": "4035462",
+   "name": "Isaiah Simmons",
+   "pos": "S",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "27",
+   "height": "6' 4\"",
+   "weight": "232 lbs",
+   "age": 28,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-11-22T00:57Z"
+    }
+   ]
+  },
+  {
+   "id": "4686911",
+   "name": "Jakorian Bennett",
+   "pos": "CB",
+   "posGroup": "practiceSquad",
+   "jersey": null,
+   "height": "5' 10\"",
+   "weight": "200 lbs",
+   "age": 26,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4431006",
+   "name": "Caelen Carson",
+   "pos": "CB",
+   "posGroup": "practiceSquad",
+   "jersey": "41",
+   "height": "6' 0\"",
+   "weight": "200 lbs",
+   "age": 24,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
    "id": "4242230",
    "name": "Saahdiq Charles",
    "pos": "G",
@@ -2224,28 +2119,21 @@
    "injuries": []
   },
   {
-   "id": "4685841",
-   "name": "Zion Childress",
-   "pos": "CB",
+   "id": "4256224",
+   "name": "Claudin Cherelus",
+   "pos": "LB",
    "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "5' 11\"",
-   "weight": "203 lbs",
-   "age": 24,
+   "jersey": "53",
+   "height": "6' 2\"",
+   "weight": "230 lbs",
+   "age": 27,
    "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4712462",
-   "name": "Keith Cooper Jr.",
-   "pos": "DT",
-   "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "6' 5\"",
-   "weight": "280 lbs",
-   "age": 23,
-   "status": "Practice Squad",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Out",
+     "date": "2026-11-19T02:04Z"
+    }
+   ]
   },
   {
    "id": "4035870",
@@ -2256,6 +2144,18 @@
    "height": "6' 6\"",
    "weight": "316 lbs",
    "age": 28,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4575115",
+   "name": "Dan Jackson",
+   "pos": "S",
+   "posGroup": "practiceSquad",
+   "jersey": "38",
+   "height": "6' 1\"",
+   "weight": "195 lbs",
+   "age": 26,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2272,6 +2172,18 @@
    "injuries": []
   },
   {
+   "id": "4212909",
+   "name": "David Moore",
+   "pos": "WR",
+   "posGroup": "practiceSquad",
+   "jersey": "83",
+   "height": "6' 0\"",
+   "weight": "220 lbs",
+   "age": 31,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
    "id": "5279357",
    "name": "Mapalo Mwansa",
    "pos": "LB",
@@ -2280,18 +2192,6 @@
    "height": "6' 2\"",
    "weight": "230 lbs",
    "age": 22,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4428125",
-   "name": "Maema Njongmeta",
-   "pos": "LB",
-   "posGroup": "practiceSquad",
-   "jersey": "45",
-   "height": "6' 0\"",
-   "weight": "230 lbs",
-   "age": 25,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2308,6 +2208,42 @@
    "injuries": []
   },
   {
+   "id": "5091835",
+   "name": "Parker Peterson",
+   "pos": "OT",
+   "posGroup": "practiceSquad",
+   "jersey": null,
+   "height": "6' 7\"",
+   "weight": "306 lbs",
+   "age": null,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4683506",
+   "name": "Albert Reese IV",
+   "pos": "OT",
+   "posGroup": "practiceSquad",
+   "jersey": "76",
+   "height": "6' 7\"",
+   "weight": "330 lbs",
+   "age": 24,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4430482",
+   "name": "Joshua Simon",
+   "pos": "TE",
+   "posGroup": "practiceSquad",
+   "jersey": null,
+   "height": "6' 4\"",
+   "weight": "240 lbs",
+   "age": 26,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
    "id": "4594449",
    "name": "DeVonta Smith",
    "pos": "CB",
@@ -2315,31 +2251,19 @@
    "jersey": "43",
    "height": "5' 11\"",
    "weight": "195 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Practice Squad",
    "injuries": []
   },
   {
-   "id": "4240573",
-   "name": "Ihmir Smith-Marsette",
-   "pos": "WR",
+   "id": "4362770",
+   "name": "Messiah Swinson",
+   "pos": "TE",
    "posGroup": "practiceSquad",
    "jersey": null,
-   "height": "6' 1\"",
-   "weight": "200 lbs",
-   "age": 27,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4431426",
-   "name": "Corey Thornton",
-   "pos": "CB",
-   "posGroup": "practiceSquad",
-   "jersey": "31",
-   "height": "6' 1\"",
-   "weight": "195 lbs",
-   "age": 25,
+   "height": "6' 7\"",
+   "weight": "259 lbs",
+   "age": 26,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2352,6 +2276,18 @@
    "height": "6' 0\"",
    "weight": "200 lbs",
    "age": 25,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4567416",
+   "name": "Ja'Markis Weston",
+   "pos": "LB",
+   "posGroup": "practiceSquad",
+   "jersey": "47",
+   "height": "6' 2\"",
+   "weight": "235 lbs",
+   "age": 26,
    "status": "Practice Squad",
    "injuries": []
   }

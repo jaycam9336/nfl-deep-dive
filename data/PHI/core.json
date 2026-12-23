@@ -1,8 +1,8 @@
 {
  "meta": {
   "source": "ESPN public API (site.api.espn.com) \u2014 teams, depthcharts, roster, injuries",
-  "fetched_at_ct": "Oct 19, 2026 12:31 AM CT",
-  "fetched_at_utc": "2026-10-19T05:31:47.369377+00:00",
+  "fetched_at_ct": "Dec 23, 2026 04:19 PM CT",
+  "fetched_at_utc": "2026-12-23T22:19:13.034480+00:00",
   "season": "2026"
  },
  "depth": [
@@ -14,19 +14,19 @@
      "name": "LDE",
      "athletes": [
       {
-       "id": "4685759",
-       "name": "Jalen Carter",
+       "id": "4569586",
+       "name": "Ty Robinson",
        "rank": null,
        "pos": "LDE",
-       "jersey": "98",
+       "jersey": "95",
        "injuries": []
       },
       {
-       "id": "4567123",
-       "name": "Byron Young",
+       "id": "4429731",
+       "name": "Gabe Hall",
        "rank": null,
        "pos": "LDE",
-       "jersey": "94",
+       "jersey": "96",
        "injuries": []
       }
      ]
@@ -36,12 +36,38 @@
      "name": "NT",
      "athletes": [
       {
-       "id": "3043133",
-       "name": "Jordan Davis",
+       "id": "4685759",
+       "name": "Jalen Carter",
        "rank": null,
        "pos": "NT",
-       "jersey": null,
+       "jersey": "98",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T00:25Z"
+        }
+       ]
+      },
+      {
+       "id": "4872850",
+       "name": "Zion Wilson",
+       "rank": null,
+       "pos": "NT",
+       "jersey": "79",
        "injuries": []
+      },
+      {
+       "id": "4567123",
+       "name": "Byron Young",
+       "rank": null,
+       "pos": "NT",
+       "jersey": "94",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-23T19:11Z"
+        }
+       ]
       }
      ]
     },
@@ -56,14 +82,6 @@
        "pos": "RDE",
        "jersey": "97",
        "injuries": []
-      },
-      {
-       "id": "4569586",
-       "name": "Ty Robinson",
-       "rank": null,
-       "pos": "RDE",
-       "jersey": "95",
-       "injuries": []
       }
      ]
     },
@@ -77,41 +95,28 @@
        "rank": null,
        "pos": "WLB",
        "jersey": "3",
-       "injuries": [
-        {
-         "status": "Questionable",
-         "date": "2026-10-18T18:22Z"
-        }
-       ]
-      },
-      {
-       "id": "4257591",
-       "name": "Arnold Ebiketie",
-       "rank": null,
-       "pos": "WLB",
-       "jersey": "17",
        "injuries": []
       },
       {
-       "id": "4240585",
-       "name": "AJ Epenesa",
+       "id": "4691903",
+       "name": "Mason Reiger",
        "rank": null,
        "pos": "WLB",
-       "jersey": "57",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:49Z"
-        }
-       ]
+       "jersey": "43",
+       "injuries": []
       },
       {
-       "id": "5165139",
-       "name": "Keyshawn James-Newby",
+       "id": "3916409",
+       "name": "Jonathan Greenard",
        "rank": null,
        "pos": "WLB",
-       "jersey": "50",
-       "injuries": []
+       "jersey": "52",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-16T00:10Z"
+        }
+       ]
       }
      ]
     },
@@ -120,11 +125,11 @@
      "name": "LILB",
      "athletes": [
       {
-       "id": "3917657",
-       "name": "Zack Baun",
+       "id": "4432777",
+       "name": "Jeremiah Trotter Jr.",
        "rank": null,
        "pos": "LILB",
-       "jersey": "53",
+       "jersey": "54",
        "injuries": []
       },
       {
@@ -134,6 +139,19 @@
        "pos": "LILB",
        "jersey": "42",
        "injuries": []
+      },
+      {
+       "id": "3917657",
+       "name": "Zack Baun",
+       "rank": null,
+       "pos": "LILB",
+       "jersey": "53",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-11-22T00:14Z"
+        }
+       ]
       }
      ]
     },
@@ -150,11 +168,11 @@
        "injuries": []
       },
       {
-       "id": "4432777",
-       "name": "Jeremiah Trotter Jr.",
+       "id": "4372051",
+       "name": "Chance Campbell",
        "rank": null,
        "pos": "RILB",
-       "jersey": "54",
+       "jersey": "59",
        "injuries": []
       }
      ]
@@ -164,11 +182,27 @@
      "name": "SLB",
      "athletes": [
       {
-       "id": "3916409",
-       "name": "Jonathan Greenard",
+       "id": "4257591",
+       "name": "Arnold Ebiketie",
        "rank": null,
        "pos": "SLB",
-       "jersey": "52",
+       "jersey": "17",
+       "injuries": []
+      },
+      {
+       "id": "4240585",
+       "name": "A.J. Epenesa",
+       "rank": null,
+       "pos": "SLB",
+       "jersey": "57",
+       "injuries": []
+      },
+      {
+       "id": "5165139",
+       "name": "Keyshawn James-Newby",
+       "rank": null,
+       "pos": "SLB",
+       "jersey": "50",
        "injuries": []
       },
       {
@@ -179,8 +213,8 @@
        "jersey": "58",
        "injuries": [
         {
-         "status": "Out",
-         "date": "2026-10-18T15:33Z"
+         "status": "Injured Reserve",
+         "date": "2026-12-16T00:16Z"
         }
        ]
       }
@@ -191,33 +225,38 @@
      "name": "LCB",
      "athletes": [
       {
-       "id": "4245185",
-       "name": "Riq Woolen",
-       "rank": null,
-       "pos": "LCB",
-       "jersey": "2",
-       "injuries": []
-      },
-      {
        "id": "2971027",
        "name": "Jonathan Jones",
        "rank": null,
        "pos": "LCB",
        "jersey": "31",
-       "injuries": []
-      },
-      {
-       "id": "4686911",
-       "name": "Jakorian Bennett",
-       "rank": null,
-       "pos": "LCB",
-       "jersey": "23",
        "injuries": [
         {
-         "status": "Injured Reserve",
-         "date": "2026-10-18T03:01Z"
+         "status": "Questionable",
+         "date": "2026-12-22T00:26Z"
         }
        ]
+      },
+      {
+       "id": "4245185",
+       "name": "Riq Woolen",
+       "rank": null,
+       "pos": "LCB",
+       "jersey": "2",
+       "injuries": [
+        {
+         "status": "Out",
+         "date": "2026-12-23T21:18Z"
+        }
+       ]
+      },
+      {
+       "id": "4689651",
+       "name": "Mac McWilliams",
+       "rank": null,
+       "pos": "LCB",
+       "jersey": "22",
+       "injuries": []
       }
      ]
     },
@@ -234,24 +273,11 @@
        "injuries": []
       },
       {
-       "id": "4240456",
-       "name": "Michael Carter II",
-       "rank": null,
-       "pos": "SS",
-       "jersey": "35",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:33Z"
-        }
-       ]
-      },
-      {
        "id": "4693345",
        "name": "Cole Wisniewski",
        "rank": null,
        "pos": "SS",
-       "jersey": "21",
+       "jersey": "38",
        "injuries": []
       },
       {
@@ -282,27 +308,11 @@
        "injuries": []
       },
       {
-       "id": "4218312",
-       "name": "Kenny Moore II",
-       "rank": null,
-       "pos": "FS",
-       "jersey": "38",
-       "injuries": []
-      },
-      {
-       "id": "4682618",
-       "name": "Cooper DeJean",
-       "rank": null,
-       "pos": "FS",
-       "jersey": "33",
-       "injuries": []
-      },
-      {
        "id": "4250510",
        "name": "Andre' Sam",
        "rank": null,
        "pos": "FS",
-       "jersey": "31",
+       "jersey": "32",
        "injuries": [
         {
          "status": "Injured Reserve",
@@ -330,7 +340,12 @@
        "rank": null,
        "pos": "RCB",
        "jersey": "7",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T12:23Z"
+        }
+       ]
       }
      ]
     },
@@ -347,19 +362,19 @@
        "injuries": []
       },
       {
+       "id": "4240456",
+       "name": "Michael Carter II",
+       "rank": null,
+       "pos": "NB",
+       "jersey": "35",
+       "injuries": []
+      },
+      {
        "id": "4218312",
        "name": "Kenny Moore II",
        "rank": null,
        "pos": "NB",
-       "jersey": "38",
-       "injuries": []
-      },
-      {
-       "id": "4689651",
-       "name": "Mac McWilliams",
-       "rank": null,
-       "pos": "NB",
-       "jersey": "22",
+       "jersey": "23",
        "injuries": []
       }
      ]
@@ -446,22 +461,6 @@
        "injuries": []
       },
       {
-       "id": "4715355",
-       "name": "Darius Cooper",
-       "rank": null,
-       "pos": "KR",
-       "jersey": "80",
-       "injuries": []
-      },
-      {
-       "id": "4360238",
-       "name": "Dameon Pierce",
-       "rank": null,
-       "pos": "KR",
-       "jersey": "39",
-       "injuries": []
-      },
-      {
        "id": "4431545",
        "name": "Will Shipley",
        "rank": null,
@@ -469,8 +468,8 @@
        "jersey": "28",
        "injuries": [
         {
-         "status": "Injured Reserve",
-         "date": "2026-10-16T20:07Z"
+         "status": "Out",
+         "date": "2026-12-23T21:06Z"
         }
        ]
       },
@@ -480,10 +479,18 @@
        "rank": null,
        "pos": "KR",
        "jersey": "8",
+       "injuries": []
+      },
+      {
+       "id": "4715355",
+       "name": "Darius Cooper",
+       "rank": null,
+       "pos": "KR",
+       "jersey": "80",
        "injuries": [
         {
-         "status": "Injured Reserve",
-         "date": "2026-10-06T23:17Z"
+         "status": "Out",
+         "date": "2026-12-23T21:19Z"
         }
        ]
       }
@@ -521,53 +528,18 @@
        "injuries": []
       },
       {
-       "id": "4715355",
-       "name": "Darius Cooper",
+       "id": "4372414",
+       "name": "Elijah Moore",
        "rank": null,
        "pos": "WR1",
-       "jersey": "80",
+       "jersey": "19",
        "injuries": []
-      },
-      {
-       "id": "3926231",
-       "name": "Britain Covey",
-       "rank": null,
-       "pos": "WR1",
-       "jersey": "85",
-       "injuries": []
-      }
-     ]
-    },
-    {
-     "pos": "WR2",
-     "name": "WR2",
-     "athletes": [
-      {
-       "id": "4428850",
-       "name": "Dontayvion Wicks",
-       "rank": null,
-       "pos": "WR2",
-       "jersey": "13",
-       "injuries": []
-      },
-      {
-       "id": "4241372",
-       "name": "Hollywood Brown",
-       "rank": null,
-       "pos": "WR2",
-       "jersey": "0",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:45Z"
-        }
-       ]
       },
       {
        "id": "4686104",
        "name": "Johnny Wilson",
        "rank": null,
-       "pos": "WR2",
+       "pos": "WR1",
        "jersey": "89",
        "injuries": [
         {
@@ -579,24 +551,56 @@
      ]
     },
     {
-     "pos": "WR3",
-     "name": "WR3",
+     "pos": "WR2",
+     "name": "WR2",
      "athletes": [
       {
        "id": "4870795",
        "name": "Makai Lemon",
        "rank": null,
-       "pos": "WR3",
+       "pos": "WR2",
        "jersey": "9",
        "injuries": []
       },
       {
-       "id": "4372414",
-       "name": "Elijah Moore",
+       "id": "3926231",
+       "name": "Britain Covey",
+       "rank": null,
+       "pos": "WR2",
+       "jersey": "85",
+       "injuries": []
+      }
+     ]
+    },
+    {
+     "pos": "WR3",
+     "name": "WR3",
+     "athletes": [
+      {
+       "id": "4715355",
+       "name": "Darius Cooper",
        "rank": null,
        "pos": "WR3",
-       "jersey": "19",
-       "injuries": []
+       "jersey": "80",
+       "injuries": [
+        {
+         "status": "Out",
+         "date": "2026-12-23T21:19Z"
+        }
+       ]
+      },
+      {
+       "id": "4428850",
+       "name": "Dontayvion Wicks",
+       "rank": null,
+       "pos": "WR3",
+       "jersey": "13",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-11-21T21:09Z"
+        }
+       ]
       }
      ]
     },
@@ -613,11 +617,11 @@
        "injuries": []
       },
       {
-       "id": "3915106",
-       "name": "Fred Johnson",
+       "id": "4240015",
+       "name": "John Ojukwu",
        "rank": null,
        "pos": "LT",
-       "jersey": "74",
+       "jersey": "67",
        "injuries": []
       },
       {
@@ -627,6 +631,14 @@
        "pos": "LT",
        "jersey": "72",
        "injuries": []
+      },
+      {
+       "id": "4696203",
+       "name": "Ajani Cornelius",
+       "rank": null,
+       "pos": "LT",
+       "jersey": "74",
+       "injuries": []
       }
      ]
     },
@@ -635,25 +647,20 @@
      "name": "LG",
      "athletes": [
       {
+       "id": "4035624",
+       "name": "Landon Dickerson",
+       "rank": null,
+       "pos": "LG",
+       "jersey": "69",
+       "injuries": []
+      },
+      {
        "id": "4582836",
        "name": "Willie Lampkin",
        "rank": null,
        "pos": "LG",
        "jersey": "61",
        "injuries": []
-      },
-      {
-       "id": "4035624",
-       "name": "Landon Dickerson",
-       "rank": null,
-       "pos": "LG",
-       "jersey": "69",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-10-18T02:58Z"
-        }
-       ]
       }
      ]
     },
@@ -662,11 +669,11 @@
      "name": "C",
      "athletes": [
       {
-       "id": "4430814",
-       "name": "Jake Majors",
+       "id": "4582836",
+       "name": "Willie Lampkin",
        "rank": null,
        "pos": "C",
-       "jersey": "75",
+       "jersey": "61",
        "injuries": []
       },
       {
@@ -692,19 +699,19 @@
        "injuries": []
       },
       {
-       "id": "3915106",
-       "name": "Fred Johnson",
-       "rank": null,
-       "pos": "RG",
-       "jersey": "74",
-       "injuries": []
-      },
-      {
        "id": "4432738",
        "name": "Micah Morris",
        "rank": null,
        "pos": "RG",
        "jersey": "76",
+       "injuries": []
+      },
+      {
+       "id": "4696203",
+       "name": "Ajani Cornelius",
+       "rank": null,
+       "pos": "RG",
+       "jersey": "74",
        "injuries": []
       }
      ]
@@ -722,11 +729,11 @@
        "injuries": []
       },
       {
-       "id": "3915106",
-       "name": "Fred Johnson",
+       "id": "4240015",
+       "name": "John Ojukwu",
        "rank": null,
        "pos": "RT",
-       "jersey": "74",
+       "jersey": "67",
        "injuries": []
       },
       {
@@ -734,13 +741,8 @@
        "name": "Lane Johnson",
        "rank": null,
        "pos": "RT",
-       "jersey": "65",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:34Z"
-        }
-       ]
+       "jersey": null,
+       "injuries": []
       }
      ]
     },
@@ -765,19 +767,6 @@
        "injuries": []
       },
       {
-       "id": "4360698",
-       "name": "Joe Milton",
-       "rank": null,
-       "pos": "QB",
-       "jersey": "14",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:43Z"
-        }
-       ]
-      },
-      {
        "id": "4040715",
        "name": "Jalen Hurts",
        "rank": null,
@@ -786,7 +775,20 @@
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-10-17T20:02Z"
+         "date": "2026-12-07T22:11Z"
+        }
+       ]
+      },
+      {
+       "id": "4360698",
+       "name": "Joe Milton III",
+       "rank": null,
+       "pos": "QB",
+       "jersey": "14",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-23T21:47Z"
         }
        ]
       }
@@ -805,6 +807,14 @@
        "injuries": []
       },
       {
+       "id": "4431574",
+       "name": "Eli Stowers",
+       "rank": null,
+       "pos": "TE",
+       "jersey": "87",
+       "injuries": []
+      },
+      {
        "id": "3052096",
        "name": "Johnny Mundt",
        "rank": null,
@@ -813,38 +823,20 @@
        "injuries": []
       },
       {
-       "id": "4248557",
-       "name": "E.J. Jenkins",
-       "rank": null,
-       "pos": "TE",
-       "jersey": "84",
-       "injuries": []
-      },
-      {
        "id": "4241374",
        "name": "Grant Calcaterra",
        "rank": null,
        "pos": "TE",
        "jersey": "81",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-10-18T02:34Z"
-        }
-       ]
+       "injuries": []
       },
       {
-       "id": "4431574",
-       "name": "Eli Stowers",
+       "id": "15835",
+       "name": "Zach Ertz",
        "rank": null,
        "pos": "TE",
-       "jersey": "87",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-10-18T02:36Z"
-        }
-       ]
+       "jersey": "86",
+       "injuries": []
       }
      ]
     },
@@ -853,59 +845,12 @@
      "name": "RB",
      "athletes": [
       {
-       "id": "3929630",
-       "name": "Saquon Barkley",
-       "rank": null,
-       "pos": "RB",
-       "jersey": "26",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:33Z"
-        }
-       ]
-      },
-      {
-       "id": "4360238",
-       "name": "Dameon Pierce",
-       "rank": null,
-       "pos": "RB",
-       "jersey": "39",
-       "injuries": []
-      },
-      {
-       "id": "4714365",
-       "name": "Carson Steele",
-       "rank": null,
-       "pos": "RB",
-       "jersey": "34",
-       "injuries": [
-        {
-         "status": "Questionable",
-         "date": "2026-10-18T17:43Z"
-        }
-       ]
-      },
-      {
-       "id": "4685279",
-       "name": "Jaydon Blue",
-       "rank": null,
-       "pos": "RB",
-       "jersey": "30",
-       "injuries": []
-      },
-      {
        "id": "4429013",
        "name": "Tank Bigsby",
        "rank": null,
        "pos": "RB",
        "jersey": "8",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-10-06T23:17Z"
-        }
-       ]
+       "injuries": []
       },
       {
        "id": "4431545",
@@ -915,8 +860,29 @@
        "jersey": "28",
        "injuries": [
         {
+         "status": "Out",
+         "date": "2026-12-23T21:06Z"
+        }
+       ]
+      },
+      {
+       "id": "4239934",
+       "name": "AJ Dillon",
+       "rank": null,
+       "pos": "RB",
+       "jersey": "34",
+       "injuries": []
+      },
+      {
+       "id": "3929630",
+       "name": "Saquon Barkley",
+       "rank": null,
+       "pos": "RB",
+       "jersey": "26",
+       "injuries": [
+        {
          "status": "Injured Reserve",
-         "date": "2026-10-16T20:07Z"
+         "date": "2026-12-23T21:08Z"
         }
        ]
       }
@@ -927,171 +893,61 @@
  ],
  "injuries": [
   {
-   "id": "643231",
-   "name": "Makai Lemon",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-19T02:45Z",
-   "shortComment": "Lemon caught three of six targets for 19 yards in Sunday's 25-14 loss to the Panthers.",
-   "longComment": "The rookie wideout briefly exited Week 6 with an undisclosed injury but quickly returned and ended up running a team-high 45 routes on Tanner McKee's 49 dropbcks. It still didn't result in much production, as Lemon's six targets were a distant third on the team. The first-round wide receiver has just 18 catches for 127 yards and no touchdowns on 28 targets through six games. He can't be trusted as a fantasy starter headed into next Monday night's game against the Cowboys.",
-   "details": null
-  },
-  {
-   "id": "643209",
-   "name": "Dallas Goedert",
+   "id": "654901",
+   "name": "Eli Stowers",
    "pos": "TE",
    "status": "Active",
-   "date": "2026-10-19T01:14Z",
-   "shortComment": "Goedert caught six of eight targets for 61 yards during Sunday's 25-14 loss to the Panthers.",
-   "longComment": "Goedert was able to reel in exactly six passes for the second straight week while his eight targets were second only to DeVonta Smith (14). With Jalen Hurts (calf) on injured reserve with a superficial blood clot, Tanner McKee took over at starting quarterback Sunday, logging 45 pass attempts in the defeat. If Philadelphia remains pass-heavy moving forward, Goedert will stand to continue seeing plenty of looks.",
+   "date": "2026-12-23T21:51Z",
+   "shortComment": "Stowers (ankle) doesn't have an injury designation for Thursday's game against the Texans.",
+   "longComment": "Philadelphia listed Stowers as a limited practice participant throughout the week, but he showed enough during his time on the field to get the green light for Thursday. With top tight end Dallas Goedert (shoulder) also cleared to play following a three-game absence, Stowers could shift back into a more muted role in the Philadelphia passing game. While Goedert was out the past three weeks, Stowers posted a collective 7-55-0 receiving line on 11 targets.",
    "details": null
   },
   {
-   "id": "643143",
-   "name": "Dontayvion Wicks",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-18T20:02Z",
-   "shortComment": "Wicks (undisclosed) returned to Sunday's contest versus the Panthers, Brooks Kubena of The Athletic reports.",
-   "longComment": "Both Wicks and fellow WR Makai Lemon (undisclosed) visited the medial tent in the second half, but both of them were able to rejoin Week 6 action.",
-   "details": null
-  },
-  {
-   "id": "643090",
-   "name": "Nolan Smith Jr.",
-   "pos": "LB",
-   "status": "Questionable",
-   "date": "2026-10-18T18:22Z",
-   "shortComment": "Smith (concussion) won't return to Sunday's game against Carolina.",
-   "longComment": "Smith took a hit from Chuba Hubbard in the second quarter. He exited for an evaluation in the medical tent and was then escorted to the locker room by the training staff. With Smith ruled out for the remainder of Week 6, the Eagles will need to rely on Jonathan Greenard, Arnold Ebiketie and Keyshawn James-Newby to fill the void.",
-   "details": {
-    "fantasyStatus": {
-     "description": "QUESTIONABLE",
-     "abbreviation": "QUESTIONABLE"
-    },
-    "type": "Concussion",
-    "location": "Head",
-    "detail": "Concussion",
-    "side": "Not Specified",
-    "returnDate": "2026-10-26"
-   }
-  },
-  {
-   "id": "643077",
-   "name": "Carson Steele",
-   "pos": "RB",
-   "status": "Questionable",
-   "date": "2026-10-18T17:43Z",
-   "shortComment": "Steele is questionable to return to Sunday's game against the Panthers due to a right shoulder injury.",
-   "longComment": "Steele exited the first quarter, recording no carries and one four-yard reception before his departure. If Steele is unable to return, Jaydon Blue will be left as the only reserve option behind starting running back Dameon Pierce.",
-   "details": {
-    "fantasyStatus": {
-     "description": "QUESTIONABLE",
-     "abbreviation": "QUESTIONABLE"
-    },
-    "type": "Shoulder",
-    "location": "Arm",
-    "detail": "Not Specified",
-    "side": "Right",
-    "returnDate": "2026-10-26"
-   }
-  },
-  {
-   "id": "643051",
-   "name": "Drew Kendall",
-   "pos": "C",
-   "status": "Active",
-   "date": "2026-10-18T16:32Z",
-   "shortComment": "Kendall (knee) is active for Sunday's game against the Panthers.",
-   "longComment": "Kendall ended the week with consecutive limited practices. The center has recovered from his knee injury in time to suit up for Sunday's game.",
-   "details": null
-  },
-  {
-   "id": "643047",
-   "name": "Cole Payton",
+   "id": "654899",
+   "name": "Joe Milton III",
    "pos": "QB",
-   "status": "Active",
-   "date": "2026-10-18T16:26Z",
-   "shortComment": "Payton is active as the backup to starting quarterback Tanner McKee in Sunday's game against the Panthers.",
-   "longComment": "A rookie fifth-round pick out of North Dakota State, Payton has yet to make his NFL debut, but he's one step closer to doing so after Jalen Hurts (calf) was placed on injured reserve Saturday. Payton had slotted third or fourth on the depth chart through the first five games of the season, but he'll be dressing as the No. 2 option while McKee draws his third career NFL start. Since he's set to become a free agent after the season and may not be viewed as the Eagles' long-term plan at the backup quarterback spot, McKee could be in danger of losing his grip on the starting job if he struggles in his extended snaps while Hurts remains out indefinitely. Payton could be someone to keep an eye on if the Eagles decide to give him a look at any point, as he displayed intriguing rushing skills during his collegiate career and gained 45 yards on three carries during his limited preseason action.",
-   "details": null
-  },
-  {
-   "id": "643038",
-   "name": "Tanner McKee",
-   "pos": "QB",
-   "status": "Active",
-   "date": "2026-10-18T16:16Z",
-   "shortComment": "Eagles head coach Nick Sirianni confirmed Friday that McKee will start Sunday's game against the Panthers, NBC Sports Philadelphia reports.",
-   "longComment": "McKee is likely headed for a multi-game run as the Eagles' starter, after Jalen Hurts (calf) was ruled out for Week 6 due to a superficial blood clot before landing on injured reserve Saturday. Rookie fifth-round pick Cole Payton is active as the No. 2 quarterback for Sunday's game behind McKee, who will be making the third start of his four-year career. Unlike Hurts, the 6-foot-6, 231-pound McKee is more of a traditional pocket passer who doesn't offer much of a threat as a runner, but he's been serviceable in directing the Philadelphia offense in his limited opportunities. He's completed 54 of 88 career pass attempts (61.4 percent) for 597 yards (6.8 YPA), five touchdowns and one interception.",
-   "details": null
-  },
-  {
-   "id": "643014",
-   "name": "AJ Epenesa",
-   "pos": "DE",
-   "status": "Out",
-   "date": "2026-10-18T15:49Z",
-   "shortComment": "Epenesa (back) is inactive for Sunday's game against the Panthers.",
-   "longComment": "The decision comes as no surprise, given that Epenesa was listed as doubtful for Sunday's contest. He'll miss his first game of the season due to a back injury, and his next opportunity to play is Week 7 against the Cowboys on Monday, Oct. 26.",
+   "status": "Injured Reserve",
+   "date": "2026-12-23T21:47Z",
+   "shortComment": "The Eagles placed Milton (ankle) on injured reserve Wednesday.",
+   "longComment": "Milton's move to IR was expected, after Ian Rapoport of NFL Network reported earlier Wednesday that the high-ankle sprain the quarterback sustained in a Week 15 loss to Seattle wouldn't require surgery but would nonetheless keep him out for the final three games of the season. A mid-October pickup from the Dallas practice squad, Milton ended up starting in six straight contests for Philadelphia from Weeks 9 through 15 after Jalen Hurts (blood clots) landed on IR and after Tanner McKee struggled over his three starts. The Eagles will turn the offense back over to McKee for Thursday's game against the Texans, but Milton may have done enough during his run as starter for the Eagles to consider keeping him around in a backup role heading into 2027. Over his six appearances, Milton posted a 6:4 TD:INT and ran for 128 yards and two more scores while completing 58.3 percent of his passes and averaging 7.1 yards per attempt.",
    "details": {
     "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
+     "description": "IR",
+     "abbreviation": "IR"
     },
-    "type": "Back",
-    "location": "Torso",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-26"
+    "type": "Ankle",
+    "location": "Leg",
+    "detail": "Sprain",
+    "side": "Left",
+    "returnDate": "2027-02-15"
    }
   },
   {
-   "id": "643010",
-   "name": "Hollywood Brown",
+   "id": "654888",
+   "name": "Darius Cooper",
    "pos": "WR",
    "status": "Out",
-   "date": "2026-10-18T15:45Z",
-   "shortComment": "Brown (coach's decision) is inactive for Sunday's game against the Panthers.",
-   "longComment": "Brown missed the Eagles' last three games due to an ankle injury, but he avoided an injury designation for Week 6 after logging a full practice Friday. However, the veteran wide receiver will be a healthy scratch for Sunday's game as the Eagles go with six active wide receivers, with the position group led by a returning DeVonta Smith. Brown's next opportunity to play is Week 7 against the Cowboys on Monday, Oct. 26.",
+   "date": "2026-12-23T21:19Z",
+   "shortComment": "Cooper (knee) has been ruled out for Thursday's game against the Texans.",
+   "longComment": "Cooper will miss his second straight game after he was unable to practice in any fashion during Week 16. While Cooper was sidelined for this past Saturday's 25-17 loss to the Seahawks, Elijah Moore stepped in as the Eagles' No. 3 receiver and will likely be called upon to handle that role again Thursday.",
    "details": {
     "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
+     "description": "OUT",
+     "abbreviation": "OUT"
     },
-    "type": "Coach's Decision",
-    "location": "Other",
+    "type": "Knee",
+    "location": "Leg",
     "detail": "Not Specified",
     "side": "Not Specified",
-    "returnDate": "2026-10-26"
+    "returnDate": "2027-01-03"
    }
   },
   {
-   "id": "643006",
-   "name": "Joe Milton",
-   "pos": "QB",
+   "id": "-2103093",
+   "name": "Riq Woolen",
+   "pos": "CB",
    "status": "Out",
-   "date": "2026-10-18T15:43Z",
-   "shortComment": "Milton (coach's decision) is inactive but will serve as the Eagles' emergency third quarterback against the Panthers on Sunday.",
-   "longComment": "The Eagles signed Milton off the practice squad to the active roster Friday following the news that Jalen Hurts would be out indefinitely due to a superficial blood clot in his calf, with the latter being placed on injured reserve Saturday. The Eagles will start Tanner McKee on Sunday while rookie fifth-rounder Cole Payton serves as the backup. As the emergency QB3, Milton is prohibited from playing against Carolina unless both McKee and Payton leave the game due to injury, illness or ejection.",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-26"
-   }
-  },
-  {
-   "id": "-2045436",
-   "name": "Lane Johnson",
-   "pos": "OT",
-   "status": "Out",
-   "date": "2026-10-18T15:34Z",
+   "date": "2026-12-23T21:18Z",
    "shortComment": "out",
    "longComment": "out",
    "details": {
@@ -1099,219 +955,281 @@
      "description": "OUT",
      "abbreviation": "OUT"
     },
-    "type": "Personal",
-    "location": "Other",
-    "returnDate": "2027-02-15"
-   }
-  },
-  {
-   "id": "-2045412",
-   "name": "Jalyx Hunt",
-   "pos": "LB",
-   "status": "Out",
-   "date": "2026-10-18T15:33Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Ankle",
-    "location": "Leg",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-26"
-   }
-  },
-  {
-   "id": "-2045406",
-   "name": "Saquon Barkley",
-   "pos": "RB",
-   "status": "Out",
-   "date": "2026-10-18T15:33Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Hamstring",
-    "location": "Leg",
-    "detail": "Not Specified",
-    "side": "Right",
-    "returnDate": "2026-10-26"
-   }
-  },
-  {
-   "id": "-2045408",
-   "name": "Michael Carter II",
-   "pos": "CB",
-   "status": "Out",
-   "date": "2026-10-18T15:33Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Abdomen",
-    "location": "Torso",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-26"
-   }
-  },
-  {
-   "id": "642968",
-   "name": "Jakorian Bennett",
-   "pos": "CB",
-   "status": "Injured Reserve",
-   "date": "2026-10-18T03:01Z",
-   "shortComment": "Bennett (knee) won't come off injured reserve this weekend and has been ruled out for Sunday's Week 6 battle against Carolina.",
-   "longComment": "Bennett hasn't yet played this season after hurting his knee during training camp. However, he had his 21-day practice window opened Wednesday and upgraded to full practice participation Friday following a pair of limited sessions, so the third-year cornerback could make his season debut next Monday against Dallas.",
-   "details": {
-    "fantasyStatus": {
-     "description": "IR-R",
-     "abbreviation": "IR-R"
-    },
-    "type": "Knee",
-    "location": "Leg",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-26"
-   }
-  },
-  {
-   "id": "642967",
-   "name": "Landon Dickerson",
-   "pos": "G",
-   "status": "Injured Reserve",
-   "date": "2026-10-18T02:58Z",
-   "shortComment": "Dickerson (knee) has been downgraded to out for Sunday's game against the Panthers.",
-   "longComment": "Dickerson remains on injured reserve after he wasn't activated Saturday despite having his 21-day practice window opened earlier in the week. Willie Lampkin should make another start at left guard for the Eagles.",
-   "details": {
-    "fantasyStatus": {
-     "description": "IR-R",
-     "abbreviation": "IR-R"
-    },
-    "type": "Knee",
-    "location": "Leg",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-26"
-   }
-  },
-  {
-   "id": "642953",
-   "name": "Eli Stowers",
-   "pos": "TE",
-   "status": "Injured Reserve",
-   "date": "2026-10-18T02:36Z",
-   "shortComment": "The Eagles have downgraded Stowers (quadriceps) to out for Sunday's game against the Panthers.",
-   "longComment": "Stowers will have to wait at least another week before making his regular-season NFL debut after he had his 21-day practice window opened earlier this week. Stowers should see snaps as a catch-first tight end behind Dallas Goedert once he's ready to return to game action.",
-   "details": {
-    "fantasyStatus": {
-     "description": "IR-R",
-     "abbreviation": "IR-R"
-    },
     "type": "Quadriceps",
     "location": "Leg",
     "detail": "Not Specified",
     "side": "Not Specified",
-    "returnDate": "2026-10-26"
+    "returnDate": "2027-01-03"
    }
   },
   {
-   "id": "642952",
-   "name": "Grant Calcaterra",
-   "pos": "TE",
-   "status": "Injured Reserve",
-   "date": "2026-10-18T02:34Z",
-   "shortComment": "The Eagles downgraded Calcaterra (back) to out Saturday for Sunday's game against the Panthers.",
-   "longComment": "Calcaterra remains on injured reserve, though his 21-day practice window was opened earlier in the week. He's nearing a return, though his role is unclear behind Dallas Goedert and potentially even block-first TE Johnny Mundt.",
-   "details": {
-    "fantasyStatus": {
-     "description": "IR-R",
-     "abbreviation": "IR-R"
-    },
-    "type": "Back",
-    "location": "Torso",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-26"
-   }
+   "id": "-2103086",
+   "name": "Jihaad Campbell",
+   "pos": "LB",
+   "status": "Active",
+   "date": "2026-12-23T21:18Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
   },
   {
-   "id": "642951",
-   "name": "Jaydon Blue",
+   "id": "654887",
+   "name": "Tank Bigsby",
    "pos": "RB",
    "status": "Active",
-   "date": "2026-10-18T02:31Z",
-   "shortComment": "The Eagles signed Blue off the practice squad to the active roster Saturday.",
-   "longComment": "With Saquon Barkley (hamstring), Will Shipley (foot) and Tank Bigsby (abdomen) all injured and sidelined, Blue joins Dameon Pierce and Carson Steele as the Eagles' healthy running backs. Blue appeared in five games with Dallas as a rookie last regular season, rushing 38 times for 129 yards and a touchdown.",
+   "date": "2026-12-23T21:17Z",
+   "shortComment": "Bigsby appears on track to serve as the Eagles' lead back Thursday versus the Texans with Will Shipley (abdomen) ruled out for Week 16 and with Saquon Barkey (neck) expected to be placed on injured reserve, Adam Schefter of ESPN reports.",
+   "longComment": "Philadelphia signed A.J. Dillon off the practice squad Wednesday to bolster its depth and could also elevate or sign Carson Steele prior to Thursday's game, but Bigsby looks positioned to receive the bulk of the touches out of the backfield in Week 16. Following an IR stint of his own, Bigsby has returned to handle a light role over the past two games, and he logged just four carries while playing 15 snaps on offense in a Week 15 loss to Seattle. While the lack of formidable competition could make Bigsby an appealing fantasy option in Week 16 from a pure volume standpoint, his efficiency could suffer while running behind a lackluster offensive line, and he's also never shown much receiving ability.",
    "details": null
   },
   {
-   "id": "642920",
-   "name": "Zach Ertz",
-   "pos": "TE",
+   "id": "-2103079",
+   "name": "Drew Kendall",
+   "pos": "C",
    "status": "Active",
-   "date": "2026-10-17T21:10Z",
-   "shortComment": "Ertz is not being elevated from the practice squad for Sunday's matchup against Carolina, Zach Berman of The Athletic reports.",
-   "longComment": "After being signed to the Eagles' practice squad Sept. 22, Ertz was elevated three straight weeks and produced a 3-22-0 receiving line on eight targets. However, he's reached the maximum with the three elevations and would need to be signed to Philadelphia's active roster in order to suit up again on game day. Ertz may no longer be needed due to Dallas Goedert returning to action in Week 5. Plus, Grant Calcaterra (back) and Eli Stowers (quadriceps), both of whom are still on IR, are on the verge of being activated.",
+   "date": "2026-12-23T21:17Z",
+   "shortComment": "",
+   "longComment": "",
    "details": null
   },
   {
-   "id": "642913",
-   "name": "Jalen Hurts",
-   "pos": "QB",
+   "id": "-2103081",
+   "name": "Nolan Smith Jr.",
+   "pos": "LB",
+   "status": "Active",
+   "date": "2026-12-23T21:17Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2103077",
+   "name": "Landon Dickerson",
+   "pos": "G",
+   "status": "Active",
+   "date": "2026-12-23T21:17Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "654885",
+   "name": "Saquon Barkley",
+   "pos": "RB",
    "status": "Injured Reserve",
-   "date": "2026-10-17T20:02Z",
-   "shortComment": "The Eagles placed Hurts (calf) on injured reserve Saturday.",
-   "longComment": "After prior reports indicated that a stint on injured reserve wouldn't be necessary, Hurts will now go on IR after multiple consultations with doctors for the superficial blood clot in his calf. As a result of the transaction, Hurts will be required to miss at least four games, though the quarterback is out indefinitely and isn't a lock to be activated Week 11 when first eligible. Tanner McKee will step in as the Eagles' starting quarterback beginning with Sunday's game against the Panthers, while rookie fifth-round pick Cole Payton will elevate into the backup role.",
+   "date": "2026-12-23T21:08Z",
+   "shortComment": "The Eagles are placing Barkley (neck) on injured reserve, Adam Schefter of ESPN reports.",
+   "longComment": "Barkley suffered his third stinger of the season this past Saturday against the Seahawks, but he also dealt with hamstring and back injuries in addition to an illness along the way, limiting him to 12 appearances. He finishes his third campaign in Philadelphia with 136 touches for 634 yards from scrimmage and six rushing TDs. With Barkley headed to IR, and Will Shipley (abdomen) ruled out for Thursday's game against the Texans, Tank Bigsby is left atop the Eagles' Week 16 running back depth chart, with A.J. Dillon and Carson Steele available on the practice squad to provide the team with backfield depth.",
    "details": {
     "fantasyStatus": {
      "description": "IR",
      "abbreviation": "IR"
     },
-    "type": "Calf",
-    "location": "Leg",
-    "detail": "Not Specified",
+    "type": "Neck",
+    "location": "Head",
+    "detail": "Stinger",
     "side": "Not Specified",
-    "returnDate": "2026-11-22"
+    "returnDate": "2027-02-15"
    }
   },
   {
-   "id": "642836",
-   "name": "Jonathan Greenard",
+   "id": "654884",
+   "name": "Will Shipley",
+   "pos": "RB",
+   "status": "Out",
+   "date": "2026-12-23T21:06Z",
+   "shortComment": "Shipley (oblique) has been ruled out for Thursday's game against the Texans.",
+   "longComment": "With Adam Schefter of ESPN reporting Wednesday that Saquon Barkley (neck) is headed to IR, Shipley's looming absence leaves Tank Bigsby atop the Eagles' Week 16 running back depth chart. Additionally, the team has A.J. Dillon and Carson Steele available on the practice squad to provide backfield depth Thursday, and beyond.",
+   "details": {
+    "fantasyStatus": {
+     "description": "OUT",
+     "abbreviation": "OUT"
+    },
+    "type": "Oblique",
+    "location": "Torso",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-24"
+   }
+  },
+  {
+   "id": "654850",
+   "name": "Byron Young",
+   "pos": "DT",
+   "status": "Injured Reserve",
+   "date": "2026-12-23T19:11Z",
+   "shortComment": "Young is expected to miss the rest of the 2026 season with a pectoral injury, Jeremy Fowler of ESPN.com reports.",
+   "longComment": "Young exited in the second half of Saturday's Week 15 matchup with a pectoral injury but returned in the fourth quarter to finish the game. It appears the injury may be more severe than initially thought, as he is expected to miss the final three games of the 2026 season. The 26-year-old finishes with 41 tackles (15 solo), including 2.0 sacks in 14 games. Gabe Hall and Ty Robinson could see more reps in Young's absence.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR",
+     "abbreviation": "IR"
+    },
+    "type": "Pectoral",
+    "location": "Torso",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2027-02-15"
+   }
+  },
+  {
+   "id": "654827",
+   "name": "Cole Payton",
+   "pos": "QB",
+   "status": "Active",
+   "date": "2026-12-23T15:18Z",
+   "shortComment": "Payton is expected to serve as the Eagles' No. 2 quarterback in Thursday's game against the Texans, Dave Zangaro of NBC Sports Philadelphia reports.",
+   "longComment": "Though Philadelphia hasn't officially ruled Joe Milton out for Week 15, he's dealing with a high-ankle sprain that will prevent him from making a seventh consecutive start and could sideline him for the rest of the season. Tanner McKee will pick up the start Thursday in Milton's stead, allowing Payton to move up a rung on the depth chart. The rookie fifth-round pick has been inactive for most of the season as an emergency third option at quarterback and has made two appearances for the Eagles, seeing all of his snaps on special teams.",
+   "details": null
+  },
+  {
+   "id": "654795",
+   "name": "Zach Ertz",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-23T01:57Z",
+   "shortComment": "Ertz caught two passes for 12 yards on two targets in Saturday's 25-17 loss to the Seahawks.",
+   "longComment": "With rookie Eli Stowers playing a season-high 50 of 61 offensive snaps in the absence of Dallas Goedert (shoulder), Ertz played just four snaps as the Eagles' No. 4 tight end in terms of playing time. Ertz has no fantasy appeal outside of being a dart throw on the single-game Thursday night slate against the Texans.",
+   "details": null
+  },
+  {
+   "id": "654793",
+   "name": "Elijah Moore",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-23T01:53Z",
+   "shortComment": "Moore caught two passes for 22 yards on two targets in Saturday's 25-17 loss to the Seahawks.",
+   "longComment": "With Darius Cooper (knee) inactive, Moore played a season-high 60 percent of the offensive snaps against Seattle and recorded his eighth and ninth catches of the campaign. With Cooper still dinged up, Moore could again have an increased role Thursday night against the Texans, where he'll at least be on the radar for the single-game fantasy slate.",
+   "details": null
+  },
+  {
+   "id": "654759",
+   "name": "Jeremiah Trotter Jr.",
    "pos": "LB",
    "status": "Active",
-   "date": "2026-10-17T02:27Z",
-   "shortComment": "Greenard (ankle) does not carry an injury designation into Sunday's game against Carolina.",
-   "longComment": "Greenard logged a full practice Friday, which was enough for the veteran edge rusher to be cleared to return from a one-game absence due to an ankle injury, and it's a timely return given that Jalyx Hunt (ankle/knee) has been ruled out for Sunday's game. Greenard has one solo tackle and one forced fumble across two regular-season games.",
+   "date": "2026-12-23T00:57Z",
+   "shortComment": "Trotter (knee) upgraded to full practice participation Tuesday.",
+   "longComment": "The linebacker previously dealt with a concussion before being listed with a knee issue Monday. Now a full participant Tuesday, Trotter should be good to go for Thursday night's game against the Texans. Trotter logged all 60 defensive snaps Saturday against the Seahawks and finished with a season-best 16 tackles (11 solo) in the loss.",
    "details": null
   },
   {
-   "id": "642780",
-   "name": "Dameon Pierce",
-   "pos": "RB",
+   "id": "654726",
+   "name": "Dallas Goedert",
+   "pos": "TE",
    "status": "Active",
-   "date": "2026-10-17T00:05Z",
-   "shortComment": "Pierce will be the Eagles' starting running back against the Panthers on Sunday due to the absences of both Saquon Barkley (hamstring) and Will Shipley (foot, IR).",
-   "longComment": "Shipley was placed on injured reserve Friday, and Barkley will miss a second consecutive game due to a hamstring injury that he sustained against the Rams in Week 4. As such, Pierce will be the lead back for Sunday's contest while Carson Steele operates as the backup. Pierce turned 11 carries into 14 yards and added two catches (on five targets) for minus-2 yards in a Week 5 loss to the Jaguars. That game in London was the fifth-year pro's debut with the Eagles this season, and with another week of practice under his belt, Pierce will have the chance to produce against a Panthers defense that allows 156.5 rushing yards per game, which is second-most in the NFL, behind only the Cowboys (168.4).",
+   "date": "2026-12-23T00:05Z",
+   "shortComment": "Goedert (shoulder) was upgraded to a full participant on Tuesday's estimated injury report.",
+   "longComment": "Goedert was estimated as a limited participant Monday, and although the Eagles held a walkthrough for the second time in as many days, Goedert would have been able to take part in all drills had they actually gotten on the field. With a full listing under his belt, Goedert appears ready to return from a three-game absence. Philadelphia will release its final injury report of the week Wednesday and reveal whether or not Goedert will carry a designation into Thursday's matchup with the Texans.",
    "details": null
   },
   {
-   "id": "-2043811",
-   "name": "Tyler Steen",
-   "pos": "G",
+   "id": "654723",
+   "name": "DeVonta Smith",
+   "pos": "WR",
    "status": "Active",
-   "date": "2026-10-16T21:03Z",
+   "date": "2026-12-22T23:53Z",
+   "shortComment": "Smith (glute) was upgraded to a full participant on Tuesday's estimated injury report.",
+   "longComment": "Smith was listed as a limited participant on Monday's estimated report, and although the Eagles held a walkthrough again Tuesday, Smith would have taken a step forward had Philadelphia actually practiced. The full practice puts him on track to take the field Thursday against the Texans.",
+   "details": null
+  },
+  {
+   "id": "654665",
+   "name": "Tanner McKee",
+   "pos": "QB",
+   "status": "Active",
+   "date": "2026-12-22T14:19Z",
+   "shortComment": "Eagles head coach Nick Sirianni said Tuesday in his appearance on SportsRadio 94WIP that McKee will start at quarterback in Thursday's game versus the Texans,",
+   "longComment": "Joe Milton -- who started the last six games -- sustained what is believed to be a high-ankle sprain in Saturday's loss to the Seahawks, and with Sirianni noting that Milton is \"looking like he will be out\" Thursday, McKee will reclaim the starting spot he held from Weeks 6 through 8. Milton could miss the rest of the season, and while the Eagles could elect to give rookie Cole Payton a look under center at some point during the final two weeks, McKee will claim his fourth start of the season in Week 16.",
+   "details": null
+  },
+  {
+   "id": "-2102352",
+   "name": "Kelee Ringo",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-22T12:23Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Hamstring",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-24"
+   }
+  },
+  {
+   "id": "-2102169",
+   "name": "Jonathan Jones",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-22T00:26Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Ankle",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-24"
+   }
+  },
+  {
+   "id": "-2102162",
+   "name": "Jalen Carter",
+   "pos": "DT",
+   "status": "Questionable",
+   "date": "2026-12-22T00:25Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Neck",
+    "location": "Head",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-24"
+   }
+  },
+  {
+   "id": "-2101871",
+   "name": "Ajani Cornelius",
+   "pos": "OT",
+   "status": "Active",
+   "date": "2026-12-21T17:40Z",
    "shortComment": "",
    "longComment": "",
+   "details": null
+  },
+  {
+   "id": "654245",
+   "name": "Jake Elliott",
+   "pos": "PK",
+   "status": "Active",
+   "date": "2026-12-20T18:05Z",
+   "shortComment": "Elliott made his sole field-goal attempt and converted two PATs in the Eagles' 25-17 loss to the Seahawks on Sunday.",
+   "longComment": "Elliott knocked his only field-goal attempt through from 29 yards. The kicker moved to 15-for-16 on field-goal attempts and remains perfect at 28-for-28 on PATs over 14 games in 2026.",
+   "details": null
+  },
+  {
+   "id": "654151",
+   "name": "Makai Lemon",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-20T02:48Z",
+   "shortComment": "Lemon secured four of five targets for 64 yards in the Eagles' 25-17 loss to the Seahawks on Saturday.",
+   "longComment": "The rookie tied for the team lead in receptions and runner-up status in targets while also finishing second in receiving yards on the afternoon. Lemon also had the second-longest gain of either team's pass catchers in the form of a 29-yard grab, which helped him finish with the second-highest yardage total of his nascent career. Lemon has at least five targets in three of the last four games heading into a Week 16 home matchup against the Texans on Thursday night.",
    "details": null
   }
  ],
@@ -1328,8 +1246,8 @@
    "status": "Active",
    "injuries": [
     {
-     "status": "Out",
-     "date": "2026-10-18T15:33Z"
+     "status": "Injured Reserve",
+     "date": "2026-12-23T21:08Z"
     }
    ]
   },
@@ -1355,41 +1273,19 @@
    "weight": "215 lbs",
    "age": 24,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-10-06T23:17Z"
-    }
-   ]
-  },
-  {
-   "id": "4685279",
-   "name": "Jaydon Blue",
-   "pos": "RB",
-   "posGroup": "offense",
-   "jersey": "30",
-   "height": "5' 9\"",
-   "weight": "198 lbs",
-   "age": 22,
-   "status": "Active",
    "injuries": []
   },
   {
-   "id": "4241372",
-   "name": "Hollywood Brown",
-   "pos": "WR",
+   "id": "4241374",
+   "name": "Grant Calcaterra",
+   "pos": "TE",
    "posGroup": "offense",
-   "jersey": "0",
-   "height": "5' 9\"",
-   "weight": "170 lbs",
-   "age": 29,
+   "jersey": "81",
+   "height": "6' 4\"",
+   "weight": "240 lbs",
+   "age": 28,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:45Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4715355",
@@ -1399,6 +1295,23 @@
    "jersey": "80",
    "height": "5' 11\"",
    "weight": "210 lbs",
+   "age": 25,
+   "status": "Active",
+   "injuries": [
+    {
+     "status": "Out",
+     "date": "2026-12-23T21:19Z"
+    }
+   ]
+  },
+  {
+   "id": "4696203",
+   "name": "Ajani Cornelius",
+   "pos": "OT",
+   "posGroup": "offense",
+   "jersey": "74",
+   "height": "6' 5\"",
+   "weight": "318 lbs",
    "age": 24,
    "status": "Active",
    "injuries": []
@@ -1416,6 +1329,30 @@
    "injuries": []
   },
   {
+   "id": "4035624",
+   "name": "Landon Dickerson",
+   "pos": "G",
+   "posGroup": "offense",
+   "jersey": "69",
+   "height": "6' 6\"",
+   "weight": "332 lbs",
+   "age": 28,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4239934",
+   "name": "AJ Dillon",
+   "pos": "RB",
+   "posGroup": "offense",
+   "jersey": "34",
+   "height": "6' 0\"",
+   "weight": "247 lbs",
+   "age": 28,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "15835",
    "name": "Zach Ertz",
    "pos": "TE",
@@ -1423,7 +1360,7 @@
    "jersey": "86",
    "height": "6' 5\"",
    "weight": "250 lbs",
-   "age": 35,
+   "age": 36,
    "status": "Active",
    "injuries": []
   },
@@ -1440,47 +1377,6 @@
    "injuries": []
   },
   {
-   "id": "4248557",
-   "name": "E.J. Jenkins",
-   "pos": "TE",
-   "posGroup": "offense",
-   "jersey": "84",
-   "height": "6' 6\"",
-   "weight": "245 lbs",
-   "age": 27,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "3915106",
-   "name": "Fred Johnson",
-   "pos": "OT",
-   "posGroup": "offense",
-   "jersey": "74",
-   "height": "6' 7\"",
-   "weight": "326 lbs",
-   "age": 29,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "15797",
-   "name": "Lane Johnson",
-   "pos": "OT",
-   "posGroup": "offense",
-   "jersey": "65",
-   "height": "6' 6\"",
-   "weight": "325 lbs",
-   "age": 36,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:34Z"
-    }
-   ]
-  },
-  {
    "id": "4567802",
    "name": "Drew Kendall",
    "pos": "C",
@@ -1488,7 +1384,7 @@
    "jersey": "66",
    "height": "6' 4\"",
    "weight": "308 lbs",
-   "age": 24,
+   "age": 25,
    "status": "Active",
    "injuries": []
   },
@@ -1529,18 +1425,6 @@
    "injuries": []
   },
   {
-   "id": "4430814",
-   "name": "Jake Majors",
-   "pos": "C",
-   "posGroup": "offense",
-   "jersey": "75",
-   "height": "6' 3\"",
-   "weight": "306 lbs",
-   "age": 24,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "4685201",
    "name": "Tanner McKee",
    "pos": "QB",
@@ -1554,7 +1438,7 @@
   },
   {
    "id": "4360698",
-   "name": "Joe Milton",
+   "name": "Joe Milton III",
    "pos": "QB",
    "posGroup": "offense",
    "jersey": "14",
@@ -1564,8 +1448,8 @@
    "status": "Active",
    "injuries": [
     {
-     "status": "Out",
-     "date": "2026-10-18T15:43Z"
+     "status": "Injured Reserve",
+     "date": "2026-12-23T21:47Z"
     }
    ]
   },
@@ -1601,7 +1485,7 @@
    "jersey": "83",
    "height": "6' 4\"",
    "weight": "245 lbs",
-   "age": 31,
+   "age": 32,
    "status": "Active",
    "injuries": []
   },
@@ -1625,21 +1509,26 @@
    "jersey": "18",
    "height": "6' 2\"",
    "weight": "232 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Active",
    "injuries": []
   },
   {
-   "id": "4360238",
-   "name": "Dameon Pierce",
+   "id": "4431545",
+   "name": "Will Shipley",
    "pos": "RB",
    "posGroup": "offense",
-   "jersey": "39",
-   "height": "5' 10\"",
-   "weight": "218 lbs",
-   "age": 26,
+   "jersey": "28",
+   "height": "5' 11\"",
+   "weight": "209 lbs",
+   "age": 24,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Out",
+     "date": "2026-12-23T21:06Z"
+    }
+   ]
   },
   {
    "id": "4241478",
@@ -1649,26 +1538,9 @@
    "jersey": "6",
    "height": "6' 0\"",
    "weight": "170 lbs",
-   "age": 27,
+   "age": 28,
    "status": "Active",
    "injuries": []
-  },
-  {
-   "id": "4714365",
-   "name": "Carson Steele",
-   "pos": "RB",
-   "posGroup": "offense",
-   "jersey": "34",
-   "height": "6' 0\"",
-   "weight": "228 lbs",
-   "age": 23,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Questionable",
-     "date": "2026-10-18T17:43Z"
-    }
-   ]
   },
   {
    "id": "4362805",
@@ -1683,26 +1555,14 @@
    "injuries": []
   },
   {
-   "id": "4428850",
-   "name": "Dontayvion Wicks",
-   "pos": "WR",
+   "id": "4431574",
+   "name": "Eli Stowers",
+   "pos": "TE",
    "posGroup": "offense",
-   "jersey": "13",
-   "height": "6' 1\"",
-   "weight": "206 lbs",
-   "age": 25,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "3917657",
-   "name": "Zack Baun",
-   "pos": "LB",
-   "posGroup": "defense",
-   "jersey": "53",
-   "height": "6' 3\"",
-   "weight": "225 lbs",
-   "age": 29,
+   "jersey": "87",
+   "height": "6' 4\"",
+   "weight": "239 lbs",
+   "age": 23,
    "status": "Active",
    "injuries": []
   },
@@ -1716,12 +1576,7 @@
    "weight": "232 lbs",
    "age": 27,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Questionable",
-     "date": "2026-10-11T05:31Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4685287",
@@ -1745,7 +1600,12 @@
    "weight": "314 lbs",
    "age": 25,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T00:25Z"
+    }
+   ]
   },
   {
    "id": "4240456",
@@ -1756,23 +1616,6 @@
    "height": "5' 10\"",
    "weight": "184 lbs",
    "age": 27,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:33Z"
-    }
-   ]
-  },
-  {
-   "id": "4381558",
-   "name": "Jordan Davis",
-   "pos": "DT",
-   "posGroup": "defense",
-   "jersey": "90",
-   "height": "6' 6\"",
-   "weight": "336 lbs",
-   "age": 26,
    "status": "Active",
    "injuries": []
   },
@@ -1802,7 +1645,7 @@
   },
   {
    "id": "4240585",
-   "name": "AJ Epenesa",
+   "name": "A.J. Epenesa",
    "pos": "DE",
    "posGroup": "defense",
    "jersey": "57",
@@ -1810,12 +1653,7 @@
    "weight": "280 lbs",
    "age": 28,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:49Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "3139368",
@@ -1830,43 +1668,14 @@
    "injuries": []
   },
   {
-   "id": "3916409",
-   "name": "Jonathan Greenard",
-   "pos": "LB",
+   "id": "4429731",
+   "name": "Gabe Hall",
+   "pos": "DT",
    "posGroup": "defense",
-   "jersey": "52",
-   "height": "6' 3\"",
-   "weight": "263 lbs",
-   "age": 29,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4571162",
-   "name": "Jalyx Hunt",
-   "pos": "LB",
-   "posGroup": "defense",
-   "jersey": "58",
-   "height": "6' 3\"",
-   "weight": "252 lbs",
+   "jersey": "96",
+   "height": "6' 6\"",
+   "weight": "295 lbs",
    "age": 25,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:33Z"
-    }
-   ]
-  },
-  {
-   "id": "5165139",
-   "name": "Keyshawn James-Newby",
-   "pos": "LB",
-   "posGroup": "defense",
-   "jersey": "50",
-   "height": "6' 1\"",
-   "weight": "240 lbs",
-   "age": 24,
    "status": "Active",
    "injuries": []
   },
@@ -1880,7 +1689,12 @@
    "weight": "190 lbs",
    "age": 33,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T00:26Z"
+    }
+   ]
   },
   {
    "id": "4689651",
@@ -1890,7 +1704,7 @@
    "jersey": "22",
    "height": "5' 10\"",
    "weight": "191 lbs",
-   "age": 24,
+   "age": 25,
    "status": "Active",
    "injuries": []
   },
@@ -1923,7 +1737,7 @@
    "name": "Kenny Moore II",
    "pos": "CB",
    "posGroup": "defense",
-   "jersey": "38",
+   "jersey": "23",
    "height": "5' 9\"",
    "weight": "190 lbs",
    "age": 31,
@@ -1938,7 +1752,7 @@
    "jersey": "24",
    "height": "5' 11\"",
    "weight": "186 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Active",
    "injuries": []
   },
@@ -1955,6 +1769,18 @@
    "injuries": []
   },
   {
+   "id": "4691903",
+   "name": "Mason Reiger",
+   "pos": "LB",
+   "posGroup": "defense",
+   "jersey": "43",
+   "height": "6' 4\"",
+   "weight": "251 lbs",
+   "age": 24,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "4428992",
    "name": "Kelee Ringo",
    "pos": "CB",
@@ -1964,7 +1790,12 @@
    "weight": "207 lbs",
    "age": 24,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T12:23Z"
+    }
+   ]
   },
   {
    "id": "4569586",
@@ -1988,12 +1819,7 @@
    "weight": "238 lbs",
    "age": 25,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Questionable",
-     "date": "2026-10-18T18:22Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4432777",
@@ -2012,7 +1838,7 @@
    "name": "Cole Wisniewski",
    "pos": "S",
    "posGroup": "defense",
-   "jersey": "21",
+   "jersey": "38",
    "height": "6' 3\"",
    "weight": "219 lbs",
    "age": 24,
@@ -2029,7 +1855,12 @@
    "weight": "210 lbs",
    "age": 27,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Out",
+     "date": "2026-12-23T21:18Z"
+    }
+   ]
   },
   {
    "id": "4567123",
@@ -2039,9 +1870,14 @@
    "jersey": "94",
    "height": "6' 3\"",
    "weight": "292 lbs",
-   "age": 25,
+   "age": 26,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-12-23T19:11Z"
+    }
+   ]
   },
   {
    "id": "3050478",
@@ -2063,7 +1899,7 @@
    "jersey": "10",
    "height": "5' 11\"",
    "weight": "198 lbs",
-   "age": 28,
+   "age": 29,
    "status": "Active",
    "injuries": []
   },
@@ -2080,70 +1916,53 @@
    "injuries": []
   },
   {
-   "id": "4686911",
-   "name": "Jakorian Bennett",
-   "pos": "CB",
+   "id": "3917657",
+   "name": "Zack Baun",
+   "pos": "LB",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "23",
-   "height": "5' 10\"",
-   "weight": "200 lbs",
-   "age": 26,
+   "jersey": "53",
+   "height": "6' 3\"",
+   "weight": "225 lbs",
+   "age": 29,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-18T03:01Z"
+     "date": "2026-11-22T00:14Z"
     }
    ]
   },
   {
-   "id": "4241374",
-   "name": "Grant Calcaterra",
-   "pos": "TE",
+   "id": "3916409",
+   "name": "Jonathan Greenard",
+   "pos": "LB",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "81",
-   "height": "6' 4\"",
-   "weight": "240 lbs",
-   "age": 27,
+   "jersey": "52",
+   "height": "6' 3\"",
+   "weight": "263 lbs",
+   "age": 29,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-18T02:34Z"
+     "date": "2026-12-16T00:10Z"
     }
    ]
   },
   {
-   "id": "4259590",
-   "name": "Tariq Castro-Fields",
-   "pos": "CB",
+   "id": "4571162",
+   "name": "Jalyx Hunt",
+   "pos": "LB",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "41",
-   "height": "6' 1\"",
-   "weight": "197 lbs",
-   "age": 27,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Questionable",
-     "date": "2026-08-29T22:16Z"
-    }
-   ]
-  },
-  {
-   "id": "4035624",
-   "name": "Landon Dickerson",
-   "pos": "G",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "69",
-   "height": "6' 6\"",
-   "weight": "332 lbs",
-   "age": 28,
+   "jersey": "58",
+   "height": "6' 3\"",
+   "weight": "252 lbs",
+   "age": 25,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-18T02:58Z"
+     "date": "2026-12-16T00:16Z"
     }
    ]
   },
@@ -2160,7 +1979,7 @@
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-17T20:02Z"
+     "date": "2026-12-07T22:11Z"
     }
    ]
   },
@@ -2186,7 +2005,7 @@
    "name": "Andre' Sam",
    "pos": "S",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "31",
+   "jersey": "32",
    "height": "5' 10\"",
    "weight": "194 lbs",
    "age": 27,
@@ -2199,36 +2018,19 @@
    ]
   },
   {
-   "id": "4431545",
-   "name": "Will Shipley",
-   "pos": "RB",
+   "id": "4428850",
+   "name": "Dontayvion Wicks",
+   "pos": "WR",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "28",
-   "height": "5' 11\"",
-   "weight": "209 lbs",
-   "age": 24,
+   "jersey": "13",
+   "height": "6' 1\"",
+   "weight": "206 lbs",
+   "age": 25,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-16T20:07Z"
-    }
-   ]
-  },
-  {
-   "id": "4431574",
-   "name": "Eli Stowers",
-   "pos": "TE",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "87",
-   "height": "6' 4\"",
-   "weight": "239 lbs",
-   "age": 23,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-10-18T02:36Z"
+     "date": "2026-11-21T21:09Z"
     }
    ]
   },
@@ -2254,7 +2056,7 @@
    "name": "Kiran Amegadjie",
    "pos": "OT",
    "posGroup": "practiceSquad",
-   "jersey": null,
+   "jersey": "73",
    "height": "6' 5\"",
    "weight": "326 lbs",
    "age": 24,
@@ -2271,22 +2073,17 @@
    "weight": "306 lbs",
    "age": 22,
    "status": "Practice Squad",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-10T02:19Z"
-    }
-   ]
+   "injuries": []
   },
   {
-   "id": "4567783",
-   "name": "James Brockermeyer",
-   "pos": "C",
+   "id": "4259590",
+   "name": "Tariq Castro-Fields",
+   "pos": "CB",
    "posGroup": "practiceSquad",
-   "jersey": "64",
-   "height": "6' 3\"",
-   "weight": "295 lbs",
-   "age": 24,
+   "jersey": "41",
+   "height": "6' 1\"",
+   "weight": "197 lbs",
+   "age": 27,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2295,9 +2092,9 @@
    "name": "Dean Clark",
    "pos": "S",
    "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "6' 1\"",
-   "weight": "206 lbs",
+   "jersey": "48",
+   "height": "6' 0\"",
+   "weight": "208 lbs",
    "age": 25,
    "status": "Practice Squad",
    "injuries": []
@@ -2315,26 +2112,50 @@
    "injuries": []
   },
   {
-   "id": "4427278",
-   "name": "Xavier Gipson",
-   "pos": "WR",
+   "id": "4035666",
+   "name": "Leki Fotu",
+   "pos": "DT",
    "posGroup": "practiceSquad",
-   "jersey": "86",
-   "height": "5' 9\"",
-   "weight": "189 lbs",
-   "age": 25,
+   "jersey": "77",
+   "height": "6' 5\"",
+   "weight": "330 lbs",
+   "age": 28,
    "status": "Practice Squad",
    "injuries": []
   },
   {
-   "id": "4429731",
-   "name": "Gabe Hall",
-   "pos": "DT",
+   "id": "5165139",
+   "name": "Keyshawn James-Newby",
+   "pos": "LB",
    "posGroup": "practiceSquad",
-   "jersey": "96",
-   "height": "6' 6\"",
-   "weight": "295 lbs",
-   "age": 25,
+   "jersey": "50",
+   "height": "6' 1\"",
+   "weight": "240 lbs",
+   "age": 24,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4430814",
+   "name": "Jake Majors",
+   "pos": "C",
+   "posGroup": "practiceSquad",
+   "jersey": "75",
+   "height": "6' 3\"",
+   "weight": "306 lbs",
+   "age": 24,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4567134",
+   "name": "Evan Neal",
+   "pos": "G",
+   "posGroup": "practiceSquad",
+   "jersey": "79",
+   "height": "6' 7\"",
+   "weight": "340 lbs",
+   "age": 26,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2343,7 +2164,7 @@
    "name": "Anfernee Orji",
    "pos": "LB",
    "posGroup": "practiceSquad",
-   "jersey": null,
+   "jersey": "45",
    "height": "6' 2\"",
    "weight": "230 lbs",
    "age": 26,
@@ -2351,26 +2172,62 @@
    "injuries": []
   },
   {
-   "id": "4691903",
-   "name": "Mason Reiger",
-   "pos": "LB",
+   "id": "4428396",
+   "name": "Hayden Rucci",
+   "pos": "TE",
    "posGroup": "practiceSquad",
-   "jersey": "90",
+   "jersey": "47",
+   "height": "6' 5\"",
+   "weight": "247 lbs",
+   "age": 25,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4361426",
+   "name": "Justin Shorter",
+   "pos": "WR",
+   "posGroup": "practiceSquad",
+   "jersey": "39",
    "height": "6' 4\"",
-   "weight": "251 lbs",
+   "weight": "227 lbs",
+   "age": 26,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4613050",
+   "name": "Quentin Skinner",
+   "pos": "WR",
+   "posGroup": "practiceSquad",
+   "jersey": "84",
+   "height": "6' 5\"",
+   "weight": "195 lbs",
    "age": 24,
    "status": "Practice Squad",
    "injuries": []
   },
   {
-   "id": "4427080",
-   "name": "Xavier Truss",
-   "pos": "OT",
+   "id": "4714365",
+   "name": "Carson Steele",
+   "pos": "RB",
    "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "6' 7\"",
-   "weight": "320 lbs",
-   "age": 25,
+   "jersey": "34",
+   "height": "6' 0\"",
+   "weight": "228 lbs",
+   "age": 24,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4241995",
+   "name": "Shaun Wade",
+   "pos": "CB",
+   "posGroup": "practiceSquad",
+   "jersey": "30",
+   "height": "6' 1\"",
+   "weight": "191 lbs",
+   "age": 28,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2383,18 +2240,6 @@
    "height": "6' 4\"",
    "weight": "244 lbs",
    "age": 23,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4579554",
-   "name": "Ian Wheeler",
-   "pos": "RB",
-   "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "5' 11\"",
-   "weight": "205 lbs",
-   "age": 25,
    "status": "Practice Squad",
    "injuries": []
   },

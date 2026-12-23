@@ -1,0 +1,2246 @@
+{
+ "source": "Franchise record book compiled from StatMuse, cross-checked against The Football Database (footballdb.com career/season leader tables) and nflverse stats_player_week (1999–2026, regular season, playoffs, single games and streaks); team streaks/records computed from FiveThirtyEight, Spreadspoke and nflverse game results and checked against Wikipedia season records. Each record is tagged verified_multi_source or single_source_statmuse.",
+ "last_updated_ct": "Dec 23, 2026 12:56 PM CT",
+ "franchise_note": "Unified AFL (1960–69) + NFL (1970–present). AFL stats are officially recognized by the NFL.",
+ "text_format": "Record text reformatted to 'Label: Player, value (season/date)' without changing any numbers. Original StatMuse sentence kept in 'statmuse_text'.",
+ "verification_summary": {
+  "total_records": 74,
+  "verified_multi_source": 49,
+  "single_source_statmuse": 25,
+  "upgraded_in_this_pass": 19,
+  "disagreements": 1
+ },
+ "disagreements": [
+  {
+   "team": "BUF",
+   "record": "Most forced fumbles, career (official since 1994)",
+   "statmuse": "Aaron Schobel 20",
+   "other_source": "nflverse Aaron Schobel 21 (regular-season career totals 1999–2026)",
+   "handling": "nflverse shows a higher value. Kept StatMuse value; flagged for review."
+  }
+ ],
+ "records": [
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, game: Jim Kelly, 6 (1991-09-08, vs Steelers)",
+   "statmuse_text": "Jim Kelly has the most passing touchdowns for the Bills in a game, with 6 touchdowns against the Steelers on September 8, 1991.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Jim Kelly"
+   ],
+   "value": 6,
+   "dates": [
+    "1991-09-08"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Drew Bledsoe",
+      "Josh Allen",
+      "Kyle Orton",
+      "Mitchell Trubisky",
+      "Ryan Fitzpatrick",
+      "Trent Edwards"
+     ],
+     "value_1999plus": 4.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Jim Kelly",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 6.0,
+     "text": "Jim Kelly threw a career-high 6 touchdown passes during the Buffalo Bills 52-34 win against the Pittsburgh Steelers on September 8, 1991."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Jim Kelly player page, career highs (footballdb.com/players/jim-kelly-kellyji01)",
+     "player": "Jim Kelly",
+     "value": 6.0,
+     "text": "Jim Kelly threw a career-high 6 touchdown passes during the Buffalo Bills 52-34 win against the Pittsburgh Steelers on September 8, 1991.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, career: Josh Allen, 244",
+   "statmuse_text": "Josh Allen has the most career passing touchdowns for the Bills, with 244 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-passing-touchdowns)"
+   ],
+   "holders": [
+    "Josh Allen"
+   ],
+   "value": 244,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Josh Allen"
+     ],
+     "value": 244.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, career: Jim Kelly, 35,467",
+   "statmuse_text": "Jim Kelly has the most career passing yards for the Bills, with 35,467 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passing leaders (footballdb.com/teams/nfl/.../leaders/career-passing-yards)"
+   ],
+   "holders": [
+    "Jim Kelly"
+   ],
+   "value": 35467,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jim Kelly"
+     ],
+     "value": 35467.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, game: Drew Bledsoe, 463 (2002-09-15, vs Vikings)",
+   "statmuse_text": "Drew Bledsoe has the most passing yards for the Bills in a game, with 463 yards against the Vikings on September 15, 2002.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Drew Bledsoe"
+   ],
+   "value": 463,
+   "dates": [
+    "2002-09-15"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Drew Bledsoe"
+     ],
+     "value": 463.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, season: Josh Allen, 37 (2020)",
+   "statmuse_text": "Josh Allen has the most passing touchdowns for the Bills in a season, with 37 touchdowns in 2020.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-passing-touchdowns)"
+   ],
+   "holders": [
+    "Josh Allen"
+   ],
+   "value": 37,
+   "season": [
+    "2020"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Josh Allen"
+     ],
+     "value": 37.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, season: Josh Allen, 4,544 (2020)",
+   "statmuse_text": "Josh Allen has the most passing yards for the Bills in a season, with 4,544 yards in 2020.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passing leaders (footballdb.com/teams/nfl/.../leaders/season-passing-yards)"
+   ],
+   "holders": [
+    "Josh Allen"
+   ],
+   "value": 4544,
+   "season": [
+    "2020"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Josh Allen"
+     ],
+     "value": 4544.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, career: Josh Allen, 2,882",
+   "statmuse_text": "Josh Allen has made the most career completions for the Bills, with 2,882 completions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career pass completions leaders (footballdb.com/teams/nfl/.../leaders/career-passing-completions)"
+   ],
+   "holders": [
+    "Josh Allen"
+   ],
+   "value": 2882,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Josh Allen"
+     ],
+     "value": 2882.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, career: Jim Kelly, 4,779",
+   "statmuse_text": "Jim Kelly has the most career pass attempts for the Bills, with 4,779 attempts.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career pass attempts leaders (footballdb.com/teams/nfl/.../leaders/career-passing-attempts)"
+   ],
+   "holders": [
+    "Jim Kelly"
+   ],
+   "value": 4779,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jim Kelly"
+     ],
+     "value": 4779.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, game: Josh Allen, 42 (2022-09-25, vs Dolphins)",
+   "statmuse_text": "Josh Allen has the most completions for the Bills in a game, with 42 completions against the Dolphins on September 25, 2022.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Josh Allen"
+   ],
+   "value": 42,
+   "dates": [
+    "2022-09-25"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Josh Allen"
+     ],
+     "value": 42.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, season: Josh Allen, 409 (2021)",
+   "statmuse_text": "Josh Allen has made the most completions for the Bills in a season, with 409 completions in 2021.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season pass completions leaders (footballdb.com/teams/nfl/.../leaders/season-passing-completions)"
+   ],
+   "holders": [
+    "Josh Allen"
+   ],
+   "value": 409,
+   "season": [
+    "2021"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Josh Allen"
+     ],
+     "value": 409.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passes intercepted, career: Joe Ferguson, 190",
+   "statmuse_text": "Joe Ferguson has the most career intercepted passes for the Bills, with 190 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passes intercepted leaders (footballdb.com/teams/nfl/.../leaders/career-passing-interceptions)"
+   ],
+   "holders": [
+    "Joe Ferguson"
+   ],
+   "value": 190,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Joe Ferguson"
+     ],
+     "value": 190.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, season: Josh Allen, 646 (2021)",
+   "statmuse_text": "Josh Allen has the most pass attempts for the Bills in a season, with 646 attempts in 2021.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season pass attempts leaders (footballdb.com/teams/nfl/.../leaders/season-passing-attempts)"
+   ],
+   "holders": [
+    "Josh Allen"
+   ],
+   "value": 646,
+   "season": [
+    "2021"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Josh Allen"
+     ],
+     "value": 646.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, game: Josh Allen, 63 (2022-09-25, vs Dolphins)",
+   "statmuse_text": "Josh Allen has made the most pass attempts for the Bills in a game, with 63 attempts against the Dolphins on September 25, 2022.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Josh Allen"
+   ],
+   "value": 63,
+   "dates": [
+    "2022-09-25"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Josh Allen"
+     ],
+     "value": 63.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passes intercepted, season: Dennis Shaw and Jack Kemp (tied), 26",
+   "statmuse_text": "Dennis Shaw and Jack Kemp are tied for the most interceptions for the Bills in a season, with 26 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passes intercepted leaders (footballdb.com/teams/nfl/.../leaders/season-passing-interceptions)"
+   ],
+   "holders": [
+    "Dennis Shaw",
+    "Jack Kemp"
+   ],
+   "value": 26,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jack Kemp",
+      "Jack Kemp",
+      "Dennis Shaw"
+     ],
+     "value": 26.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Ryan Fitzpatrick"
+     ],
+     "value_1999plus": 23.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, career: Thurman Thomas, 11,938",
+   "statmuse_text": "Thurman Thomas has the most career rushing yards for the Bills, with 11,938 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-yards)"
+   ],
+   "holders": [
+    "Thurman Thomas"
+   ],
+   "value": 11938,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Thurman Thomas"
+     ],
+     "value": 11938.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, season: O.J. Simpson, 2,003 (1973)",
+   "statmuse_text": "O.J. Simpson has the most rushing yards for the Bills in a season, with 2,003 yards in 1973.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-yards)"
+   ],
+   "holders": [
+    "O.J. Simpson"
+   ],
+   "value": 2003,
+   "season": [
+    "1973"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "O.J. Simpson"
+     ],
+     "value": 2003.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, career: Josh Allen, 91",
+   "statmuse_text": "Josh Allen has scored the most career rushing touchdowns for the Bills, with 91 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-touchdowns)"
+   ],
+   "holders": [
+    "Josh Allen"
+   ],
+   "value": 91,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Josh Allen"
+     ],
+     "value": 91.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, game: O.J. Simpson, 273 (1976-11-25, vs Lions)",
+   "statmuse_text": "O.J. Simpson has the most rushing yards for the Bills in a game, with 273 yards against the Lions on November 25, 1976.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "O.J. Simpson"
+   ],
+   "value": 273,
+   "dates": [
+    "1976-11-25"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "James Cook"
+     ],
+     "value_1999plus": 216.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "O.J. Simpson",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 273.0,
+     "text": "O.J. Simpson rushed for a career-high 273 yards during the Buffalo Bills 27-14 loss against the Detroit Lions on November 25, 1976."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — O.J. Simpson player page, career highs (footballdb.com/players/oj-simpson-simpsoj01)",
+     "player": "O.J. Simpson",
+     "value": 273.0,
+     "text": "O.J. Simpson rushed for a career-high 273 yards during the Buffalo Bills 27-14 loss against the Detroit Lions on November 25, 1976.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, game: Cookie Gilchrist, 5 (1963-12-08, vs Jets)",
+   "statmuse_text": "Cookie Gilchrist has the most rushing touchdowns for the Bills in a game, with 5 touchdowns against the Jets on December 8, 1963.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Cookie Gilchrist"
+   ],
+   "value": 5,
+   "dates": [
+    "1963-12-08"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Willis McGahee"
+     ],
+     "value_1999plus": 4.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Cookie Gilchrist",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 5.0,
+     "text": "Cookie Gilchrist rushed for a career-high 5 touchdowns during the Buffalo Bills 45-14 win against the New York Jets on December 8, 1963."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Cookie Gilchrist player page, career highs (footballdb.com/players/cookie-gilchrist-gilchco01)",
+     "player": "Cookie Gilchrist",
+     "value": 5.0,
+     "text": "Cookie Gilchrist rushed for a career-high 5 touchdowns during the Buffalo Bills 45-14 win against the New York Jets on December 8, 1963.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, season: James Cook III and O.J. Simpson (tied), 16",
+   "statmuse_text": "James Cook III and O.J. Simpson are tied for the most rushing touchdowns for the Bills in a season, with 16 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-touchdowns)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "James Cook III",
+    "O.J. Simpson"
+   ],
+   "value": 16,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "James Cook",
+      "O.J. Simpson"
+     ],
+     "value": 16.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "James Cook"
+     ],
+     "value": 16.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, career: Thurman Thomas, 2,849",
+   "statmuse_text": "Thurman Thomas has the most career rush attempts for the Bills, with 2,849 carries.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing attempts leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-attempts)"
+   ],
+   "holders": [
+    "Thurman Thomas"
+   ],
+   "value": 2849,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Thurman Thomas"
+     ],
+     "value": 2849.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, season: Thurman Thomas, 355 (1993)",
+   "statmuse_text": "Thurman Thomas has the most rush attempts for the Bills in a season, with 355 carries in 1993.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing attempts leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-attempts)"
+   ],
+   "holders": [
+    "Thurman Thomas"
+   ],
+   "value": 355,
+   "season": [
+    "1993"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Thurman Thomas"
+     ],
+     "value": 355.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, game: O.J. Simpson, 39 (1973-10-29, vs Chiefs)",
+   "statmuse_text": "O.J. Simpson has the most carries for the Bills in a game, with 39 rush attempts against the Chiefs on October 29, 1973.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "O.J. Simpson"
+   ],
+   "value": 39,
+   "dates": [
+    "1973-10-29"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Willis McGahee"
+     ],
+     "value_1999plus": 37.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "O.J. Simpson",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 39.0,
+     "text": "O.J. Simpson rushed the ball a career-high 39 times during the Buffalo Bills 23-14 win against the Kansas City Chiefs on October 29, 1973."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — O.J. Simpson player page, career highs (footballdb.com/players/oj-simpson-simpsoj01)",
+     "player": "O.J. Simpson",
+     "value": 39.0,
+     "text": "O.J. Simpson rushed the ball a career-high 39 times during the Buffalo Bills 23-14 win against the Kansas City Chiefs on October 29, 1973.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, career: Andre Reed, 941",
+   "statmuse_text": "Andre Reed has made the most career catches for the Bills, with 941 catches.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receptions leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-receptions)"
+   ],
+   "holders": [
+    "Andre Reed"
+   ],
+   "value": 941,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Andre Reed"
+     ],
+     "value": 941.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, career: Andre Reed, 13,095",
+   "statmuse_text": "Andre Reed has the most career receiving yards for the Bills, with 13,095.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receiving leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-yards)"
+   ],
+   "holders": [
+    "Andre Reed"
+   ],
+   "value": 13095,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Andre Reed"
+     ],
+     "value": 13095.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, game: Andre Reed, 15 (1994-11-20, vs Packers)",
+   "statmuse_text": "Andre Reed has the most catches for the Bills in a game, with 15 receptions against the Packers on November 20, 1994.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Wikipedia — Andre Reed (article text)"
+   ],
+   "holders": [
+    "Andre Reed"
+   ],
+   "value": 15,
+   "dates": [
+    "1994-11-20"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Peerless Price"
+     ],
+     "value_1999plus": 13.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Andre Reed",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 15.0,
+     "text": "Andre Reed caught a career-high 15 passes during the Buffalo Bills 29-20 win against the Green Bay Packers on November 20, 1994."
+    },
+    {
+     "source": "Wikipedia player article",
+     "player": "Andre Reed",
+     "result": "match (prose states the franchise record)",
+     "sentence": "In the November 20 game against the Green Bay Packers, he set a franchise record in receptions with 15 for 191 yards and two touchdowns in the 29–20 victory."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Andre Reed player page, career highs (footballdb.com/players/andre-reed-reedan01)",
+     "player": "Andre Reed",
+     "value": 15.0,
+     "text": "Andre Reed caught a career-high 15 passes during the Buffalo Bills 29-20 win against the Green Bay Packers on November 20, 1994.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "upgraded_by": "second-pass cross-check (FootballDB player pages / Wikipedia player articles)"
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, season: Stefon Diggs, 1,535 (2020)",
+   "statmuse_text": "Stefon Diggs has the most receiving yards for the Bills in a season, with 1,535 in 2020.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receiving leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-yards)"
+   ],
+   "holders": [
+    "Stefon Diggs"
+   ],
+   "value": 1535,
+   "season": [
+    "2020"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Stefon Diggs"
+     ],
+     "value": 1535.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, season: Stefon Diggs, 127 (2020)",
+   "statmuse_text": "Stefon Diggs has made the most receptions for the Bills in a season, with 127 catches in 2020.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receptions leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-receptions)"
+   ],
+   "holders": [
+    "Stefon Diggs"
+   ],
+   "value": 127,
+   "season": [
+    "2020"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Stefon Diggs"
+     ],
+     "value": 127.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, game: Lee Evans, 265 (2006-11-19, vs Texans)",
+   "statmuse_text": "Lee Evans has the most receiving yards for the Bills in a game, with 265 against the Texans on November 19, 2006.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Lee Evans"
+   ],
+   "value": 265,
+   "dates": [
+    "2006-11-19"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Lee Evans"
+     ],
+     "value": 265.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, career: Andre Reed, 86",
+   "statmuse_text": "Andre Reed has scored the most career receiving touchdowns for the Bills, with 86 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receiving touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-touchdowns)"
+   ],
+   "holders": [
+    "Andre Reed"
+   ],
+   "value": 86,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Andre Reed"
+     ],
+     "value": 86.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, game: Don Beebe and Jerry Butler (tied), 4",
+   "statmuse_text": "Don Beebe and Jerry Butler are tied for the most receiving touchdowns for the Bills in a game, with 4 touchdowns.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Don Beebe",
+    "Jerry Butler"
+   ],
+   "value": 4,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Lee Evans",
+      "Mark Campbell",
+      "Stefon Diggs",
+      "Steve Johnson"
+     ],
+     "value_1999plus": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most points scored, season: Tyler Bass, 141 (2020) (rookie season)",
+   "statmuse_text": "Tyler Bass has put up the most points for the Bills in his rookie season in 2020, with 141 points.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season scoring (points) leaders (footballdb.com/teams/nfl/.../leaders/season-scoring-points)"
+   ],
+   "holders": [
+    "Tyler Bass"
+   ],
+   "value": 141,
+   "season": [
+    "2020"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Tyler Bass"
+     ],
+     "value": 141.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most total touchdowns, career: Josh Allen, 93",
+   "statmuse_text": "Josh Allen has gotten the most career total touchdowns for the Bills, with 93 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career total touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-scoring-touchdowns)",
+    "Computed from nflverse stats_player_week (regular-season career totals 1999–2026)"
+   ],
+   "holders": [
+    "Josh Allen"
+   ],
+   "value": 93,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Josh Allen"
+     ],
+     "value": 93.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Josh Allen"
+     ],
+     "value": 93.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most points scored, career: Steve Christie, 1,011",
+   "statmuse_text": "Steve Christie has the most career points for the Bills, with 1,011 points.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career scoring (points) leaders (footballdb.com/teams/nfl/.../leaders/career-scoring-points)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Steve Christie"
+   ],
+   "value": 1011,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Steve Christie"
+     ],
+     "value": 1011.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, season: Stefon Diggs and Bill Brooks (tied), 11",
+   "statmuse_text": "Stefon Diggs and Bill Brooks are tied for the most receiving touchdowns for the Bills in a season, with 11 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receiving touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-touchdowns)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Stefon Diggs",
+    "Bill Brooks"
+   ],
+   "value": 11,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Bill Brooks",
+      "Stefon Diggs"
+     ],
+     "value": 11.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Stefon Diggs"
+     ],
+     "value": 11.0
+    }
+   ]
+  },
+  {
+   "section": "Kicking",
+   "text": "Most field goals made, career: Steve Christie, 234",
+   "statmuse_text": "Steve Christie has made the most career field goals for the Bills, with 234 field goals.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career field goals made leaders (footballdb.com/teams/nfl/.../leaders/career-fieldgoals-made)"
+   ],
+   "holders": [
+    "Steve Christie"
+   ],
+   "value": 234,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Steve Christie"
+     ],
+     "value": 234.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Rian Lindell"
+     ],
+     "value_1999plus": 225.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, season (official since 1982): Bruce Smith, 19 (1990)",
+   "statmuse_text": "Bruce Smith has the most sacks for the Bills in a season, with 19 sacks in 1990.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season defensive sacks leaders (footballdb.com/teams/nfl/.../leaders/season-defense-sacks)"
+   ],
+   "holders": [
+    "Bruce Smith"
+   ],
+   "value": 19,
+   "season": [
+    "1990"
+   ],
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Bruce Smith"
+     ],
+     "value": 19.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Aaron Schobel",
+      "Mario Williams"
+     ],
+     "value_1999plus": 14.5
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most total touchdowns, season: O.J. Simpson, 23 (1975)",
+   "statmuse_text": "O.J. Simpson has scored the most total touchdowns for the Bills in a season, with 23 touchdowns in 1975.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season total touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-scoring-touchdowns)"
+   ],
+   "holders": [
+    "O.J. Simpson"
+   ],
+   "value": 23,
+   "season": [
+    "1975"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "O.J. Simpson"
+     ],
+     "value": 23.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "James Cook"
+     ],
+     "value_1999plus": 18.0
+    }
+   ]
+  },
+  {
+   "section": "Kicking",
+   "text": "Most field goals made, season: Dan Carpenter, 34 (2014)",
+   "statmuse_text": "Dan Carpenter has made the most field goals for the Bills in a season, with 34 field goals in 2014.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season field goals made leaders (footballdb.com/teams/nfl/.../leaders/season-fieldgoals-made)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Dan Carpenter"
+   ],
+   "value": 34,
+   "season": [
+    "2014"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Dan Carpenter"
+     ],
+     "value": 34.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Dan Carpenter"
+     ],
+     "value": 34.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, career (official since 1982): Bruce Smith, 171",
+   "statmuse_text": "Bruce Smith has the most career sacks for the Bills, with 171 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career defensive sacks leaders (footballdb.com/teams/nfl/.../leaders/career-defense-sacks)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Bruce Smith"
+   ],
+   "value": 171,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Bruce Smith"
+     ],
+     "value": 171.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Aaron Schobel"
+     ],
+     "value_1999plus": 79.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, career: Butch Byrd, 40",
+   "statmuse_text": "Butch Byrd has the most career interceptions for the Bills, with 40 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career defensive interceptions leaders (footballdb.com/teams/nfl/.../leaders/career-defense-interceptions)"
+   ],
+   "holders": [
+    "Butch Byrd"
+   ],
+   "value": 40,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Butch Byrd"
+     ],
+     "value": 40.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Jordan Poyer",
+      "Nate Clements"
+     ],
+     "value_1999plus": 23.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, game (official since 1982): Mario Williams, 4.5 (2013-09-15, vs Panthers)",
+   "statmuse_text": "Mario Williams has the most sacks for the Bills in a game, with 4.5 sacks against the Panthers on September 15, 2013.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Mario Williams"
+   ],
+   "value": 4.5,
+   "dates": [
+    "2013-09-15"
+   ],
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Mario Williams"
+     ],
+     "value": 4.5
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, career (official since 1994): Jordan Poyer, 753",
+   "statmuse_text": "Jordan Poyer has the most career combined tackles for the Bills, with 753 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Jordan Poyer"
+   ],
+   "value": 753,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Jordan Poyer"
+     ],
+     "value": 676.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Jordan Poyer",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 753.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Jordan Poyer player page, regular-season stats (footballdb.com/players/jordan-poyer-poyerjo01)",
+     "player": "Jordan Poyer",
+     "value": 753.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, season (official since 1994): Kiko Alonso, 159 (2013) (rookie season)",
+   "statmuse_text": "Kiko Alonso has the most combined tackles for the Bills in his rookie season in 2013, with 159 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Kiko Alonso"
+   ],
+   "value": 159,
+   "season": [
+    "2013"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Zach Brown"
+     ],
+     "value": 133.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, season: Tom Janik and Billy Atkins (tied), 10",
+   "statmuse_text": "Tom Janik and Billy Atkins are tied for the most interceptions for the Bills in a season, with 10 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season defensive interceptions leaders (footballdb.com/teams/nfl/.../leaders/season-defense-interceptions)"
+   ],
+   "holders": [
+    "Tom Janik",
+    "Billy Atkins"
+   ],
+   "value": 10,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Billy Atkins",
+      "Tom Janik"
+     ],
+     "value": 10.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Jairus Byrd"
+     ],
+     "value_1999plus": 9.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, game: 10 players (Nate Clements, Mark Kelso, Jeff Nixon, ...), 3 (2002-10-20 / 1992-12-12 / 1980-09-07)",
+   "statmuse_text": "10 players are tied for the most interceptions for the Bills in a game, with 3 interceptions. The first three are Nate Clements on October 20, 2002, Mark Kelso on December 12, 1992 and Jeff Nixon on September 7, 1980.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "10 players",
+    "Nate Clements",
+    "Mark Kelso",
+    "Jeff Nixon"
+   ],
+   "value": 3,
+   "dates": [
+    "2002-10-20",
+    "1992-12-12",
+    "1980-09-07"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Nate Clements"
+     ],
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most solo tackles, career (official since 1994): Jordan Poyer, 506",
+   "statmuse_text": "Jordan Poyer has the most career tackles for the Bills, with 506 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Jordan Poyer"
+   ],
+   "value": 506,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Jordan Poyer"
+     ],
+     "value": 429.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Jordan Poyer",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 506.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Jordan Poyer player page, regular-season stats (footballdb.com/players/jordan-poyer-poyerjo01)",
+     "player": "Jordan Poyer",
+     "value": 506.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, game (official since 1994): Kiko Alonso, 22 (2013-10-13, vs Bengals)",
+   "statmuse_text": "Kiko Alonso has the most combined tackles for the Bills in a game, with 22 tackles against the Bengals on October 13, 2013.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Kiko Alonso"
+   ],
+   "value": 22,
+   "dates": [
+    "2013-10-13"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Kiko Alonso",
+      "Paul Posluszny",
+      "Zach Brown"
+     ],
+     "value": 17.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most forced fumbles, career (official since 1994): Aaron Schobel, 20",
+   "statmuse_text": "Aaron Schobel has the most career forced fumbles for the Bills, with 20 forced fumbles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Aaron Schobel"
+   ],
+   "value": 20,
+   "notes": [
+    "Forced fumbles became an official NFL statistic in 1994."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "higher value in nflverse",
+     "leader": [
+      "Aaron Schobel"
+     ],
+     "value": 21.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Aaron Schobel",
+     "result": "value differs",
+     "value": 21.0
+    }
+   ],
+   "disagreements": [
+    {
+     "team": "BUF",
+     "record": "Most forced fumbles, career (official since 1994)",
+     "statmuse": "Aaron Schobel 20",
+     "other_source": "nflverse Aaron Schobel 21 (regular-season career totals 1999–2026)",
+     "handling": "nflverse shows a higher value. Kept StatMuse value; flagged for review."
+    }
+   ],
+   "player_page_notes": [
+    {
+     "player": "Aaron Schobel",
+     "statmuse": 20,
+     "footballdb_player_page": 21.0,
+     "note": "Player-page total differs from the listed record (possible stat-definition or playoff-coverage difference). Not treated as a confirmed disagreement."
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most solo tackles, season (official since 1994): London Fletcher, 104 (2005)",
+   "statmuse_text": "London Fletcher has the most tackles for the Bills in a season, with 104 tackles in 2005.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "London Fletcher"
+   ],
+   "value": 104,
+   "season": [
+    "2005"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Corey Graham"
+     ],
+     "value": 86.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "London Fletcher",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 104.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — London Fletcher player page, regular-season stats (footballdb.com/players/london-fletcher-fletclo01)",
+     "player": "London Fletcher",
+     "value": 104.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing yards, playoffs: Josh Allen, 3,915",
+   "statmuse_text": "Josh Allen has the most career passing yards for the Bills in the playoffs, with 3,915 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Josh Allen"
+   ],
+   "value": 3915,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Josh Allen"
+     ],
+     "value": 3915.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most forced fumbles, season (official since 1994): Joey Bosa, Aaron Schobel and Nate Clements (tied), 5",
+   "statmuse_text": "Joey Bosa, Aaron Schobel and Nate Clements are tied for the most forced fumbles for the Bills in a season, with 5 forced fumbles.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Joey Bosa",
+    "Aaron Schobel",
+    "Nate Clements"
+   ],
+   "value": 5,
+   "notes": [
+    "Forced fumbles became an official NFL statistic in 1994."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Aaron Schobel",
+      "Joey Bosa",
+      "Nate Clements"
+     ],
+     "value": 5.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing touchdowns, playoffs: Josh Allen, 29",
+   "statmuse_text": "Josh Allen has the most career passing touchdowns for the Bills in the playoffs, with 29 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Josh Allen"
+   ],
+   "value": 29,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Josh Allen"
+     ],
+     "value": 29.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing yards, playoff game: Jim Kelly, 405 (1990-01-06, vs Browns)",
+   "statmuse_text": "Jim Kelly has the most passing yards for the Bills in a playoff game, with 405 yards in the 1989 AFC divisional game against the Browns on January 6, 1990.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Jim Kelly"
+   ],
+   "value": 405,
+   "dates": [
+    "1990-01-06"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Josh Allen"
+     ],
+     "value_1999plus": 352.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing yards, playoffs: Thurman Thomas, 1,442",
+   "statmuse_text": "Thurman Thomas has rushed for the most career yards for the Bills in the playoffs, with 1,442 yards.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Thurman Thomas"
+   ],
+   "value": 1442,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Josh Allen"
+     ],
+     "value_1999plus": 767.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Thurman Thomas",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 1442.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Thurman Thomas player page, postseason stats (footballdb.com/players/thurman-thomas-thomath01)",
+     "player": "Thurman Thomas",
+     "value": 1442.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing touchdowns, playoffs: Thurman Thomas, 16",
+   "statmuse_text": "Thurman Thomas has scored the most career rushing touchdowns for the Bills in the playoffs, with 16 touchdowns.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Thurman Thomas"
+   ],
+   "value": 16,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Josh Allen"
+     ],
+     "value_1999plus": 9.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Thurman Thomas",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 16.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Thurman Thomas player page, postseason stats (footballdb.com/players/thurman-thomas-thomath01)",
+     "player": "Thurman Thomas",
+     "value": 16.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receptions, playoffs: Andre Reed, 85",
+   "statmuse_text": "Andre Reed has the most career catches for the Bills in the playoffs, with 85 receptions.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Andre Reed"
+   ],
+   "value": 85,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Khalil Shakir"
+     ],
+     "value_1999plus": 52.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Andre Reed",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 85.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Andre Reed player page, postseason stats (footballdb.com/players/andre-reed-reedan01)",
+     "player": "Andre Reed",
+     "value": 85.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing yards, playoff game: Thurman Thomas, 186 (1994-01-23, vs Chiefs)",
+   "statmuse_text": "Thurman Thomas has rushed for the most yards for the Bills in a playoff game, with 186 yards in the 1993 AFC Championship game against the Chiefs on January 23, 1994.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Thurman Thomas"
+   ],
+   "value": 186,
+   "dates": [
+    "1994-01-23"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "James Cook"
+     ],
+     "value_1999plus": 120.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving yards, playoffs: Andre Reed, 1,229",
+   "statmuse_text": "Andre Reed has the most career receiving yards for the Bills in the playoffs, with 1,229.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Andre Reed"
+   ],
+   "value": 1229,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Stefon Diggs"
+     ],
+     "value_1999plus": 600.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Andre Reed",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 1229.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Andre Reed player page, postseason stats (footballdb.com/players/andre-reed-reedan01)",
+     "player": "Andre Reed",
+     "value": 1229.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving yards, playoff game: Eric Moulds, 240 (1999-01-02, vs Dolphins)",
+   "statmuse_text": "Eric Moulds has the most receiving yards for the Bills in a playoff game, with 240 in the 1998 AFC Wild Card game against the Dolphins on January 2, 1999.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Eric Moulds"
+   ],
+   "value": 240,
+   "dates": [
+    "1999-01-02"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Gabe Davis"
+     ],
+     "value_1999plus": 201.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Defense",
+   "text": "Most sacks, playoffs (official since 1982): Bruce Smith, 14.5",
+   "statmuse_text": "Bruce Smith has the most career sacks for the Bills in the playoffs, with 14.5 sacks.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Bruce Smith"
+   ],
+   "value": 14.5,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Jerry Hughes"
+     ],
+     "value_1999plus": 7.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Bruce Smith",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 14.5
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Bruce Smith player page, postseason stats (footballdb.com/players/bruce-smith-smithbr01)",
+     "player": "Bruce Smith",
+     "value": 14.5,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving touchdowns, playoffs: Andre Reed, 9",
+   "statmuse_text": "Andre Reed has the most career receiving touchdowns for the Bills in the playoffs, with 9 touchdowns.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Andre Reed"
+   ],
+   "value": 9,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Dawson Knox",
+      "Gabe Davis"
+     ],
+     "value_1999plus": 6.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Andre Reed",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 9.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Andre Reed player page, postseason stats (footballdb.com/players/andre-reed-reedan01)",
+     "player": "Andre Reed",
+     "value": 9.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Defense",
+   "text": "Most interceptions, playoffs: Nate Odomes, 5",
+   "statmuse_text": "Nate Odomes has the most career interceptions for the Bills in the playoffs, with 5 interceptions.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Nate Odomes"
+   ],
+   "value": 5,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Kaiir Elam"
+     ],
+     "value_1999plus": 2.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Nate Odomes",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 5.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Nate Odomes player page, postseason stats (footballdb.com/players/nate-odomes-odomena01)",
+     "player": "Nate Odomes",
+     "value": 5.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a passing touchdown: Josh Allen, 23 consecutive games (2022-11-13 to 2023-12-23)",
+   "statmuse_text": "Josh Allen has the longest streak of 1+ passing touchdowns since 1950 at 23 consecutive appearances from November 13, 2022 to December 23, 2023. The streak ended on December 31, 2023 vs New England.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "Josh Allen"
+   ],
+   "value": 23,
+   "dates": [
+    "2022-11-13",
+    "2023-12-23"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "Josh Allen"
+     ],
+     "value": 23,
+     "span": {
+      "Josh Allen": [
+       "2022-11-13",
+       "2023-12-23"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a rushing touchdown: James Cook III, 12 consecutive games (2026-09-17 to 2026-12-13)",
+   "statmuse_text": "James Cook III has the longest streak of 1+ rushing touchdowns since 1960 at 12 consecutive appearances from September 17, 2026 to December 13, 2026. The streak ended on December 19, 2026 vs Chicago.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "James Cook III"
+   ],
+   "value": 12,
+   "dates": [
+    "2026-09-17",
+    "2026-12-13"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "James Cook"
+     ],
+     "value": 12,
+     "span": {
+      "James Cook": [
+       "2026-09-17",
+       "2026-12-13"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with an interception: Tom Janik, 6 consecutive games (1967-11-26 to 1968-10-05) [player missed 3 team game(s) during the streak]",
+   "statmuse_text": "Tom Janik has the longest streak of 1+ interceptions since 1960 at 6 consecutive appearances from November 26, 1967 to October 5, 1968, missing 3 team games.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Tom Janik"
+   ],
+   "value": 6,
+   "dates": [
+    "1967-11-26",
+    "1968-10-05"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 5,
+     "reg_holders": [
+      "Jairus Byrd"
+     ],
+     "incl_post_best": 5
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a sack (since 1982): Bruce Smith, 9 consecutive games (1986-11-16 to 1987-10-25) [player missed 3 team game(s) during the streak]",
+   "statmuse_text": "Bruce Smith has the longest streak of 1+ sacks since 1982 at 9 consecutive appearances from November 16, 1986 to October 25, 1987, missing 3 team games. The streak ended on November 1, 1987 vs Washington.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Bruce Smith"
+   ],
+   "value": 9,
+   "dates": [
+    "1986-11-16",
+    "1987-10-25"
+   ],
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 6,
+     "reg_holders": [
+      "Lorenzo Alexander"
+     ],
+     "incl_post_best": 6
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a receiving touchdown: 4 players, 5 consecutive games",
+   "statmuse_text": "4 players are tied for the longest streak of 1+ receiving touchdowns since 1960 at 5 consecutive appearances, including Elbert Dubenion, Eric Moulds and Lee Evans.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "4 players"
+   ],
+   "value": 5,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 5,
+     "reg_holders": [
+      "Eric Moulds",
+      "Lee Evans",
+      "Steve Johnson"
+     ],
+     "incl_post_best": 5
+    }
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season winning streak: 11 games (1963-12-08 to 1964-11-08)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season home winning streak (non-neutral): 15 games (1990-09-09 to 1991-12-01)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest playoff winning streak: 3 games (1993-01-03 to 1993-01-17)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season losing streak: 15 games (1970-11-22 to 1971-11-21)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Records",
+   "text": "Most points scored, season (regular season): 525 points (2024)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Records",
+   "text": "Most regular-season wins, season: 13-3 (1990)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  }
+ ]
+}

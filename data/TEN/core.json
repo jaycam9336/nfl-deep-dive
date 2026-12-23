@@ -1,8 +1,8 @@
 {
  "meta": {
   "source": "ESPN public API (site.api.espn.com) \u2014 teams, depthcharts, roster, injuries",
-  "fetched_at_ct": "Oct 19, 2026 12:31 AM CT",
-  "fetched_at_utc": "2026-10-19T05:31:47.369377+00:00",
+  "fetched_at_ct": "Dec 23, 2026 04:19 PM CT",
+  "fetched_at_utc": "2026-12-23T22:19:13.034480+00:00",
   "season": "2026"
  },
  "depth": [
@@ -14,11 +14,11 @@
      "name": "LDE",
      "athletes": [
       {
-       "id": "3120464",
-       "name": "John Franklin-Myers",
+       "id": "3138764",
+       "name": "Jacob Martin",
        "rank": null,
        "pos": "LDE",
-       "jersey": "91",
+       "jersey": "57",
        "injuries": []
       },
       {
@@ -28,27 +28,6 @@
        "pos": "LDE",
        "jersey": "15",
        "injuries": []
-      },
-      {
-       "id": "4876057",
-       "name": "Oluwafemi Oladejo",
-       "rank": null,
-       "pos": "LDE",
-       "jersey": "7",
-       "injuries": []
-      },
-      {
-       "id": "2982313",
-       "name": "Tanoh Kpassagnon",
-       "rank": null,
-       "pos": "LDE",
-       "jersey": "58",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-09-01T00:25Z"
-        }
-       ]
       }
      ]
     },
@@ -57,20 +36,17 @@
      "name": "LDT",
      "athletes": [
       {
-       "id": "4035369",
-       "name": "Jeffery Simmons",
+       "id": "3120464",
+       "name": "John Franklin-Myers",
        "rank": null,
        "pos": "LDT",
-       "jersey": "98",
-       "injuries": []
-      },
-      {
-       "id": "4429142",
-       "name": "Nazir Stackhouse",
-       "rank": null,
-       "pos": "LDT",
-       "jersey": "93",
-       "injuries": []
+       "jersey": "91",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-20T20:35Z"
+        }
+       ]
       },
       {
        "id": "5081785",
@@ -78,12 +54,15 @@
        "rank": null,
        "pos": "LDT",
        "jersey": "96",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:32Z"
-        }
-       ]
+       "injuries": []
+      },
+      {
+       "id": "4429007",
+       "name": "DeMonte Capehart",
+       "rank": null,
+       "pos": "LDT",
+       "jersey": "95",
+       "injuries": []
       }
      ]
     },
@@ -91,19 +70,6 @@
      "pos": "RDT",
      "name": "RDT",
      "athletes": [
-      {
-       "id": "4039052",
-       "name": "Jordan Elliott",
-       "rank": null,
-       "pos": "RDT",
-       "jersey": "95",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:32Z"
-        }
-       ]
-      },
       {
        "id": "3117258",
        "name": "Solomon Thomas",
@@ -113,11 +79,19 @@
        "injuries": []
       },
       {
-       "id": "4045701",
-       "name": "Timmy Horne",
+       "id": "4429142",
+       "name": "Nazir Stackhouse",
        "rank": null,
        "pos": "RDT",
-       "jersey": "94",
+       "jersey": "93",
+       "injuries": []
+      },
+      {
+       "id": "4373956",
+       "name": "Jonah Laulu",
+       "rank": null,
+       "pos": "RDT",
+       "jersey": "96",
        "injuries": []
       }
      ]
@@ -135,11 +109,11 @@
        "injuries": []
       },
       {
-       "id": "3138764",
-       "name": "Jacob Martin",
+       "id": "4876057",
+       "name": "Oluwafemi Oladejo",
        "rank": null,
        "pos": "RDE",
-       "jersey": "57",
+       "jersey": "7",
        "injuries": []
       },
       {
@@ -148,7 +122,12 @@
        "rank": null,
        "pos": "RDE",
        "jersey": "56",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T12:23Z"
+        }
+       ]
       },
       {
        "id": "4429058",
@@ -159,7 +138,7 @@
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-08-19T12:07Z"
+         "date": "2026-11-22T00:41Z"
         }
        ]
       }
@@ -178,25 +157,12 @@
        "injuries": []
       },
       {
-       "id": "4431613",
-       "name": "James Williams Sr.",
+       "id": "4573318",
+       "name": "Dorian Mausi",
        "rank": null,
        "pos": "WLB",
-       "jersey": "52",
+       "jersey": "54",
        "injuries": []
-      },
-      {
-       "id": "4371940",
-       "name": "Milo Eifler",
-       "rank": null,
-       "pos": "WLB",
-       "jersey": "45",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-09-08T20:42Z"
-        }
-       ]
       }
      ]
     },
@@ -210,6 +176,14 @@
        "rank": null,
        "pos": "MLB",
        "jersey": "53",
+       "injuries": []
+      },
+      {
+       "id": "4426698",
+       "name": "Tatum Bethune",
+       "rank": null,
+       "pos": "MLB",
+       "jersey": "48",
        "injuries": []
       }
      ]
@@ -227,15 +201,15 @@
        "injuries": []
       },
       {
-       "id": "4573318",
-       "name": "Dorian Mausi",
+       "id": "4431613",
+       "name": "James Williams Sr.",
        "rank": null,
        "pos": "SLB",
-       "jersey": "54",
+       "jersey": "52",
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-09-01T00:21Z"
+         "date": "2026-12-20T02:17Z"
         }
        ]
       }
@@ -246,19 +220,19 @@
      "name": "LCB",
      "athletes": [
       {
-       "id": "4429607",
-       "name": "Cor'Dale Flott",
+       "id": "4917635",
+       "name": "Joshua Williams",
        "rank": null,
        "pos": "LCB",
-       "jersey": "18",
+       "jersey": "25",
        "injuries": []
       },
       {
-       "id": "4695280",
-       "name": "Micah Robinson",
+       "id": "4431426",
+       "name": "Corey Thornton",
        "rank": null,
        "pos": "LCB",
-       "jersey": "21",
+       "jersey": "47",
        "injuries": []
       }
      ]
@@ -268,25 +242,20 @@
      "name": "SS",
      "athletes": [
       {
-       "id": "4036134",
-       "name": "Amani Hooker",
+       "id": "4240532",
+       "name": "Tony Adams",
        "rank": null,
        "pos": "SS",
-       "jersey": "37",
+       "jersey": "29",
        "injuries": []
       },
       {
-       "id": "4585317",
-       "name": "Kendell Brooks",
+       "id": "4035663",
+       "name": "Terrell Burgess",
        "rank": null,
        "pos": "SS",
-       "jersey": "30",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-09-01T03:56Z"
-        }
-       ]
+       "jersey": "38",
+       "injuries": []
       }
      ]
     },
@@ -300,33 +269,28 @@
        "rank": null,
        "pos": "FS",
        "jersey": "23",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:32Z"
-        }
-       ]
-      },
-      {
-       "id": "4240532",
-       "name": "Tony Adams",
-       "rank": null,
-       "pos": "FS",
-       "jersey": "29",
-       "injuries": [
-        {
-         "status": "Questionable",
-         "date": "2026-10-18T17:59Z"
-        }
-       ]
-      },
-      {
-       "id": "4035663",
-       "name": "Terrell Burgess",
-       "rank": null,
-       "pos": "FS",
-       "jersey": "38",
        "injuries": []
+      },
+      {
+       "id": "3915437",
+       "name": "Isaiah Oliver",
+       "rank": null,
+       "pos": "FS",
+       "jersey": "28",
+       "injuries": []
+      },
+      {
+       "id": "4585317",
+       "name": "Kendell Brooks",
+       "rank": null,
+       "pos": "FS",
+       "jersey": "30",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-09-01T03:56Z"
+        }
+       ]
       }
      ]
     },
@@ -335,33 +299,20 @@
      "name": "RCB",
      "athletes": [
       {
-       "id": "4917635",
-       "name": "Joshua Williams",
+       "id": "4429607",
+       "name": "Cor'Dale Flott",
        "rank": null,
        "pos": "RCB",
-       "jersey": "25",
+       "jersey": "18",
        "injuries": []
       },
       {
-       "id": "4685145",
-       "name": "Jaylon Jones",
+       "id": "4695280",
+       "name": "Micah Robinson",
        "rank": null,
        "pos": "RCB",
-       "jersey": "42",
+       "jersey": "21",
        "injuries": []
-      },
-      {
-       "id": "4369835",
-       "name": "Alontae Taylor",
-       "rank": null,
-       "pos": "RCB",
-       "jersey": "24",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:37Z"
-        }
-       ]
       }
      ]
     },
@@ -378,11 +329,11 @@
        "injuries": []
       },
       {
-       "id": "3915437",
-       "name": "Isaiah Oliver",
+       "id": "4369835",
+       "name": "Alontae Taylor",
        "rank": null,
        "pos": "NB",
-       "jersey": "28",
+       "jersey": "24",
        "injuries": []
       }
      ]
@@ -411,12 +362,25 @@
      "name": "P",
      "athletes": [
       {
+       "id": "12701",
+       "name": "Thomas Morstead",
+       "rank": null,
+       "pos": "P",
+       "jersey": "13",
+       "injuries": []
+      },
+      {
        "id": "3915398",
        "name": "Tommy Townsend",
        "rank": null,
        "pos": "P",
        "jersey": "3",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-20T02:21Z"
+        }
+       ]
       }
      ]
     },
@@ -425,12 +389,25 @@
      "name": "H",
      "athletes": [
       {
+       "id": "12701",
+       "name": "Thomas Morstead",
+       "rank": null,
+       "pos": "H",
+       "jersey": "13",
+       "injuries": []
+      },
+      {
        "id": "3915398",
        "name": "Tommy Townsend",
        "rank": null,
        "pos": "H",
        "jersey": "3",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-20T02:21Z"
+        }
+       ]
       }
      ]
     },
@@ -439,11 +416,19 @@
      "name": "PR",
      "athletes": [
       {
-       "id": "4431268",
-       "name": "Chimere Dike",
+       "id": "3916566",
+       "name": "K.J. Osborn",
        "rank": null,
        "pos": "PR",
-       "jersey": "17",
+       "jersey": "85",
+       "injuries": []
+      },
+      {
+       "id": "4431353",
+       "name": "Xavier Restrepo",
+       "rank": null,
+       "pos": "PR",
+       "jersey": "87",
        "injuries": []
       },
       {
@@ -453,6 +438,19 @@
        "pos": "PR",
        "jersey": "21",
        "injuries": []
+      },
+      {
+       "id": "4431268",
+       "name": "Chimere Dike",
+       "rank": null,
+       "pos": "PR",
+       "jersey": "17",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-05T21:15Z"
+        }
+       ]
       }
      ]
     },
@@ -461,20 +459,41 @@
      "name": "KR",
      "athletes": [
       {
-       "id": "4431268",
-       "name": "Chimere Dike",
-       "rank": null,
-       "pos": "KR",
-       "jersey": "17",
-       "injuries": []
-      },
-      {
        "id": "4367567",
        "name": "Julius Chestnut",
        "rank": null,
        "pos": "KR",
        "jersey": "36",
        "injuries": []
+      },
+      {
+       "id": "4685555",
+       "name": "Nicholas Singleton",
+       "rank": null,
+       "pos": "KR",
+       "jersey": "32",
+       "injuries": []
+      },
+      {
+       "id": "3916566",
+       "name": "K.J. Osborn",
+       "rank": null,
+       "pos": "KR",
+       "jersey": "85",
+       "injuries": []
+      },
+      {
+       "id": "4431268",
+       "name": "Chimere Dike",
+       "rank": null,
+       "pos": "KR",
+       "jersey": "17",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-05T21:15Z"
+        }
+       ]
       }
      ]
     },
@@ -507,7 +526,12 @@
        "rank": null,
        "pos": "WR1",
        "jersey": "14",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T16:38Z"
+        }
+       ]
       },
       {
        "id": "3925357",
@@ -516,6 +540,19 @@
        "pos": "WR1",
        "jersey": "0",
        "injuries": []
+      },
+      {
+       "id": "4431268",
+       "name": "Chimere Dike",
+       "rank": null,
+       "pos": "WR1",
+       "jersey": "17",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-05T21:15Z"
+        }
+       ]
       }
      ]
     },
@@ -524,19 +561,19 @@
      "name": "WR2",
      "athletes": [
       {
-       "id": "4569587",
-       "name": "Wan'Dale Robinson",
+       "id": "4883647",
+       "name": "Elic Ayomanor",
        "rank": null,
        "pos": "WR2",
-       "jersey": "4",
+       "jersey": "5",
        "injuries": []
       },
       {
-       "id": "4431268",
-       "name": "Chimere Dike",
+       "id": "3916566",
+       "name": "K.J. Osborn",
        "rank": null,
        "pos": "WR2",
-       "jersey": "17",
+       "jersey": "85",
        "injuries": []
       }
      ]
@@ -546,12 +583,25 @@
      "name": "WR3",
      "athletes": [
       {
-       "id": "4883647",
-       "name": "Elic Ayomanor",
+       "id": "4431353",
+       "name": "Xavier Restrepo",
        "rank": null,
        "pos": "WR3",
-       "jersey": "5",
+       "jersey": "87",
        "injuries": []
+      },
+      {
+       "id": "4569587",
+       "name": "Wan'Dale Robinson",
+       "rank": null,
+       "pos": "WR3",
+       "jersey": "4",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-23T17:41Z"
+        }
+       ]
       }
      ]
     },
@@ -596,6 +646,14 @@
        "pos": "LG",
        "jersey": "70",
        "injuries": []
+      },
+      {
+       "id": "4710661",
+       "name": "Chandler Zavala",
+       "rank": null,
+       "pos": "LG",
+       "jersey": "76",
+       "injuries": []
       }
      ]
     },
@@ -634,25 +692,20 @@
        "injuries": []
       },
       {
-       "id": "4431252",
-       "name": "Garrett Dellinger",
-       "rank": null,
-       "pos": "RG",
-       "jersey": "71",
-       "injuries": []
-      },
-      {
        "id": "4710000",
        "name": "Fernando Carmona",
        "rank": null,
        "pos": "RG",
        "jersey": "66",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-09-30T00:57Z"
-        }
-       ]
+       "injuries": []
+      },
+      {
+       "id": "4710661",
+       "name": "Chandler Zavala",
+       "rank": null,
+       "pos": "RG",
+       "jersey": "76",
+       "injuries": []
       },
       {
        "id": "4876319",
@@ -663,7 +716,7 @@
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-09-30T01:02Z"
+         "date": "2026-12-20T02:18Z"
         }
        ]
       }
@@ -682,17 +735,20 @@
        "injuries": []
       },
       {
+       "id": "4258181",
+       "name": "James Hudson III",
+       "rank": null,
+       "pos": "RT",
+       "jersey": "59",
+       "injuries": []
+      },
+      {
        "id": "4426987",
        "name": "Brandon Crenshaw-Dickson",
        "rank": null,
        "pos": "RT",
        "jersey": "78",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:32Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -752,12 +808,7 @@
        "rank": null,
        "pos": "TE",
        "jersey": "86",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:44Z"
-        }
-       ]
+       "injuries": []
       },
       {
        "id": "4877034",
@@ -787,11 +838,11 @@
        "injuries": []
       },
       {
-       "id": "4428557",
-       "name": "Tyjae Spears",
+       "id": "4685555",
+       "name": "Nicholas Singleton",
        "rank": null,
        "pos": "RB",
-       "jersey": "2",
+       "jersey": "32",
        "injuries": []
       },
       {
@@ -803,25 +854,17 @@
        "injuries": []
       },
       {
-       "id": "4685555",
-       "name": "Nicholas Singleton",
+       "id": "4428557",
+       "name": "Tyjae Spears",
        "rank": null,
        "pos": "RB",
-       "jersey": "32",
+       "jersey": "2",
        "injuries": [
         {
-         "status": "Out",
-         "date": "2026-10-18T15:41Z"
+         "status": "Injured Reserve",
+         "date": "2026-11-21T18:44Z"
         }
        ]
-      },
-      {
-       "id": "4240657",
-       "name": "Michael Carter",
-       "rank": null,
-       "pos": "RB",
-       "jersey": "35",
-       "injuries": []
       }
      ]
     }
@@ -830,63 +873,33 @@
  ],
  "injuries": [
   {
-   "id": "643235",
-   "name": "Tyjae Spears",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-19T03:10Z",
-   "shortComment": "Spears rushed once for one yard while reeling in his only target for seven yards during Sunday's 26-20 win over Indianapolis.",
-   "longComment": "Spears was dealing with a knee injury throughout the week before ultimately being active in Week 6. The running back registered a season-low two touches in the contest, and he has now compiled 13 rushing yards on eight carries over the last four games combined. Spears will continue to be an unappealing fantasy option as a long as starting running back Tony Pollard is available for Tennessee.",
-   "details": null
-  },
-  {
-   "id": "643224",
+   "id": "654843",
    "name": "Wan'Dale Robinson",
    "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-19T02:16Z",
-   "shortComment": "Robinson caught three of seven targets for 22 yards during Sunday's 26-20 win over the Colts.",
-   "longComment": "Robinson finished tied for the team lead in targets with fellow wideout Carnell Tate, but he finished with 22 or fewer receiving yards for the second time in three weeks and the third time overall this season. The wide receiver, along with the rest of Tennessee's offense, is incredibly inconsistent, but he has seen at least five targets in four straight games.",
-   "details": null
+   "status": "Injured Reserve",
+   "date": "2026-12-23T17:41Z",
+   "shortComment": "Robinson was spotted in the Titans' locker room Wednesday riding \"on a scooter for his right ankle which is in a boot,\" Turron Davenport of ESPN.com reports.",
+   "longComment": "Robinson, who is on IR, won't return to the Titans' lineup this season due to an ankle injury that he's still clearly dealing with. On a positive note, the wideout has plenty of time to recover ahead of the team's 2027 OTAs, but for the current stretch run Tennessee's WR corps is led by Carnell Tate -- whose Week 16 status is in question due to an ankle issue of his own -- Elic Ayomanor and Xavier Restrepo, with Calvin Ridley and K.J. Osborn also on hand.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR",
+     "abbreviation": "IR"
+    },
+    "type": "Ankle",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Right",
+    "returnDate": "2027-02-15"
+   }
   },
   {
-   "id": "643169",
+   "id": "654834",
    "name": "Carnell Tate",
    "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-18T23:28Z",
-   "shortComment": "Tate caught six of seven targets for 70 yards and a touchdown in Sunday's 26-20 win over the Colts.",
-   "longComment": "The rookie wideout capped a solid performance with an eight-yard TD in the fourth quarter, accounting for the Titans' only points on offense for the afternoon in their first win of 2026 and marking the first touchdown of his career. Tate's numbers were more remarkable considering that Cam Ward threw for a meager 102 yards in the game. Tate has begun to find a groove, posting a 22-279-1 line on 33 targets over his last four games. He'll look to keep rolling in Week 7 against the Browns.",
-   "details": null
-  },
-  {
-   "id": "643168",
-   "name": "Tony Pollard",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-18T23:24Z",
-   "shortComment": "Pollard carried the ball 19 times for 76 yards and failed to catch his only target in Sunday's 26-20 win over the Colts.",
-   "longComment": "Tyjae Spears had only two touches as Pollard dominated work in the Titans backfield, and the veteran RB led the team in scrimmage yards on the afternoon. Pollard's 76 rushing yards were a season high, but he's gotten into the end zone just once in six games. He'll offer a solid floor, but little ceiling, in a Week 7 matchup against the Browns.",
-   "details": null
-  },
-  {
-   "id": "643167",
-   "name": "Cam Ward",
-   "pos": "QB",
-   "status": "Active",
-   "date": "2026-10-18T23:17Z",
-   "shortComment": "Ward completed 11 of 22 passes for 102 yards and one touchdown with one interception in Sunday's 26-20 win over the Colts. He added seven yards on three carries.",
-   "longComment": "The second-year QB put together his least productive game of the season, but Ward did connect with Carnell Tate for an eight-yard score in the fourth quarter. The Titans' special teams units accounted for the rest of their points in the team's first win of the year on four Joey Slye field goals and a blocked punt return for a TD. Ward has failed to reach 200 passing yards in five of six games to begin the season with a 4:4 TD:INT, giving him little fantasy appeal heading into a Week 7 tilt against the Browns.",
-   "details": null
-  },
-  {
-   "id": "643084",
-   "name": "Tony Adams",
-   "pos": "S",
    "status": "Questionable",
-   "date": "2026-10-18T17:59Z",
-   "shortComment": "Adams (ankle) is questionable to return to Sunday's game against the Colts.",
-   "longComment": "Adams exited in the first half of Sunday's game with an ankle injury. The 27-year-old has five tackles (two solo) and one pass deflection prior to exiting.",
+   "date": "2026-12-23T16:38Z",
+   "shortComment": "Titans head coach Robert Saleh said that Tate (ankle) won't practice Wednesday, Jim Wyatt of the team's official site reports.",
+   "longComment": "Per Wyatt, Saleh confirmed that Tate was diagnosed with a low-ankle sprain after exiting this past Sunday's 20-14 win over the Colts. Though Saleh noted that the Titans are viewing Tate as \"week-to-week,\" the coach also labeled the rookie wideout as a \"little bit iffy\" for this upcoming Sunday's matchup with the Raiders, according to Terry McCormick of TitanInsider.com In order to have a realistic shot at playing in Las Vegas, Tate would almost certainly need to practice in some fashion Thursday or Friday.",
    "details": {
     "fantasyStatus": {
      "description": "QUESTIONABLE",
@@ -894,267 +907,287 @@
     },
     "type": "Ankle",
     "location": "Leg",
-    "detail": "Not Specified",
+    "detail": "Sprain",
     "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "returnDate": "2026-12-27"
    }
   },
   {
-   "id": "643008",
-   "name": "Kylen Granson",
-   "pos": "TE",
-   "status": "Out",
-   "date": "2026-10-18T15:44Z",
-   "shortComment": "Granson (coach's decision) is inactive for Sunday's game against the Colts.",
-   "longComment": "Granson remains a healthy scratch, destined to play only when the Titans require additional depth at tight end. The team will once again roll with Gunnar Helm, Daniel Bellinger and David Martin-Robinson as the three active tight ends.",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "643004",
+   "id": "654781",
    "name": "Nicholas Singleton",
    "pos": "RB",
-   "status": "Out",
-   "date": "2026-10-18T15:41Z",
-   "shortComment": "Singleton (coach's decision) is inactive for Sunday's game against the Colts.",
-   "longComment": "Singleton will be a healthy scratch for consecutive weeks after logging just three carries in the Titans' Week 4 loss to the Ravens. The fifth-round rookie appears destined to take a backseat for the remainder of the 2026 season.",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
+   "status": "Active",
+   "date": "2026-12-23T01:34Z",
+   "shortComment": "Singleton didn't touch the ball in Sunday's 20-14 win over the Colts.",
+   "longComment": "Tony Pollard played 67 of 72 offensive snaps and handled all 29 backfield opportunities against Indianapolis, as Singleton played just five offensive snaps. The rookie running back has rushed just nine times for 19 yards, adding one catch for five yards on one target, across eight appearances this season. Pollard continues to operate as the Titans' every-down back.",
+   "details": null
   },
   {
-   "id": "643000",
-   "name": "Alontae Taylor",
-   "pos": "CB",
-   "status": "Out",
-   "date": "2026-10-18T15:37Z",
-   "shortComment": "Taylor (coach's decision) is inactive for Sunday's game against the Colts, Paul Kuharsky of PaulKuharsky.com reports.",
-   "longComment": "Taylor agreed to a three-year, $60 million contract with the Titans in early March. The cornerback has now been benched for Joshua Williams, who recently returned from IR after recovering from a pectoral injury. It remains to be seen what the Titans' plan for Taylor is, as the defensive back has a significant amount of money left on his deal.",
+   "id": "-2102323",
+   "name": "Truman Jones",
+   "pos": "DE",
+   "status": "Questionable",
+   "date": "2026-12-22T12:23Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
    "details": {
     "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
     },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045394",
-   "name": "Kevin Winston Jr.",
-   "pos": "S",
-   "status": "Out",
-   "date": "2026-10-18T15:32Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Quadriceps",
+    "type": "Hamstring",
     "location": "Leg",
     "detail": "Not Specified",
     "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "returnDate": "2026-12-27"
    }
   },
   {
-   "id": "-2045387",
-   "name": "Jackie Marshall",
-   "pos": "DT",
-   "status": "Out",
-   "date": "2026-10-18T15:32Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045381",
-   "name": "Brandon Crenshaw-Dickson",
-   "pos": "OT",
-   "status": "Out",
-   "date": "2026-10-18T15:32Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045382",
-   "name": "Jordan Elliott",
-   "pos": "DT",
-   "status": "Out",
-   "date": "2026-10-18T15:32Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Personal",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "642957",
-   "name": "Joshua Williams",
-   "pos": "CB",
-   "status": "Active",
-   "date": "2026-10-18T02:44Z",
-   "shortComment": "The Titans activated Williams (pectoral) from reserve/PUP on Saturday.",
-   "longComment": "The cornerback has also been cleared to play Sunday against the Colts after having his questionable tag removed. Williams will provide depth behind Alontae Taylor and Cor'Dale Flott at the position.",
-   "details": null
-  },
-  {
-   "id": "642822",
-   "name": "David Martin-Robinson",
-   "pos": "TE",
-   "status": "Active",
-   "date": "2026-10-17T01:55Z",
-   "shortComment": "Martin-Robinson (hamstring) does not have any injury designation ahead of Sunday's game against the Colts.",
-   "longComment": "Martin-Robinson upgraded to a full participant in Friday's practice after being limited to start Week 6 prep. The tight end is all set to suit up behind Gunnar Helm and Daniel Bellinger as the No. 3 tight end for the Titans' offense while also serving on special teams.",
-   "details": null
-  },
-  {
-   "id": "642821",
-   "name": "Amani Hooker",
-   "pos": "S",
-   "status": "Active",
-   "date": "2026-10-17T01:53Z",
-   "shortComment": "Hooker (concussion) does not have any injury designation ahead of Sunday's game against the Colts.",
-   "longComment": "Hooker has cleared the NFL's five-step concussion protocol and is set to suit up in Sunday's game. The starting safety missed the Titans' Week 5 loss to the Texans due to the injury.",
-   "details": null
-  },
-  {
-   "id": "-2043639",
-   "name": "Marcus Harris",
-   "pos": "CB",
-   "status": "Active",
-   "date": "2026-10-16T20:38Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "642471",
-   "name": "Cor'Dale Flott",
-   "pos": "CB",
-   "status": "Active",
-   "date": "2026-10-14T23:12Z",
-   "shortComment": "Flott (chest) was a full participant in Wednesday's practice session.",
-   "longComment": "Flott exited the Titans' Week 5 loss to the Texans early with a chest injury. The cornerback returned to the contest briefly after sustaining the chest injury before exiting again for the remainder of the night. Despite the injury, the 25-year-old is fully back in action just a few short days after the incident.",
-   "details": null
-  },
-  {
-   "id": "642389",
-   "name": "Elic Ayomanor",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-14T02:41Z",
-   "shortComment": "Ayomanor caught one of two passes for 17 yards during the Titans' 26-3 loss to the Texans on Sunday. He also added a tackle on special teams.",
-   "longComment": "It was the fourth time in five games this season that Ayomanor caught one pass, with his lone connection with Cam Ward on Sunday coming late in the fourth quarter. Ayomanor was on the field for 33 of the Titans' 63 offensive snaps (52.4 percent), which was fourth-most among Tennessee wide receivers behind Carnell Tate (48), Wan'Dale Robinson (47) and Calvin Ridley (35). The Titans' 11.6 points per game is lowest in the NFL, so it's hard to put much stock into Ayomanor or any of the team's skill-position players heading into Week 6 against the Colts on Oct. 18.",
-   "details": null
-  },
-  {
-   "id": "642269",
-   "name": "Calvin Ridley",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-13T01:31Z",
-   "shortComment": "Ridley caught two of three targets for 33 yards during Sunday's 26-3 loss to the Texans.",
-   "longComment": "Ridley was limited to two or fewer catches for the fifth straight game to open the regular season, and he has yet to exceed 35 receiving yards in a contest this year. The wide receiver has reeled in five of eight targets for 81 yards this season, and he'll continue to have a rather low floor from a fantasy perspective in Week 6 against the Colts.",
-   "details": null
-  },
-  {
-   "id": "642257",
-   "name": "Gunnar Helm",
-   "pos": "TE",
-   "status": "Active",
-   "date": "2026-10-13T00:21Z",
-   "shortComment": "Helm failed to catch his only target during Sunday's 26-3 loss to the Texans.",
-   "longComment": "Helm failed to catch a pass in a regular-season contest for the first time in his NFL career, and the tight end has now garnered two total targets over the last two games. The Titans offense has been far from effective so far in 2026, and Helm has little to no upside from a fantasy perspective.",
-   "details": null
-  },
-  {
-   "id": "-2038524",
-   "name": "Jaylon Jones",
-   "pos": "CB",
-   "status": "Active",
-   "date": "2026-10-12T19:45Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "-2038527",
-   "name": "Michael Carter",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-12T19:45Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "642155",
+   "id": "654626",
    "name": "Joey Slye",
    "pos": "PK",
    "status": "Active",
-   "date": "2026-10-12T14:17Z",
-   "shortComment": "Slye made his lone field-goal attempt during the Titans' 26-3 loss to the Texans on Sunday.",
-   "longComment": "Slye converted on a 30-yard chip shot to end the Titans' opening offensive drive, but that ended being his only attempt of the game. He's attempted one or zero field goals in four of the first five games of the regular season, and his scoring floor is the lowest of all kickers given that the Titans score just 11.6 points per game, which is dead last in the NFL. Tennessee hits the road for Week 6 against Indianapolis on Oct. 18.",
+   "date": "2026-12-22T03:07Z",
+   "shortComment": "Slye went 2-for-2 on field-goal tries and made both of his PATs during Sunday's 20-14 win over the Colts.",
+   "longComment": "Slye converted multiple field-goal attempts for the sixth time in the last seven games, making a pair of tries from 33 and 23 yards in the second quarter. The kicker now has gone 25-for-27 on field-goal attempts, including 4-for-5 from 50-plus yards, while making all 27 of his extra-point tries over 14 contests this season.",
    "details": null
   },
   {
-   "id": "-2033428",
+   "id": "654614",
+   "name": "Daniel Bellinger",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-22T02:42Z",
+   "shortComment": "Bellinger caught one of two targets for nine yards during Sunday's 20-14 win versus the Colts.",
+   "longComment": "Bellinger drew exactly two targets for the third time in his last four games in Week 15, and he made just one catch for the eighth time this season. He should continue to play second fiddle to 2025 fourth-rounder Gunnar Helm in a Week 16 tilt against the Raiders.",
+   "details": null
+  },
+  {
+   "id": "654609",
+   "name": "Calvin Ridley",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-22T02:32Z",
+   "shortComment": "Ridley caught one of two targets for 12 yards during Sunday's 20-14 win versus the Colts.",
+   "longComment": "Rookie wide receiver Carnell Tate left Sunday's win in the first quarter with a sprained ankle, and as a result, Ridley logged 49 plays on offense, his highest offensive snap count of the season so far. Tate is viewed as week-to-week, so Ridley could be in line for an expanded role again in a Week 16 matchup at Las Vegas.",
+   "details": null
+  },
+  {
+   "id": "-2101924",
+   "name": "Tatum Bethune",
+   "pos": "LB",
+   "status": "Active",
+   "date": "2026-12-21T17:45Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2101925",
+   "name": "Corey Thornton",
+   "pos": "CB",
+   "status": "Active",
+   "date": "2026-12-21T17:45Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2101926",
+   "name": "Chandler Zavala",
+   "pos": "G",
+   "status": "Active",
+   "date": "2026-12-21T17:45Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2101921",
+   "name": "DeMonte Capehart",
+   "pos": "DT",
+   "status": "Active",
+   "date": "2026-12-21T17:45Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "654388",
+   "name": "Xavier Restrepo",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T01:14Z",
+   "shortComment": "Restrepo caught eight of 10 targets for 66 yards in Sunday's 20-14 win over the Colts.",
+   "longComment": "Carnell Tate (ankle) exited the game early, and Restrepo stepped up with a career-best performance as he led the Titans in targets and receptions. Restrepo has emerged as a reliable option for Cam Ward in recent weeks, and over the last three games the second-year wideout has compiled a 19-134-0 line on 22 targets. If Tate is sidelined or limited in Week 16, Restrepo could deliver another strong game against a sketchy Raiders secondary.",
+   "details": null
+  },
+  {
+   "id": "654385",
+   "name": "Gunnar Helm",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-21T01:10Z",
+   "shortComment": "Helm caught four of seven targets for 56 yards and a touchdown in Sunday's 20-14 win over the Colts.",
+   "longComment": "The second-year tight end hauled in a nine-yard score from Cam Ward in the first quarter as the Titans raced out to a 20-0 lead before halftime. It was Helm's first TD of the season, and he's seen a bigger role as a pass catcher as part of Ward's breakout -- over the last seven games, Helm has delivered a 26-257-1 line on 38 targets. He'll look to keep rolling in Week 16 against the Raiders.",
+   "details": null
+  },
+  {
+   "id": "654384",
+   "name": "Elic Ayomanor",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T01:06Z",
+   "shortComment": "Ayomanor caught all six of his targets for 70 yards and a touchdown in Sunday's 20-14 win over the Colts.",
+   "longComment": "Carnell Tate left the game early due to an ankle injury, and as a result Ayomanor wound up leading the Titans in receiving yards, capping his day with a 10-yard TD in the first quarter. Tate's injury doesn't appear to be serious, but Ayomanor is proving to be a reliable option for Cam Ward -- over six games since the team's bye, the second-year wideout has put together a 22-266-3 line on 29 targets. If Tate isn't ready to return in Week 16, Ayomanor would be poised for an increased role against a vulnerable Raiders secondary.",
+   "details": null
+  },
+  {
+   "id": "654383",
+   "name": "Cam Ward",
+   "pos": "QB",
+   "status": "Active",
+   "date": "2026-12-21T01:02Z",
+   "shortComment": "Ward completed 25 of 37 passes for 249 yards and two touchdowns in Sunday's 20-14 win over the Colts. He added eight rushing yards on four carries.",
+   "longComment": "Both TDs came in the first quarter, as Ward hit Elic Ayomanor for a 10-yard score and Gunnar Helm for a nine-yard touchdown as the Titans raced out to a 20-0 lead before halftime. Ward has tossed multiple TDs in six of the last seven games, a stretch in which he's completed an impressive 70.9 percent of his passes with a 13:1 TD:INT and 7.4 YPA. The second-year QB will look to continue his breakout in Week 16 against the Raiders.",
+   "details": null
+  },
+  {
+   "id": "654381",
+   "name": "Tony Pollard",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-21T00:56Z",
+   "shortComment": "Pollard carried the ball 25 times for 143 yards and caught two of four targets for 15 yards in Sunday's 20-14 win over the Colts.",
+   "longComment": "The Titans built a 20-0 lead before halftime, resulting in big volume for Pollard as grinding down the clock became the priority. The 143 rushing yards were a new season high for the veteran RB, and Pollard established a new career high in yards on the season at 1,123, with three games left on the schedule. He'll look to keep rolling in Week 16 against the Raiders.",
+   "details": null
+  },
+  {
+   "id": "654302",
    "name": "John Franklin-Myers",
    "pos": "DE",
+   "status": "Questionable",
+   "date": "2026-12-20T20:35Z",
+   "shortComment": "Franklin-Myers (concussion) has been ruled out for the remainder of Sunday's clash against the Colts.",
+   "longComment": "The Titans announced that Franklin-Myers won't be able to return during the second half. He logged one tackle and recovered a fumble prior to his exit. Rookie Jackie Marshall should see more work in Franklin-Myers' absence.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Concussion",
+    "location": "Head",
+    "detail": "Concussion",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "654232",
+   "name": "JC Latham",
+   "pos": "OT",
    "status": "Active",
-   "date": "2026-10-09T19:41Z",
+   "date": "2026-12-20T17:34Z",
+   "shortComment": "Latham (shoulder) is active for Sunday's game against the Colts.",
+   "longComment": "Latham exited the Titans' Week 14 loss to the Lions early with an AC Joint sprain. The right tackle upgraded to full participation in Friday's practice and is all set to play through the injury for Sunday's contest after entering the weekend without an injury designation.",
+   "details": null
+  },
+  {
+   "id": "654231",
+   "name": "Peter Skoronski",
+   "pos": "G",
+   "status": "Active",
+   "date": "2026-12-20T17:32Z",
+   "shortComment": "Skoronski (hamstring) is active for Sunday's game against the Colts.",
+   "longComment": "The Titans activated Skoronski from injured reserve Saturday. The left guard is set to suit up for Sunday's game after entering the weekend listed as questionable. Skoronski is set to reclaim his starting role from Chandler Zavala for the AFC South showdown.",
+   "details": null
+  },
+  {
+   "id": "654145",
+   "name": "Tommy Townsend",
+   "pos": "P",
+   "status": "Injured Reserve",
+   "date": "2026-12-20T02:21Z",
+   "shortComment": "Townsend (knee/Achilles) has been ruled out for Sunday's game against the Colts, Jim Wyatt of the Titans' official site reports.",
+   "longComment": "Townsend was cleared to return to practice Wednesday and strung together three limited sessions during Week 15 prep. He's not ready to be activated from IR, and his next chance to play is Week 16 against the Raiders on Sunday, Dec. 27. Thomas Morstead will handle punting duties in Townsend's absence.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR-R",
+     "abbreviation": "IR-R"
+    },
+    "type": "Knee",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Right",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "654143",
+   "name": "Jackson Slater",
+   "pos": "G",
+   "status": "Injured Reserve",
+   "date": "2026-12-20T02:18Z",
+   "shortComment": "Slater (foot) has been ruled out for Sunday's game against the Colts, Jim Wyatt of the Titans' official site reports.",
+   "longComment": "Slater is not ready to return from injured reserve, and he'll continue to be sidelined by a foot injury that he sustained in Week 3 against the Giants. His next chance to play is Week 16 against the Raiders on Sunday, Dec. 27.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR",
+     "abbreviation": "IR"
+    },
+    "type": "Foot",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2027-02-15"
+   }
+  },
+  {
+   "id": "654142",
+   "name": "James Williams Sr.",
+   "pos": "LB",
+   "status": "Injured Reserve",
+   "date": "2026-12-20T02:17Z",
+   "shortComment": "Williams (groin) has been ruled out for Sunday's game against the Colts, Jim Wyatt of the Titans' official site reports.",
+   "longComment": "Williams will remain on injured reserve for at least another week, and his next chance to play is Week 16 against the Raiders on Sunday, Dec. 27. The third-year linebacker is set to miss a sixth consecutive game while recovering from a groin injury that he sustained in Week 8 against the Bengals.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR-R",
+     "abbreviation": "IR-R"
+    },
+    "type": "Groin",
+    "location": "Groin",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "654099",
+   "name": "K.J. Osborn",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-20T00:20Z",
+   "shortComment": "The Titans signed Osborn off the practice squad to the active roster Saturday, Jim Wyatt of the team's official site reports.",
+   "longComment": "Osborn reached the maximum number of elevations from the practice squad this season. His addition to the 53-man roster means he is eligible to suit up for each of the Titans' last four games of the regular season, including Sunday's AFC South tilt against the Colts. Osborn will likely see most of his playing time on special teams, though he could log some rotational snaps on offense as the team's WR5.",
+   "details": null
+  },
+  {
+   "id": "654004",
+   "name": "Dan Moore Jr.",
+   "pos": "OT",
+   "status": "Active",
+   "date": "2026-12-19T02:24Z",
+   "shortComment": "Moore (biceps) does not have an injury designation for Sunday's game against Indianapolis.",
+   "longComment": "Moore has missed the Titans' last two games due to a biceps injury, but his full practice Friday was enough for him to be cleared to return Sunday. He should reclaim his starting spot at left tackle while James Hudson reverts to a depth role on the offensive line.",
+   "details": null
+  },
+  {
+   "id": "-2099630",
+   "name": "Joshua Williams",
+   "pos": "CB",
+   "status": "Active",
+   "date": "2026-12-18T20:13Z",
    "shortComment": "",
    "longComment": "",
    "details": null
@@ -1186,6 +1219,18 @@
    "injuries": []
   },
   {
+   "id": "4710000",
+   "name": "Fernando Carmona",
+   "pos": "G",
+   "posGroup": "offense",
+   "jersey": "66",
+   "height": "6' 5\"",
+   "weight": "316 lbs",
+   "age": 24,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "4240657",
    "name": "Michael Carter",
    "pos": "RB",
@@ -1205,7 +1250,7 @@
    "jersey": "36",
    "height": "5' 11\"",
    "weight": "228 lbs",
-   "age": 25,
+   "age": 26,
    "status": "Active",
    "injuries": []
   },
@@ -1217,7 +1262,7 @@
    "jersey": "79",
    "height": "6' 5\"",
    "weight": "310 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Active",
    "injuries": []
   },
@@ -1231,23 +1276,6 @@
    "weight": "316 lbs",
    "age": 25,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:32Z"
-    }
-   ]
-  },
-  {
-   "id": "4431252",
-   "name": "Garrett Dellinger",
-   "pos": "G",
-   "posGroup": "offense",
-   "jersey": "71",
-   "height": "6' 5\"",
-   "weight": "320 lbs",
-   "age": 24,
-   "status": "Active",
    "injuries": []
   },
   {
@@ -1258,9 +1286,14 @@
    "jersey": "17",
    "height": "6' 1\"",
    "weight": "196 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-12-05T21:15Z"
+    }
+   ]
   },
   {
    "id": "4039160",
@@ -1272,12 +1305,7 @@
    "weight": "242 lbs",
    "age": 28,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:44Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4686728",
@@ -1323,7 +1351,7 @@
    "jersey": "70",
    "height": "6' 3\"",
    "weight": "330 lbs",
-   "age": 25,
+   "age": 26,
    "status": "Active",
    "injuries": []
   },
@@ -1364,6 +1392,18 @@
    "injuries": []
   },
   {
+   "id": "3916566",
+   "name": "K.J. Osborn",
+   "pos": "WR",
+   "posGroup": "offense",
+   "jersey": "85",
+   "height": "5' 11\"",
+   "weight": "203 lbs",
+   "age": 29,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "3916148",
    "name": "Tony Pollard",
    "pos": "RB",
@@ -1376,6 +1416,18 @@
    "injuries": []
   },
   {
+   "id": "4431353",
+   "name": "Xavier Restrepo",
+   "pos": "WR",
+   "posGroup": "offense",
+   "jersey": "87",
+   "height": "5' 10\"",
+   "weight": "202 lbs",
+   "age": 24,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "3925357",
    "name": "Calvin Ridley",
    "pos": "WR",
@@ -1383,19 +1435,7 @@
    "jersey": "0",
    "height": "6' 1\"",
    "weight": "190 lbs",
-   "age": 31,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4569587",
-   "name": "Wan'Dale Robinson",
-   "pos": "WR",
-   "posGroup": "offense",
-   "jersey": "4",
-   "height": "5' 8\"",
-   "weight": "185 lbs",
-   "age": 25,
+   "age": 32,
    "status": "Active",
    "injuries": []
   },
@@ -1421,12 +1461,7 @@
    "weight": "219 lbs",
    "age": 22,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:41Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4429100",
@@ -1441,18 +1476,6 @@
    "injuries": []
   },
   {
-   "id": "4428557",
-   "name": "Tyjae Spears",
-   "pos": "RB",
-   "posGroup": "offense",
-   "jersey": "2",
-   "height": "5' 11\"",
-   "weight": "195 lbs",
-   "age": 25,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "4871023",
    "name": "Carnell Tate",
    "pos": "WR",
@@ -1462,7 +1485,12 @@
    "weight": "192 lbs",
    "age": 21,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-23T16:38Z"
+    }
+   ]
   },
   {
    "id": "3039707",
@@ -1489,6 +1517,18 @@
    "injuries": []
   },
   {
+   "id": "4710661",
+   "name": "Chandler Zavala",
+   "pos": "G",
+   "posGroup": "offense",
+   "jersey": "76",
+   "height": "6' 5\"",
+   "weight": "330 lbs",
+   "age": 27,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "4240532",
    "name": "Tony Adams",
    "pos": "S",
@@ -1498,12 +1538,7 @@
    "weight": "203 lbs",
    "age": 27,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Questionable",
-     "date": "2026-10-18T17:59Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "3926229",
@@ -1513,7 +1548,19 @@
    "jersey": "50",
    "height": "6' 2\"",
    "weight": "237 lbs",
-   "age": 29,
+   "age": 30,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4426698",
+   "name": "Tatum Bethune",
+   "pos": "LB",
+   "posGroup": "defense",
+   "jersey": "48",
+   "height": "6' 1\"",
+   "weight": "230 lbs",
+   "age": 25,
    "status": "Active",
    "injuries": []
   },
@@ -1525,38 +1572,21 @@
    "jersey": "38",
    "height": "5' 11\"",
    "weight": "202 lbs",
-   "age": 27,
+   "age": 28,
    "status": "Active",
    "injuries": []
   },
   {
-   "id": "4567403",
-   "name": "Mohamoud Diabate",
-   "pos": "LB",
-   "posGroup": "defense",
-   "jersey": "44",
-   "height": "6' 4\"",
-   "weight": "225 lbs",
-   "age": 25,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4039052",
-   "name": "Jordan Elliott",
+   "id": "4429007",
+   "name": "DeMonte Capehart",
    "pos": "DT",
    "posGroup": "defense",
    "jersey": "95",
-   "height": "6' 4\"",
-   "weight": "303 lbs",
-   "age": 28,
+   "height": "6' 5\"",
+   "weight": "315 lbs",
+   "age": 24,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:32Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4870707",
@@ -1592,7 +1622,12 @@
    "weight": "288 lbs",
    "age": 30,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-20T20:35Z"
+    }
+   ]
   },
   {
    "id": "4429834",
@@ -1602,7 +1637,7 @@
    "jersey": "33",
    "height": "6' 2\"",
    "weight": "234 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Active",
    "injuries": []
   },
@@ -1631,30 +1666,6 @@
    "injuries": []
   },
   {
-   "id": "4036134",
-   "name": "Amani Hooker",
-   "pos": "S",
-   "posGroup": "defense",
-   "jersey": "37",
-   "height": "5' 11\"",
-   "weight": "210 lbs",
-   "age": 28,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4045701",
-   "name": "Timmy Horne",
-   "pos": "DT",
-   "posGroup": "defense",
-   "jersey": "94",
-   "height": "6' 4\"",
-   "weight": "323 lbs",
-   "age": 28,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "4567962",
    "name": "Jermaine Johnson II",
    "pos": "DE",
@@ -1667,18 +1678,6 @@
    "injuries": []
   },
   {
-   "id": "4685145",
-   "name": "Jaylon Jones",
-   "pos": "CB",
-   "posGroup": "defense",
-   "jersey": "42",
-   "height": "6' 2\"",
-   "weight": "203 lbs",
-   "age": 24,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "4367828",
    "name": "Truman Jones",
    "pos": "DE",
@@ -1686,6 +1685,23 @@
    "jersey": "56",
    "height": "6' 3\"",
    "weight": "255 lbs",
+   "age": 26,
+   "status": "Active",
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T12:23Z"
+    }
+   ]
+  },
+  {
+   "id": "4373956",
+   "name": "Jonah Laulu",
+   "pos": "DT",
+   "posGroup": "defense",
+   "jersey": "96",
+   "height": "6' 5\"",
+   "weight": "289 lbs",
    "age": 26,
    "status": "Active",
    "injuries": []
@@ -1700,12 +1716,7 @@
    "weight": "293 lbs",
    "age": 23,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:32Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "3138764",
@@ -1715,7 +1726,19 @@
    "jersey": "57",
    "height": "6' 2\"",
    "weight": "242 lbs",
-   "age": 30,
+   "age": 31,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4573318",
+   "name": "Dorian Mausi",
+   "pos": "LB",
+   "posGroup": "defense",
+   "jersey": "54",
+   "height": "6' 1\"",
+   "weight": "234 lbs",
+   "age": 24,
    "status": "Active",
    "injuries": []
   },
@@ -1756,18 +1779,6 @@
    "injuries": []
   },
   {
-   "id": "4035369",
-   "name": "Jeffery Simmons",
-   "pos": "DT",
-   "posGroup": "defense",
-   "jersey": "98",
-   "height": "6' 4\"",
-   "weight": "305 lbs",
-   "age": 29,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "4429142",
    "name": "Nazir Stackhouse",
    "pos": "DT",
@@ -1787,14 +1798,9 @@
    "jersey": "24",
    "height": "6' 1\"",
    "weight": "199 lbs",
-   "age": 27,
+   "age": 28,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:37Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "3117258",
@@ -1804,7 +1810,19 @@
    "jersey": "90",
    "height": "6' 2\"",
    "weight": "285 lbs",
-   "age": 30,
+   "age": 31,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4431426",
+   "name": "Corey Thornton",
+   "pos": "CB",
+   "posGroup": "defense",
+   "jersey": "47",
+   "height": "6' 1\"",
+   "weight": "195 lbs",
+   "age": 25,
    "status": "Active",
    "injuries": []
   },
@@ -1821,18 +1839,6 @@
    "injuries": []
   },
   {
-   "id": "4431613",
-   "name": "James Williams Sr.",
-   "pos": "LB",
-   "posGroup": "defense",
-   "jersey": "52",
-   "height": "6' 4\"",
-   "weight": "232 lbs",
-   "age": 23,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "4685617",
    "name": "Kevin Winston Jr.",
    "pos": "S",
@@ -1840,14 +1846,9 @@
    "jersey": "23",
    "height": "6' 2\"",
    "weight": "213 lbs",
-   "age": 22,
+   "age": 23,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:32Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "13848",
@@ -1862,6 +1863,18 @@
    "injuries": []
   },
   {
+   "id": "12701",
+   "name": "Thomas Morstead",
+   "pos": "P",
+   "posGroup": "specialTeam",
+   "jersey": "13",
+   "height": "6' 4\"",
+   "weight": "225 lbs",
+   "age": 40,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "3124084",
    "name": "Joey Slye",
    "pos": "PK",
@@ -1870,18 +1883,6 @@
    "height": "5' 11\"",
    "weight": "213 lbs",
    "age": 30,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "3915398",
-   "name": "Tommy Townsend",
-   "pos": "P",
-   "posGroup": "specialTeam",
-   "jersey": "3",
-   "height": "6' 1\"",
-   "weight": "191 lbs",
-   "age": 29,
    "status": "Active",
    "injuries": []
   },
@@ -1903,40 +1904,6 @@
    ]
   },
   {
-   "id": "4710000",
-   "name": "Fernando Carmona",
-   "pos": "G",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "66",
-   "height": "6' 5\"",
-   "weight": "316 lbs",
-   "age": 24,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-09-30T00:57Z"
-    }
-   ]
-  },
-  {
-   "id": "4371940",
-   "name": "Milo Eifler",
-   "pos": "LB",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "45",
-   "height": "6' 2\"",
-   "weight": "225 lbs",
-   "age": 28,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-09-08T20:42Z"
-    }
-   ]
-  },
-  {
    "id": "4429058",
    "name": "Jaylen Harrell",
    "pos": "LB",
@@ -1949,7 +1916,7 @@
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-08-19T12:07Z"
+     "date": "2026-11-22T00:41Z"
     }
    ]
   },
@@ -1971,36 +1938,19 @@
    ]
   },
   {
-   "id": "2982313",
-   "name": "Tanoh Kpassagnon",
-   "pos": "DE",
+   "id": "4569587",
+   "name": "Wan'Dale Robinson",
+   "pos": "WR",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "58",
-   "height": "6' 7\"",
-   "weight": "289 lbs",
-   "age": 32,
+   "jersey": "4",
+   "height": "5' 8\"",
+   "weight": "185 lbs",
+   "age": 25,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-09-01T00:25Z"
-    }
-   ]
-  },
-  {
-   "id": "4573318",
-   "name": "Dorian Mausi",
-   "pos": "LB",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "54",
-   "height": "6' 1\"",
-   "weight": "234 lbs",
-   "age": 24,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-09-01T00:21Z"
+     "date": "2026-12-23T17:41Z"
     }
    ]
   },
@@ -2017,31 +1967,82 @@
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-09-30T01:02Z"
+     "date": "2026-12-20T02:18Z"
     }
    ]
   },
   {
-   "id": "4426498",
-   "name": "Nick Broeker",
+   "id": "4428557",
+   "name": "Tyjae Spears",
+   "pos": "RB",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "2",
+   "height": "5' 11\"",
+   "weight": "195 lbs",
+   "age": 25,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-11-21T18:44Z"
+    }
+   ]
+  },
+  {
+   "id": "3915398",
+   "name": "Tommy Townsend",
+   "pos": "P",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "3",
+   "height": "6' 1\"",
+   "weight": "191 lbs",
+   "age": 30,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-12-20T02:21Z"
+    }
+   ]
+  },
+  {
+   "id": "4431613",
+   "name": "James Williams Sr.",
+   "pos": "LB",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "52",
+   "height": "6' 4\"",
+   "weight": "232 lbs",
+   "age": 23,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-12-20T02:17Z"
+    }
+   ]
+  },
+  {
+   "id": "4431252",
+   "name": "Garrett Dellinger",
    "pos": "G",
    "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "6' 4\"",
-   "weight": "305 lbs",
-   "age": 26,
+   "jersey": "71",
+   "height": "6' 5\"",
+   "weight": "320 lbs",
+   "age": 24,
    "status": "Practice Squad",
    "injuries": []
   },
   {
-   "id": "4429366",
-   "name": "Derrick Canteen",
-   "pos": "CB",
+   "id": "5295981",
+   "name": "Cameron Dorner",
+   "pos": "WR",
    "posGroup": "practiceSquad",
-   "jersey": "42",
-   "height": "5' 10\"",
-   "weight": "193 lbs",
-   "age": 25,
+   "jersey": null,
+   "height": "6' 1\"",
+   "weight": "188 lbs",
+   "age": 22,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2053,6 +2054,18 @@
    "jersey": "35",
    "height": "6' 0\"",
    "weight": "186 lbs",
+   "age": 26,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4373320",
+   "name": "Erick Hallett II",
+   "pos": "S",
+   "posGroup": "practiceSquad",
+   "jersey": "41",
+   "height": "5' 11\"",
+   "weight": "200 lbs",
    "age": 26,
    "status": "Practice Squad",
    "injuries": []
@@ -2078,6 +2091,30 @@
    "height": "6' 3\"",
    "weight": "220 lbs",
    "age": 28,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4043625",
+   "name": "Nazeeh Johnson",
+   "pos": "S",
+   "posGroup": "practiceSquad",
+   "jersey": "36",
+   "height": "5' 10\"",
+   "weight": "199 lbs",
+   "age": 28,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4685145",
+   "name": "Jaylon Jones",
+   "pos": "CB",
+   "posGroup": "practiceSquad",
+   "jersey": "42",
+   "height": "6' 2\"",
+   "weight": "203 lbs",
+   "age": 24,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2130,38 +2167,14 @@
    "injuries": []
   },
   {
-   "id": "3916566",
-   "name": "K.J. Osborn",
+   "id": "3916204",
+   "name": "James Proche II",
    "pos": "WR",
    "posGroup": "practiceSquad",
-   "jersey": "85",
+   "jersey": "80",
    "height": "5' 11\"",
-   "weight": "203 lbs",
-   "age": 29,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4567219",
-   "name": "Owen Pappoe",
-   "pos": "LB",
-   "posGroup": "practiceSquad",
-   "jersey": "40",
-   "height": "6' 0\"",
-   "weight": "230 lbs",
-   "age": 26,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4431353",
-   "name": "Xavier Restrepo",
-   "pos": "WR",
-   "posGroup": "practiceSquad",
-   "jersey": "87",
-   "height": "5' 10\"",
-   "weight": "202 lbs",
-   "age": 24,
+   "weight": "193 lbs",
+   "age": 30,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2185,19 +2198,19 @@
    "jersey": "68",
    "height": "6' 6\"",
    "weight": "373 lbs",
-   "age": 22,
+   "age": 23,
    "status": "Practice Squad",
    "injuries": []
   },
   {
-   "id": "4568713",
-   "name": "Chase Wilson",
-   "pos": "LB",
+   "id": "4428678",
+   "name": "Jamari Thrash",
+   "pos": "WR",
    "posGroup": "practiceSquad",
    "jersey": null,
-   "height": "6' 1\"",
-   "weight": "230 lbs",
-   "age": 24,
+   "height": "6' 0\"",
+   "weight": "190 lbs",
+   "age": 26,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2210,18 +2223,6 @@
    "height": "6' 4\"",
    "weight": "245 lbs",
    "age": 26,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4710661",
-   "name": "Chandler Zavala",
-   "pos": "G",
-   "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "6' 3\"",
-   "weight": "322 lbs",
-   "age": 27,
    "status": "Practice Squad",
    "injuries": []
   }

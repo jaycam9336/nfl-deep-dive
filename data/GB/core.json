@@ -1,8 +1,8 @@
 {
  "meta": {
   "source": "ESPN public API (site.api.espn.com) \u2014 teams, depthcharts, roster, injuries",
-  "fetched_at_ct": "Oct 19, 2026 12:31 AM CT",
-  "fetched_at_utc": "2026-10-19T05:31:47.369377+00:00",
+  "fetched_at_ct": "Dec 23, 2026 04:19 PM CT",
+  "fetched_at_utc": "2026-12-23T22:19:13.034480+00:00",
   "season": "2026"
  },
  "depth": [
@@ -14,12 +14,30 @@
      "name": "LDE",
      "athletes": [
       {
+       "id": "4429136",
+       "name": "Warren Brinson",
+       "rank": null,
+       "pos": "LDE",
+       "jersey": "91",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-19T02:45Z"
+        }
+       ]
+      },
+      {
        "id": "4373423",
        "name": "Karl Brooks",
        "rank": null,
        "pos": "LDE",
        "jersey": "94",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-20T00:50Z"
+        }
+       ]
       }
      ]
     },
@@ -36,30 +54,12 @@
        "injuries": []
       },
       {
-       "id": "4240677",
-       "name": "Jordon Riley",
-       "rank": null,
-       "pos": "NT",
-       "jersey": "97",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-15T01:53Z"
-        }
-       ]
-      },
-      {
        "id": "4259762",
        "name": "Jonathan Ford",
        "rank": null,
        "pos": "NT",
        "jersey": "96",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-10-18T02:56Z"
-        }
-       ]
+       "injuries": []
       },
       {
        "id": "2983055",
@@ -95,19 +95,6 @@
        "pos": "RDE",
        "jersey": "93",
        "injuries": []
-      },
-      {
-       "id": "4429136",
-       "name": "Warren Brinson",
-       "rank": null,
-       "pos": "RDE",
-       "jersey": "91",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-10-03T23:49Z"
-        }
-       ]
       }
      ]
     },
@@ -121,7 +108,12 @@
        "rank": null,
        "pos": "WLB",
        "jersey": "90",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T22:11Z"
+        }
+       ]
       },
       {
        "id": "4361776",
@@ -140,7 +132,7 @@
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-09-01T23:27Z"
+         "date": "2026-12-19T02:48Z"
         }
        ]
       }
@@ -167,10 +159,40 @@
        "injuries": []
       },
       {
+       "id": "4036153",
+       "name": "Kristian Welch",
+       "rank": null,
+       "pos": "LILB",
+       "jersey": "54",
+       "injuries": []
+      }
+     ]
+    },
+    {
+     "pos": "RILB",
+     "name": "RILB",
+     "athletes": [
+      {
+       "id": "4239947",
+       "name": "Isaiah McDuffie",
+       "rank": null,
+       "pos": "RILB",
+       "jersey": "58",
+       "injuries": []
+      },
+      {
+       "id": "4567406",
+       "name": "Ty'Ron Hopper",
+       "rank": null,
+       "pos": "RILB",
+       "jersey": "59",
+       "injuries": []
+      },
+      {
        "id": "4430438",
        "name": "Edgerrin Cooper",
        "rank": null,
-       "pos": "LILB",
+       "pos": "RILB",
        "jersey": "56",
        "injuries": [
         {
@@ -182,39 +204,17 @@
      ]
     },
     {
-     "pos": "RILB",
-     "name": "RILB",
-     "athletes": [
-      {
-       "id": "4567406",
-       "name": "Ty'Ron Hopper",
-       "rank": null,
-       "pos": "RILB",
-       "jersey": "59",
-       "injuries": []
-      },
-      {
-       "id": "4239947",
-       "name": "Isaiah McDuffie",
-       "rank": null,
-       "pos": "RILB",
-       "jersey": "58",
-       "injuries": []
-      },
-      {
-       "id": "4036153",
-       "name": "Kristian Welch",
-       "rank": null,
-       "pos": "RILB",
-       "jersey": "54",
-       "injuries": []
-      }
-     ]
-    },
-    {
      "pos": "SLB",
      "name": "SLB",
      "athletes": [
+      {
+       "id": "4361423",
+       "name": "Micah Parsons",
+       "rank": null,
+       "pos": "SLB",
+       "jersey": "1",
+       "injuries": []
+      },
       {
        "id": "4683643",
        "name": "Barryn Sorrell",
@@ -230,27 +230,6 @@
        "pos": "SLB",
        "jersey": "51",
        "injuries": []
-      },
-      {
-       "id": "4242996",
-       "name": "Arron Mosby",
-       "rank": null,
-       "pos": "SLB",
-       "jersey": "53",
-       "injuries": []
-      },
-      {
-       "id": "4361423",
-       "name": "Micah Parsons",
-       "rank": null,
-       "pos": "SLB",
-       "jersey": "1",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-12T17:41Z"
-        }
-       ]
       }
      ]
     },
@@ -272,12 +251,7 @@
        "rank": null,
        "pos": "LCB",
        "jersey": "21",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T22:52Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -342,8 +316,8 @@
        "jersey": "2",
        "injuries": [
         {
-         "status": "Questionable",
-         "date": "2026-10-19T03:36Z"
+         "status": "Doubtful",
+         "date": "2026-12-22T12:23Z"
         }
        ]
       },
@@ -375,7 +349,12 @@
        "rank": null,
        "pos": "NB",
        "jersey": "36",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T22:10Z"
+        }
+       ]
       }
      ]
     }
@@ -431,25 +410,20 @@
      "name": "PR",
      "athletes": [
       {
+       "id": "4430191",
+       "name": "Skyy Moore",
+       "rank": null,
+       "pos": "PR",
+       "jersey": "23",
+       "injuries": []
+      },
+      {
        "id": "4701936",
        "name": "Matthew Golden",
        "rank": null,
        "pos": "PR",
        "jersey": "0",
        "injuries": []
-      },
-      {
-       "id": "4430191",
-       "name": "Skyy Moore",
-       "rank": null,
-       "pos": "PR",
-       "jersey": "23",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-10-17T21:54Z"
-        }
-       ]
       }
      ]
     },
@@ -457,6 +431,14 @@
      "pos": "KR",
      "name": "KR",
      "athletes": [
+      {
+       "id": "4430191",
+       "name": "Skyy Moore",
+       "rank": null,
+       "pos": "KR",
+       "jersey": "23",
+       "injuries": []
+      },
       {
        "id": "4259305",
        "name": "Bo Melton",
@@ -474,33 +456,12 @@
        "injuries": []
       },
       {
-       "id": "4819231",
-       "name": "Kaleb Johnson",
+       "id": "4635009",
+       "name": "J. Michael Sturdivant",
        "rank": null,
        "pos": "KR",
-       "jersey": "26",
+       "jersey": "87",
        "injuries": []
-      },
-      {
-       "id": "4249836",
-       "name": "Pierre Strong Jr.",
-       "rank": null,
-       "pos": "KR",
-       "jersey": "22",
-       "injuries": []
-      },
-      {
-       "id": "4430191",
-       "name": "Skyy Moore",
-       "rank": null,
-       "pos": "KR",
-       "jersey": "23",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-10-17T21:54Z"
-        }
-       ]
       }
      ]
     },
@@ -533,7 +494,12 @@
        "rank": null,
        "pos": "WR1",
        "jersey": "9",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T20:45Z"
+        }
+       ]
       },
       {
        "id": "4259305",
@@ -544,15 +510,15 @@
        "injuries": []
       },
       {
-       "id": "4430191",
-       "name": "Skyy Moore",
+       "id": "4362249",
+       "name": "Jayden Reed",
        "rank": null,
        "pos": "WR1",
-       "jersey": "23",
+       "jersey": "11",
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-10-17T21:54Z"
+         "date": "2026-09-30T15:55Z"
         }
        ]
       }
@@ -571,25 +537,12 @@
        "injuries": []
       },
       {
-       "id": "4635009",
-       "name": "J. Michael Sturdivant",
+       "id": "4430191",
+       "name": "Skyy Moore",
        "rank": null,
        "pos": "WR2",
-       "jersey": "87",
+       "jersey": "23",
        "injuries": []
-      },
-      {
-       "id": "4362249",
-       "name": "Jayden Reed",
-       "rank": null,
-       "pos": "WR2",
-       "jersey": "11",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-09-30T15:55Z"
-        }
-       ]
       }
      ]
     },
@@ -606,11 +559,11 @@
        "injuries": []
       },
       {
-       "id": "4578436",
-       "name": "Coleman Owen",
+       "id": "4635009",
+       "name": "J. Michael Sturdivant",
        "rank": null,
        "pos": "WR3",
-       "jersey": "13",
+       "jersey": "87",
        "injuries": []
       }
      ]
@@ -642,19 +595,6 @@
      "name": "LG",
      "athletes": [
       {
-       "id": "4242390",
-       "name": "Aaron Banks",
-       "rank": null,
-       "pos": "LG",
-       "jersey": "65",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T23:11Z"
-        }
-       ]
-      },
-      {
        "id": "2512477",
        "name": "Laken Tomlinson",
        "rank": null,
@@ -663,17 +603,28 @@
        "injuries": []
       },
       {
+       "id": "4242390",
+       "name": "Aaron Banks",
+       "rank": null,
+       "pos": "LG",
+       "jersey": "65",
+       "injuries": []
+      },
+      {
+       "id": "4361904",
+       "name": "Travis Glover",
+       "rank": null,
+       "pos": "LG",
+       "jersey": "79",
+       "injuries": []
+      },
+      {
        "id": "4569661",
        "name": "Jager Burton",
        "rank": null,
        "pos": "LG",
        "jersey": "52",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T22:52Z"
-        }
-       ]
+       "injuries": []
       },
       {
        "id": "4360887",
@@ -681,12 +632,7 @@
        "rank": null,
        "pos": "LG",
        "jersey": "67",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T22:52Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -703,17 +649,28 @@
        "injuries": []
       },
       {
+       "id": "2312707",
+       "name": "John Williams",
+       "rank": null,
+       "pos": "C",
+       "jersey": "73",
+       "injuries": []
+      },
+      {
        "id": "4569661",
        "name": "Jager Burton",
        "rank": null,
        "pos": "C",
        "jersey": "52",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T22:52Z"
-        }
-       ]
+       "injuries": []
+      },
+      {
+       "id": "4428037",
+       "name": "Jacob Monk",
+       "rank": null,
+       "pos": "C",
+       "jersey": "62",
+       "injuries": []
       }
      ]
     },
@@ -722,19 +679,19 @@
      "name": "RG",
      "athletes": [
       {
-       "id": "4361904",
-       "name": "Travis Glover",
-       "rank": null,
-       "pos": "RG",
-       "jersey": "79",
-       "injuries": []
-      },
-      {
        "id": "14931",
        "name": "Kevin Zeitler",
        "rank": null,
        "pos": "RG",
        "jersey": "70",
+       "injuries": []
+      },
+      {
+       "id": "4242390",
+       "name": "Aaron Banks",
+       "rank": null,
+       "pos": "RG",
+       "jersey": "65",
        "injuries": []
       },
       {
@@ -746,17 +703,12 @@
        "injuries": []
       },
       {
-       "id": "4360887",
-       "name": "Donovan Jennings",
+       "id": "4361904",
+       "name": "Travis Glover",
        "rank": null,
        "pos": "RG",
-       "jersey": "67",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T22:52Z"
-        }
-       ]
+       "jersey": "79",
+       "injuries": []
       },
       {
        "id": "2512477",
@@ -764,6 +716,14 @@
        "rank": null,
        "pos": "RG",
        "jersey": "72",
+       "injuries": []
+      },
+      {
+       "id": "4360887",
+       "name": "Donovan Jennings",
+       "rank": null,
+       "pos": "RG",
+       "jersey": "67",
        "injuries": []
       }
      ]
@@ -830,14 +790,6 @@
      "name": "TE",
      "athletes": [
       {
-       "id": "4572680",
-       "name": "Tucker Kraft",
-       "rank": null,
-       "pos": "TE",
-       "jersey": "85",
-       "injuries": []
-      },
-      {
        "id": "3054212",
        "name": "Jonnu Smith",
        "rank": null,
@@ -854,12 +806,25 @@
        "injuries": []
       },
       {
-       "id": "4360086",
-       "name": "Josh Whyle",
+       "id": "4683308",
+       "name": "Tanner Arkin",
        "rank": null,
        "pos": "TE",
-       "jersey": "81",
+       "jersey": "84",
        "injuries": []
+      },
+      {
+       "id": "4572680",
+       "name": "Tucker Kraft",
+       "rank": null,
+       "pos": "TE",
+       "jersey": "85",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-17T16:58Z"
+        }
+       ]
       },
       {
        "id": "4428085",
@@ -870,7 +835,20 @@
        "injuries": [
         {
          "status": "Out",
-         "date": "2026-09-01T15:24Z"
+         "date": "2026-11-22T14:06Z"
+        }
+       ]
+      },
+      {
+       "id": "4360086",
+       "name": "Josh Whyle",
+       "rank": null,
+       "pos": "TE",
+       "jersey": "81",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-14T21:52Z"
         }
        ]
       },
@@ -894,19 +872,24 @@
      "name": "RB",
      "athletes": [
       {
-       "id": "4429023",
-       "name": "MarShawn Lloyd",
+       "id": "4047365",
+       "name": "Josh Jacobs",
        "rank": null,
        "pos": "RB",
-       "jersey": "32",
-       "injuries": []
+       "jersey": "8",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T20:50Z"
+        }
+       ]
       },
       {
-       "id": "4249836",
-       "name": "Pierre Strong Jr.",
+       "id": "3149687",
+       "name": "Chris Brooks",
        "rank": null,
        "pos": "RB",
-       "jersey": "22",
+       "jersey": "30",
        "injuries": []
       },
       {
@@ -918,30 +901,12 @@
        "injuries": []
       },
       {
-       "id": "3149687",
-       "name": "Chris Brooks",
+       "id": "4429023",
+       "name": "MarShawn Lloyd",
        "rank": null,
        "pos": "RB",
-       "jersey": "30",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-10-10T20:06Z"
-        }
-       ]
-      },
-      {
-       "id": "4047365",
-       "name": "Josh Jacobs",
-       "rank": null,
-       "pos": "RB",
-       "jersey": "8",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-16T19:57Z"
-        }
-       ]
+       "jersey": "32",
+       "injuries": []
       }
      ]
     }
@@ -950,367 +915,369 @@
  ],
  "injuries": [
   {
-   "id": "643251",
-   "name": "MarShawn Lloyd",
+   "id": "654880",
+   "name": "Josh Jacobs",
    "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-19T04:20Z",
-   "shortComment": "Lloyd rushed eight times for 10 yards while failing to catch his only target during Sunday night's 23-13 win over Dallas.",
-   "longComment": "Lloyd was rather inefficient in Week 6, averaging 1.3 yards per carry while logging three fewer carries than fellow running back Pierre Strong (11). Lloyd was briefly sidelined by an undisclosed injury during the contest, but his ability to finish the game would suggest that whatever he was dealing with is minor. With Josh Jacobs (personal) expected to be removed from the Commissioner's Exempt List on Monday, Lloyd will likely transition into a complementary role behind Jacobs in the backfield moving forward.",
-   "details": null
-  },
-  {
-   "id": "643249",
-   "name": "Christian Watson",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-19T04:17Z",
-   "shortComment": "Watson caught three of eight targets for 64 yards in Sunday's 23-13 win over the Cowboys.",
-   "longComment": "Watson was held without a touchdown for only the second time this season while tying tight end Tucker Kraft for second on the team in targets, five behind Matthew Golden. The wide receiver duo of Golden and Watson has accounted for the majority of Green Bay's offensive production this season. Watson needs just 82 receiving yards to match his career high of 620, which the oft-injured wideout set during the 2024 regular season. He'll have a nice opportunity to reach that mark in Week 7 against a Lions defense that has struggled in coverage.",
-   "details": null
-  },
-  {
-   "id": "643248",
-   "name": "Matthew Golden",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-19T04:16Z",
-   "shortComment": "Golden caught six of 13 targets for 104 yards and a touchdown in Sunday's 23-13 win over the Cowboys.",
-   "longComment": "Golden reached 100 receiving yards for the second consecutive game and third time overall this season. He capped the opening drive with a nine-yard touchdown catch, which gives the 2025 first-round pick three receiving touchdowns in his last four games after Golden began his career with a 16-game regular-season touchdown drought. Golden would have had an even bigger game if not for a pair of near-misses in the second quarter on a deep ball and an end-zone pass that were both in his hands before falling incomplete. Heading into a Week 7 matchup with Detroit's weak secondary, Golden has drawn a team-high 57 targets from Jordan Love, which is nine more than Christian Watson.",
-   "details": null
-  },
-  {
-   "id": "643246",
-   "name": "Jordan Love",
-   "pos": "QB",
-   "status": "Active",
-   "date": "2026-10-19T04:15Z",
-   "shortComment": "Love completed 23 of 41 passes for 276 yards, one touchdown and one interception in Sunday's 23-13 win over the Cowboys. He also rushed twice for 14 yards and a touchdown.",
-   "longComment": "Love started hot, throwing for 109 yards on the opening drive while making up for some offensive penalties before eventually tossing a nine-yard touchdown pass to Matthew Golden. Love was picked off on the next possession, and Golden just brushed the Dallas defender on the way to the ground to prevent what would otherwise have been a pick-six. The Packers intercepted Dak Prescott on the ensuing drive and never looked back, pulling away for a convincing win to improve to 4-2. Love was held to a single touchdown pass for the first time this season after five consecutive two-touchdown performances through the air, but he got his customary second touchdown on the ground with a one-yard rushing score that gave the Packers a 17-0 lead just before halftime. After coming 24 yards short of his fourth 300-yard passing performance, Love is well positioned to post big numbers through the air again in Week 7 against Detroit's vulnerable secondary.",
-   "details": null
-  },
-  {
-   "id": "643245",
-   "name": "Pierre Strong Jr.",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-19T04:14Z",
-   "shortComment": "Strong rushed 11 times for 28 yards in Sunday night's 23-13 win over the Cowboys. He caught five of six targets for 39 yards.",
-   "longComment": "Strong led the backfield in carries and out-targeted MarShawn Lloyd six to one. The Packers still couldn't run the ball effectively, but Josh Jacobs is due back from the Commissioner's Exempt list in time for next Sunday's game against the Lions, making all three of Strong, Lloyd and Kaleb Johnson waiver-wire material in fantasy moving forward. Strong has turned 16 carries into just 35 yards through two games, but he's secured eight of 10 targets for 50 yards.",
-   "details": null
-  },
-  {
-   "id": "643244",
-   "name": "Tucker Kraft",
-   "pos": "TE",
-   "status": "Active",
-   "date": "2026-10-19T04:10Z",
-   "shortComment": "Kraft caught five of eight targets for 37 yards in Sunday night's 23-13 win over the Cowboys.",
-   "longComment": "Kraft briefly exited the game in the second half but quickly returned after a visit to the medical tent. His eight targets tied Christian Watson for third on the team behind Matthew Golden's 13, and this Green Bay offense has settled on funneling its targets mostly through the two wideouts and tight end. Kraft has just one touchdown on the season and has failed to top 65 receiving yards in a game, while being held below 45 yards four times. The upside hasn't been there, but Kraft's position as an every-down tight end in an elite offense keeps him squarely in the TE1 conversation.",
-   "details": null
-  },
-  {
-   "id": "643242",
-   "name": "Brandon Cisse",
-   "pos": "CB",
    "status": "Questionable",
-   "date": "2026-10-19T03:36Z",
-   "shortComment": "Cisse (neck) is questionable to return to Sunday night's contest against Dallas.",
-   "longComment": "Cisse suffered a stinger late in the second half, and his availability for the final stretch of the contest is now unclear. In his absence, Carrington Valentine will operate in a more prominent role at cornerback during Sunday Night Football.",
+   "date": "2026-12-23T20:50Z",
+   "shortComment": "Jacobs (finger/illness) was a limited practice participant Wednesday, Matt Schneidman of The Athletic reports.",
+   "longComment": "Jacobs continues to deal with a finger injury and an illness, going down as limited for a second day in a row. He still handled a workhorse role this past Sunday against the Dolphins, turning 23 touches into 105 yards from scrimmage and one rushing TD. Thursday's practice report will reveal if Jacobs has a designation ahead of Friday's game in Chicago.",
    "details": {
     "fantasyStatus": {
      "description": "QUESTIONABLE",
      "abbreviation": "QUESTIONABLE"
     },
-    "type": "Neck",
-    "location": "Head",
-    "detail": "Stinger",
+    "type": "Illness",
+    "location": "Other",
+    "detail": "Not Specified",
     "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "returnDate": "2026-12-25"
    }
   },
   {
-   "id": "643166",
-   "name": "Jacob Monk",
-   "pos": "C",
+   "id": "654876",
+   "name": "Christian Watson",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-23T20:45Z",
+   "shortComment": "Watson (quadriceps) practiced in a limited capacity Wednesday, Matt Schneidman of The Athletic reports.",
+   "longComment": "Watson maintained his activity level from Tuesday's walkthrough one day later. Ultimately, though, Thursday's practice report will determine if he has a designation ahead of Friday's contest at Chicago. Assuming he suits up, Watson will be looking to extend his touchdown streak to five games.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Quadriceps",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-25"
+   }
+  },
+  {
+   "id": "654797",
+   "name": "Kaleb Johnson",
+   "pos": "RB",
    "status": "Active",
-   "date": "2026-10-18T23:13Z",
-   "shortComment": "Monk (quadriceps) is active for Sunday night's game against the Cowboys.",
-   "longComment": "Monk missed the previous two games for Green Bay but is ready to return to action as a reserve offensive lineman and special-teams player for the Packers.",
+   "date": "2026-12-23T02:05Z",
+   "shortComment": "Johnson logged two carries for three yards and failed to haul in either of his two targets during the Packers' 28-7 win over the Dolphins on Sunday.",
+   "longComment": "Johnson's eight snaps on offense were a distant third among Green Bay running backs behind Josh Jacobs (44) and Chris Brooks (24), and that was despite the fact that Jacobs was battling the flu, along with finger and quadriceps injuries. Johnson failed to connect with Jordan Love on back-to-back passes midway through the second quarter, and both of Johnson's carries came on consecutive plays late in the fourth quarter, when the game was already secured for Green Bay. The second-year pro is unlikely to see much work on offense against the Bears on Christmas Day.",
    "details": null
   },
   {
-   "id": "643165",
+   "id": "654774",
    "name": "Aaron Banks",
    "pos": "G",
-   "status": "Out",
-   "date": "2026-10-18T23:11Z",
-   "shortComment": "Banks (toe) is inactive for Sunday night's game against Dallas.",
-   "longComment": "Banks will miss his fourth straight game, so Laken Tomlinson should remain in the starting lineup at left guard for Green Bay.",
+   "status": "Active",
+   "date": "2026-12-23T01:23Z",
+   "shortComment": "Banks (elbow/shoulder) was listed as a full practice participant on Tuesday's estimated report.",
+   "longComment": "Banks has missed the Packers' last two games due to elbow and shoulder injuries. Tuesday's practice was a walkthrough, but his full participation indicates that he'll return for Christmas Day against the Bears and operate as the Packers' reserve option at guard behind Kevin Zeitler and Laken Tomlinson.",
+   "details": null
+  },
+  {
+   "id": "-2102611",
+   "name": "Lukas Van Ness",
+   "pos": "DE",
+   "status": "Questionable",
+   "date": "2026-12-22T22:11Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
    "details": {
     "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
     },
     "type": "Toe",
     "location": "Leg",
     "detail": "Not Specified",
     "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "returnDate": "2026-12-25"
    }
   },
   {
-   "id": "643164",
-   "name": "Anthony Campbell",
-   "pos": "DT",
-   "status": "Active",
-   "date": "2026-10-18T23:09Z",
-   "shortComment": "Campbell (ankle) is active for Sunday night's game against the Cowboys.",
-   "longComment": "After missing the previous three games, the defensive lineman is good to go for Week 6. He'll be needed after the Packers lost both Javon Hargrave (Achilles) and Jonathan Ford (calf) to injured reserve this week.",
-   "details": null
-  },
-  {
-   "id": "643160",
-   "name": "Savion Williams",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-18T23:04Z",
-   "shortComment": "Williams (ankle) is active for Sunday night's game against the Cowboys.",
-   "longComment": "Williams was activated from injured reserve Saturday and will make his 2026 season debut against Dallas. With Skyy Moore (ankle) placed on IR over the weekend, Williams has a chance to immediately claim WR3 duties behind Christian Watson and Matthew Golden.",
-   "details": null
-  },
-  {
-   "id": "-2047222",
-   "name": "Benjamin St-Juste",
+   "id": "-2102606",
+   "name": "Kamal Hadden",
    "pos": "CB",
-   "status": "Out",
-   "date": "2026-10-18T22:52Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
+   "status": "Questionable",
+   "date": "2026-12-22T22:10Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
    "details": {
     "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
     },
     "type": "Hamstring",
     "location": "Leg",
     "detail": "Not Specified",
     "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "returnDate": "2026-12-25"
    }
   },
   {
-   "id": "-2047217",
-   "name": "Donovan Jennings",
-   "pos": "G",
-   "status": "Out",
-   "date": "2026-10-18T22:52Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2047215",
-   "name": "Jager Burton",
-   "pos": "C",
-   "status": "Out",
-   "date": "2026-10-18T22:52Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "642966",
-   "name": "Jonathan Ford",
-   "pos": "DT",
-   "status": "Injured Reserve",
-   "date": "2026-10-18T02:56Z",
-   "shortComment": "The Packers placed Ford (calf) on injured reserve Saturday.",
-   "longComment": "Ford emerged from this past Sunday's win over Chicago with a calf injury and didn't practice at all this week. He's now slated to miss a minimum of four contests while on IR. Ford has been working in a rotational role along Green Bay's defensive line this season and has amassed five tackles, including 0.5 sacks, through five contests.",
-   "details": {
-    "fantasyStatus": {
-     "description": "IR",
-     "abbreviation": "IR"
-    },
-    "type": "Calf",
-    "location": "Leg",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-11-15"
-   }
-  },
-  {
-   "id": "642941",
-   "name": "Coleman Owen",
-   "pos": "WR",
+   "id": "654699",
+   "name": "Trey Smack",
+   "pos": "PK",
    "status": "Active",
-   "date": "2026-10-18T02:00Z",
-   "shortComment": "The Packers elevated Owen from the practice squad Saturday ahead of Sunday's game against the Cowboys.",
-   "longComment": "With Skyy Moore (ankle) sent to injured reserve in a corresponding move and Savion Williams (ankle) still questionable for his potential season debut, Owen will bring up the rear of the Packers' wideout depth chart. Owen appeared in two games with Green Bay last regular season, logging one snap on offense and 19 on special teams.",
+   "date": "2026-12-22T20:49Z",
+   "shortComment": "Smack went 4-for-4 on extra point tries in the Packers' 28-7 win over the Dolphins.",
+   "longComment": "After a rough outing against Buffalo where Smack missed a field goal and an extra point, the 23-year-old went a perfect 4-for-4 on PAT attempts in Week 15 against Miami. Sunday's win brings his extra point percentage to 89, and he's gone 33-for-37.",
    "details": null
   },
   {
-   "id": "642939",
-   "name": "Javon Hargrave",
-   "pos": "DT",
-   "status": "Injured Reserve",
-   "date": "2026-10-18T01:58Z",
-   "shortComment": "The Packers placed Hargrave (Achilles) on injured reserve Saturday.",
-   "longComment": "Hargrave suffered a season-ending torn Achilles in last Sunday's win over the Bears, so this move is a mere formality. Green Bay's defense continues to be hit by injuries, as the unit awaits Micah Parsons' (knee) season debut. Chris McClellan and Anthony Campbell (ankle) will be next up for heavier snap loads up front on the defensive line.",
+   "id": "-2102308",
+   "name": "Brandon Cisse",
+   "pos": "CB",
+   "status": "Doubtful",
+   "date": "2026-12-22T12:23Z",
+   "shortComment": "doubtful",
+   "longComment": "doubtful",
    "details": {
     "fantasyStatus": {
-     "description": "IR",
-     "abbreviation": "IR"
-    },
-    "type": "Achilles",
-    "location": "Leg",
-    "detail": "Surgery",
-    "side": "Not Specified",
-    "returnDate": "2027-02-15"
-   }
-  },
-  {
-   "id": "642922",
-   "name": "Skyy Moore",
-   "pos": "WR",
-   "status": "Injured Reserve",
-   "date": "2026-10-17T21:54Z",
-   "shortComment": "The Packers placed Moore (ankle) on injured reserve Saturday.",
-   "longComment": "Moore wasn't able to return after injuring his ankle last Sunday against the Bears, and in the midst of not practicing during Week 6 prep, he was seen wearing a boot on his left boot and using a scooter to move about the locker room, per Matt Schneidman of The Athletic. Moore thus will miss at least the next four games, meaning his next chance to suit up will be Sunday, Nov. 15 against the Vikings. In Moore's absence, some combination of Bo Melton, Savion Williams (ankle) and Matthew Golden likely will handle return duties.",
-   "details": {
-    "fantasyStatus": {
-     "description": "IR",
-     "abbreviation": "IR"
+     "description": "DOUBTFUL",
+     "abbreviation": "DOUBTFUL"
     },
     "type": "Ankle",
     "location": "Leg",
-    "detail": "Not Specified",
+    "detail": "Sprain",
     "side": "Left",
-    "returnDate": "2026-11-15"
+    "returnDate": "2026-12-25"
    }
   },
   {
-   "id": "642827",
-   "name": "Keisean Nixon",
-   "pos": "CB",
+   "id": "654620",
+   "name": "Jonnu Smith",
+   "pos": "TE",
    "status": "Active",
-   "date": "2026-10-17T02:10Z",
-   "shortComment": "Nixon (groin) does not carry an injury designation into Sunday's game against the Cowboys, Wes Hodkiewicz of the Packers' official site reports.",
-   "longComment": "Nixon opened Week 6 prep with a DNP due to a groin injury, but he avoided an injury tag for Sunday's game after ending the week with consecutive limited practices. The veteran defensive back has 31 tackles (20 solo), including 0.5 sacks, and four pass defenses (including one interception) through the first five games of the regular season.",
+   "date": "2026-12-22T02:56Z",
+   "shortComment": "Smith caught both of two targets for 13 yards during Sunday's 28-7 win versus the Dolphins.",
+   "longComment": "With regular starting tight end Tucker Kraft on IR with a sprained MCL, Smith earned his highest offensive snap count (43) of the season in Week 15. Mark Redman played 39 snaps on offense, but Smith was clearly the preferred option in the passing game. Smith projects to be the Packers' top pass-catching TE again in a Week 16 matchup against the Bears.",
    "details": null
   },
   {
-   "id": "-2043771",
-   "name": "Devonte Wyatt",
-   "pos": "DT",
+   "id": "-2101743",
+   "name": "Donovan Jennings",
+   "pos": "G",
    "status": "Active",
-   "date": "2026-10-16T20:51Z",
+   "date": "2026-12-21T17:16Z",
    "shortComment": "",
    "longComment": "",
    "details": null
   },
   {
-   "id": "642728",
-   "name": "Josh Jacobs",
-   "pos": "RB",
-   "status": "Out",
-   "date": "2026-10-16T19:57Z",
-   "shortComment": "Jacobs (personal) will be removed from the Commissioner's Exempt List on Monday and be eligible to play as soon as the Packers' Week 7 game at Detroit, Tom Pelissero of Netflix reports.",
-   "longComment": "Jacobs' playing status has been in limbo since his May arrest following a domestic incident that led to the running back pleading no contest to misdemeanor charges of battery and criminal damage to property in early September. He since has missed the first five games of the season and will miss a sixth contest Sunday, and while he'll be able to practice next week and make his 2026 debut on Sunday, Oct. 25, the NFL will keep its investigation of Jacobs open, reserving the right to add further discipline if new information comes to light, per Adam Schefter of ESPN.",
-   "details": {
-    "fantasyStatus": {
-     "description": "RESERVE-CEL",
-     "abbreviation": "RESERVE-CEL"
-    },
-    "type": "Personal",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "642653",
-   "name": "Evan Williams",
-   "pos": "S",
+   "id": "-2101744",
+   "name": "Tanner Arkin",
+   "pos": "TE",
    "status": "Active",
-   "date": "2026-10-16T00:27Z",
-   "shortComment": "Williams (illness) was a full participant at practice Thursday.",
-   "longComment": "Williams popped up on Green Bay's injury report with an illness Wednesday, but it looks like he's now over it as Sunday's game versus the Cowboys approaches. He's likely in line for a busy night at safety in Week 6 against a pass-happy Dallas offense.",
+   "date": "2026-12-21T17:16Z",
+   "shortComment": "",
+   "longComment": "",
    "details": null
   },
   {
-   "id": "642556",
-   "name": "Jordon Riley",
+   "id": "-2101739",
+   "name": "Jager Burton",
+   "pos": "C",
+   "status": "Active",
+   "date": "2026-12-21T17:16Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "654435",
+   "name": "Savion Williams",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T02:50Z",
+   "shortComment": "Williams caught five of six targets for 62 yards during Sunday's 28-7 win over the Dolphins.",
+   "longComment": "Williams led the team in receiving yards, while his five snags were second only to fellow wideout Christian Watson (six). Williams has now reeled in eight of 11 targets for 96 yards over the last two weeks after he had combined to catch four of six targets for 49 yards over the team's previous three contests. Although he has been more involved recently, Williams will have limited upside as long as Watson and Matthew Golden are available for Green Bay.",
+   "details": null
+  },
+  {
+   "id": "654425",
+   "name": "Chris Brooks",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-21T02:28Z",
+   "shortComment": "Brooks rushed five times for 25 yards while reeling in all three of his targets for 29 yards and a touchdown during Sunday's 28-7 win over Miami.",
+   "longComment": "Brooks operated as the team's No. 2 option in the backfield behind Josh Jacobs (22-82-1), but he was able to make his mark as a pass catcher in Week 15. The running back's three catches ranked fourth on the team, and he secured an 11-yard touchdown pass from quarterback Jordan Love in the second quarter. Although he had a strong performance Sunday, Brooks will remain a hard fantasy option to trust in Week 16 against the Bears.",
+   "details": null
+  },
+  {
+   "id": "654350",
+   "name": "Matthew Golden",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-20T23:38Z",
+   "shortComment": "Golden caught all four of his targets for 38 yards and rushed once for six yards in Sunday's 28-7 win over the Dolphins.",
+   "longComment": "Golden was targeted just once in the first half and got only moderately busier in the second half en route to his second-lowest total of the season in receiving yards. Christian Watson scored his 11th receiving touchdown Sunday, putting him three clear of Golden heading into Friday's road game against the Bears. Golden leads the team with 73 catches and has 1,160 receiving yards, which is 28 shy of Watson's team-leading total.",
+   "details": null
+  },
+  {
+   "id": "654330",
+   "name": "Jordan Love",
+   "pos": "QB",
+   "status": "Active",
+   "date": "2026-12-20T22:13Z",
+   "shortComment": "Love completed 21 of 31 passes for 215 yards and two touchdowns in Sunday's 28-7 win over the Dolphins. He also rushed six times for 47 yards and a touchdown.",
+   "longComment": "Love tied his 2023 career high with his fourth rushing touchdown of the 2026 regular season on a 12-yard run in the first quarter, and he added an 11-yard touchdown pass to Chris Brooks to break a 7-7 tie in the final minute of the first half. After a scoreless third quarter, Green Bay broke it open with 14 unanswered fourth-quarter points, including a four-yard touchdown pass from Love to Christian Watson with 6:09 remaining. Love posted his second-highest rushing yardage total of the season and almost had an even bigger game on the ground, as he was stuffed on a goal-line QB sneak attempt in the fourth quarter. He'll take a 29:10 TD:INT into Friday's Week 16 road game against the Bears, which will be pivotal for the 8-6 Packers' playoff hopes.",
+   "details": null
+  },
+  {
+   "id": "654229",
+   "name": "MarShawn Lloyd",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-20T17:30Z",
+   "shortComment": "Lloyd (coach's decision) is inactive Sunday versus the Dolphins, Mike Spofford of the Packers' official site reports.",
+   "longComment": "Lloyd is a healthy scratch for the third game in a row. With starter Josh Jacobs' return in Week 13, Lloyd appears to have fallen lower on the depth chart, with both Kaleb Johnson and Chris Brooks getting the nod ahead of him. In 10 games, the 25-year-old recorded 172 yards and two touchdowns on 62 attempts, adding 17 receptions for 111 yards and a touchdown.",
+   "details": null
+  },
+  {
+   "id": "654211",
+   "name": "Skyy Moore",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-20T17:01Z",
+   "shortComment": "Moore (ribs) is active for Sunday's game against the Dolphins, Mike Spofford of the Packers' official site reports.",
+   "longComment": "Moore has been cleared by medical staff to return from a one-game absence due to a rib injury. He should resume his duties as the Packers' primary returner on kickoffs and punts while operating in a rotational role on offense behind Christian Watson, Matthew Golden and Savion Williams.",
+   "details": null
+  },
+  {
+   "id": "654113",
+   "name": "Karl Brooks",
    "pos": "DT",
-   "status": "Out",
-   "date": "2026-10-15T01:53Z",
-   "shortComment": "Riley (Achilles) had his 21-day practice window opened by the Packers on Wednesday, Mike Spofford of the team's official site reports.",
-   "longComment": "Riley has been on the active/PUP list since Aug. 31 while continuing to recover from a torn Achilles tendon. The defensive lineman made his return to practice Wednesday, logging a limited session to open the week. With Javon Hargrave (Achilles) done for the season, Riley's return to action will be a welcomed one, whenever that may be.",
+   "status": "Injured Reserve",
+   "date": "2026-12-20T00:50Z",
+   "shortComment": "The Packers placed Brooks (knee) on injured reserve Saturday.",
+   "longComment": "Brooks was already ruled out for Sunday's game against the Dolphins due to a knee injury that he sustained in Week 14 against the Bills. The injury is severe enough for him to go on IR, which means he will have to miss at least the Packers' next four games. As such, Brooks will be sidelined for the rest of the regular season, and his only chance of returning this season is if Green Bay makes the playoffs. Mazi Smith, Jonathan Ford and Chris McClellan should see more snaps on the defensive line in Brooks' absence.",
    "details": {
     "fantasyStatus": {
-     "description": "PUP-R",
-     "abbreviation": "PUP-R"
+     "description": "IR",
+     "abbreviation": "IR"
     },
-    "type": "Achilles",
+    "type": "Knee",
     "location": "Leg",
     "detail": "Not Specified",
     "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "returnDate": "2027-01-16"
    }
   },
   {
-   "id": "642198",
-   "name": "Micah Parsons",
+   "id": "654018",
+   "name": "Collin Oliver",
    "pos": "DE",
-   "status": "Out",
-   "date": "2026-10-12T17:41Z",
-   "shortComment": "The Packers aren't planning on opening Parsons' (knee) 21-day practice window this week ahead of Sunday's game against the Cowboys, Adam Schefter of ESPN reports.",
-   "longComment": "Parsons had previously noted in the early stages of training camp that the Week 6 matchup with his former team was a realistic target for his season debut. The 27-year-old ultimately won't be ready to play against Dallas, and while the Packers remain hopeful he'll be able to return to action at some point in October, his absence looks increasingly likely to stretch into November since he has yet to resume practicing with the team. Green Bay hasn't indicated that Parsons has experienced any setbacks from the torn ACL in his left knee that he sustained Dec. 14, as the team may simply be taking a deliberate approach with the star pass rusher's recovery.",
+   "status": "Injured Reserve",
+   "date": "2026-12-19T02:48Z",
+   "shortComment": "Oliver (calf) has been ruled out for Sunday's game against the Dolphins, Wes Hodkiewicz of the Packers' official site reports.",
+   "longComment": "Oliver was a full participant in all three practices during Week 15 prep, but he's not quite ready to return from a calf injury that caused him to open the regular season on injured reserve. His next chance to play is Christmas Day against Chicago.",
    "details": {
     "fantasyStatus": {
-     "description": "PUP-R",
-     "abbreviation": "PUP-R"
+     "description": "IR-R",
+     "abbreviation": "IR-R"
     },
-    "type": "Knee - ACL",
+    "type": "Calf",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-25"
+   }
+  },
+  {
+   "id": "654016",
+   "name": "Warren Brinson",
+   "pos": "DT",
+   "status": "Injured Reserve",
+   "date": "2026-12-19T02:45Z",
+   "shortComment": "Brinson (groin) has been ruled out for Sunday's game against the Dolphins, Wes Hodkiewicz of the Packers' official site reports.",
+   "longComment": "Brinson landed on injured reserve in early October due to a calf injury. He was cleared to return to practice Wednesday and was a limited participant in all three sessions during Week 15 prep, but he's not quite ready to be activated from IR. Brinson's next chance to play is Christmas Day against the Bears.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR-R",
+     "abbreviation": "IR-R"
+    },
+    "type": "Groin",
+    "location": "Groin",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-25"
+   }
+  },
+  {
+   "id": "653979",
+   "name": "Micah Parsons",
+   "pos": "DE",
+   "status": "Active",
+   "date": "2026-12-19T01:32Z",
+   "shortComment": "Parsons (knee) does not have an injury designation for Sunday's game against the Dolphins.",
+   "longComment": "Parsons' practice reps continue to be limited while in the tail end of his recovery from a torn ACL that he suffered in December of 2025, but the sixth-year pass rusher has been given the green light to play in Sunday's contest. He has six solo tackles, including 3.0 sacks, and one fumble recovery across three games this season.",
+   "details": null
+  },
+  {
+   "id": "653690",
+   "name": "Tucker Kraft",
+   "pos": "TE",
+   "status": "Injured Reserve",
+   "date": "2026-12-17T16:58Z",
+   "shortComment": "Head coach Matt LaFleur said Thursday that Kraft (knee) is expected to return to the field at some point during the Packers' offseason program and should be fully cleared ahead of training camp, Matt Schneidman of The Athletic reports.",
+   "longComment": "Kraft will miss the remainder of the season after sustaining a MCL sprain in his left knee during Sunday's 40-37 loss to the Bills. The tight end will require a surgery that typically entails a recovery timeline of 4-to-6 months, but it looks like he'll be on track to take part in drills at some point during the spring. Though the tight end will be returning from his second major knee surgery in as many years, Kraft will benefit from something closer to a full offseason program this time around. He missed all of OTAs this past spring and opened training camp on the PUP list after tearing the ACL in his right knee back on Nov. 2, 2025.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR",
+     "abbreviation": "IR"
+    },
+    "type": "Knee - MCL",
     "location": "Leg",
     "detail": "Surgery",
     "side": "Left",
-    "returnDate": "2026-10-25"
+    "returnDate": "2027-02-15"
    }
   },
   {
-   "id": "642187",
-   "name": "Tyrod Taylor",
-   "pos": "QB",
+   "id": "653262",
+   "name": "Josh Whyle",
+   "pos": "TE",
+   "status": "Injured Reserve",
+   "date": "2026-12-14T21:52Z",
+   "shortComment": "Packers head coach Matt LaFleur said Monday that he's not planning on Whyle (concussion) returning from injured reserve this season, Rob Demovsky of ESPN.com reports.",
+   "longComment": "Whyle was placed on IR on Nov. 14 after sustaining a concussion in the Packers' Week 8 win over the Panthers. Though he's now eligible to return from IR at any point, Whyle doesn't seem to have made enough progress for the Packers to even consider opening his 21-day evaluation window. With Tucker Kraft (knee) and Luke Musgrave (neck) considered out for the season, the Packers are left with Jonnu Smith and Mark Redman as their healthy tight ends heading into a Week 15 matchup with the Dolphins.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR",
+     "abbreviation": "IR"
+    },
+    "type": "Concussion",
+    "location": "Head",
+    "detail": "Concussion",
+    "side": "Not Specified",
+    "returnDate": "2027-02-15"
+   }
+  },
+  {
+   "id": "653214",
+   "name": "Mark Redman",
+   "pos": "TE",
    "status": "Active",
-   "date": "2026-10-12T16:44Z",
-   "shortComment": "Taylor played the final two snaps of Sunday's 31-7 win over the Bears, losing two yards on a pair of kneeldowns.",
-   "longComment": "Signed to a one-year, $2.5 million deal in May to serve as Jordan Love's backup, Taylor was summoned off the bench for his first snaps of the season as the Packers closed out a blowout win. So long as Love stays healthy, Taylor's appearances will be limited to garbage-time situations throughout the season.",
+   "date": "2026-12-14T16:43Z",
+   "shortComment": "Redman hauled in his lone target for a 12-yard reception while playing 23 of the Packers' 63 snaps on offense in Sunday's 40-37 loss to the Bills.",
+   "longComment": "Redman has suited up for all 13 of the Packers' games this season, but he's produced a modest 4-46-0 receiving line on five targets while playing less than half of the offensive snaps in every contest. After seeing his snap share fall below 30 percent in both of the previous two games, Redman got back up to 37 percent in Week 14, as he benefited from top tight end Tucker Kraft (knee) exiting the game late in the first quarter. With Kraft expected to miss additional games as a result of the injury, Redman may see his role grow in future weeks, but Jonnu Smith is likely to rank ahead of him as a preferred pass-catching option at the position. The 6-foot-5, 258-pound Redman is viewed mainly as an in-line blocking tight end in head coach Matt LaFleur's offensive scheme.",
    "details": null
   }
  ],
  "roster": [
+  {
+   "id": "4683308",
+   "name": "Tanner Arkin",
+   "pos": "TE",
+   "posGroup": "offense",
+   "jersey": "84",
+   "height": "6' 3\"",
+   "weight": "262 lbs",
+   "age": 23,
+   "status": "Active",
+   "injuries": []
+  },
   {
    "id": "4242390",
    "name": "Aaron Banks",
@@ -1320,23 +1287,6 @@
    "height": "6' 5\"",
    "weight": "325 lbs",
    "age": 29,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T23:11Z"
-    }
-   ]
-  },
-  {
-   "id": "4240090",
-   "name": "Mekhi Becton",
-   "pos": "G",
-   "posGroup": "offense",
-   "jersey": "74",
-   "height": "6' 7\"",
-   "weight": "357 lbs",
-   "age": 27,
    "status": "Active",
    "injuries": []
   },
@@ -1353,6 +1303,18 @@
    "injuries": []
   },
   {
+   "id": "3149687",
+   "name": "Chris Brooks",
+   "pos": "RB",
+   "posGroup": "offense",
+   "jersey": "30",
+   "height": "6' 1\"",
+   "weight": "219 lbs",
+   "age": 26,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "4569661",
    "name": "Jager Burton",
    "pos": "C",
@@ -1362,12 +1324,7 @@
    "weight": "312 lbs",
    "age": 24,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T22:52Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4361904",
@@ -1405,8 +1362,8 @@
    "status": "Active",
    "injuries": [
     {
-     "status": "Out",
-     "date": "2026-10-16T19:57Z"
+     "status": "Questionable",
+     "date": "2026-12-23T20:50Z"
     }
    ]
   },
@@ -1418,14 +1375,9 @@
    "jersey": "67",
    "height": "6' 4\"",
    "weight": "323 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T22:52Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4819231",
@@ -1436,18 +1388,6 @@
    "height": "6' 1\"",
    "weight": "224 lbs",
    "age": 23,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4572680",
-   "name": "Tucker Kraft",
-   "pos": "TE",
-   "posGroup": "offense",
-   "jersey": "85",
-   "height": "6' 5\"",
-   "weight": "259 lbs",
-   "age": 25,
    "status": "Active",
    "injuries": []
   },
@@ -1471,7 +1411,7 @@
    "jersey": "10",
    "height": "6' 4\"",
    "weight": "219 lbs",
-   "age": 27,
+   "age": 28,
    "status": "Active",
    "injuries": []
   },
@@ -1500,6 +1440,18 @@
    "injuries": []
   },
   {
+   "id": "4430191",
+   "name": "Skyy Moore",
+   "pos": "WR",
+   "posGroup": "offense",
+   "jersey": "23",
+   "height": "5' 10\"",
+   "weight": "195 lbs",
+   "age": 26,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "3821571",
    "name": "Jordan Morgan",
    "pos": "G",
@@ -1507,18 +1459,6 @@
    "jersey": "77",
    "height": "6' 5\"",
    "weight": "311 lbs",
-   "age": 25,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4578436",
-   "name": "Coleman Owen",
-   "pos": "WR",
-   "posGroup": "offense",
-   "jersey": "13",
-   "height": "5' 10\"",
-   "weight": "181 lbs",
    "age": 25,
    "status": "Active",
    "injuries": []
@@ -1556,18 +1496,6 @@
    "height": "6' 3\"",
    "weight": "248 lbs",
    "age": 31,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4249836",
-   "name": "Pierre Strong Jr.",
-   "pos": "RB",
-   "posGroup": "offense",
-   "jersey": "22",
-   "height": "5' 11\"",
-   "weight": "207 lbs",
-   "age": 27,
    "status": "Active",
    "injuries": []
   },
@@ -1617,19 +1545,12 @@
    "weight": "215 lbs",
    "age": 27,
    "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4360086",
-   "name": "Josh Whyle",
-   "pos": "TE",
-   "posGroup": "offense",
-   "jersey": "81",
-   "height": "6' 7\"",
-   "weight": "248 lbs",
-   "age": 27,
-   "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-23T20:45Z"
+    }
+   ]
   },
   {
    "id": "2312707",
@@ -1651,7 +1572,7 @@
    "jersey": "83",
    "height": "6' 4\"",
    "weight": "222 lbs",
-   "age": 24,
+   "age": 25,
    "status": "Active",
    "injuries": []
   },
@@ -1664,18 +1585,6 @@
    "height": "6' 4\"",
    "weight": "314 lbs",
    "age": 36,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4373423",
-   "name": "Karl Brooks",
-   "pos": "DT",
-   "posGroup": "defense",
-   "jersey": "94",
-   "height": "6' 3\"",
-   "weight": "296 lbs",
-   "age": 26,
    "status": "Active",
    "injuries": []
   },
@@ -1715,8 +1624,8 @@
    "status": "Active",
    "injuries": [
     {
-     "status": "Questionable",
-     "date": "2026-10-19T03:36Z"
+     "status": "Doubtful",
+     "date": "2026-12-22T12:23Z"
     }
    ]
   },
@@ -1745,6 +1654,18 @@
    "injuries": []
   },
   {
+   "id": "4259762",
+   "name": "Jonathan Ford",
+   "pos": "DT",
+   "posGroup": "defense",
+   "jersey": "96",
+   "height": "6' 5\"",
+   "weight": "338 lbs",
+   "age": 28,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "3124005",
    "name": "Zaire Franklin",
    "pos": "LB",
@@ -1766,7 +1687,12 @@
    "weight": "192 lbs",
    "age": 25,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T22:10Z"
+    }
+   ]
   },
   {
    "id": "4567406",
@@ -1817,18 +1743,6 @@
    "injuries": []
   },
   {
-   "id": "4242996",
-   "name": "Arron Mosby",
-   "pos": "DE",
-   "posGroup": "defense",
-   "jersey": "53",
-   "height": "6' 3\"",
-   "weight": "250 lbs",
-   "age": 27,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "4036141",
    "name": "Nick Niemann",
    "pos": "LB",
@@ -1836,7 +1750,7 @@
    "jersey": "31",
    "height": "6' 3\"",
    "weight": "234 lbs",
-   "age": 28,
+   "age": 29,
    "status": "Active",
    "injuries": []
   },
@@ -1865,6 +1779,18 @@
    "injuries": []
   },
   {
+   "id": "4361423",
+   "name": "Micah Parsons",
+   "pos": "DE",
+   "posGroup": "defense",
+   "jersey": "1",
+   "height": "6' 3\"",
+   "weight": "250 lbs",
+   "age": 27,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "4683643",
    "name": "Barryn Sorrell",
    "pos": "DE",
@@ -1872,7 +1798,7 @@
    "jersey": "99",
    "height": "6' 3\"",
    "weight": "256 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Active",
    "injuries": []
   },
@@ -1886,12 +1812,7 @@
    "weight": "200 lbs",
    "age": 29,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T22:52Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4430965",
@@ -1915,7 +1836,12 @@
    "weight": "272 lbs",
    "age": 25,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T22:11Z"
+    }
+   ]
   },
   {
    "id": "4036153",
@@ -2036,24 +1962,24 @@
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-03T23:49Z"
+     "date": "2026-12-19T02:45Z"
     }
    ]
   },
   {
-   "id": "3149687",
-   "name": "Chris Brooks",
-   "pos": "RB",
+   "id": "4373423",
+   "name": "Karl Brooks",
+   "pos": "DT",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "30",
-   "height": "6' 1\"",
-   "weight": "219 lbs",
+   "jersey": "94",
+   "height": "6' 3\"",
+   "weight": "296 lbs",
    "age": 26,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-10T20:06Z"
+     "date": "2026-12-20T00:50Z"
     }
    ]
   },
@@ -2065,29 +1991,12 @@
    "jersey": "56",
    "height": "6' 2\"",
    "weight": "229 lbs",
-   "age": 24,
+   "age": 25,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
      "date": "2026-10-06T23:22Z"
-    }
-   ]
-  },
-  {
-   "id": "4259762",
-   "name": "Jonathan Ford",
-   "pos": "DT",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "96",
-   "height": "6' 5\"",
-   "weight": "338 lbs",
-   "age": 28,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-10-18T02:56Z"
     }
    ]
   },
@@ -2109,19 +2018,19 @@
    ]
   },
   {
-   "id": "4430191",
-   "name": "Skyy Moore",
-   "pos": "WR",
+   "id": "4572680",
+   "name": "Tucker Kraft",
+   "pos": "TE",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "23",
-   "height": "5' 10\"",
-   "weight": "195 lbs",
+   "jersey": "85",
+   "height": "6' 5\"",
+   "weight": "259 lbs",
    "age": 26,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-17T21:54Z"
+     "date": "2026-12-17T16:58Z"
     }
    ]
   },
@@ -2138,7 +2047,7 @@
    "injuries": [
     {
      "status": "Out",
-     "date": "2026-09-01T15:24Z"
+     "date": "2026-11-22T14:06Z"
     }
    ]
   },
@@ -2155,24 +2064,7 @@
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-09-01T23:27Z"
-    }
-   ]
-  },
-  {
-   "id": "4361423",
-   "name": "Micah Parsons",
-   "pos": "DE",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "1",
-   "height": "6' 3\"",
-   "weight": "250 lbs",
-   "age": 27,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-12T17:41Z"
+     "date": "2026-12-19T02:48Z"
     }
    ]
   },
@@ -2194,19 +2086,19 @@
    ]
   },
   {
-   "id": "4240677",
-   "name": "Jordon Riley",
-   "pos": "DT",
+   "id": "4360086",
+   "name": "Josh Whyle",
+   "pos": "TE",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "97",
-   "height": "6' 5\"",
-   "weight": "338 lbs",
-   "age": 28,
+   "jersey": "81",
+   "height": "6' 7\"",
+   "weight": "248 lbs",
+   "age": 27,
    "status": "Day-To-Day",
    "injuries": [
     {
-     "status": "Out",
-     "date": "2026-10-15T01:53Z"
+     "status": "Injured Reserve",
+     "date": "2026-12-14T21:52Z"
     }
    ]
   },
@@ -2218,7 +2110,7 @@
    "jersey": "84",
    "height": "6' 4\"",
    "weight": "245 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Day-To-Day",
    "injuries": [
     {
@@ -2226,30 +2118,6 @@
      "date": "2026-08-31T23:12Z"
     }
    ]
-  },
-  {
-   "id": "4876378",
-   "name": "Damon Bankston",
-   "pos": "RB",
-   "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "5' 10\"",
-   "weight": "186 lbs",
-   "age": 23,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "5150999",
-   "name": "David Blay Jr.",
-   "pos": "DT",
-   "posGroup": "practiceSquad",
-   "jersey": "61",
-   "height": "6' 2\"",
-   "weight": "292 lbs",
-   "age": 23,
-   "status": "Practice Squad",
-   "injuries": []
   },
   {
    "id": "4426972",
@@ -2288,14 +2156,26 @@
    "injuries": []
   },
   {
-   "id": "4373814",
-   "name": "Kahlef Hailassie",
-   "pos": "DB",
+   "id": "4567403",
+   "name": "Mohamoud Diabate",
+   "pos": "LB",
+   "posGroup": "practiceSquad",
+   "jersey": "48",
+   "height": "6' 3\"",
+   "weight": "225 lbs",
+   "age": 25,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4746099",
+   "name": "Kenny Fletcher Jr.",
+   "pos": "TE",
    "posGroup": "practiceSquad",
    "jersey": null,
-   "height": "6' 1\"",
-   "weight": "195 lbs",
-   "age": 25,
+   "height": "6' 3\"",
+   "weight": "250 lbs",
+   "age": 23,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2307,7 +2187,7 @@
    "jersey": "20",
    "height": "6' 0\"",
    "weight": "194 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2319,19 +2199,31 @@
    "jersey": "47",
    "height": "6' 5\"",
    "weight": "263 lbs",
-   "age": 21,
+   "age": 22,
    "status": "Practice Squad",
    "injuries": []
   },
   {
-   "id": "5277116",
-   "name": "Lenny Krieg",
-   "pos": "PK",
+   "id": "4693331",
+   "name": "Cam Miller",
+   "pos": "QB",
    "posGroup": "practiceSquad",
-   "jersey": "38",
+   "jersey": null,
    "height": "6' 1\"",
-   "weight": "210 lbs",
-   "age": 24,
+   "weight": "211 lbs",
+   "age": 25,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "5033343",
+   "name": "Haggai Ndubuisi",
+   "pos": "DT",
+   "posGroup": "practiceSquad",
+   "jersey": null,
+   "height": "6' 6\"",
+   "weight": "298 lbs",
+   "age": 26,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2348,6 +2240,42 @@
    "injuries": []
   },
   {
+   "id": "4578436",
+   "name": "Coleman Owen",
+   "pos": "WR",
+   "posGroup": "practiceSquad",
+   "jersey": "13",
+   "height": "5' 10\"",
+   "weight": "181 lbs",
+   "age": 25,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4240706",
+   "name": "Jason Pinnock",
+   "pos": "S",
+   "posGroup": "practiceSquad",
+   "jersey": null,
+   "height": "6' 0\"",
+   "weight": "200 lbs",
+   "age": 27,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4240677",
+   "name": "Jordon Riley",
+   "pos": "DT",
+   "posGroup": "practiceSquad",
+   "jersey": "97",
+   "height": "6' 5\"",
+   "weight": "338 lbs",
+   "age": 28,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
    "id": "4572380",
    "name": "Quincy Skinner Jr.",
    "pos": "WR",
@@ -2360,13 +2288,13 @@
    "injuries": []
   },
   {
-   "id": "4428512",
-   "name": "Kedon Slovis",
-   "pos": "QB",
+   "id": "4426347",
+   "name": "Mazi Smith",
+   "pos": "DT",
    "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "6' 2\"",
-   "weight": "223 lbs",
+   "jersey": "63",
+   "height": "6' 3\"",
+   "weight": "337 lbs",
    "age": 25,
    "status": "Practice Squad",
    "injuries": []
@@ -2379,6 +2307,18 @@
    "jersey": "68",
    "height": "6' 3\"",
    "weight": "316 lbs",
+   "age": 24,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "5164887",
+   "name": "Xavier Williams",
+   "pos": "S",
+   "posGroup": "practiceSquad",
+   "jersey": null,
+   "height": "6' 2\"",
+   "weight": "220 lbs",
    "age": 24,
    "status": "Practice Squad",
    "injuries": []

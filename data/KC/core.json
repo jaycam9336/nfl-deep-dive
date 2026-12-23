@@ -1,8 +1,8 @@
 {
  "meta": {
   "source": "ESPN public API (site.api.espn.com) \u2014 teams, depthcharts, roster, injuries",
-  "fetched_at_ct": "Oct 19, 2026 12:31 AM CT",
-  "fetched_at_utc": "2026-10-19T05:31:47.369377+00:00",
+  "fetched_at_ct": "Dec 23, 2026 04:19 PM CT",
+  "fetched_at_utc": "2026-12-23T22:19:13.034480+00:00",
   "season": "2026"
  },
  "depth": [
@@ -28,19 +28,6 @@
        "pos": "LDE",
        "jersey": "97",
        "injuries": []
-      },
-      {
-       "id": "4837252",
-       "name": "Jack Pyburn",
-       "rank": null,
-       "pos": "LDE",
-       "jersey": "54",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T19:07Z"
-        }
-       ]
       },
       {
        "id": "4431534",
@@ -76,6 +63,14 @@
        "pos": "LDT",
        "jersey": "99",
        "injuries": []
+      },
+      {
+       "id": "4573152",
+       "name": "Marcus Harris",
+       "rank": null,
+       "pos": "LDT",
+       "jersey": "96",
+       "injuries": []
       }
      ]
     },
@@ -97,7 +92,12 @@
        "rank": null,
        "pos": "RDT",
        "jersey": "94",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T12:23Z"
+        }
+       ]
       },
       {
        "id": "4591008",
@@ -107,8 +107,8 @@
        "jersey": "55",
        "injuries": [
         {
-         "status": "Out",
-         "date": "2026-08-31T17:45Z"
+         "status": "Questionable",
+         "date": "2026-12-22T00:22Z"
         }
        ]
       }
@@ -124,7 +124,12 @@
        "rank": null,
        "pos": "RDE",
        "jersey": "91",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Doubtful",
+         "date": "2026-12-22T04:44Z"
+        }
+       ]
       },
       {
        "id": "5081927",
@@ -133,19 +138,6 @@
        "pos": "RDE",
        "jersey": "51",
        "injuries": []
-      },
-      {
-       "id": "4567826",
-       "name": "Cooper McDonald",
-       "rank": null,
-       "pos": "RDE",
-       "jersey": "44",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-09-17T00:38Z"
-        }
-       ]
       }
      ]
     },
@@ -159,14 +151,6 @@
        "rank": null,
        "pos": "WLB",
        "jersey": "23",
-       "injuries": []
-      },
-      {
-       "id": "4371959",
-       "name": "Cam Jones",
-       "rank": null,
-       "pos": "WLB",
-       "jersey": "45",
        "injuries": []
       }
      ]
@@ -204,6 +188,14 @@
        "pos": "SLB",
        "jersey": "31",
        "injuries": []
+      },
+      {
+       "id": "4567826",
+       "name": "Cooper McDonald",
+       "rank": null,
+       "pos": "SLB",
+       "jersey": "44",
+       "injuries": []
       }
      ]
     },
@@ -220,12 +212,25 @@
        "injuries": []
       },
       {
-       "id": "4428383",
-       "name": "Chris Roland-Wallace",
+       "id": "4710706",
+       "name": "Jadon Canady",
        "rank": null,
        "pos": "LCB",
-       "jersey": "30",
+       "jersey": "22",
        "injuries": []
+      },
+      {
+       "id": "5278708",
+       "name": "Melvin Smith Jr.",
+       "rank": null,
+       "pos": "LCB",
+       "jersey": "39",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-17T01:53Z"
+        }
+       ]
       }
      ]
     },
@@ -308,17 +313,12 @@
        "injuries": []
       },
       {
-       "id": "4710706",
-       "name": "Jadon Canady",
+       "id": "4428383",
+       "name": "Chris Roland-Wallace",
        "rank": null,
        "pos": "NB",
-       "jersey": "22",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T19:07Z"
-        }
-       ]
+       "jersey": "30",
+       "injuries": []
       }
      ]
     }
@@ -331,6 +331,14 @@
      "pos": "PK",
      "name": "PK",
      "athletes": [
+      {
+       "id": "15683",
+       "name": "Justin Tucker",
+       "rank": null,
+       "pos": "PK",
+       "jersey": "25",
+       "injuries": []
+      },
       {
        "id": "3055899",
        "name": "Harrison Butker",
@@ -374,11 +382,27 @@
      "name": "PR",
      "athletes": [
       {
-       "id": "4372716",
-       "name": "Nikko Remigio",
+       "id": "4688813",
+       "name": "Josh Downs",
        "rank": null,
        "pos": "PR",
-       "jersey": "81",
+       "jersey": "12",
+       "injuries": []
+      },
+      {
+       "id": "4912218",
+       "name": "Cyrus Allen",
+       "rank": null,
+       "pos": "PR",
+       "jersey": "13",
+       "injuries": []
+      },
+      {
+       "id": "4832955",
+       "name": "Emmett Johnson",
+       "rank": null,
+       "pos": "PR",
+       "jersey": "10",
        "injuries": []
       },
       {
@@ -387,7 +411,12 @@
        "rank": null,
        "pos": "PR",
        "jersey": "24",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-10-24T18:05Z"
+        }
+       ]
       },
       {
        "id": "4362921",
@@ -398,7 +427,7 @@
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-10-13T18:29Z"
+         "date": "2026-12-07T18:41Z"
         }
        ]
       }
@@ -409,12 +438,33 @@
      "name": "KR",
      "athletes": [
       {
-       "id": "4372716",
-       "name": "Nikko Remigio",
+       "id": "4832955",
+       "name": "Emmett Johnson",
        "rank": null,
        "pos": "KR",
-       "jersey": "81",
+       "jersey": "10",
        "injuries": []
+      },
+      {
+       "id": "4912218",
+       "name": "Cyrus Allen",
+       "rank": null,
+       "pos": "KR",
+       "jersey": "13",
+       "injuries": []
+      },
+      {
+       "id": "5082630",
+       "name": "Jalen Royals",
+       "rank": null,
+       "pos": "KR",
+       "jersey": "11",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-03T01:23Z"
+        }
+       ]
       },
       {
        "id": "4596602",
@@ -422,15 +472,12 @@
        "rank": null,
        "pos": "KR",
        "jersey": "24",
-       "injuries": []
-      },
-      {
-       "id": "4832955",
-       "name": "Emmett Johnson",
-       "rank": null,
-       "pos": "KR",
-       "jersey": "10",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-10-24T18:05Z"
+        }
+       ]
       }
      ]
     },
@@ -463,12 +510,7 @@
        "rank": null,
        "pos": "WR1",
        "jersey": "4",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T19:07Z"
-        }
-       ]
+       "injuries": []
       },
       {
        "id": "4912218",
@@ -479,23 +521,15 @@
        "injuries": []
       },
       {
-       "id": "5093923",
-       "name": "Andrew Armstrong",
+       "id": "4362921",
+       "name": "Tyquan Thornton",
        "rank": null,
        "pos": "WR1",
-       "jersey": "85",
-       "injuries": []
-      },
-      {
-       "id": "4431142",
-       "name": "Jimmy Holiday",
-       "rank": null,
-       "pos": "WR1",
-       "jersey": "82",
+       "jersey": "2",
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-08-31T17:40Z"
+         "date": "2026-12-07T18:41Z"
         }
        ]
       }
@@ -514,53 +548,18 @@
        "injuries": []
       },
       {
-       "id": "3118892",
-       "name": "Justin Watson",
+       "id": "5093923",
+       "name": "Andrew Armstrong",
        "rank": null,
        "pos": "WR2",
-       "jersey": null,
-       "injuries": []
-      },
-      {
-       "id": "4362921",
-       "name": "Tyquan Thornton",
-       "rank": null,
-       "pos": "WR2",
-       "jersey": "2",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-10-13T18:29Z"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "pos": "WR3",
-     "name": "WR3",
-     "athletes": [
-      {
-       "id": "5082630",
-       "name": "Jalen Royals",
-       "rank": null,
-       "pos": "WR3",
-       "jersey": "11",
-       "injuries": []
-      },
-      {
-       "id": "4372716",
-       "name": "Nikko Remigio",
-       "rank": null,
-       "pos": "WR3",
-       "jersey": "81",
+       "jersey": "85",
        "injuries": []
       },
       {
        "id": "4885466",
        "name": "Jeff Caldwell",
        "rank": null,
-       "pos": "WR3",
+       "pos": "WR2",
        "jersey": "8",
        "injuries": [
         {
@@ -572,19 +571,59 @@
      ]
     },
     {
+     "pos": "WR3",
+     "name": "WR3",
+     "athletes": [
+      {
+       "id": "4688813",
+       "name": "Josh Downs",
+       "rank": null,
+       "pos": "WR3",
+       "jersey": "12",
+       "injuries": []
+      },
+      {
+       "id": "5082630",
+       "name": "Jalen Royals",
+       "rank": null,
+       "pos": "WR3",
+       "jersey": "11",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-03T01:23Z"
+        }
+       ]
+      },
+      {
+       "id": "4431142",
+       "name": "Jimmy Holiday",
+       "rank": null,
+       "pos": "WR3",
+       "jersey": "82",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-08-31T17:40Z"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "pos": "LT",
      "name": "LT",
      "athletes": [
       {
-       "id": "4569659",
-       "name": "Josh Simmons",
+       "id": "4043041",
+       "name": "Jaylon Moore",
        "rank": null,
        "pos": "LT",
-       "jersey": "71",
+       "jersey": "77",
        "injuries": [
         {
-         "status": "Out",
-         "date": "2026-10-18T19:07Z"
+         "status": "Questionable",
+         "date": "2026-12-22T12:23Z"
         }
        ]
       },
@@ -597,15 +636,31 @@
        "injuries": []
       },
       {
-       "id": "4043041",
-       "name": "Jaylon Moore",
+       "id": "3915106",
+       "name": "Fred Johnson",
        "rank": null,
        "pos": "LT",
-       "jersey": "77",
+       "jersey": "74",
+       "injuries": []
+      },
+      {
+       "id": "4602984",
+       "name": "Diego Pounds",
+       "rank": null,
+       "pos": "LT",
+       "jersey": "61",
+       "injuries": []
+      },
+      {
+       "id": "4569659",
+       "name": "Josh Simmons",
+       "rank": null,
+       "pos": "LT",
+       "jersey": "71",
        "injuries": [
         {
-         "status": "Questionable",
-         "date": "2026-10-18T22:41Z"
+         "status": "Injured Reserve",
+         "date": "2026-10-22T18:25Z"
         }
        ]
       }
@@ -630,14 +685,6 @@
        "pos": "LG",
        "jersey": "66",
        "injuries": []
-      },
-      {
-       "id": "4373280",
-       "name": "Joshua Ezeudu",
-       "rank": null,
-       "pos": "LG",
-       "jersey": "73",
-       "injuries": []
       }
      ]
     },
@@ -651,7 +698,12 @@
        "rank": null,
        "pos": "C",
        "jersey": "52",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T18:03Z"
+        }
+       ]
       },
       {
        "id": "4367645",
@@ -676,11 +728,19 @@
        "injuries": []
       },
       {
-       "id": "4043039",
-       "name": "Mike Caliendo",
+       "id": "4367645",
+       "name": "Hunter Nourzad",
        "rank": null,
        "pos": "RG",
-       "jersey": "66",
+       "jersey": "64",
+       "injuries": []
+      },
+      {
+       "id": "4373280",
+       "name": "Joshua Ezeudu",
+       "rank": null,
+       "pos": "RG",
+       "jersey": "73",
        "injuries": []
       },
       {
@@ -703,11 +763,19 @@
      "name": "RT",
      "athletes": [
       {
-       "id": "4566190",
-       "name": "Kahlil Benson",
+       "id": "4373280",
+       "name": "Joshua Ezeudu",
        "rank": null,
        "pos": "RT",
-       "jersey": "70",
+       "jersey": "73",
+       "injuries": []
+      },
+      {
+       "id": "3915106",
+       "name": "Fred Johnson",
+       "rank": null,
+       "pos": "RT",
+       "jersey": "74",
        "injuries": []
       },
       {
@@ -719,20 +787,7 @@
        "injuries": [
         {
          "status": "Questionable",
-         "date": "2026-10-18T22:41Z"
-        }
-       ]
-      },
-      {
-       "id": "4602984",
-       "name": "Diego Pounds",
-       "rank": null,
-       "pos": "RT",
-       "jersey": "61",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T19:07Z"
+         "date": "2026-12-22T12:23Z"
         }
        ]
       }
@@ -763,13 +818,8 @@
        "name": "Garrett Nussmeier",
        "rank": null,
        "pos": "QB",
-       "jersey": "14",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T19:07Z"
-        }
-       ]
+       "jersey": "19",
+       "injuries": []
       }
      ]
     },
@@ -806,11 +856,11 @@
        "name": "Jared Wiley",
        "rank": null,
        "pos": "TE",
-       "jersey": "12",
+       "jersey": "89",
        "injuries": [
         {
-         "status": "Out",
-         "date": "2026-10-18T19:07Z"
+         "status": "Injured Reserve",
+         "date": "2026-11-19T01:06Z"
         }
        ]
       },
@@ -850,12 +900,25 @@
        "injuries": []
       },
       {
+       "id": "4685489",
+       "name": "Jaydn Ott",
+       "rank": null,
+       "pos": "RB",
+       "jersey": "34",
+       "injuries": []
+      },
+      {
        "id": "4596602",
        "name": "Brashard Smith",
        "rank": null,
        "pos": "RB",
        "jersey": "24",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-10-24T18:05Z"
+        }
+       ]
       }
      ]
     },
@@ -869,7 +932,12 @@
        "rank": null,
        "pos": "FB",
        "jersey": "47",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-11-24T21:28Z"
+        }
+       ]
       }
      ]
     }
@@ -878,343 +946,311 @@
  ],
  "injuries": [
   {
-   "id": "643214",
-   "name": "Travis Kelce",
-   "pos": "TE",
-   "status": "Active",
-   "date": "2026-10-19T01:30Z",
-   "shortComment": "Kelce caught four of five targets for 53 yards during Sunday's 22-6 win over the Chargers.",
-   "longComment": "Kelce was able to exceed two receptions for the first time since Week 2, finishing second on the team in targets and catches behind wide receiver Xavier Worthy, who caught all seven of his targets for 73 yards. Kelce has now reeled in 20 of 27 targets for 299 yards and two touchdowns over five contests to open the 2026 campaign.",
-   "details": null
-  },
-  {
-   "id": "643213",
-   "name": "Xavier Worthy",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-19T01:25Z",
-   "shortComment": "Worthy totaled seven catches on as many targets for 73 yards during Sunday's 22-6 victory versus the Chargers.",
-   "longComment": "Worthy served as the Chiefs' No. 1 WR in Week 6 with Rashee Rice (hamstring/knee) on the pine, and the former paced the team in all receiving categories on an afternoon in which QB Patrick Mahomes didn't record a touchdown pass. There are bound to be weeks like Sunday in which a ground game led by RB Kenneth Walker keeps Kansas City's offense humming along, but if Rice continues to miss time, Worthy figures to be among the team's leading pass catchers on a weekly basis.",
-   "details": null
-  },
-  {
-   "id": "643196",
-   "name": "Patrick Mahomes",
-   "pos": "QB",
-   "status": "Active",
-   "date": "2026-10-19T00:51Z",
-   "shortComment": "Mahomes completed 23 of 30 passes for 272 yards, no touchdowns and one interception and rushed five times for 16 yards during Sunday's 22-6 win versus the Chargers.",
-   "longComment": "The Chiefs offense continues to be the Kenneth Walker show, as the No. 1 RB reeled off 100-plus rushing yards for the fourth time in five appearances to begin his tenure with the team. Meanwhile, Mahomes failed to record a touchdown pass for the first time this season after tossing multiple TDs in each of the first four contests. Considering Kansas City's receiving corps is particularly ravaged by injuries at the moment, the offense may continue to lean more on Walker's legs than Mahomes' right arm next Sunday at Seattle.",
-   "details": null
-  },
-  {
-   "id": "643181",
-   "name": "Kenneth Walker III",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-19T00:29Z",
-   "shortComment": "Walker ripped off 128 yards and two touchdowns on 19 carries and added two catches (on three targets) for 11 yards during Sunday's 22-6 win against the Chargers.",
-   "longComment": "Following the Chiefs' Week 5 bye, Walker continued his early-season momentum with his new team, surpassing 100 yards on the ground for the fourth time in five games in a different uniform than the Seahawks. He now boasts 133.0 rushing yards per game, which prorated over a 17-game slate (2,261) would easily go past Eric Dickerson's NFL record 2,105 from the 1984 campaign and also mark the 10th 2,000-yard season in the history of the league. Walker's next chance to strike occurs next Sunday when he visits his former teammates in Seattle.",
-   "details": null
-  },
-  {
-   "id": "643159",
-   "name": "Jaylon Moore",
-   "pos": "OT",
+   "id": "-2102954",
+   "name": "Creed Humphrey",
+   "pos": "C",
    "status": "Questionable",
-   "date": "2026-10-18T22:41Z",
-   "shortComment": "Moore (concussion) has been ruled out for the remainder of Sunday's game against the Chargers.",
-   "longComment": "Moore has entered the NFL's five-step concussion protocol and will not return to Sunday's game. Joshua Ezeudu will likely finish out the contest at right tackle.",
+   "date": "2026-12-23T18:03Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
    "details": {
     "fantasyStatus": {
      "description": "QUESTIONABLE",
      "abbreviation": "QUESTIONABLE"
     },
-    "type": "Concussion",
-    "location": "Head",
-    "detail": "Concussion",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "type": "Undisclosed",
+    "location": "Other",
+    "returnDate": "2026-12-27"
    }
   },
   {
-   "id": "643121",
-   "name": "L'Jarius Sneed",
-   "pos": "CB",
+   "id": "654771",
+   "name": "Justin Tucker",
+   "pos": "PK",
    "status": "Active",
-   "date": "2026-10-18T19:17Z",
-   "shortComment": "Sneed (knee) is active for Sunday's game against the Chargers, Matt McMullen of the Chiefs' official site reports.",
-   "longComment": "Sneed was a limited participant in all three Week 6 prep sessions. The slot cornerback has recovered from his knee injury enough to suit up as a starter in Sunday's divisional contest against the Chargers.",
+   "date": "2026-12-23T01:18Z",
+   "shortComment": "Tucker made two of three field-goal attempts and both PATs in Monday night's 23-20 loss to the Patriots.",
+   "longComment": "Tucker was good from 27 and 48 yards on a windy night at Arrowhead, and his miss was the equivalent of a Hail Mary on the Chiefs' final play of the game. Tucker was well short on a 68-yard try with zero seconds on the clock. In three games with the Chiefs, Tucker has made seven of nine field-goal attempts and all four PATs. He's not a reliable fantasy kicker headed into Week 16 against the 49ers, especially with the Chiefs struggling on offense.",
    "details": null
   },
   {
-   "id": "-2046634",
-   "name": "Josh Simmons",
-   "pos": "OT",
-   "status": "Out",
-   "date": "2026-10-18T19:07Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Back",
-    "location": "Torso",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2046636",
-   "name": "Jared Wiley",
-   "pos": "TE",
-   "status": "Out",
-   "date": "2026-10-18T19:07Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2046628",
-   "name": "Garrett Nussmeier",
-   "pos": "QB",
-   "status": "Out",
-   "date": "2026-10-18T19:07Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2046630",
-   "name": "Diego Pounds",
-   "pos": "OT",
-   "status": "Out",
-   "date": "2026-10-18T19:07Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2046631",
-   "name": "Jack Pyburn",
-   "pos": "LB",
-   "status": "Out",
-   "date": "2026-10-18T19:07Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2046633",
-   "name": "Rashee Rice",
+   "id": "654744",
+   "name": "Cyrus Allen",
    "pos": "WR",
-   "status": "Out",
-   "date": "2026-10-18T19:07Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
+   "status": "Active",
+   "date": "2026-12-23T00:31Z",
+   "shortComment": "Allen caught one pass for nine yards on two targets in Monday night's 23-20 loss to the Patriots.",
+   "longComment": "The rookie wideout officially started his second game of the season but played just 28 of 66 offensive snaps against New England. Allen's targets have been few and far between this season, as he's yet to even reach 45 receiving yards in any of his 14 appearances in 2026. On the campaign, Allen has turned 28 targets into 14 catches for 231 yards and two touchdowns as a situational big-play threat.",
+   "details": null
+  },
+  {
+   "id": "654741",
+   "name": "Noah Gray",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-23T00:26Z",
+   "shortComment": "Gray caught two passes for 10 yards on three targets in Monday night's 23-20 loss to the Patriots.",
+   "longComment": "The tight end has exactly two catches in each of the past three games and hasn't found the end one since Week 8 against the Broncos. With just one touchdown this season and only one game of 50-plus receiving yards, Gray has no fantasy appeal headed into Week 16 against the 49ers.",
+   "details": null
+  },
+  {
+   "id": "654727",
+   "name": "Xavier Worthy",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-23T00:06Z",
+   "shortComment": "Worthy caught one of two targets for 10 yards in Monday night's 23-20 loss to the Patriots.",
+   "longComment": "Patrick Mahomes couldn't get anything going down the field on a windy night, and his receivers didn't help him much by struggling to get open against New England's secondary. Travis Kelce was the only Kansas City player to record more than 10 receiving yards, as Mahomes averaged 4.0 yards per attempt on 27 passes. Worthy's snap rate has been trending in the wrong direction over the last three weeks, and his 51.5 percent share Monday night marked a new season low. He has 13 yards or fewer in six of his last nine appearances and is off the fantasy radar ahead of Week 16 against the 49ers.",
+   "details": null
+  },
+  {
+   "id": "654690",
+   "name": "Emmett Johnson",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-22T20:00Z",
+   "shortComment": "Johnson carried four times for 19 yards and failed to haul in his lone target in Monday's 23-20 loss to the Patriots. He also returned three kickoffs for 93 yards.",
+   "longComment": "Johnson played just 14 of the Chiefs' 66 snaps on offense, as he's continued to see his role out of the backfield decrease while Kenneth Walker has suited up for each of the past three contests following a three-game absence due to a groin injury. While Johnson remains a high-upside stash who could pay off handsomely in the event Walker misses time again, Johnson doesn't look like he'll earn enough playing time when Walker is available to be a viable fantasy option. In the three games since Walker rejoined the lineup, Johnson has accounted for 53 yards from scrimmage, three receptions and no touchdowns.",
+   "details": null
+  },
+  {
+   "id": "-2102341",
+   "name": "Jaylon Moore",
+   "pos": "OT",
+   "status": "Questionable",
+   "date": "2026-12-22T12:23Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
    "details": {
     "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
     },
-    "type": "Hamstring",
+    "type": "Ankle",
     "location": "Leg",
     "detail": "Not Specified",
     "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "returnDate": "2026-12-27"
    }
   },
   {
-   "id": "-2046623",
-   "name": "Jadon Canady",
-   "pos": "CB",
-   "status": "Out",
-   "date": "2026-10-18T19:07Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
+   "id": "-2102311",
+   "name": "Bryson Eason",
+   "pos": "DT",
+   "status": "Questionable",
+   "date": "2026-12-22T12:23Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
    "details": {
     "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
     },
-    "type": "Coach's Decision",
+    "type": "Illness",
     "location": "Other",
     "detail": "Not Specified",
     "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "returnDate": "2026-12-27"
    }
   },
   {
-   "id": "642946",
-   "name": "Justin Watson",
-   "pos": "WR",
+   "id": "-2102296",
+   "name": "Diego Pounds",
+   "pos": "OT",
    "status": "Active",
-   "date": "2026-10-18T02:11Z",
-   "shortComment": "The Chiefs elevated Watson from the practice squad Saturday ahead of Sunday's game against the Chargers, Matt Derrick of ChiefsDigest.com reports.",
-   "longComment": "Watson signed with Kansas City earlier this week and will provide the team with experience at wide receiver after Rashee Rice (hamstring) was ruled out for Week 6. Tyquan Thornton (ankle) was also lost to injured reserve two weeks ago.",
-   "details": null
-  },
-  {
-   "id": "642945",
-   "name": "Andrew Armstrong",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-18T02:09Z",
-   "shortComment": "The Chiefs have elevated Armstrong from the practice squad ahead of Sunday's game against the Chargers, Matt Derrick of ChiefsDigest.com reports.",
-   "longComment": "With Rashee Rice (hamstring) out and Tyquan Thornton (ankle) on injured reserve, Armstrong and Justin Watson were both elevated from the practice squad Saturday. The Chiefs are extremely thin on experienced wide receivers headed into Week 6. Armstrong has never appeared in a regular-season NFL game.",
-   "details": null
-  },
-  {
-   "id": "-2043731",
-   "name": "Peter Woods",
-   "pos": "DT",
-   "status": "Active",
-   "date": "2026-10-16T20:48Z",
+   "date": "2026-12-22T12:23Z",
    "shortComment": "",
    "longComment": "",
    "details": null
   },
   {
-   "id": "642310",
-   "name": "Tyquan Thornton",
+   "id": "654661",
+   "name": "Rashee Rice",
    "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-22T05:22Z",
+   "shortComment": "Rice secured two of four targets for seven yards in the Chiefs' 23-20 loss to the Patriots on Monday night.",
+   "longComment": "Rice's production endured some of the collateral damage of Patrick Mahomes' 109-yard night, as the Chiefs' No. 1 wide receiver posted his second-least productive game of the season. Rice has drawn at least four targets in every game since Week 2, but he's yet to reach the century mark this season and has recorded 25 or fewer receiving yards in three of the past four contests. The Chiefs undoubtedly will need more from Rice and the air attack as a whole in a Week 16 home showdown against the prolific 49ers offense.",
+   "details": null
+  },
+  {
+   "id": "654659",
+   "name": "Patrick Mahomes",
+   "pos": "QB",
+   "status": "Active",
+   "date": "2026-12-22T05:16Z",
+   "shortComment": "Mahomes completed 13 of 27 passes for 109 yards with no touchdowns or interceptions and rushed three times for 21 yards in the Chiefs' 23-20 loss to the Patriots on Monday night.",
+   "longComment": "The Chiefs offense stumbled out of the gate by netting 35 yards on its first 11 plays, and Kansas City went just 11 yards for a touchdown on its third possession, a drive that consisted of a Mahomes incompletion and a trio of Kenneth Walker runs. Mahomes continued to struggle throughout the night on his way to a season-low passing yardage total, a season-worst 48.1 percent completion rate and his third game without a touchdown pass over the last four contests. The two-time MVP will look to atone for the lackluster effort in a challenging Week 16 home matchup against the 49ers on Sunday.",
+   "details": null
+  },
+  {
+   "id": "654658",
+   "name": "Josh Downs",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-22T05:11Z",
+   "shortComment": "Downs caught one of two targets for six yards during Monday's 23-20 loss to the Patriots.",
+   "longComment": "On a night in which QB Patrick Mahomes managed just 109 yards on 13-for-27 passing, only TE Travis Kelce (5-62-0 on eight targets) had more than two catches, 10 receiving yards or four targets. Downs has displayed promise at times since the Chiefs acquired him from the Colts at the trade deadline, but he's now fallen short of 20 receiving yards in three of the last four games. He'll aim to get back on track during next Sunday's home showdown with the 49ers.",
+   "details": null
+  },
+  {
+   "id": "654656",
+   "name": "Travis Kelce",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-22T05:03Z",
+   "shortComment": "Kelce secured five of eight targets for 62 yards in the Chiefs' 23-20 loss to the Patriots on Monday night.",
+   "longComment": "The star tight end led the Chiefs across the board in receptions, receiving yards and targets on a very quiet night for the air attack. Kelce was on the receiving end of Patrick Mahomes' longest completion of the night -- a modest 19 yards -- and he's now exceeded 60 receiving yards in four of the last five games. Kelce also has drawn at least seven targets in five consecutive contests heading into a Week 16 home showdown against the 49ers on Sunday.",
+   "details": null
+  },
+  {
+   "id": "654653",
+   "name": "Kenneth Walker III",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-22T04:51Z",
+   "shortComment": "Walker rushed 25 times for 113 yards and two touchdowns and brought in one of three targets for five yards in the Chiefs' 23-20 loss to the Patriots on Monday night.",
+   "longComment": "Walker answered an early Patriots touchdown with a two-yard TD run with just over four minutes remaining in the first quarter, and he added a 10-yard scoring scamper at the 8:51 mark of the second quarter. The talented back posted several productive runs over the course of the night, and the multi-TD performance was his first on the ground since Week 6. Walker vaulted over the 1,000-yard mark for the second straight season and third time overall in his career with Monday night's production, and he'll have a tough assignment on his hands in a Week 16 home clash with the 49ers on Sunday.",
+   "details": null
+  },
+  {
+   "id": "654651",
+   "name": "Felix Anudike-Uzomah",
+   "pos": "DE",
+   "status": "Doubtful",
+   "date": "2026-12-22T04:44Z",
+   "shortComment": "Head coach Andy Reid said after Monday's 23-20 loss to the Patriots that Anudike-Uzomah dislocated his elbow during the contest, Sam McDowell of The Kansas City Star reports.",
+   "longComment": "Anudike-Uzomah was visibly frustrated as he came off the field in the fourth quarter and was quickly ruled out. Considering the nature of the injury, his season now may be in jeopardy, but further evaluation will determine if that comes to pass.",
+   "details": {
+    "fantasyStatus": {
+     "description": "DOUBTFUL",
+     "abbreviation": "DOUBTFUL"
+    },
+    "type": "Elbow",
+    "location": "Arm",
+    "detail": "Dislocated",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "654545",
+   "name": "Omarr Norman-Lott",
+   "pos": "DT",
+   "status": "Questionable",
+   "date": "2026-12-22T00:22Z",
+   "shortComment": "Norman-Lott (knee) is inactive for Monday night's game against the Patriots.",
+   "longComment": "Norman-Lott has not yet appeared in a 2026 regular-season game. The defensive tackle has been ruled out for a fifth straight game following his activation from the reserve/PUP list. The 24-year-old is still putting the finishing touches on his recovery from the torn ACL he suffered in October 2025.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Knee",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "654543",
+   "name": "Jeffrey Bassa",
+   "pos": "LB",
+   "status": "Active",
+   "date": "2026-12-22T00:19Z",
+   "shortComment": "Bassa (ankle) is active for Monday's game against the Patriots on Monday.",
+   "longComment": "Bassa has been cleared to play Monday after managing a knee injury during Week 15 prep. The second-year linebacker has mostly operated on special teams and has 21 tackles (nine solo) and one forced fumble through 13 games this season.",
+   "details": null
+  },
+  {
+   "id": "654536",
+   "name": "Garrett Nussmeier",
+   "pos": "QB",
+   "status": "Active",
+   "date": "2026-12-22T00:12Z",
+   "shortComment": "Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback for Monday's game versus the Patriots.",
+   "longComment": "Nussmeier will once again be Kansas City's third option at quarterback behind Patrick Mahomes and Justin Fields. He'd only be called upon in the event that neither Mahomes nor Fields was able to finish Monday's game due to injury, illness or ejection.",
+   "details": null
+  },
+  {
+   "id": "654535",
+   "name": "Harrison Butker",
+   "pos": "PK",
+   "status": "Active",
+   "date": "2026-12-22T00:11Z",
+   "shortComment": "Butker (coach's decision) is inactive for Monday night's contest against the Patriots.",
+   "longComment": "Butker will be a healthy scratch for a third straight week as Justin Tucker operates as the team's starting kicker versus New England. Tucker officially was signed to the active roster Wednesday, so Butker likely will remain on the bench for the foreseeable future.",
+   "details": null
+  },
+  {
+   "id": "654534",
+   "name": "L'Jarius Sneed",
+   "pos": "CB",
+   "status": "Active",
+   "date": "2026-12-22T00:09Z",
+   "shortComment": "Sneed (knee, IR) was removed from injured reserve and is active for Monday night's game against the Patriots.",
+   "longComment": "Sneed has fully recovered from a knee injury that caused him to miss the Chiefs' last seven games while on IR. His return will bolster Kansas City's secondary but will result in less defensive snaps for Christian Roland-Wallace and Kristian Fulton. In six games prior to his injury, Sneed posted 32 tackles (22 solo), three pass defenses, two forced fumbles and one fumble recovery.",
+   "details": null
+  },
+  {
+   "id": "654084",
+   "name": "Jaydn Ott",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-19T23:45Z",
+   "shortComment": "Ott (illness) doesn't have a designation for Monday's Week 15 matchup against New England, Matt McMullen of the Chiefs' official site reports.",
+   "longComment": "Ott didn't practice Friday after falling under the weather, but he returned to full participation Saturday. As such, he's avoided being tagged with a designation for Monday. Ott is typically limited to work on special teams when both running backs ahead of him in the pecking order -- Kenneth Walker and Emmett Johnson -- are healthy.",
+   "details": null
+  },
+  {
+   "id": "653667",
+   "name": "Melvin Smith Jr.",
+   "pos": "CB",
    "status": "Injured Reserve",
-   "date": "2026-10-13T18:29Z",
-   "shortComment": "The Chiefs placed Thornton (ankle) on injured reserve Tuesday.",
-   "longComment": "The transaction frees up a spot on the 53-man roster for linebacker Cam Jones, who was signed off the practice squad. After dislocating his left ankle in the Chiefs' Oct. 4 win over the Raiders and requiring surgery, Thornton is facing an estimated recovery timeline of 3-to-4 months, which means that he'll likely be sidelined until at least Week 17 or 18 in a best-case scenario. While Thornton is out, the Chiefs are expected to lean on Jalen Royals and Cyrus Allen to handle more reps in three-receiver sets alongside starters Rashee Rice (hamstring) and Xavier Worthy.",
+   "date": "2026-12-17T01:53Z",
+   "shortComment": "The Chiefs placed Smith (hand) on injured reserve Wednesday, Mike Garafolo of NFL Network reports.",
+   "longComment": "Per Ian Rapoport of NFL Network, Smith was diagnosed with a broken hand that he may have suffered during the Chiefs' 30-20 loss to the Bengals on Sunday. Smith is required to miss the next four games, so the earliest he can return is for the first game of the playoffs should the Chiefs qualify. He has four tackles (two solo) across four games while operating solely on special teams.",
    "details": {
     "fantasyStatus": {
      "description": "IR",
      "abbreviation": "IR"
     },
-    "type": "Ankle",
-    "location": "Leg",
-    "detail": "Surgery",
-    "side": "Left",
-    "returnDate": "2027-01-17"
+    "type": "Hand",
+    "location": "Arm",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2027-01-16"
    }
   },
   {
-   "id": "641138",
-   "name": "Nick Bolton",
-   "pos": "LB",
-   "status": "Active",
-   "date": "2026-10-07T01:36Z",
-   "shortComment": "Bolton posted nine tackles (four solo) during the Chiefs' 30-27 win over the Raiders on Sunday.",
-   "longComment": "Bolton played every single defensive snap during Sunday's win and finished as the Chiefs' second-leading tackler behind rookie corner Mansoor Delane (10). Through four regular-season games and heading into the Chiefs' Week 5 bye, Bolton leads the team with 37 combined tackles, which is tied with Akeem Davis-Gaither and Jihaad Campbell for sixth-most in the NFL.",
-   "details": null
-  },
-  {
-   "id": "641132",
-   "name": "Mansoor Delane",
-   "pos": "CB",
-   "status": "Active",
-   "date": "2026-10-07T01:23Z",
-   "shortComment": "Delane tallied 10 tackles (seven solo) and one pass defense during the Chiefs' 30-27 win over the Raiders on Sunday.",
-   "longComment": "The rookie first-rounder played 78 of 84 defensive snaps Sunday (92.9 percent) and was the only Chiefs player to log double-digit tackles. He's reached that mark in back-to-back games and is up to 20 tackles (14 solo) and three pass defenses (including one interception) through the first three games of his NFL career. Up next for the Chiefs is a Week 6 home game Sunday, Oct. 18 against the Chargers, whose offense has struggled with Justin Herbert under center.",
-   "details": null
-  },
-  {
-   "id": "641017",
-   "name": "Cyrus Allen",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-06T02:37Z",
-   "shortComment": "Allen failed to reel in his only target in Sunday's 30-27 win over the Raiders.",
-   "longComment": "Allen went without a reception for the fourth straight contest to open his NFL career. The wide receiver impressed during the preseason, but he has yet to make his mark during the regular season. Allen could be set for an expanded role following the team's Week 5 bye week, though, as both Rashee Rice (hamstring) and Tyquan Thornton (ankle) suffered injuries against Las Vegas, the latter of which is season-ending.",
-   "details": null
-  },
-  {
-   "id": "641013",
-   "name": "Noah Gray",
+   "id": "653482",
+   "name": "Jake Briningstool",
    "pos": "TE",
    "status": "Active",
-   "date": "2026-10-06T02:30Z",
-   "shortComment": "Gray caught two of his three targets for 17 yards in the Chiefs' 30-27 win over the Raiders on Sunday.",
-   "longComment": "Gray was utilized at a similar rate to No. 1 TE Travis Kelce in the contest. The tight end once again contributed to blocking for Kenneth Walker in 12-personnel packages but has not logged a lot of attention in the Chiefs' passing offense this season.",
+   "date": "2026-12-16T02:50Z",
+   "shortComment": "Briningstool didn't garner a target during Sunday's 30-20 loss to Cincinnati.",
+   "longComment": "Briningstool went without a target for the fourth straight game. He played just 10 offensive snaps, which was third most at tight end behind starter Travis Kelce (54) and Noah Gray (30) in the loss. As long as Kelce and Gray are available, Briningstool will have little to no fantasy value.",
    "details": null
   },
   {
-   "id": "640978",
-   "name": "Emmett Johnson",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-06T01:10Z",
-   "shortComment": "Johnson caught his lone target for 10 yards in Sunday's 30-27 win over the Raiders.",
-   "longComment": "The rookie running back didn't handle a single rushing attempt behind Kenneth Walker's 22 carries for 177 yards and two touchdowns. Johnson still played 17 offensive snaps and remains the clear backup and bench stash to own in fantasy should something ever happen to Walker.",
-   "details": null
-  },
-  {
-   "id": "640838",
-   "name": "Harrison Butker",
-   "pos": "PK",
-   "status": "Active",
-   "date": "2026-10-05T03:50Z",
-   "shortComment": "Butker converted his only field-goal attempt and all three of his PATs during Sunday's 30-27 win over the Raiders.",
-   "longComment": "Butker made a 28-yard field-goal try in the second quarter, but he was limited to just one field-goal make for the third time over four contests this season. The kicker has gone 7-for-9 on field-goal attempts, including 0-for-2 from 50-plus yards, to this point in the 2026 campaign.",
-   "details": null
-  },
-  {
-   "id": "640047",
-   "name": "Chamarri Conner",
-   "pos": "S",
-   "status": "Active",
-   "date": "2026-09-30T23:24Z",
-   "shortComment": "Conner (knee) was a full participant at practice Wednesday.",
-   "longComment": "Conner has still yet to make his regular-season debut in 2026 due to a knee injury he suffered before the campaign started, but it now looks like he's on track to do so in Week 4. He projects to start at safety next to free-agent acquisition Alohi Gilman on Sunday at Las Vegas.",
-   "details": null
-  },
-  {
-   "id": "-2019094",
+   "id": "-2096087",
    "name": "Tyreke Smith",
    "pos": "DE",
    "status": "Active",
-   "date": "2026-09-28T18:35Z",
+   "date": "2026-12-14T16:37Z",
    "shortComment": "",
    "longComment": "",
+   "details": null
+  },
+  {
+   "id": "652934",
+   "name": "Kahlil Benson",
+   "pos": "OT",
+   "status": "Active",
+   "date": "2026-12-13T17:52Z",
+   "shortComment": "Benson (coach's decision) is inactive for Sunday's game against the Bengals.",
+   "longComment": "The undrafted rookie out of Indiana had started at left tackle in each of the Chiefs' first 12 games, but he'll end up sitting out in Week 14 while the team welcomes Jaylon Moore (ankle) back from a four-game absence and Joshua Ezeudu (foot) back from a one-game absence. Moore is expected to start at left tackle, Ezeudu is expected to start at right tackle and Fred Johnson will serve as the Chiefs' swing tackle while Benson sits, per Sam McDowell of The Kansas City Star. According to McDowell, Benson's demotion isn't a disciplinary measure, as the Chiefs were instead dissatisfied with his performance in last week's win over the Rams.",
    "details": null
   }
  ],
@@ -1239,7 +1275,7 @@
    "jersey": "85",
    "height": "6' 4\"",
    "weight": "210 lbs",
-   "age": 25,
+   "age": 26,
    "status": "Active",
    "injuries": []
   },
@@ -1263,7 +1299,7 @@
    "jersey": "88",
    "height": "6' 6\"",
    "weight": "240 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Active",
    "injuries": []
   },
@@ -1275,7 +1311,19 @@
    "jersey": "66",
    "height": "6' 4\"",
    "weight": "301 lbs",
-   "age": 28,
+   "age": 29,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4688813",
+   "name": "Josh Downs",
+   "pos": "WR",
+   "posGroup": "offense",
+   "jersey": "12",
+   "height": "5' 9\"",
+   "weight": "171 lbs",
+   "age": 25,
    "status": "Active",
    "injuries": []
   },
@@ -1325,7 +1373,12 @@
    "weight": "302 lbs",
    "age": 27,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-23T18:03Z"
+    }
+   ]
   },
   {
    "id": "4832955",
@@ -1336,6 +1389,18 @@
    "height": "5' 11\"",
    "weight": "200 lbs",
    "age": 23,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "3915106",
+   "name": "Fred Johnson",
+   "pos": "OT",
+   "posGroup": "offense",
+   "jersey": "74",
+   "height": "6' 7\"",
+   "weight": "326 lbs",
+   "age": 29,
    "status": "Active",
    "injuries": []
   },
@@ -1376,7 +1441,7 @@
    "injuries": [
     {
      "status": "Questionable",
-     "date": "2026-10-18T22:41Z"
+     "date": "2026-12-22T12:23Z"
     }
    ]
   },
@@ -1388,7 +1453,7 @@
    "jersey": "64",
    "height": "6' 3\"",
    "weight": "317 lbs",
-   "age": 25,
+   "age": 26,
    "status": "Active",
    "injuries": []
   },
@@ -1397,17 +1462,24 @@
    "name": "Garrett Nussmeier",
    "pos": "QB",
    "posGroup": "offense",
-   "jersey": "14",
+   "jersey": "19",
    "height": "6' 1\"",
    "weight": "205 lbs",
    "age": 24,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T19:07Z"
-    }
-   ]
+   "injuries": []
+  },
+  {
+   "id": "4685489",
+   "name": "Jaydn Ott",
+   "pos": "RB",
+   "posGroup": "offense",
+   "jersey": "34",
+   "height": "5' 11\"",
+   "weight": "208 lbs",
+   "age": 24,
+   "status": "Active",
+   "injuries": []
   },
   {
    "id": "4602984",
@@ -1417,24 +1489,7 @@
    "jersey": "61",
    "height": "6' 6\"",
    "weight": "330 lbs",
-   "age": 23,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T19:07Z"
-    }
-   ]
-  },
-  {
-   "id": "4372716",
-   "name": "Nikko Remigio",
-   "pos": "WR",
-   "posGroup": "offense",
-   "jersey": "81",
-   "height": "5' 9\"",
-   "weight": "187 lbs",
-   "age": 26,
+   "age": 24,
    "status": "Active",
    "injuries": []
   },
@@ -1447,52 +1502,6 @@
    "height": "6' 1\"",
    "weight": "204 lbs",
    "age": 26,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T19:07Z"
-    }
-   ]
-  },
-  {
-   "id": "5082630",
-   "name": "Jalen Royals",
-   "pos": "WR",
-   "posGroup": "offense",
-   "jersey": "11",
-   "height": "6' 0\"",
-   "weight": "195 lbs",
-   "age": 23,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4569659",
-   "name": "Josh Simmons",
-   "pos": "OT",
-   "posGroup": "offense",
-   "jersey": "71",
-   "height": "6' 5\"",
-   "weight": "310 lbs",
-   "age": 23,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T19:07Z"
-    }
-   ]
-  },
-  {
-   "id": "4596602",
-   "name": "Brashard Smith",
-   "pos": "RB",
-   "posGroup": "offense",
-   "jersey": "24",
-   "height": "5' 10\"",
-   "weight": "196 lbs",
-   "age": 23,
    "status": "Active",
    "injuries": []
   },
@@ -1521,18 +1530,6 @@
    "injuries": []
   },
   {
-   "id": "4372070",
-   "name": "Ben VanSumeren",
-   "pos": "FB",
-   "posGroup": "offense",
-   "jersey": "47",
-   "height": "6' 2\"",
-   "weight": "250 lbs",
-   "age": 26,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "4567048",
    "name": "Kenneth Walker III",
    "pos": "RB",
@@ -1540,38 +1537,9 @@
    "jersey": "9",
    "height": "5' 9\"",
    "weight": "211 lbs",
-   "age": 25,
+   "age": 26,
    "status": "Active",
    "injuries": []
-  },
-  {
-   "id": "3118892",
-   "name": "Justin Watson",
-   "pos": "WR",
-   "posGroup": "offense",
-   "jersey": null,
-   "height": "6' 2\"",
-   "weight": "215 lbs",
-   "age": 30,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4430723",
-   "name": "Jared Wiley",
-   "pos": "TE",
-   "posGroup": "offense",
-   "jersey": "12",
-   "height": "6' 6\"",
-   "weight": "249 lbs",
-   "age": 25,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T19:07Z"
-    }
-   ]
   },
   {
    "id": "4683062",
@@ -1595,7 +1563,12 @@
    "weight": "255 lbs",
    "age": 24,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Doubtful",
+     "date": "2026-12-22T04:44Z"
+    }
+   ]
   },
   {
    "id": "4602389",
@@ -1631,23 +1604,6 @@
    "weight": "185 lbs",
    "age": 23,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T19:07Z"
-    }
-   ]
-  },
-  {
-   "id": "4036959",
-   "name": "Cole Christiansen",
-   "pos": "LB",
-   "posGroup": "defense",
-   "jersey": "48",
-   "height": "6' 1\"",
-   "weight": "230 lbs",
-   "age": 29,
-   "status": "Active",
    "injuries": []
   },
   {
@@ -1682,7 +1638,7 @@
    "jersey": "5",
    "height": "6' 0\"",
    "weight": "190 lbs",
-   "age": 22,
+   "age": 23,
    "status": "Active",
    "injuries": []
   },
@@ -1696,7 +1652,12 @@
    "weight": "315 lbs",
    "age": 24,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T12:23Z"
+    }
+   ]
   },
   {
    "id": "4035433",
@@ -1718,7 +1679,7 @@
    "jersey": "97",
    "height": "6' 3\"",
    "weight": "270 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Active",
    "injuries": []
   },
@@ -1759,18 +1720,6 @@
    "injuries": []
   },
   {
-   "id": "4371959",
-   "name": "Cam Jones",
-   "pos": "LB",
-   "posGroup": "defense",
-   "jersey": "45",
-   "height": "6' 2\"",
-   "weight": "227 lbs",
-   "age": 26,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "3044859",
    "name": "Chris Jones",
    "pos": "DT",
@@ -1795,6 +1744,35 @@
    "injuries": []
   },
   {
+   "id": "4567826",
+   "name": "Cooper McDonald",
+   "pos": "LB",
+   "posGroup": "defense",
+   "jersey": "44",
+   "height": "6' 3\"",
+   "weight": "240 lbs",
+   "age": 25,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4591008",
+   "name": "Omarr Norman-Lott",
+   "pos": "DT",
+   "posGroup": "defense",
+   "jersey": "55",
+   "height": "6' 3\"",
+   "weight": "315 lbs",
+   "age": 24,
+   "status": "Active",
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T00:22Z"
+    }
+   ]
+  },
+  {
    "id": "4685491",
    "name": "Xavier Nwankpa",
    "pos": "S",
@@ -1802,26 +1780,9 @@
    "jersey": "29",
    "height": "6' 2\"",
    "weight": "213 lbs",
-   "age": 22,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4837252",
-   "name": "Jack Pyburn",
-   "pos": "LB",
-   "posGroup": "defense",
-   "jersey": "54",
-   "height": "6' 4\"",
-   "weight": "258 lbs",
    "age": 23,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T19:07Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4428383",
@@ -1831,19 +1792,7 @@
    "jersey": "30",
    "height": "5' 11\"",
    "weight": "202 lbs",
-   "age": 24,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4361340",
-   "name": "Tyreke Smith",
-   "pos": "DE",
-   "posGroup": "defense",
-   "jersey": "57",
-   "height": "6' 3\"",
-   "weight": "255 lbs",
-   "age": 26,
+   "age": 25,
    "status": "Active",
    "injuries": []
   },
@@ -1944,6 +1893,18 @@
    "injuries": []
   },
   {
+   "id": "15683",
+   "name": "Justin Tucker",
+   "pos": "PK",
+   "posGroup": "specialTeam",
+   "jersey": "25",
+   "height": "6' 1\"",
+   "weight": "191 lbs",
+   "age": 37,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "16665",
    "name": "James Winchester",
    "pos": "LS",
@@ -2014,7 +1975,7 @@
    "jersey": "82",
    "height": "6' 1\"",
    "weight": "211 lbs",
-   "age": 24,
+   "age": 25,
    "status": "Day-To-Day",
    "injuries": [
     {
@@ -2024,36 +1985,70 @@
    ]
   },
   {
-   "id": "4567826",
-   "name": "Cooper McDonald",
-   "pos": "LB",
+   "id": "5082630",
+   "name": "Jalen Royals",
+   "pos": "WR",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "44",
-   "height": "6' 3\"",
-   "weight": "240 lbs",
-   "age": 25,
+   "jersey": "11",
+   "height": "6' 0\"",
+   "weight": "195 lbs",
+   "age": 23,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-09-17T00:38Z"
+     "date": "2026-12-03T01:23Z"
     }
    ]
   },
   {
-   "id": "4591008",
-   "name": "Omarr Norman-Lott",
-   "pos": "DT",
+   "id": "4569659",
+   "name": "Josh Simmons",
+   "pos": "OT",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "55",
-   "height": "6' 3\"",
-   "weight": "315 lbs",
+   "jersey": "71",
+   "height": "6' 5\"",
+   "weight": "310 lbs",
+   "age": 23,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-10-22T18:25Z"
+    }
+   ]
+  },
+  {
+   "id": "4596602",
+   "name": "Brashard Smith",
+   "pos": "RB",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "24",
+   "height": "5' 10\"",
+   "weight": "196 lbs",
+   "age": 23,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-10-24T18:05Z"
+    }
+   ]
+  },
+  {
+   "id": "5278708",
+   "name": "Melvin Smith Jr.",
+   "pos": "CB",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "39",
+   "height": "6' 1\"",
+   "weight": "185 lbs",
    "age": 24,
    "status": "Day-To-Day",
    "injuries": [
     {
-     "status": "Out",
-     "date": "2026-08-31T17:45Z"
+     "status": "Injured Reserve",
+     "date": "2026-12-17T01:53Z"
     }
    ]
   },
@@ -2070,7 +2065,24 @@
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-13T18:29Z"
+     "date": "2026-12-07T18:41Z"
+    }
+   ]
+  },
+  {
+   "id": "4372070",
+   "name": "Ben VanSumeren",
+   "pos": "FB",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "47",
+   "height": "6' 2\"",
+   "weight": "250 lbs",
+   "age": 26,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-11-24T21:28Z"
     }
    ]
   },
@@ -2082,7 +2094,7 @@
    "jersey": "73",
    "height": "6' 8\"",
    "weight": "305 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Day-To-Day",
    "injuries": [
     {
@@ -2092,14 +2104,43 @@
    ]
   },
   {
+   "id": "4430723",
+   "name": "Jared Wiley",
+   "pos": "TE",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "89",
+   "height": "6' 6\"",
+   "weight": "249 lbs",
+   "age": 26,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-11-19T01:06Z"
+    }
+   ]
+  },
+  {
    "id": "4605841",
-   "name": "Nathan Carter",
+   "name": "Nate Carter",
    "pos": "RB",
    "posGroup": "practiceSquad",
-   "jersey": null,
+   "jersey": "35",
    "height": "5' 10\"",
    "weight": "202 lbs",
    "age": 24,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4036959",
+   "name": "Cole Christiansen",
+   "pos": "LB",
+   "posGroup": "practiceSquad",
+   "jersey": "48",
+   "height": "6' 1\"",
+   "weight": "230 lbs",
+   "age": 29,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2128,11 +2169,23 @@
    "injuries": []
   },
   {
+   "id": "4912338",
+   "name": "Aiden Fisher",
+   "pos": "LB",
+   "posGroup": "practiceSquad",
+   "jersey": "59",
+   "height": "6' 1\"",
+   "weight": "231 lbs",
+   "age": 22,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
    "id": "4705926",
    "name": "Michael Heldman",
    "pos": "LB",
    "posGroup": "practiceSquad",
-   "jersey": null,
+   "jersey": "49",
    "height": "6' 3\"",
    "weight": "268 lbs",
    "age": 23,
@@ -2140,26 +2193,26 @@
    "injuries": []
   },
   {
-   "id": "4291489",
-   "name": "Kader Kohou",
-   "pos": "CB",
-   "posGroup": "practiceSquad",
-   "jersey": "26",
-   "height": "5' 10\"",
-   "weight": "197 lbs",
-   "age": 27,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
    "id": "4682626",
    "name": "Pete Nygra",
-   "pos": "OT",
+   "pos": "C",
    "posGroup": "practiceSquad",
    "jersey": "50",
    "height": "6' 4\"",
    "weight": "300 lbs",
    "age": 24,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4363554",
+   "name": "Thomas Odukoya",
+   "pos": "TE",
+   "posGroup": "practiceSquad",
+   "jersey": "81",
+   "height": "6' 6\"",
+   "weight": "253 lbs",
+   "age": 29,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2171,19 +2224,7 @@
    "jersey": "50",
    "height": "6' 4\"",
    "weight": "275 lbs",
-   "age": 32,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4685489",
-   "name": "Jaydn Ott",
-   "pos": "RB",
-   "posGroup": "practiceSquad",
-   "jersey": "42",
-   "height": "5' 11\"",
-   "weight": "208 lbs",
-   "age": 23,
+   "age": 33,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2200,6 +2241,18 @@
    "injuries": []
   },
   {
+   "id": "4569001",
+   "name": "Cameron Ross",
+   "pos": "WR",
+   "posGroup": "practiceSquad",
+   "jersey": null,
+   "height": "5' 10\"",
+   "weight": "186 lbs",
+   "age": 25,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
    "id": "5081093",
    "name": "DeShon Singleton",
    "pos": "S",
@@ -2212,14 +2265,38 @@
    "injuries": []
   },
   {
-   "id": "5278708",
-   "name": "Melvin Smith Jr.",
-   "pos": "CB",
+   "id": "4686447",
+   "name": "J.R. Singleton",
+   "pos": "DT",
    "posGroup": "practiceSquad",
    "jersey": null,
    "height": "6' 1\"",
-   "weight": "185 lbs",
+   "weight": "299 lbs",
    "age": 24,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4361340",
+   "name": "Tyreke Smith",
+   "pos": "DE",
+   "posGroup": "practiceSquad",
+   "jersey": "57",
+   "height": "6' 3\"",
+   "weight": "255 lbs",
+   "age": 26,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "3118892",
+   "name": "Justin Watson",
+   "pos": "WR",
+   "posGroup": "practiceSquad",
+   "jersey": "84",
+   "height": "6' 2\"",
+   "weight": "215 lbs",
+   "age": 30,
    "status": "Practice Squad",
    "injuries": []
   }

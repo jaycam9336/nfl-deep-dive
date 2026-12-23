@@ -1,0 +1,2230 @@
+{
+ "source": "Franchise record book compiled from StatMuse, cross-checked against The Football Database (footballdb.com career/season leader tables) and nflverse stats_player_week (1999–2026, regular season, playoffs, single games and streaks); team streaks/records computed from FiveThirtyEight, Spreadspoke and nflverse game results and checked against Wikipedia season records. Each record is tagged verified_multi_source or single_source_statmuse.",
+ "last_updated_ct": "Dec 23, 2026 12:56 PM CT",
+ "franchise_note": "Unified franchise: Oakland Raiders (1960–81, 1995–2019), Los Angeles Raiders (1982–94), Las Vegas Raiders (2020–present). AFL stats officially recognized.",
+ "text_format": "Record text reformatted to 'Label: Player, value (season/date)' without changing any numbers. Original StatMuse sentence kept in 'statmuse_text'.",
+ "verification_summary": {
+  "total_records": 74,
+  "verified_multi_source": 49,
+  "single_source_statmuse": 25,
+  "upgraded_in_this_pass": 17,
+  "disagreements": 1
+ },
+ "disagreements": [
+  {
+   "team": "LV",
+   "record": "Most forced fumbles, career (official since 1994)",
+   "statmuse": "Charles Woodson 13",
+   "other_source": "nflverse Charles Woodson 17 (regular-season career totals 1999–2026)",
+   "handling": "nflverse shows a higher value. Kept StatMuse value; flagged for review."
+  }
+ ],
+ "records": [
+  {
+   "section": "Passing",
+   "text": "Most passing yards, career: Derek Carr, 35,222",
+   "statmuse_text": "Derek Carr has the most career passing yards for the Raiders, with 35,222 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passing leaders (footballdb.com/teams/nfl/.../leaders/career-passing-yards)"
+   ],
+   "holders": [
+    "Derek Carr"
+   ],
+   "value": 35222,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Derek Carr"
+     ],
+     "value": 35222.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, career: Derek Carr, 217",
+   "statmuse_text": "Derek Carr has the most career passing touchdowns for the Raiders, with 217 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-passing-touchdowns)"
+   ],
+   "holders": [
+    "Derek Carr"
+   ],
+   "value": 217,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Derek Carr"
+     ],
+     "value": 217.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, season: Daryle Lamonica, 34 (1969)",
+   "statmuse_text": "Daryle Lamonica has the most passing touchdowns for the Oakland Raiders in a season, with 34 touchdowns in 1969.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-passing-touchdowns)"
+   ],
+   "holders": [
+    "Daryle Lamonica"
+   ],
+   "value": 34,
+   "season": [
+    "1969"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Daryle Lamonica"
+     ],
+     "value": 34.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, season: Derek Carr, 4,804 (2021)",
+   "statmuse_text": "Derek Carr has the most passing yards for the Raiders in a season, with 4,804 yards in 2021.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passing leaders (footballdb.com/teams/nfl/.../leaders/season-passing-yards)"
+   ],
+   "holders": [
+    "Derek Carr"
+   ],
+   "value": 4804,
+   "season": [
+    "2021"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Derek Carr"
+     ],
+     "value": 4804.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, game: Derek Carr, 513 (2016-10-30, vs Buccaneers)",
+   "statmuse_text": "Derek Carr has the most passing yards for the Oakland Raiders in a game, with 513 yards against the Buccaneers on October 30, 2016.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Derek Carr"
+   ],
+   "value": 513,
+   "dates": [
+    "2016-10-30"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Derek Carr"
+     ],
+     "value": 513.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, game: Daryle Lamonica and Tom Flores (tied), 6",
+   "statmuse_text": "Daryle Lamonica and Tom Flores are tied for the most passing touchdowns for the Oakland Raiders in a game, with 6 touchdowns.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Daryle Lamonica",
+    "Tom Flores"
+   ],
+   "value": 6,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Kerry Collins",
+      "Rich Gannon"
+     ],
+     "value_1999plus": 5.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Daryle Lamonica",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 6.0,
+     "text": "Daryle Lamonica threw a career-high 6 touchdown passes on 2 occasions, most recently during the Oakland Raiders 56-7 win against the Houston Oilers on December 21, 1969."
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Tom Flores",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 6.0,
+     "text": "Tom Flores threw a career-high 6 touchdown passes during the Oakland Raiders 52-49 win against the Houston Oilers on December 22, 1963."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Daryle Lamonica player page, career highs (footballdb.com/players/daryle-lamonica-lamonda01)",
+     "player": "Daryle Lamonica",
+     "value": 6.0,
+     "text": "Daryle Lamonica threw a career-high 6 touchdown passes on 2 occasions, most recently during the Oakland Raiders 56-7 win against the Houston Oilers on December 21, 1969.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    },
+    {
+     "source": "The Football Database — Tom Flores player page, career highs (footballdb.com/players/tom-flores-floreto01)",
+     "player": "Tom Flores",
+     "value": 6.0,
+     "text": "Tom Flores threw a career-high 6 touchdown passes during the Oakland Raiders 52-49 win against the Houston Oilers on December 22, 1963.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, career: Derek Carr, 3,201",
+   "statmuse_text": "Derek Carr has made the most career completions for the Raiders, with 3,201 completions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career pass completions leaders (footballdb.com/teams/nfl/.../leaders/career-passing-completions)"
+   ],
+   "holders": [
+    "Derek Carr"
+   ],
+   "value": 3201,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Derek Carr"
+     ],
+     "value": 3201.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, career: Derek Carr, 4,958",
+   "statmuse_text": "Derek Carr has the most career passing attempts for the Raiders, with 4,958 attempts.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career pass attempts leaders (footballdb.com/teams/nfl/.../leaders/career-passing-attempts)"
+   ],
+   "holders": [
+    "Derek Carr"
+   ],
+   "value": 4958,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Derek Carr"
+     ],
+     "value": 4958.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, game: Rich Gannon, 43 (2002-09-15, vs Steelers)",
+   "statmuse_text": "Rich Gannon has made the most completions for the Oakland Raiders in a game, with 43 completions against the Steelers on September 15, 2002.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Rich Gannon"
+   ],
+   "value": 43,
+   "dates": [
+    "2002-09-15"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Rich Gannon"
+     ],
+     "value": 43.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, season: Derek Carr, 428 (2021)",
+   "statmuse_text": "Derek Carr has made the most completions for the Raiders in a season, with 428 completions in 2021.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season pass completions leaders (footballdb.com/teams/nfl/.../leaders/season-passing-completions)"
+   ],
+   "holders": [
+    "Derek Carr"
+   ],
+   "value": 428,
+   "season": [
+    "2021"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Derek Carr"
+     ],
+     "value": 428.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, season: Derek Carr, 626 (2021)",
+   "statmuse_text": "Derek Carr has made the most passing attempts for the Raiders in a season, with 626 attempts in 2021.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season pass attempts leaders (footballdb.com/teams/nfl/.../leaders/season-passing-attempts)"
+   ],
+   "holders": [
+    "Derek Carr"
+   ],
+   "value": 626,
+   "season": [
+    "2021"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Derek Carr"
+     ],
+     "value": 626.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, game: Rich Gannon, 64 (2002-09-15, vs Steelers)",
+   "statmuse_text": "Rich Gannon has made the most passing attempts for the Oakland Raiders in a game, with 64 attempts against the Steelers on September 15, 2002.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Rich Gannon"
+   ],
+   "value": 64,
+   "dates": [
+    "2002-09-15"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Rich Gannon"
+     ],
+     "value": 64.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passes intercepted, career: Ken Stabler, 143",
+   "statmuse_text": "Ken Stabler has the most career interceptions for the Oakland Raiders, with 143 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passes intercepted leaders (footballdb.com/teams/nfl/.../leaders/career-passing-interceptions)"
+   ],
+   "holders": [
+    "Ken Stabler"
+   ],
+   "value": 143,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ken Stabler"
+     ],
+     "value": 143.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, career: Marcus Allen, 8,545",
+   "statmuse_text": "Marcus Allen has rushed for the most career yards for the Los Angeles Raiders, with 8,545 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-yards)"
+   ],
+   "holders": [
+    "Marcus Allen"
+   ],
+   "value": 8545,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Marcus Allen"
+     ],
+     "value": 8545.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passes intercepted, season: Ken Stabler, 30 (1978)",
+   "statmuse_text": "Ken Stabler has the most interceptions for the Oakland Raiders in a season, with 30 interceptions in 1978.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passes intercepted leaders (footballdb.com/teams/nfl/.../leaders/season-passing-interceptions)"
+   ],
+   "holders": [
+    "Ken Stabler"
+   ],
+   "value": 30,
+   "season": [
+    "1978"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ken Stabler"
+     ],
+     "value": 30.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Kerry Collins"
+     ],
+     "value_1999plus": 20.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, game: Josh Jacobs, 229 (2022-11-27, vs Seahawks)",
+   "statmuse_text": "Josh Jacobs has the most rushing yards for the Raiders in a game, with 229 yards against the Seahawks on November 27, 2022.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Josh Jacobs"
+   ],
+   "value": 229,
+   "dates": [
+    "2022-11-27"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Josh Jacobs"
+     ],
+     "value": 229.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, season: Marcus Allen, 1,759 (1985)",
+   "statmuse_text": "Marcus Allen has the most rushing yards for the Los Angeles Raiders in a season, with 1,759 yards in 1985.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-yards)"
+   ],
+   "holders": [
+    "Marcus Allen"
+   ],
+   "value": 1759,
+   "season": [
+    "1985"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Marcus Allen"
+     ],
+     "value": 1759.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, career: Marcus Allen, 2,090",
+   "statmuse_text": "Marcus Allen has the most career carries for the Los Angeles Raiders, with 2,090 carries.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing attempts leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-attempts)"
+   ],
+   "holders": [
+    "Marcus Allen"
+   ],
+   "value": 2090,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Marcus Allen"
+     ],
+     "value": 2090.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, career: Marcus Allen, 79",
+   "statmuse_text": "Marcus Allen has scored the most career rushing touchdowns for the Los Angeles Raiders, with 79 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-touchdowns)"
+   ],
+   "holders": [
+    "Marcus Allen"
+   ],
+   "value": 79,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Marcus Allen"
+     ],
+     "value": 79.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, season: Pete Banaszak, 16 (1975)",
+   "statmuse_text": "Pete Banaszak has scored the most rushing touchdowns for the Oakland Raiders in a season, with 16 touchdowns in 1975.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-touchdowns)"
+   ],
+   "holders": [
+    "Pete Banaszak"
+   ],
+   "value": 16,
+   "season": [
+    "1975"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Pete Banaszak"
+     ],
+     "value": 16.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Josh Jacobs",
+      "Latavius Murray"
+     ],
+     "value_1999plus": 12.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, game: 12 players (Josh Jacobs and, Latavius Murray, Darren McFadden, ...), 3 (2022-10-23 / 2020-09-13 / 2016-11-06 / 2010-10-24)",
+   "statmuse_text": "12 players are tied for the most rushing touchdowns for the Raiders in a game, with 3 touchdowns. The first three are Josh Jacobs on October 23, 2022 and on September 13, 2020, Latavius Murray on November 6, 2016 and Darren McFadden on October 24, 2010.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "12 players",
+    "Josh Jacobs and",
+    "Latavius Murray",
+    "Darren McFadden"
+   ],
+   "value": 3,
+   "dates": [
+    "2022-10-23",
+    "2020-09-13",
+    "2016-11-06",
+    "2010-10-24"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Darren McFadden",
+      "Daunte Culpepper",
+      "Josh Jacobs",
+      "LaMont Jordan",
+      "Latavius Murray",
+      "Rich Gannon"
+     ],
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, season: Marcus Allen, 380 (1985)",
+   "statmuse_text": "Marcus Allen has the most rush attempts for the Los Angeles Raiders in a season, with 380 rush attempts in 1985.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing attempts leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-attempts)"
+   ],
+   "holders": [
+    "Marcus Allen"
+   ],
+   "value": 380,
+   "season": [
+    "1985"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Marcus Allen"
+     ],
+     "value": 380.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, season: Brock Bowers, 112 (2024) (rookie season)",
+   "statmuse_text": "Brock Bowers has the most receptions for the Raiders in his rookie season in 2024, with 112 catches.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receptions leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-receptions)"
+   ],
+   "holders": [
+    "Brock Bowers"
+   ],
+   "value": 112,
+   "season": [
+    "2024"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Brock Bowers"
+     ],
+     "value": 112.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, career: Tim Brown, 1,070",
+   "statmuse_text": "Tim Brown has the most career receptions for the Oakland Raiders, with 1,070 catches.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receptions leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-receptions)"
+   ],
+   "holders": [
+    "Tim Brown"
+   ],
+   "value": 1070,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Tim Brown"
+     ],
+     "value": 1070.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, game: Mark van Eeghen, 36 (1977-10-23, vs Jets)",
+   "statmuse_text": "Mark van Eeghen has the most rush attempts for the Oakland Raiders in a game, with 36 rush attempts against the Jets on October 23, 1977.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Mark van Eeghen"
+   ],
+   "value": 36,
+   "dates": [
+    "1977-10-23"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Josh Jacobs",
+      "Justin Fargas"
+     ],
+     "value_1999plus": 33.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Mark van Eeghen",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 36.0,
+     "text": "Mark van Eeghen rushed the ball a career-high 36 times during the Oakland Raiders 28-27 win against the New York Jets on October 23, 1977."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Mark van Eeghen player page, career highs (footballdb.com/players/mark-van-eeghen-vaneema01)",
+     "player": "Mark van Eeghen",
+     "value": 36.0,
+     "text": "Mark van Eeghen rushed the ball a career-high 36 times during the Oakland Raiders 28-27 win against the New York Jets on October 23, 1977.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, career: Tim Brown, 14,734",
+   "statmuse_text": "Tim Brown has the most career receiving yards for the Oakland Raiders, with 14,734.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receiving leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-yards)"
+   ],
+   "holders": [
+    "Tim Brown"
+   ],
+   "value": 14734,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Tim Brown"
+     ],
+     "value": 14734.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, game: Brandon Myers and Tim Brown (tied), 14",
+   "statmuse_text": "Brandon Myers and Tim Brown are tied for the most receptions for the Oakland Raiders in a game, with 14 receptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Brandon Myers",
+    "Tim Brown"
+   ],
+   "value": 14,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Brandon Myers"
+     ],
+     "value": 14.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, season: Davante Adams, 1,516 (2022)",
+   "statmuse_text": "Davante Adams has the most receiving yards for the Raiders in a season, with 1,516 in 2022.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receiving leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-yards)"
+   ],
+   "holders": [
+    "Davante Adams"
+   ],
+   "value": 1516,
+   "season": [
+    "2022"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Davante Adams"
+     ],
+     "value": 1516.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, career: Tim Brown, 99",
+   "statmuse_text": "Tim Brown has scored the most career receiving touchdowns for the Oakland Raiders, with 99 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receiving touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-touchdowns)"
+   ],
+   "holders": [
+    "Tim Brown"
+   ],
+   "value": 99,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Tim Brown"
+     ],
+     "value": 99.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, game: Art Powell, 247 (1963-12-22, vs Houston Oilers)",
+   "statmuse_text": "Art Powell has the most receiving yards for the Oakland Raiders in a game, with 247 against the Houston Oilers on December 22, 1963.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Art Powell"
+   ],
+   "value": 247,
+   "dates": [
+    "1963-12-22"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Amari Cooper"
+     ],
+     "value_1999plus": 210.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Art Powell",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 247.0,
+     "text": "Art Powell gained a career-high 247 receiving yards during the Oakland Raiders 52-49 win against the Houston Oilers on December 22, 1963."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Art Powell player page, career highs (footballdb.com/players/art-powell-powelar01)",
+     "player": "Art Powell",
+     "value": 247.0,
+     "text": "Art Powell gained a career-high 247 receiving yards during the Oakland Raiders 52-49 win against the Houston Oilers on December 22, 1963.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, season: Art Powell, 16 (1963)",
+   "statmuse_text": "Art Powell has the most receiving touchdowns for the Oakland Raiders in a season, with 16 touchdowns in 1963.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receiving touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-touchdowns)"
+   ],
+   "holders": [
+    "Art Powell"
+   ],
+   "value": 16,
+   "season": [
+    "1963"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Art Powell"
+     ],
+     "value": 16.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Davante Adams"
+     ],
+     "value_1999plus": 14.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most points scored, career: Sebastian Janikowski, 1,799",
+   "statmuse_text": "Sebastian Janikowski has the most career points for the Oakland Raiders, with 1,799 points.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career scoring (points) leaders (footballdb.com/teams/nfl/.../leaders/career-scoring-points)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Sebastian Janikowski"
+   ],
+   "value": 1799,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Sebastian Janikowski"
+     ],
+     "value": 1799.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, game: Art Powell, 4 (1963-12-22, vs Houston Oilers)",
+   "statmuse_text": "Art Powell has the most receiving touchdowns for the Oakland Raiders in a game, with 4 touchdowns against the Houston Oilers on December 22, 1963.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Art Powell"
+   ],
+   "value": 4,
+   "dates": [
+    "1963-12-22"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Brock Bowers",
+      "Jerry Porter",
+      "Jerry Rice",
+      "Michael Crabtree",
+      "Tre Tucker"
+     ],
+     "value_1999plus": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most total touchdowns, career: Tim Brown, 104",
+   "statmuse_text": "Tim Brown has gotten the most career total touchdowns for the Oakland Raiders, with 104 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career total touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-scoring-touchdowns)"
+   ],
+   "holders": [
+    "Tim Brown"
+   ],
+   "value": 104,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Tim Brown"
+     ],
+     "value": 104.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Josh Jacobs"
+     ],
+     "value_1999plus": 46.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most points scored, season: Daniel Carlson, 150 (2021)",
+   "statmuse_text": "Daniel Carlson has put up the most points for the Raiders in a season, with 150 points in 2021.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season scoring (points) leaders (footballdb.com/teams/nfl/.../leaders/season-scoring-points)"
+   ],
+   "holders": [
+    "Daniel Carlson"
+   ],
+   "value": 150,
+   "season": [
+    "2021"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Daniel Carlson"
+     ],
+     "value": 150.0
+    }
+   ]
+  },
+  {
+   "section": "Kicking",
+   "text": "Most field goals made, career: Sebastian Janikowski, 414",
+   "statmuse_text": "Sebastian Janikowski has the most career field goals for the Oakland Raiders, with 414 field goals.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career field goals made leaders (footballdb.com/teams/nfl/.../leaders/career-fieldgoals-made)",
+    "Computed from nflverse stats_player_week (regular-season career totals 1999–2026)"
+   ],
+   "holders": [
+    "Sebastian Janikowski"
+   ],
+   "value": 414,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Sebastian Janikowski"
+     ],
+     "value": 414.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Sebastian Janikowski"
+     ],
+     "value": 414.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, career (official since 1982): Greg Townsend, 107.5",
+   "statmuse_text": "Greg Townsend has the most career sacks for the Oakland Raiders, with 107.5 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career defensive sacks leaders (footballdb.com/teams/nfl/.../leaders/career-defense-sacks)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Greg Townsend"
+   ],
+   "value": 107.5,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Greg Townsend"
+     ],
+     "value": 107.5
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Maxx Crosby"
+     ],
+     "value_1999plus": 75.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most total touchdowns, season: Marcus Allen, 18 (1984)",
+   "statmuse_text": "Marcus Allen has scored the most total touchdowns for the Los Angeles Raiders in a season, with 18 touchdowns in 1984.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season total touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-scoring-touchdowns)"
+   ],
+   "holders": [
+    "Marcus Allen"
+   ],
+   "value": 18,
+   "season": [
+    "1984"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Marcus Allen"
+     ],
+     "value": 18.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Davante Adams"
+     ],
+     "value_1999plus": 14.0
+    }
+   ]
+  },
+  {
+   "section": "Kicking",
+   "text": "Most field goals made, season: Daniel Carlson, 40 (2021)",
+   "statmuse_text": "Daniel Carlson has made the most field goals for the Raiders in a season, with 40 field goals in 2021.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season field goals made leaders (footballdb.com/teams/nfl/.../leaders/season-fieldgoals-made)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Daniel Carlson"
+   ],
+   "value": 40,
+   "season": [
+    "2021"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Daniel Carlson"
+     ],
+     "value": 40.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Daniel Carlson"
+     ],
+     "value": 40.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, season (official since 1982): Derrick Burgess, 16 (2005)",
+   "statmuse_text": "Derrick Burgess has the most sacks for the Oakland Raiders in a season, with 16 sacks in 2005.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season defensive sacks leaders (footballdb.com/teams/nfl/.../leaders/season-defense-sacks)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Derrick Burgess"
+   ],
+   "value": 16,
+   "season": [
+    "2005"
+   ],
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Derrick Burgess"
+     ],
+     "value": 16.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Derrick Burgess"
+     ],
+     "value": 16.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, career: Lester Hayes and Willie Brown (tied), 39",
+   "statmuse_text": "Lester Hayes and Willie Brown are tied for the most career interceptions for the Los Angeles Raiders, with 39 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career defensive interceptions leaders (footballdb.com/teams/nfl/.../leaders/career-defense-interceptions)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Lester Hayes",
+    "Willie Brown"
+   ],
+   "value": 39,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Willie Brown",
+      "Lester Hayes"
+     ],
+     "value": 39.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Charles Woodson"
+     ],
+     "value_1999plus": 22.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, game (official since 1982): Khalil Mack and Howie Long (tied), 5",
+   "statmuse_text": "Khalil Mack and Howie Long are tied for the most sacks for the Oakland Raiders in a game, with 5 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Khalil Mack",
+    "Howie Long"
+   ],
+   "value": 5,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Khalil Mack"
+     ],
+     "value": 5.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, season: Lester Hayes, 13 (1980)",
+   "statmuse_text": "Lester Hayes has caught the most interceptions for the Oakland Raiders in a season, with 13 interceptions in 1980.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season defensive interceptions leaders (footballdb.com/teams/nfl/.../leaders/season-defense-interceptions)"
+   ],
+   "holders": [
+    "Lester Hayes"
+   ],
+   "value": 13,
+   "season": [
+    "1980"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Lester Hayes"
+     ],
+     "value": 13.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Nnamdi Asomugha",
+      "Rod Woodson"
+     ],
+     "value_1999plus": 8.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, game: 7 players (Rod Woodson, Terry McDaniel, Charlie Phillips, ...), 3 (2002-09-29 / 1994-10-09 / 1975-12-08)",
+   "statmuse_text": "7 players are tied for the most interceptions for the Oakland Raiders in a game, with 3 interceptions. The first three are Rod Woodson on September 29, 2002, Terry McDaniel on October 9, 1994 and Charlie Phillips on December 8, 1975.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "7 players",
+    "Rod Woodson",
+    "Terry McDaniel",
+    "Charlie Phillips"
+   ],
+   "value": 3,
+   "dates": [
+    "2002-09-29",
+    "1994-10-09",
+    "1975-12-08"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Rod Woodson"
+     ],
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, career (official since 1994): Kirk Morrison, 636",
+   "statmuse_text": "Kirk Morrison has the most career combined tackles for the Oakland Raiders, with 636 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Kirk Morrison"
+   ],
+   "value": 636,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Charles Woodson"
+     ],
+     "value": 624.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Kirk Morrison",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 636.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Kirk Morrison player page, regular-season stats (footballdb.com/players/kirk-morrison-morriki01)",
+     "player": "Kirk Morrison",
+     "value": 636.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, season (official since 1994): Devin White, 174 (2025)",
+   "statmuse_text": "Devin White has the most combined tackles for the Raiders in a season, with 174 tackles in 2025.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Devin White"
+   ],
+   "value": 174,
+   "season": [
+    "2025"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Devin White"
+     ],
+     "value": 169.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Devin White",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 174.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Devin White player page, regular-season stats (footballdb.com/players/devin-white-whitede05)",
+     "player": "Devin White",
+     "value": 174.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most solo tackles, career (official since 1994): Kirk Morrison, 500",
+   "statmuse_text": "Kirk Morrison has the most career tackles for the Oakland Raiders, with 500 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Kirk Morrison"
+   ],
+   "value": 500,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Charles Woodson"
+     ],
+     "value": 487.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Kirk Morrison",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 500.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Kirk Morrison player page, regular-season stats (footballdb.com/players/kirk-morrison-morriki01)",
+     "player": "Kirk Morrison",
+     "value": 500.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, game (official since 1994): Nakobe Dean and Devin White (tied), 19",
+   "statmuse_text": "Nakobe Dean and Devin White are tied for the most combined tackles for the Raiders in a game, with 19 tackles.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Nakobe Dean",
+    "Devin White"
+   ],
+   "value": 19,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Devin White"
+     ],
+     "value": 19.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most forced fumbles, career (official since 1994): Charles Woodson, 13",
+   "statmuse_text": "Charles Woodson has the most career forced fumbles for the Oakland Raiders, with 13 forced fumbles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Charles Woodson"
+   ],
+   "value": 13,
+   "notes": [
+    "Forced fumbles became an official NFL statistic in 1994."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "higher value in nflverse",
+     "leader": [
+      "Charles Woodson"
+     ],
+     "value": 17.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Charles Woodson",
+     "result": "value differs",
+     "value": 16.0
+    }
+   ],
+   "disagreements": [
+    {
+     "team": "LV",
+     "record": "Most forced fumbles, career (official since 1994)",
+     "statmuse": "Charles Woodson 13",
+     "other_source": "nflverse Charles Woodson 17 (regular-season career totals 1999–2026)",
+     "handling": "nflverse shows a higher value. Kept StatMuse value; flagged for review."
+    }
+   ],
+   "player_page_notes": [
+    {
+     "player": "Charles Woodson",
+     "statmuse": 13,
+     "footballdb_player_page": 16.0,
+     "note": "Player-page total differs from the listed record (possible stat-definition or playoff-coverage difference). Not treated as a confirmed disagreement."
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most solo tackles, season (official since 1994): Kirk Morrison, 109 (2009)",
+   "statmuse_text": "Kirk Morrison has made the most tackles for the Oakland Raiders in a season, with 109 tackles in 2009.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Kirk Morrison"
+   ],
+   "value": 109,
+   "season": [
+    "2009"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Denzel Perryman",
+      "Malcolm Smith"
+     ],
+     "value": 94.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Kirk Morrison",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 109.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Kirk Morrison player page, regular-season stats (footballdb.com/players/kirk-morrison-morriki01)",
+     "player": "Kirk Morrison",
+     "value": 109.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most forced fumbles, season (official since 1994): Bruce Irvin, 6 (2016)",
+   "statmuse_text": "Bruce Irvin has the most forced fumbles for the Oakland Raiders in a season, with 6 forced fumbles in 2016.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Bruce Irvin"
+   ],
+   "value": 6,
+   "season": [
+    "2016"
+   ],
+   "notes": [
+    "Forced fumbles became an official NFL statistic in 1994."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Bruce Irvin",
+      "Lance Johnstone"
+     ],
+     "value": 6.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing yards, playoffs: Ken Stabler, 2,398",
+   "statmuse_text": "Ken Stabler has the most career passing yards for the Oakland Raiders in the playoffs, with 2,398 yards.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Ken Stabler"
+   ],
+   "value": 2398,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Rich Gannon"
+     ],
+     "value_1999plus": 1517.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Ken Stabler",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 2398.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Ken Stabler player page, postseason stats (footballdb.com/players/ken-stabler-stablke01)",
+     "player": "Ken Stabler",
+     "value": 2398.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing yards, playoff game: Daryle Lamonica, 401 (1968-12-29, vs Jets)",
+   "statmuse_text": "Daryle Lamonica has the most passing yards for the Oakland Raiders in a playoff game, with 401 yards in the 1968 AFL championship game against the Jets on December 29, 1968.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Daryle Lamonica"
+   ],
+   "value": 401,
+   "dates": [
+    "1968-12-29"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Derek Carr"
+     ],
+     "value_1999plus": 310.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing touchdowns, playoffs: Ken Stabler, 19",
+   "statmuse_text": "Ken Stabler has the most career passing touchdowns for the Oakland Raiders in the playoffs, with 19 touchdowns.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Ken Stabler"
+   ],
+   "value": 19,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Rich Gannon"
+     ],
+     "value_1999plus": 11.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Ken Stabler",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 19.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Ken Stabler player page, postseason stats (footballdb.com/players/ken-stabler-stablke01)",
+     "player": "Ken Stabler",
+     "value": 19.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing yards, playoffs: Marcus Allen, 961",
+   "statmuse_text": "Marcus Allen has rushed for the most career yards for the Los Angeles Raiders in the playoffs, with 961 yards.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Marcus Allen"
+   ],
+   "value": 961,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Charlie Garner"
+     ],
+     "value_1999plus": 361.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Marcus Allen",
+     "result": "stat not available on page (not tracked for this era)"
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing yards, playoff game: Marcus Allen, 191 (1984-01-22, vs Washington Redskins)",
+   "statmuse_text": "Marcus Allen has rushed for the most yards for the Los Angeles Raiders in a playoff game, with 191 yards in Super Bowl XVIII against the Washington Redskins on January 22, 1984.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Marcus Allen"
+   ],
+   "value": 191,
+   "dates": [
+    "1984-01-22"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Charlie Garner"
+     ],
+     "value_1999plus": 158.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing touchdowns, playoffs: Marcus Allen, 8",
+   "statmuse_text": "Marcus Allen has the most career rushing touchdowns for the Los Angeles Raiders in the playoffs, with 8 touchdowns.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Marcus Allen"
+   ],
+   "value": 8,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Zack Crockett"
+     ],
+     "value_1999plus": 3.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Marcus Allen",
+     "result": "stat not available on page (not tracked for this era)"
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receptions, playoffs: Cliff Branch, 73",
+   "statmuse_text": "Cliff Branch has made the most career receptions for the Los Angeles Raiders in the playoffs, with 73 catches.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Cliff Branch"
+   ],
+   "value": 73,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Tim Brown"
+     ],
+     "value_1999plus": 28.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Cliff Branch",
+     "result": "value differs",
+     "value": 49.0
+    }
+   ],
+   "player_page_notes": [
+    {
+     "player": "Cliff Branch",
+     "statmuse": 73,
+     "footballdb_player_page": 49.0,
+     "note": "Player-page total differs from the listed record (possible stat-definition or playoff-coverage difference). Not treated as a confirmed disagreement."
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving yards, playoff game: Fred Biletnikoff, 190 (1968-12-29, vs Jets)",
+   "statmuse_text": "Fred Biletnikoff has the most receiving yards for the Oakland Raiders in a playoff game, with 190 in the 1968 AFL championship game against the Jets on December 29, 1968.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Fred Biletnikoff"
+   ],
+   "value": 190,
+   "dates": [
+    "1968-12-29"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Jerry Rice"
+     ],
+     "value_1999plus": 183.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving touchdowns, playoffs: Fred Biletnikoff, 10",
+   "statmuse_text": "Fred Biletnikoff has the most career receiving touchdowns for the Oakland Raiders in the playoffs, with 10 touchdowns.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Fred Biletnikoff"
+   ],
+   "value": 10,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Jerry Porter",
+      "Jerry Rice"
+     ],
+     "value_1999plus": 3.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Fred Biletnikoff",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 10.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Fred Biletnikoff player page, postseason stats (footballdb.com/players/fred-biletnikoff-biletfr01)",
+     "player": "Fred Biletnikoff",
+     "value": 10.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving yards, playoffs: Cliff Branch, 1,289",
+   "statmuse_text": "Cliff Branch has the most career receiving yards for the Los Angeles Raiders in the playoffs, with 1,289.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Cliff Branch"
+   ],
+   "value": 1289,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Jerry Rice"
+     ],
+     "value_1999plus": 434.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Cliff Branch",
+     "result": "value differs",
+     "value": 894.0
+    }
+   ],
+   "player_page_notes": [
+    {
+     "player": "Cliff Branch",
+     "statmuse": 1289,
+     "footballdb_player_page": 894.0,
+     "note": "Player-page total differs from the listed record (possible stat-definition or playoff-coverage difference). Not treated as a confirmed disagreement."
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Defense",
+   "text": "Most interceptions, playoffs: Lester Hayes, 8",
+   "statmuse_text": "Lester Hayes has caught the most career interceptions for the Los Angeles Raiders in the playoffs, with 8 interceptions.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Lester Hayes"
+   ],
+   "value": 8,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Tory James"
+     ],
+     "value_1999plus": 3.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Lester Hayes",
+     "result": "value differs",
+     "value": 5.0
+    }
+   ],
+   "player_page_notes": [
+    {
+     "player": "Lester Hayes",
+     "statmuse": 8,
+     "footballdb_player_page": 5.0,
+     "note": "Player-page total differs from the listed record (possible stat-definition or playoff-coverage difference). Not treated as a confirmed disagreement."
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Defense",
+   "text": "Most sacks, playoffs (official since 1982): Greg Townsend, 7.5",
+   "statmuse_text": "Greg Townsend has the most career sacks for the Los Angeles Raiders in the playoffs, with 7.5 sacks.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Greg Townsend"
+   ],
+   "value": 7.5,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Rod Coleman"
+     ],
+     "value_1999plus": 3.5
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Greg Townsend",
+     "result": "stat not available on page (not tracked for this era)"
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a rushing touchdown: Charlie Smith, Mark van Eeghen and Marcus Allen (tied), 5 consecutive games",
+   "statmuse_text": "Charlie Smith, Mark van Eeghen and Marcus Allen are tied for the longest streak of 1+ rushing touchdowns since 1960 at 5 consecutive appearances.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Charlie Smith",
+    "Mark van Eeghen",
+    "Marcus Allen"
+   ],
+   "value": 5,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 4,
+     "reg_holders": [
+      "Zack Crockett"
+     ],
+     "incl_post_best": 4
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a passing touchdown: Daryle Lamonica, 25 consecutive games (1968-12-08 to 1970-11-15)",
+   "statmuse_text": "Daryle Lamonica has the longest streak of 1+ passing touchdowns since 1950 at 25 consecutive appearances from December 8, 1968 to November 15, 1970. The streak ended on November 22, 1970 vs San Diego.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Daryle Lamonica"
+   ],
+   "value": 25,
+   "dates": [
+    "1968-12-08",
+    "1970-11-15"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 19,
+     "reg_holders": [
+      "Rich Gannon"
+     ],
+     "incl_post_best": 21
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a sack (since 1982): Lance Johnstone and Khalil Mack (tied), 8 consecutive games",
+   "statmuse_text": "Lance Johnstone and Khalil Mack are tied for the longest streak of 1+ sacks since 1982 at 8 consecutive appearances.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "Lance Johnstone",
+    "Khalil Mack"
+   ],
+   "value": 8,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "Khalil Mack"
+     ],
+     "value": 8,
+     "span": {
+      "Khalil Mack": [
+       "2016-10-16",
+       "2016-12-08"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a receiving touchdown: Mervyn Fernandez, 6 consecutive games (1988-12-18 to 1989-10-09)",
+   "statmuse_text": "Mervyn Fernandez has the longest streak of 1+ receiving touchdowns since 1960 at 6 consecutive appearances from December 18, 1988 to October 9, 1989. The streak ended on October 15, 1989 vs Kansas City.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Mervyn Fernandez"
+   ],
+   "value": 6,
+   "dates": [
+    "1988-12-18",
+    "1989-10-09"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 5,
+     "reg_holders": [
+      "Tim Brown",
+      "Tyrell Williams"
+     ],
+     "incl_post_best": 5
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with an interception: Tommy Morrow, 8 consecutive games (1962-11-25 to 1963-09-28)",
+   "statmuse_text": "Tommy Morrow has the longest streak of 1+ interceptions since 1960 at 8 consecutive appearances from November 25, 1962 to September 28, 1963. The streak ended on October 5, 1963 at Buffalo.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Tommy Morrow"
+   ],
+   "value": 8,
+   "dates": [
+    "1962-11-25",
+    "1963-09-28"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 4,
+     "reg_holders": [
+      "Thomas Howard"
+     ],
+     "incl_post_best": 4
+    }
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season winning streak: 14 games (1967-10-15 to 1968-10-06)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season home winning streak (non-neutral): 18 games (1968-10-27 to 1970-12-12)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest playoff winning streak: 5 games (1980-12-28 to 1983-01-08)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season losing streak: 19 games (1961-11-11 to 1962-12-09)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Records",
+   "text": "Most points scored, season (regular season): 479 points (2000)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Records",
+   "text": "Most regular-season wins, season: 13-1 (1967)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2458 @@
+{
+ "source": "Computed from FiveThirtyEight nfl-elo-game (1920\u20131998, cross-checked vs Spreadspoke 1966\u20131998 & Wikipedia seasons) + nflverse games.csv (1999\u20132026). Coverage: 1960\u20132026. Relocated franchises unified.",
+ "last_updated_ct": "Dec 23, 2026 11:48 AM CT",
+ "all_time_record": {
+  "reg": "485-540-6",
+  "post": "17-23",
+  "total_games": 1071,
+  "pre1999_games": 602,
+  "post1999_games": 469
+ },
+ "h2h": [
+  {
+   "opp": "ARI",
+   "all": {
+    "w": 5,
+    "l": 8,
+    "t": 0,
+    "pf": 261,
+    "pa": 318
+   },
+   "reg": {
+    "w": 5,
+    "l": 8,
+    "t": 0,
+    "pf": 261,
+    "pa": 318
+   },
+   "post": {
+    "w": 0,
+    "l": 0,
+    "t": 0,
+    "pf": 0,
+    "pa": 0
+   },
+   "home": {
+    "w": 2,
+    "l": 5,
+    "t": 0,
+    "pf": 161,
+    "pa": 197
+   },
+   "away": {
+    "w": 3,
+    "l": 3,
+    "t": 0,
+    "pf": 100,
+    "pa": 121
+   },
+   "games": 13,
+   "last": "2025-10-05"
+  },
+  {
+   "opp": "ATL",
+   "all": {
+    "w": 9,
+    "l": 7,
+    "t": 0,
+    "pf": 365,
+    "pa": 364
+   },
+   "reg": {
+    "w": 9,
+    "l": 7,
+    "t": 0,
+    "pf": 365,
+    "pa": 364
+   },
+   "post": {
+    "w": 0,
+    "l": 0,
+    "t": 0,
+    "pf": 0,
+    "pa": 0
+   },
+   "home": {
+    "w": 6,
+    "l": 2,
+    "t": 0,
+    "pf": 202,
+    "pa": 158
+   },
+   "away": {
+    "w": 3,
+    "l": 5,
+    "t": 0,
+    "pf": 163,
+    "pa": 206
+   },
+   "games": 16,
+   "last": "2023-10-29"
+  },
+  {
+   "opp": "BAL",
+   "all": {
+    "w": 13,
+    "l": 15,
+    "t": 0,
+    "pf": 469,
+    "pa": 530
+   },
+   "reg": {
+    "w": 11,
+    "l": 12,
+    "t": 0,
+    "pf": 388,
+    "pa": 444
+   },
+   "post": {
+    "w": 2,
+    "l": 3,
+    "t": 0,
+    "pf": 81,
+    "pa": 86
+   },
+   "home": {
+    "w": 6,
+    "l": 8,
+    "t": 0,
+    "pf": 235,
+    "pa": 262
+   },
+   "away": {
+    "w": 7,
+    "l": 6,
+    "t": 0,
+    "pf": 218,
+    "pa": 244
+   },
+   "games": 28,
+   "last": "2026-10-04"
+  },
+  {
+   "opp": "BUF",
+   "all": {
+    "w": 30,
+    "l": 21,
+    "t": 0,
+    "pf": 1106,
+    "pa": 1038
+   },
+   "reg": {
+    "w": 29,
+    "l": 19,
+    "t": 0,
+    "pf": 1036,
+    "pa": 964
+   },
+   "post": {
+    "w": 1,
+    "l": 2,
+    "t": 0,
+    "pf": 70,
+    "pa": 74
+   },
+   "home": {
+    "w": 16,
+    "l": 8,
+    "t": 0,
+    "pf": 569,
+    "pa": 469
+   },
+   "away": {
+    "w": 14,
+    "l": 13,
+    "t": 0,
+    "pf": 537,
+    "pa": 569
+   },
+   "games": 51,
+   "last": "2024-10-20"
+  },
+  {
+   "opp": "CAR",
+   "all": {
+    "w": 4,
+    "l": 3,
+    "t": 0,
+    "pf": 140,
+    "pa": 125
+   },
+   "reg": {
+    "w": 4,
+    "l": 3,
+    "t": 0,
+    "pf": 140,
+    "pa": 125
+   },
+   "post": {
+    "w": 0,
+    "l": 0,
+    "t": 0,
+    "pf": 0,
+    "pa": 0
+   },
+   "home": {
+    "w": 2,
+    "l": 2,
+    "t": 0,
+    "pf": 53,
+    "pa": 75
+   },
+   "away": {
+    "w": 2,
+    "l": 1,
+    "t": 0,
+    "pf": 87,
+    "pa": 50
+   },
+   "games": 7,
+   "last": "2023-11-26"
+  },
+  {
+   "opp": "CHI",
+   "all": {
+    "w": 7,
+    "l": 7,
+    "t": 0,
+    "pf": 313,
+    "pa": 300
+   },
+   "reg": {
+    "w": 7,
+    "l": 7,
+    "t": 0,
+    "pf": 313,
+    "pa": 300
+   },
+   "post": {
+    "w": 0,
+    "l": 0,
+    "t": 0,
+    "pf": 0,
+    "pa": 0
+   },
+   "home": {
+    "w": 3,
+    "l": 4,
+    "t": 0,
+    "pf": 159,
+    "pa": 137
+   },
+   "away": {
+    "w": 4,
+    "l": 3,
+    "t": 0,
+    "pf": 154,
+    "pa": 163
+   },
+   "games": 14,
+   "last": "2024-09-08"
+  },
+  {
+   "opp": "CIN",
+   "all": {
+    "w": 41,
+    "l": 39,
+    "t": 1,
+    "pf": 1867,
+    "pa": 1907
+   },
+   "reg": {
+    "w": 41,
+    "l": 37,
+    "t": 1,
+    "pf": 1837,
+    "pa": 1847
+   },
+   "post": {
+    "w": 0,
+    "l": 2,
+    "t": 0,
+    "pf": 30,
+    "pa": 60
+   },
+   "home": {
+    "w": 24,
+    "l": 16,
+    "t": 1,
+    "pf": 1024,
+    "pa": 853
+   },
+   "away": {
+    "w": 17,
+    "l": 23,
+    "t": 0,
+    "pf": 843,
+    "pa": 1054
+   },
+   "games": 81,
+   "last": "2026-11-01"
+  },
+  {
+   "opp": "CLE",
+   "all": {
+    "w": 33,
+    "l": 38,
+    "t": 0,
+    "pf": 1426,
+    "pa": 1447
+   },
+   "reg": {
+    "w": 32,
+    "l": 38,
+    "t": 0,
+    "pf": 1402,
+    "pa": 1424
+   },
+   "post": {
+    "w": 1,
+    "l": 0,
+    "t": 0,
+    "pf": 24,
+    "pa": 23
+   },
+   "home": {
+    "w": 14,
+    "l": 21,
+    "t": 0,
+    "pf": 757,
+    "pa": 759
+   },
+   "away": {
+    "w": 19,
+    "l": 17,
+    "t": 0,
+    "pf": 669,
+    "pa": 688
+   },
+   "games": 71,
+   "last": "2026-10-25"
+  },
+  {
+   "opp": "DAL",
+   "all": {
+    "w": 7,
+    "l": 10,
+    "t": 0,
+    "pf": 325,
+    "pa": 425
+   },
+   "reg": {
+    "w": 7,
+    "l": 10,
+    "t": 0,
+    "pf": 325,
+    "pa": 425
+   },
+   "post": {
+    "w": 0,
+    "l": 0,
+    "t": 0,
+    "pf": 0,
+    "pa": 0
+   },
+   "home": {
+    "w": 2,
+    "l": 6,
+    "t": 0,
+    "pf": 111,
+    "pa": 185
+   },
+   "away": {
+    "w": 5,
+    "l": 4,
+    "t": 0,
+    "pf": 214,
+    "pa": 240
+   },
+   "games": 17,
+   "last": "2026-11-22"
+  },
+  {
+   "opp": "DEN",
+   "all": {
+    "w": 25,
+    "l": 19,
+    "t": 1,
+    "pf": 1085,
+    "pa": 977
+   },
+   "reg": {
+    "w": 24,
+    "l": 17,
+    "t": 1,
+    "pf": 1038,
+    "pa": 910
+   },
+   "post": {
+    "w": 1,
+    "l": 2,
+    "t": 0,
+    "pf": 47,
+    "pa": 67
+   },
+   "home": {
+    "w": 17,
+    "l": 6,
+    "t": 0,
+    "pf": 567,
+    "pa": 425
+   },
+   "away": {
+    "w": 8,
+    "l": 13,
+    "t": 1,
+    "pf": 518,
+    "pa": 552
+   },
+   "games": 45,
+   "last": "2025-09-07"
+  },
+  {
+   "opp": "DET",
+   "all": {
+    "w": 10,
+    "l": 5,
+    "t": 0,
+    "pf": 389,
+    "pa": 373
+   },
+   "reg": {
+    "w": 10,
+    "l": 5,
+    "t": 0,
+    "pf": 389,
+    "pa": 373
+   },
+   "post": {
+    "w": 0,
+    "l": 0,
+    "t": 0,
+    "pf": 0,
+    "pa": 0
+   },
+   "home": {
+    "w": 6,
+    "l": 2,
+    "t": 0,
+    "pf": 224,
+    "pa": 196
+   },
+   "away": {
+    "w": 4,
+    "l": 3,
+    "t": 0,
+    "pf": 165,
+    "pa": 177
+   },
+   "games": 15,
+   "last": "2026-12-13"
+  },
+  {
+   "opp": "GB",
+   "all": {
+    "w": 8,
+    "l": 7,
+    "t": 0,
+    "pf": 355,
+    "pa": 356
+   },
+   "reg": {
+    "w": 8,
+    "l": 7,
+    "t": 0,
+    "pf": 355,
+    "pa": 356
+   },
+   "post": {
+    "w": 0,
+    "l": 0,
+    "t": 0,
+    "pf": 0,
+    "pa": 0
+   },
+   "home": {
+    "w": 3,
+    "l": 4,
+    "t": 0,
+    "pf": 168,
+    "pa": 171
+   },
+   "away": {
+    "w": 5,
+    "l": 3,
+    "t": 0,
+    "pf": 187,
+    "pa": 185
+   },
+   "games": 15,
+   "last": "2024-09-22"
+  },
+  {
+   "opp": "HOU",
+   "all": {
+    "w": 24,
+    "l": 25,
+    "t": 0,
+    "pf": 972,
+    "pa": 1156
+   },
+   "reg": {
+    "w": 24,
+    "l": 25,
+    "t": 0,
+    "pf": 972,
+    "pa": 1156
+   },
+   "post": {
+    "w": 0,
+    "l": 0,
+    "t": 0,
+    "pf": 0,
+    "pa": 0
+   },
+   "home": {
+    "w": 12,
+    "l": 13,
+    "t": 0,
+    "pf": 486,
+    "pa": 533
+   },
+   "away": {
+    "w": 12,
+    "l": 12,
+    "t": 0,
+    "pf": 486,
+    "pa": 623
+   },
+   "games": 49,
+   "last": "2026-10-11"
+  },
+  {
+   "opp": "IND",
+   "all": {
+    "w": 24,
+    "l": 41,
+    "t": 0,
+    "pf": 1342,
+    "pa": 1663
+   },
+   "reg": {
+    "w": 23,
+    "l": 41,
+    "t": 0,
+    "pf": 1323,
+    "pa": 1647
+   },
+   "post": {
+    "w": 1,
+    "l": 0,
+    "t": 0,
+    "pf": 19,
+    "pa": 16
+   },
+   "home": {
+    "w": 11,
+    "l": 19,
+    "t": 0,
+    "pf": 658,
+    "pa": 726
+   },
+   "away": {
+    "w": 13,
+    "l": 22,
+    "t": 0,
+    "pf": 684,
+    "pa": 937
+   },
+   "games": 65,
+   "last": "2026-12-20"
+  },
+  {
+   "opp": "JAX",
+   "all": {
+    "w": 35,
+    "l": 30,
+    "t": 0,
+    "pf": 1350,
+    "pa": 1299
+   },
+   "reg": {
+    "w": 34,
+    "l": 30,
+    "t": 0,
+    "pf": 1317,
+    "pa": 1285
+   },
+   "post": {
+    "w": 1,
+    "l": 0,
+    "t": 0,
+    "pf": 33,
+    "pa": 14
+   },
+   "home": {
+    "w": 19,
+    "l": 13,
+    "t": 0,
+    "pf": 742,
+    "pa": 637
+   },
+   "away": {
+    "w": 16,
+    "l": 17,
+    "t": 0,
+    "pf": 608,
+    "pa": 662
+   },
+   "games": 65,
+   "last": "2026-11-29"
+  },
+  {
+   "opp": "KC",
+   "all": {
+    "w": 26,
+    "l": 31,
+    "t": 0,
+    "pf": 1072,
+    "pa": 1217
+   },
+   "reg": {
+    "w": 25,
+    "l": 28,
+    "t": 0,
+    "pf": 989,
+    "pa": 1113
+   },
+   "post": {
+    "w": 1,
+    "l": 3,
+    "t": 0,
+    "pf": 83,
+    "pa": 104
+   },
+   "home": {
+    "w": 15,
+    "l": 12,
+    "t": 0,
+    "pf": 594,
+    "pa": 500
+   },
+   "away": {
+    "w": 11,
+    "l": 19,
+    "t": 0,
+    "pf": 478,
+    "pa": 717
+   },
+   "games": 57,
+   "last": "2025-12-21"
+  },
+  {
+   "opp": "LAC",
+   "all": {
+    "w": 19,
+    "l": 31,
+    "t": 1,
+    "pf": 1079,
+    "pa": 1253
+   },
+   "reg": {
+    "w": 16,
+    "l": 30,
+    "t": 1,
+    "pf": 1022,
+    "pa": 1203
+   },
+   "post": {
+    "w": 3,
+    "l": 1,
+    "t": 0,
+    "pf": 57,
+    "pa": 50
+   },
+   "home": {
+    "w": 14,
+    "l": 10,
+    "t": 0,
+    "pf": 603,
+    "pa": 555
+   },
+   "away": {
+    "w": 5,
+    "l": 20,
+    "t": 1,
+    "pf": 457,
+    "pa": 678
+   },
+   "games": 51,
+   "last": "2025-11-02"
+  },
+  {
+   "opp": "LAR",
+   "all": {
+    "w": 6,
+    "l": 9,
+    "t": 0,
+    "pf": 333,
+    "pa": 328
+   },
+   "reg": {
+    "w": 6,
+    "l": 8,
+    "t": 0,
+    "pf": 317,
+    "pa": 305
+   },
+   "post": {
+    "w": 0,
+    "l": 1,
+    "t": 0,
+    "pf": 16,
+    "pa": 23
+   },
+   "home": {
+    "w": 3,
+    "l": 5,
+    "t": 0,
+    "pf": 178,
+    "pa": 173
+   },
+   "away": {
+    "w": 3,
+    "l": 3,
+    "t": 0,
+    "pf": 139,
+    "pa": 132
+   },
+   "games": 15,
+   "last": "2025-09-14"
+  },
+  {
+   "opp": "LV",
+   "all": {
+    "w": 22,
+    "l": 31,
+    "t": 0,
+    "pf": 1187,
+    "pa": 1263
+   },
+   "reg": {
+    "w": 22,
+    "l": 27,
+    "t": 0,
+    "pf": 1142,
+    "pa": 1099
+   },
+   "post": {
+    "w": 0,
+    "l": 4,
+    "t": 0,
+    "pf": 45,
+    "pa": 164
+   },
+   "home": {
+    "w": 15,
+    "l": 14,
+    "t": 0,
+    "pf": 652,
+    "pa": 568
+   },
+   "away": {
+    "w": 7,
+    "l": 17,
+    "t": 0,
+    "pf": 535,
+    "pa": 695
+   },
+   "games": 53,
+   "last": "2025-10-12"
+  },
+  {
+   "opp": "MIA",
+   "all": {
+    "w": 20,
+    "l": 21,
+    "t": 0,
+    "pf": 805,
+    "pa": 761
+   },
+   "reg": {
+    "w": 19,
+    "l": 21,
+    "t": 0,
+    "pf": 788,
+    "pa": 752
+   },
+   "post": {
+    "w": 1,
+    "l": 0,
+    "t": 0,
+    "pf": 17,
+    "pa": 9
+   },
+   "home": {
+    "w": 9,
+    "l": 8,
+    "t": 0,
+    "pf": 361,
+    "pa": 333
+   },
+   "away": {
+    "w": 11,
+    "l": 13,
+    "t": 0,
+    "pf": 444,
+    "pa": 428
+   },
+   "games": 41,
+   "last": "2024-09-30"
+  },
+  {
+   "opp": "MIN",
+   "all": {
+    "w": 5,
+    "l": 10,
+    "t": 0,
+    "pf": 248,
+    "pa": 398
+   },
+   "reg": {
+    "w": 5,
+    "l": 10,
+    "t": 0,
+    "pf": 248,
+    "pa": 398
+   },
+   "post": {
+    "w": 0,
+    "l": 0,
+    "t": 0,
+    "pf": 0,
+    "pa": 0
+   },
+   "home": {
+    "w": 3,
+    "l": 3,
+    "t": 0,
+    "pf": 118,
+    "pa": 117
+   },
+   "away": {
+    "w": 2,
+    "l": 7,
+    "t": 0,
+    "pf": 130,
+    "pa": 281
+   },
+   "games": 15,
+   "last": "2024-11-17"
+  },
+  {
+   "opp": "NE",
+   "all": {
+    "w": 19,
+    "l": 27,
+    "t": 1,
+    "pf": 937,
+    "pa": 1166
+   },
+   "reg": {
+    "w": 17,
+    "l": 25,
+    "t": 1,
+    "pf": 858,
+    "pa": 1087
+   },
+   "post": {
+    "w": 2,
+    "l": 2,
+    "t": 0,
+    "pf": 79,
+    "pa": 79
+   },
+   "home": {
+    "w": 12,
+    "l": 8,
+    "t": 0,
+    "pf": 477,
+    "pa": 459
+   },
+   "away": {
+    "w": 7,
+    "l": 19,
+    "t": 1,
+    "pf": 460,
+    "pa": 707
+   },
+   "games": 47,
+   "last": "2025-10-19"
+  },
+  {
+   "opp": "NO",
+   "all": {
+    "w": 9,
+    "l": 8,
+    "t": 1,
+    "pf": 405,
+    "pa": 392
+   },
+   "reg": {
+    "w": 9,
+    "l": 8,
+    "t": 1,
+    "pf": 405,
+    "pa": 392
+   },
+   "post": {
+    "w": 0,
+    "l": 0,
+    "t": 0,
+    "pf": 0,
+    "pa": 0
+   },
+   "home": {
+    "w": 3,
+    "l": 5,
+    "t": 1,
+    "pf": 191,
+    "pa": 204
+   },
+   "away": {
+    "w": 6,
+    "l": 3,
+    "t": 0,
+    "pf": 214,
+    "pa": 188
+   },
+   "games": 18,
+   "last": "2025-12-28"
+  },
+  {
+   "opp": "NYG",
+   "all": {
+    "w": 6,
+    "l": 8,
+    "t": 0,
+    "pf": 246,
+    "pa": 272
+   },
+   "reg": {
+    "w": 6,
+    "l": 8,
+    "t": 0,
+    "pf": 246,
+    "pa": 272
+   },
+   "post": {
+    "w": 0,
+    "l": 0,
+    "t": 0,
+    "pf": 0,
+    "pa": 0
+   },
+   "home": {
+    "w": 3,
+    "l": 4,
+    "t": 0,
+    "pf": 113,
+    "pa": 146
+   },
+   "away": {
+    "w": 3,
+    "l": 4,
+    "t": 0,
+    "pf": 133,
+    "pa": 126
+   },
+   "games": 14,
+   "last": "2026-09-27"
+  },
+  {
+   "opp": "NYJ",
+   "all": {
+    "w": 25,
+    "l": 22,
+    "t": 1,
+    "pf": 1099,
+    "pa": 1018
+   },
+   "reg": {
+    "w": 24,
+    "l": 22,
+    "t": 1,
+    "pf": 1082,
+    "pa": 1008
+   },
+   "post": {
+    "w": 1,
+    "l": 0,
+    "t": 0,
+    "pf": 17,
+    "pa": 10
+   },
+   "home": {
+    "w": 19,
+    "l": 9,
+    "t": 0,
+    "pf": 649,
+    "pa": 472
+   },
+   "away": {
+    "w": 6,
+    "l": 13,
+    "t": 1,
+    "pf": 450,
+    "pa": 546
+   },
+   "games": 48,
+   "last": "2026-09-13"
+  },
+  {
+   "opp": "PHI",
+   "all": {
+    "w": 5,
+    "l": 9,
+    "t": 0,
+    "pf": 276,
+    "pa": 339
+   },
+   "reg": {
+    "w": 5,
+    "l": 9,
+    "t": 0,
+    "pf": 276,
+    "pa": 339
+   },
+   "post": {
+    "w": 0,
+    "l": 0,
+    "t": 0,
+    "pf": 0,
+    "pa": 0
+   },
+   "home": {
+    "w": 3,
+    "l": 4,
+    "t": 0,
+    "pf": 153,
+    "pa": 147
+   },
+   "away": {
+    "w": 2,
+    "l": 5,
+    "t": 0,
+    "pf": 123,
+    "pa": 192
+   },
+   "games": 14,
+   "last": "2026-09-20"
+  },
+  {
+   "opp": "PIT",
+   "all": {
+    "w": 32,
+    "l": 49,
+    "t": 0,
+    "pf": 1422,
+    "pa": 1730
+   },
+   "reg": {
+    "w": 31,
+    "l": 46,
+    "t": 0,
+    "pf": 1347,
+    "pa": 1612
+   },
+   "post": {
+    "w": 1,
+    "l": 3,
+    "t": 0,
+    "pf": 75,
+    "pa": 118
+   },
+   "home": {
+    "w": 20,
+    "l": 20,
+    "t": 0,
+    "pf": 757,
+    "pa": 742
+   },
+   "away": {
+    "w": 12,
+    "l": 29,
+    "t": 0,
+    "pf": 665,
+    "pa": 988
+   },
+   "games": 81,
+   "last": "2023-11-02"
+  },
+  {
+   "opp": "SEA",
+   "all": {
+    "w": 8,
+    "l": 12,
+    "t": 0,
+    "pf": 404,
+    "pa": 425
+   },
+   "reg": {
+    "w": 7,
+    "l": 12,
+    "t": 0,
+    "pf": 381,
+    "pa": 405
+   },
+   "post": {
+    "w": 1,
+    "l": 0,
+    "t": 0,
+    "pf": 23,
+    "pa": 20
+   },
+   "home": {
+    "w": 5,
+    "l": 5,
+    "t": 0,
+    "pf": 224,
+    "pa": 219
+   },
+   "away": {
+    "w": 3,
+    "l": 7,
+    "t": 0,
+    "pf": 180,
+    "pa": 206
+   },
+   "games": 20,
+   "last": "2025-11-23"
+  },
+  {
+   "opp": "SF",
+   "all": {
+    "w": 6,
+    "l": 10,
+    "t": 0,
+    "pf": 327,
+    "pa": 375
+   },
+   "reg": {
+    "w": 6,
+    "l": 10,
+    "t": 0,
+    "pf": 327,
+    "pa": 375
+   },
+   "post": {
+    "w": 0,
+    "l": 0,
+    "t": 0,
+    "pf": 0,
+    "pa": 0
+   },
+   "home": {
+    "w": 3,
+    "l": 5,
+    "t": 0,
+    "pf": 161,
+    "pa": 187
+   },
+   "away": {
+    "w": 3,
+    "l": 5,
+    "t": 0,
+    "pf": 166,
+    "pa": 188
+   },
+   "games": 16,
+   "last": "2025-12-14"
+  },
+  {
+   "opp": "TB",
+   "all": {
+    "w": 10,
+    "l": 3,
+    "t": 0,
+    "pf": 306,
+    "pa": 221
+   },
+   "reg": {
+    "w": 10,
+    "l": 3,
+    "t": 0,
+    "pf": 306,
+    "pa": 221
+   },
+   "post": {
+    "w": 0,
+    "l": 0,
+    "t": 0,
+    "pf": 0,
+    "pa": 0
+   },
+   "home": {
+    "w": 8,
+    "l": 0,
+    "t": 0,
+    "pf": 193,
+    "pa": 119
+   },
+   "away": {
+    "w": 2,
+    "l": 3,
+    "t": 0,
+    "pf": 113,
+    "pa": 102
+   },
+   "games": 13,
+   "last": "2023-11-12"
+  },
+  {
+   "opp": "WSH",
+   "all": {
+    "w": 9,
+    "l": 7,
+    "t": 0,
+    "pf": 341,
+    "pa": 329
+   },
+   "reg": {
+    "w": 9,
+    "l": 7,
+    "t": 0,
+    "pf": 341,
+    "pa": 329
+   },
+   "post": {
+    "w": 0,
+    "l": 0,
+    "t": 0,
+    "pf": 0,
+    "pa": 0
+   },
+   "home": {
+    "w": 5,
+    "l": 2,
+    "t": 0,
+    "pf": 164,
+    "pa": 127
+   },
+   "away": {
+    "w": 4,
+    "l": 5,
+    "t": 0,
+    "pf": 177,
+    "pa": 202
+   },
+   "games": 16,
+   "last": "2026-12-06"
+  }
+ ],
+ "seasons": [
+  {
+   "year": 1960,
+   "reg": "10-4",
+   "pf_reg": 379,
+   "pa_reg": 285,
+   "post": "1-0",
+   "pf_post": 24,
+   "pa_post": 16,
+   "home": "6-1",
+   "away": "4-3"
+  },
+  {
+   "year": 1961,
+   "reg": "10-3-1",
+   "pf_reg": 513,
+   "pa_reg": 242,
+   "post": "1-0",
+   "pf_post": 10,
+   "pa_post": 3,
+   "home": "6-1",
+   "away": "4-2-1"
+  },
+  {
+   "year": 1962,
+   "reg": "11-3",
+   "pf_reg": 387,
+   "pa_reg": 270,
+   "post": "0-1",
+   "pf_post": 17,
+   "pa_post": 20,
+   "home": "6-1",
+   "away": "5-2"
+  },
+  {
+   "year": 1963,
+   "reg": "6-8",
+   "pf_reg": 302,
+   "pa_reg": 372,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "4-3",
+   "away": "2-5"
+  },
+  {
+   "year": 1964,
+   "reg": "4-10",
+   "pf_reg": 310,
+   "pa_reg": 355,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "3-4",
+   "away": "1-6"
+  },
+  {
+   "year": 1965,
+   "reg": "4-10",
+   "pf_reg": 298,
+   "pa_reg": 429,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "3-4",
+   "away": "1-6"
+  },
+  {
+   "year": 1966,
+   "reg": "3-11",
+   "pf_reg": 335,
+   "pa_reg": 396,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "3-4",
+   "away": "0-7"
+  },
+  {
+   "year": 1967,
+   "reg": "9-4-1",
+   "pf_reg": 258,
+   "pa_reg": 199,
+   "post": "0-1",
+   "pf_post": 7,
+   "pa_post": 40,
+   "home": "5-2",
+   "away": "4-2-1"
+  },
+  {
+   "year": 1968,
+   "reg": "7-7",
+   "pf_reg": 303,
+   "pa_reg": 248,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "3-4",
+   "away": "4-3"
+  },
+  {
+   "year": 1969,
+   "reg": "6-6-2",
+   "pf_reg": 278,
+   "pa_reg": 279,
+   "post": "0-1",
+   "pf_post": 7,
+   "pa_post": 56,
+   "home": "4-2-1",
+   "away": "2-4-1"
+  },
+  {
+   "year": 1970,
+   "reg": "3-10-1",
+   "pf_reg": 217,
+   "pa_reg": 352,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "1-6",
+   "away": "2-4-1"
+  },
+  {
+   "year": 1971,
+   "reg": "4-9-1",
+   "pf_reg": 251,
+   "pa_reg": 330,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "3-3-1",
+   "away": "1-6"
+  },
+  {
+   "year": 1972,
+   "reg": "1-13",
+   "pf_reg": 164,
+   "pa_reg": 380,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "1-6",
+   "away": "0-7"
+  },
+  {
+   "year": 1973,
+   "reg": "1-13",
+   "pf_reg": 199,
+   "pa_reg": 447,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "0-7",
+   "away": "1-6"
+  },
+  {
+   "year": 1974,
+   "reg": "7-7",
+   "pf_reg": 236,
+   "pa_reg": 282,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "3-4",
+   "away": "4-3"
+  },
+  {
+   "year": 1975,
+   "reg": "10-4",
+   "pf_reg": 293,
+   "pa_reg": 226,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "5-2",
+   "away": "5-2"
+  },
+  {
+   "year": 1976,
+   "reg": "5-9",
+   "pf_reg": 222,
+   "pa_reg": 273,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "3-4",
+   "away": "2-5"
+  },
+  {
+   "year": 1977,
+   "reg": "8-6",
+   "pf_reg": 299,
+   "pa_reg": 230,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "5-2",
+   "away": "3-4"
+  },
+  {
+   "year": 1978,
+   "reg": "10-6",
+   "pf_reg": 283,
+   "pa_reg": 298,
+   "post": "2-1",
+   "pf_post": 53,
+   "pa_post": 57,
+   "home": "5-3",
+   "away": "5-3"
+  },
+  {
+   "year": 1979,
+   "reg": "11-5",
+   "pf_reg": 362,
+   "pa_reg": 331,
+   "post": "2-1",
+   "pf_post": 43,
+   "pa_post": 48,
+   "home": "6-2",
+   "away": "5-3"
+  },
+  {
+   "year": 1980,
+   "reg": "11-5",
+   "pf_reg": 295,
+   "pa_reg": 251,
+   "post": "0-1",
+   "pf_post": 7,
+   "pa_post": 27,
+   "home": "6-2",
+   "away": "5-3"
+  },
+  {
+   "year": 1981,
+   "reg": "7-9",
+   "pf_reg": 281,
+   "pa_reg": 355,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "5-3",
+   "away": "2-6"
+  },
+  {
+   "year": 1982,
+   "reg": "1-8",
+   "pf_reg": 136,
+   "pa_reg": 245,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "1-4",
+   "away": "0-4"
+  },
+  {
+   "year": 1983,
+   "reg": "2-14",
+   "pf_reg": 288,
+   "pa_reg": 460,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "2-6",
+   "away": "0-8"
+  },
+  {
+   "year": 1984,
+   "reg": "3-13",
+   "pf_reg": 240,
+   "pa_reg": 437,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "2-6",
+   "away": "1-7"
+  },
+  {
+   "year": 1985,
+   "reg": "5-11",
+   "pf_reg": 284,
+   "pa_reg": 412,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "4-4",
+   "away": "1-7"
+  },
+  {
+   "year": 1986,
+   "reg": "5-11",
+   "pf_reg": 274,
+   "pa_reg": 329,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "4-4",
+   "away": "1-7"
+  },
+  {
+   "year": 1987,
+   "reg": "9-6",
+   "pf_reg": 345,
+   "pa_reg": 349,
+   "post": "1-1",
+   "pf_post": 33,
+   "pa_post": 54,
+   "home": "5-2",
+   "away": "4-4"
+  },
+  {
+   "year": 1988,
+   "reg": "10-6",
+   "pf_reg": 424,
+   "pa_reg": 365,
+   "post": "1-1",
+   "pf_post": 34,
+   "pa_post": 40,
+   "home": "7-1",
+   "away": "3-5"
+  },
+  {
+   "year": 1989,
+   "reg": "9-7",
+   "pf_reg": 365,
+   "pa_reg": 412,
+   "post": "0-1",
+   "pf_post": 23,
+   "pa_post": 26,
+   "home": "6-2",
+   "away": "3-5"
+  },
+  {
+   "year": 1990,
+   "reg": "9-7",
+   "pf_reg": 405,
+   "pa_reg": 307,
+   "post": "0-1",
+   "pf_post": 14,
+   "pa_post": 41,
+   "home": "6-2",
+   "away": "3-5"
+  },
+  {
+   "year": 1991,
+   "reg": "11-5",
+   "pf_reg": 386,
+   "pa_reg": 251,
+   "post": "1-1",
+   "pf_post": 41,
+   "pa_post": 36,
+   "home": "7-1",
+   "away": "4-4"
+  },
+  {
+   "year": 1992,
+   "reg": "10-6",
+   "pf_reg": 352,
+   "pa_reg": 258,
+   "post": "0-1",
+   "pf_post": 38,
+   "pa_post": 41,
+   "home": "5-3",
+   "away": "5-3"
+  },
+  {
+   "year": 1993,
+   "reg": "12-4",
+   "pf_reg": 368,
+   "pa_reg": 238,
+   "post": "0-1",
+   "pf_post": 20,
+   "pa_post": 28,
+   "home": "7-1",
+   "away": "5-3"
+  },
+  {
+   "year": 1994,
+   "reg": "2-14",
+   "pf_reg": 226,
+   "pa_reg": 352,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "2-6",
+   "away": "0-8"
+  },
+  {
+   "year": 1995,
+   "reg": "7-9",
+   "pf_reg": 348,
+   "pa_reg": 324,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "3-5",
+   "away": "4-4"
+  },
+  {
+   "year": 1996,
+   "reg": "8-8",
+   "pf_reg": 345,
+   "pa_reg": 319,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "2-6",
+   "away": "6-2"
+  },
+  {
+   "year": 1997,
+   "reg": "8-8",
+   "pf_reg": 333,
+   "pa_reg": 310,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "6-2",
+   "away": "2-6"
+  },
+  {
+   "year": 1998,
+   "reg": "8-8",
+   "pf_reg": 330,
+   "pa_reg": 320,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "3-5",
+   "away": "5-3"
+  },
+  {
+   "year": 1999,
+   "reg": "13-3",
+   "pf_reg": 392,
+   "pa_reg": 324,
+   "post": "3-1",
+   "pf_post": 90,
+   "pa_post": 69,
+   "home": "8-0",
+   "away": "5-3"
+  },
+  {
+   "year": 2000,
+   "reg": "13-3",
+   "pf_reg": 346,
+   "pa_reg": 191,
+   "post": "0-1",
+   "pf_post": 10,
+   "pa_post": 24,
+   "home": "7-1",
+   "away": "6-2"
+  },
+  {
+   "year": 2001,
+   "reg": "7-9",
+   "pf_reg": 336,
+   "pa_reg": 388,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "3-5",
+   "away": "4-4"
+  },
+  {
+   "year": 2002,
+   "reg": "11-5",
+   "pf_reg": 367,
+   "pa_reg": 324,
+   "post": "1-1",
+   "pf_post": 58,
+   "pa_post": 72,
+   "home": "6-2",
+   "away": "5-3"
+  },
+  {
+   "year": 2003,
+   "reg": "12-4",
+   "pf_reg": 435,
+   "pa_reg": 324,
+   "post": "1-1",
+   "pf_post": 34,
+   "pa_post": 34,
+   "home": "7-1",
+   "away": "5-3"
+  },
+  {
+   "year": 2004,
+   "reg": "5-11",
+   "pf_reg": 344,
+   "pa_reg": 439,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "2-6",
+   "away": "3-5"
+  },
+  {
+   "year": 2005,
+   "reg": "4-12",
+   "pf_reg": 299,
+   "pa_reg": 421,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "3-5",
+   "away": "1-7"
+  },
+  {
+   "year": 2006,
+   "reg": "8-8",
+   "pf_reg": 324,
+   "pa_reg": 400,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "4-4",
+   "away": "4-4"
+  },
+  {
+   "year": 2007,
+   "reg": "10-6",
+   "pf_reg": 301,
+   "pa_reg": 297,
+   "post": "0-1",
+   "pf_post": 6,
+   "pa_post": 17,
+   "home": "5-3",
+   "away": "5-3"
+  },
+  {
+   "year": 2008,
+   "reg": "13-3",
+   "pf_reg": 375,
+   "pa_reg": 234,
+   "post": "0-1",
+   "pf_post": 10,
+   "pa_post": 13,
+   "home": "7-1",
+   "away": "6-2"
+  },
+  {
+   "year": 2009,
+   "reg": "8-8",
+   "pf_reg": 354,
+   "pa_reg": 402,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "5-3",
+   "away": "3-5"
+  },
+  {
+   "year": 2010,
+   "reg": "6-10",
+   "pf_reg": 356,
+   "pa_reg": 339,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "3-5",
+   "away": "3-5"
+  },
+  {
+   "year": 2011,
+   "reg": "9-7",
+   "pf_reg": 325,
+   "pa_reg": 317,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "5-3",
+   "away": "4-4"
+  },
+  {
+   "year": 2012,
+   "reg": "6-10",
+   "pf_reg": 330,
+   "pa_reg": 471,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "4-4",
+   "away": "2-6"
+  },
+  {
+   "year": 2013,
+   "reg": "7-9",
+   "pf_reg": 362,
+   "pa_reg": 381,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "3-5",
+   "away": "4-4"
+  },
+  {
+   "year": 2014,
+   "reg": "2-14",
+   "pf_reg": 254,
+   "pa_reg": 438,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "1-7",
+   "away": "1-7"
+  },
+  {
+   "year": 2015,
+   "reg": "3-13",
+   "pf_reg": 299,
+   "pa_reg": 423,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "1-7",
+   "away": "2-6"
+  },
+  {
+   "year": 2016,
+   "reg": "9-7",
+   "pf_reg": 381,
+   "pa_reg": 378,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "5-3",
+   "away": "4-4"
+  },
+  {
+   "year": 2017,
+   "reg": "9-7",
+   "pf_reg": 334,
+   "pa_reg": 356,
+   "post": "1-1",
+   "pf_post": 36,
+   "pa_post": 56,
+   "home": "6-2",
+   "away": "3-5"
+  },
+  {
+   "year": 2018,
+   "reg": "9-7",
+   "pf_reg": 310,
+   "pa_reg": 303,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "6-2",
+   "away": "3-4"
+  },
+  {
+   "year": 2019,
+   "reg": "9-7",
+   "pf_reg": 402,
+   "pa_reg": 331,
+   "post": "2-1",
+   "pf_post": 72,
+   "pa_post": 60,
+   "home": "4-4",
+   "away": "5-3"
+  },
+  {
+   "year": 2020,
+   "reg": "11-5",
+   "pf_reg": 491,
+   "pa_reg": 439,
+   "post": "0-1",
+   "pf_post": 13,
+   "pa_post": 20,
+   "home": "5-3",
+   "away": "6-2"
+  },
+  {
+   "year": 2021,
+   "reg": "12-5",
+   "pf_reg": 419,
+   "pa_reg": 354,
+   "post": "0-1",
+   "pf_post": 16,
+   "pa_post": 19,
+   "home": "7-2",
+   "away": "5-3"
+  },
+  {
+   "year": 2022,
+   "reg": "7-10",
+   "pf_reg": 298,
+   "pa_reg": 359,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "3-5",
+   "away": "4-5"
+  },
+  {
+   "year": 2023,
+   "reg": "6-11",
+   "pf_reg": 305,
+   "pa_reg": 367,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "5-3",
+   "away": "1-7"
+  },
+  {
+   "year": 2024,
+   "reg": "3-14",
+   "pf_reg": 311,
+   "pa_reg": 460,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "1-7",
+   "away": "2-7"
+  },
+  {
+   "year": 2025,
+   "reg": "3-14",
+   "pf_reg": 284,
+   "pa_reg": 478,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "1-8",
+   "away": "2-6"
+  },
+  {
+   "year": 2026,
+   "reg": "3-11",
+   "pf_reg": 288,
+   "pa_reg": 392,
+   "post": "0-0",
+   "pf_post": 0,
+   "pa_post": 0,
+   "home": "2-5",
+   "away": "1-6"
+  }
+ ],
+ "playoff_games": [
+  {
+   "date": "1961-01-01",
+   "season": 1960,
+   "week": null,
+   "opp": "LAC",
+   "home": true,
+   "neutral": false,
+   "result": "W",
+   "pf": 24,
+   "pa": 16
+  },
+  {
+   "date": "1961-12-24",
+   "season": 1961,
+   "week": null,
+   "opp": "LAC",
+   "home": false,
+   "neutral": false,
+   "result": "W",
+   "pf": 10,
+   "pa": 3
+  },
+  {
+   "date": "1962-12-23",
+   "season": 1962,
+   "week": null,
+   "opp": "KC",
+   "home": true,
+   "neutral": false,
+   "result": "L",
+   "pf": 17,
+   "pa": 20
+  },
+  {
+   "date": "1967-12-31",
+   "season": 1967,
+   "week": "Conference",
+   "opp": "LV",
+   "home": false,
+   "neutral": false,
+   "result": "L",
+   "pf": 7,
+   "pa": 40
+  },
+  {
+   "date": "1969-12-21",
+   "season": 1969,
+   "week": "Division",
+   "opp": "LV",
+   "home": false,
+   "neutral": false,
+   "result": "L",
+   "pf": 7,
+   "pa": 56
+  },
+  {
+   "date": "1978-12-24",
+   "season": 1978,
+   "week": "Wildcard",
+   "opp": "MIA",
+   "home": false,
+   "neutral": false,
+   "result": "W",
+   "pf": 17,
+   "pa": 9
+  },
+  {
+   "date": "1978-12-31",
+   "season": 1978,
+   "week": "Division",
+   "opp": "NE",
+   "home": false,
+   "neutral": false,
+   "result": "W",
+   "pf": 31,
+   "pa": 14
+  },
+  {
+   "date": "1979-01-07",
+   "season": 1978,
+   "week": "Conference",
+   "opp": "PIT",
+   "home": false,
+   "neutral": false,
+   "result": "L",
+   "pf": 5,
+   "pa": 34
+  },
+  {
+   "date": "1979-12-23",
+   "season": 1979,
+   "week": "Wildcard",
+   "opp": "DEN",
+   "home": true,
+   "neutral": false,
+   "result": "W",
+   "pf": 13,
+   "pa": 7
+  },
+  {
+   "date": "1979-12-29",
+   "season": 1979,
+   "week": "Division",
+   "opp": "LAC",
+   "home": false,
+   "neutral": false,
+   "result": "W",
+   "pf": 17,
+   "pa": 14
+  },
+  {
+   "date": "1980-01-06",
+   "season": 1979,
+   "week": "Conference",
+   "opp": "PIT",
+   "home": false,
+   "neutral": false,
+   "result": "L",
+   "pf": 13,
+   "pa": 27
+  },
+  {
+   "date": "1980-12-28",
+   "season": 1980,
+   "week": "Wildcard",
+   "opp": "LV",
+   "home": false,
+   "neutral": false,
+   "result": "L",
+   "pf": 7,
+   "pa": 27
+  },
+  {
+   "date": "1988-01-03",
+   "season": 1987,
+   "week": "Wildcard",
+   "opp": "SEA",
+   "home": true,
+   "neutral": false,
+   "result": "W",
+   "pf": 23,
+   "pa": 20
+  },
+  {
+   "date": "1988-01-10",
+   "season": 1987,
+   "week": "Division",
+   "opp": "DEN",
+   "home": false,
+   "neutral": false,
+   "result": "L",
+   "pf": 10,
+   "pa": 34
+  },
+  {
+   "date": "1988-12-24",
+   "season": 1988,
+   "week": "Wildcard",
+   "opp": "CLE",
+   "home": false,
+   "neutral": false,
+   "result": "W",
+   "pf": 24,
+   "pa": 23
+  },
+  {
+   "date": "1989-01-01",
+   "season": 1988,
+   "week": "Division",
+   "opp": "BUF",
+   "home": false,
+   "neutral": false,
+   "result": "L",
+   "pf": 10,
+   "pa": 17
+  },
+  {
+   "date": "1989-12-31",
+   "season": 1989,
+   "week": "Wildcard",
+   "opp": "PIT",
+   "home": true,
+   "neutral": false,
+   "result": "L",
+   "pf": 23,
+   "pa": 26
+  },
+  {
+   "date": "1991-01-06",
+   "season": 1990,
+   "week": "Wildcard",
+   "opp": "CIN",
+   "home": false,
+   "neutral": false,
+   "result": "L",
+   "pf": 14,
+   "pa": 41
+  },
+  {
+   "date": "1991-12-29",
+   "season": 1991,
+   "week": "Wildcard",
+   "opp": "NYJ",
+   "home": true,
+   "neutral": false,
+   "result": "W",
+   "pf": 17,
+   "pa": 10
+  },
+  {
+   "date": "1992-01-04",
+   "season": 1991,
+   "week": "Division",
+   "opp": "DEN",
+   "home": false,
+   "neutral": false,
+   "result": "L",
+   "pf": 24,
+   "pa": 26
+  },
+  {
+   "date": "1993-01-03",
+   "season": 1992,
+   "week": "Wildcard",
+   "opp": "BUF",
+   "home": false,
+   "neutral": false,
+   "result": "L",
+   "pf": 38,
+   "pa": 41
+  },
+  {
+   "date": "1994-01-16",
+   "season": 1993,
+   "week": "Division",
+   "opp": "KC",
+   "home": true,
+   "neutral": false,
+   "result": "L",
+   "pf": 20,
+   "pa": 28
+  },
+  {
+   "date": "2000-01-08",
+   "season": 1999,
+   "week": "18",
+   "opp": "BUF",
+   "home": true,
+   "neutral": false,
+   "result": "W",
+   "pf": 22,
+   "pa": 16
+  },
+  {
+   "date": "2000-01-16",
+   "season": 1999,
+   "week": "19",
+   "opp": "IND",
+   "home": false,
+   "neutral": false,
+   "result": "W",
+   "pf": 19,
+   "pa": 16
+  },
+  {
+   "date": "2000-01-23",
+   "season": 1999,
+   "week": "20",
+   "opp": "JAX",
+   "home": false,
+   "neutral": false,
+   "result": "W",
+   "pf": 33,
+   "pa": 14
+  },
+  {
+   "date": "2000-01-30",
+   "season": 1999,
+   "week": "21",
+   "opp": "LAR",
+   "home": false,
+   "neutral": true,
+   "result": "L",
+   "pf": 16,
+   "pa": 23
+  },
+  {
+   "date": "2001-01-07",
+   "season": 2000,
+   "week": "19",
+   "opp": "BAL",
+   "home": true,
+   "neutral": false,
+   "result": "L",
+   "pf": 10,
+   "pa": 24
+  },
+  {
+   "date": "2003-01-11",
+   "season": 2002,
+   "week": "19",
+   "opp": "PIT",
+   "home": true,
+   "neutral": false,
+   "result": "W",
+   "pf": 34,
+   "pa": 31
+  },
+  {
+   "date": "2003-01-19",
+   "season": 2002,
+   "week": "20",
+   "opp": "LV",
+   "home": false,
+   "neutral": false,
+   "result": "L",
+   "pf": 24,
+   "pa": 41
+  },
+  {
+   "date": "2004-01-03",
+   "season": 2003,
+   "week": "18",
+   "opp": "BAL",
+   "home": false,
+   "neutral": false,
+   "result": "W",
+   "pf": 20,
+   "pa": 17
+  },
+  {
+   "date": "2004-01-10",
+   "season": 2003,
+   "week": "19",
+   "opp": "NE",
+   "home": false,
+   "neutral": false,
+   "result": "L",
+   "pf": 14,
+   "pa": 17
+  },
+  {
+   "date": "2008-01-06",
+   "season": 2007,
+   "week": "18",
+   "opp": "LAC",
+   "home": false,
+   "neutral": false,
+   "result": "L",
+   "pf": 6,
+   "pa": 17
+  },
+  {
+   "date": "2009-01-10",
+   "season": 2008,
+   "week": "19",
+   "opp": "BAL",
+   "home": true,
+   "neutral": false,
+   "result": "L",
+   "pf": 10,
+   "pa": 13
+  },
+  {
+   "date": "2018-01-06",
+   "season": 2017,
+   "week": "18",
+   "opp": "KC",
+   "home": false,
+   "neutral": false,
+   "result": "W",
+   "pf": 22,
+   "pa": 21
+  },
+  {
+   "date": "2018-01-13",
+   "season": 2017,
+   "week": "19",
+   "opp": "NE",
+   "home": false,
+   "neutral": false,
+   "result": "L",
+   "pf": 14,
+   "pa": 35
+  },
+  {
+   "date": "2020-01-04",
+   "season": 2019,
+   "week": "18",
+   "opp": "NE",
+   "home": false,
+   "neutral": false,
+   "result": "W",
+   "pf": 20,
+   "pa": 13
+  },
+  {
+   "date": "2020-01-11",
+   "season": 2019,
+   "week": "19",
+   "opp": "BAL",
+   "home": false,
+   "neutral": false,
+   "result": "W",
+   "pf": 28,
+   "pa": 12
+  },
+  {
+   "date": "2020-01-19",
+   "season": 2019,
+   "week": "20",
+   "opp": "KC",
+   "home": false,
+   "neutral": false,
+   "result": "L",
+   "pf": 24,
+   "pa": 35
+  },
+  {
+   "date": "2021-01-10",
+   "season": 2020,
+   "week": "18",
+   "opp": "BAL",
+   "home": true,
+   "neutral": false,
+   "result": "L",
+   "pf": 13,
+   "pa": 20
+  },
+  {
+   "date": "2022-01-22",
+   "season": 2021,
+   "week": "20",
+   "opp": "CIN",
+   "home": true,
+   "neutral": false,
+   "result": "L",
+   "pf": 16,
+   "pa": 19
+  }
+ ],
+ "win_streak": {
+  "games": 13,
+  "start": "2007-12-16",
+  "end": "2008-11-16",
+  "scope": "Regular season all-time (1960\u20132026), computed from FiveThirtyEight + nflverse"
+ },
+ "home_win_streak": {
+  "games": 12,
+  "start": "1999-09-12",
+  "end": "2000-11-05",
+  "scope": "Regular season true home games (non-neutral) all-time"
+ },
+ "losing_streak": {
+  "games": 18,
+  "start": "1972-10-09",
+  "end": "1973-10-28",
+  "scope": "Regular season all-time"
+ },
+ "playoff_win_streak": {
+  "games": 3,
+  "start": "2000-01-08",
+  "end": "2000-01-23",
+  "scope": "Postseason all-time"
+ }
+}

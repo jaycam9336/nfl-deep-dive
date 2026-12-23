@@ -1,8 +1,8 @@
 {
  "meta": {
   "source": "ESPN public API (site.api.espn.com) \u2014 teams, depthcharts, roster, injuries",
-  "fetched_at_ct": "Oct 19, 2026 12:31 AM CT",
-  "fetched_at_utc": "2026-10-19T05:31:47.369377+00:00",
+  "fetched_at_ct": "Dec 23, 2026 04:19 PM CT",
+  "fetched_at_utc": "2026-12-23T22:19:13.034480+00:00",
   "season": "2026"
  },
  "depth": [
@@ -14,19 +14,11 @@
      "name": "LDE",
      "athletes": [
       {
-       "id": "4373956",
-       "name": "Jonah Laulu",
+       "id": "3045172",
+       "name": "Folorunso Fatukasi",
        "rank": null,
        "pos": "LDE",
-       "jersey": "96",
-       "injuries": []
-      },
-      {
-       "id": "4360749",
-       "name": "Thomas Booker IV",
-       "rank": null,
-       "pos": "LDE",
-       "jersey": "99",
+       "jersey": "94",
        "injuries": []
       }
      ]
@@ -44,12 +36,38 @@
        "injuries": []
       },
       {
+       "id": "4034530",
+       "name": "Chris Williams",
+       "rank": null,
+       "pos": "NT",
+       "jersey": "72",
+       "injuries": []
+      },
+      {
        "id": "4430896",
        "name": "JJ Pegues",
        "rank": null,
        "pos": "NT",
        "jersey": "92",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T12:23Z"
+        }
+       ]
+      },
+      {
+       "id": "4431414",
+       "name": "Tim Keenan III",
+       "rank": null,
+       "pos": "NT",
+       "jersey": "91",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-11-29T01:46Z"
+        }
+       ]
       }
      ]
     },
@@ -63,19 +81,14 @@
        "rank": null,
        "pos": "RDE",
        "jersey": "97",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T19:04Z"
-        }
-       ]
+       "injuries": []
       },
       {
-       "id": "3045172",
-       "name": "Folorunso Fatukasi",
+       "id": "4360749",
+       "name": "Thomas Booker IV",
        "rank": null,
        "pos": "RDE",
-       "jersey": "94",
+       "jersey": "99",
        "injuries": []
       }
      ]
@@ -90,7 +103,12 @@
        "rank": null,
        "pos": "WLB",
        "jersey": "98",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T00:28Z"
+        }
+       ]
       },
       {
        "id": "4239719",
@@ -99,6 +117,19 @@
        "pos": "WLB",
        "jersey": "51",
        "injuries": []
+      },
+      {
+       "id": "4911904",
+       "name": "Keyron Crawford",
+       "rank": null,
+       "pos": "WLB",
+       "jersey": "42",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-08-31T00:50Z"
+        }
+       ]
       },
       {
        "id": "4373471",
@@ -186,45 +217,6 @@
        "pos": "SLB",
        "jersey": "93",
        "injuries": []
-      },
-      {
-       "id": "5153665",
-       "name": "Cian Slone",
-       "rank": null,
-       "pos": "SLB",
-       "jersey": "48",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T19:04Z"
-        }
-       ]
-      },
-      {
-       "id": "4911904",
-       "name": "Keyron Crawford",
-       "rank": null,
-       "pos": "SLB",
-       "jersey": "42",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-08-31T00:50Z"
-        }
-       ]
-      },
-      {
-       "id": "4373471",
-       "name": "Brennan Jackson",
-       "rank": null,
-       "pos": "SLB",
-       "jersey": "54",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-08-19T12:07Z"
-        }
-       ]
       }
      ]
     },
@@ -241,11 +233,11 @@
        "injuries": []
       },
       {
-       "id": "5157289",
-       "name": "Jermod McCoy",
+       "id": "4430330",
+       "name": "Darien Porter",
        "rank": null,
        "pos": "LCB",
-       "jersey": "28",
+       "jersey": "26",
        "injuries": []
       },
       {
@@ -254,7 +246,12 @@
        "rank": null,
        "pos": "LCB",
        "jersey": "25",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T12:23Z"
+        }
+       ]
       }
      ]
     },
@@ -276,12 +273,7 @@
        "rank": null,
        "pos": "SS",
        "jersey": "43",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T19:04Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -311,12 +303,7 @@
        "rank": null,
        "pos": "FS",
        "jersey": "27",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T19:04Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -325,11 +312,11 @@
      "name": "RCB",
      "athletes": [
       {
-       "id": "4430330",
-       "name": "Darien Porter",
+       "id": "5157289",
+       "name": "Jermod McCoy",
        "rank": null,
        "pos": "RCB",
-       "jersey": "26",
+       "jersey": "28",
        "injuries": []
       },
       {
@@ -498,19 +485,6 @@
        "pos": "WR1",
        "jersey": "81",
        "injuries": []
-      },
-      {
-       "id": "4603186",
-       "name": "Jack Bech",
-       "rank": null,
-       "pos": "WR1",
-       "jersey": "18",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-09-29T22:27Z"
-        }
-       ]
       }
      ]
     },
@@ -533,19 +507,6 @@
        "pos": "WR2",
        "jersey": "19",
        "injuries": []
-      },
-      {
-       "id": "4433901",
-       "name": "Corey Rucker",
-       "rank": null,
-       "pos": "WR2",
-       "jersey": "82",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-06-10T20:52Z"
-        }
-       ]
       }
      ]
     },
@@ -554,12 +515,17 @@
      "name": "WR3",
      "athletes": [
       {
-       "id": "4241983",
-       "name": "Cody White",
+       "id": "4603186",
+       "name": "Jack Bech",
        "rank": null,
        "pos": "WR3",
-       "jersey": "82",
-       "injuries": []
+       "jersey": "18",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T12:23Z"
+        }
+       ]
       },
       {
        "id": "4432775",
@@ -567,12 +533,7 @@
        "rank": null,
        "pos": "WR3",
        "jersey": "10",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-10-16T22:08Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -618,10 +579,18 @@
        "jersey": "77",
        "injuries": [
         {
-         "status": "Out",
-         "date": "2026-10-18T19:04Z"
+         "status": "Questionable",
+         "date": "2026-12-21T00:14Z"
         }
        ]
+      },
+      {
+       "id": "4433889",
+       "name": "Caleb Rogers",
+       "rank": null,
+       "pos": "LG",
+       "jersey": "76",
+       "injuries": []
       }
      ]
     },
@@ -643,7 +612,12 @@
        "rank": null,
        "pos": "C",
        "jersey": "66",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-20T21:56Z"
+        }
+       ]
       }
      ]
     },
@@ -651,6 +625,32 @@
      "pos": "RG",
      "name": "RG",
      "athletes": [
+      {
+       "id": "4431623",
+       "name": "Trey Zuhn III",
+       "rank": null,
+       "pos": "RG",
+       "jersey": "66",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-20T21:56Z"
+        }
+       ]
+      },
+      {
+       "id": "4612077",
+       "name": "Bryce Cabeldue",
+       "rank": null,
+       "pos": "RG",
+       "jersey": "77",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-21T00:14Z"
+        }
+       ]
+      },
       {
        "id": "4433889",
        "name": "Caleb Rogers",
@@ -665,7 +665,12 @@
        "rank": null,
        "pos": "RG",
        "jersey": "58",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-01T01:51Z"
+        }
+       ]
       },
       {
        "id": "4688538",
@@ -700,14 +705,19 @@
        "rank": null,
        "pos": "RT",
        "jersey": "66",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-20T21:56Z"
+        }
+       ]
       },
       {
-       "id": "4242177",
-       "name": "Dalton Wagner",
+       "id": "4694505",
+       "name": "Charles Grant",
        "rank": null,
        "pos": "RT",
-       "jersey": null,
+       "jersey": "60",
        "injuries": []
       }
      ]
@@ -716,14 +726,6 @@
      "pos": "QB",
      "name": "QB",
      "athletes": [
-      {
-       "id": "14880",
-       "name": "Kirk Cousins",
-       "rank": null,
-       "pos": "QB",
-       "jersey": "8",
-       "injuries": []
-      },
       {
        "id": "4837248",
        "name": "Fernando Mendoza",
@@ -738,12 +740,7 @@
        "rank": null,
        "pos": "QB",
        "jersey": "12",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T19:13Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -781,12 +778,7 @@
        "rank": null,
        "pos": "TE",
        "jersey": "84",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-10-17T02:53Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -817,19 +809,6 @@
        "pos": "RB",
        "jersey": "23",
        "injuries": []
-      },
-      {
-       "id": "4698191",
-       "name": "Chris Collier",
-       "rank": null,
-       "pos": "RB",
-       "jersey": "33",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-08-02T23:52Z"
-        }
-       ]
       }
      ]
     },
@@ -852,336 +831,334 @@
  ],
  "injuries": [
   {
-   "id": "643238",
-   "name": "Jalen Nailor",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-19T03:25Z",
-   "shortComment": "Nailor caught one of four targets for nine yards during Sunday's 33-30 loss to the Bills.",
-   "longComment": "Nailor made his return to action after missing the team's Week 5 loss to the Patriots while recovering from a concussion. The wide receiver finished fifth on the team in targets, and he has now registered one or fewer catches in his last four contests. Nailor has caught six of 15 targets for 61 yards over five games this season, and he'll remain an unattractive fantasy option in Week 7 versus the Rams.",
-   "details": null
-  },
-  {
-   "id": "643222",
-   "name": "Mike Washington Jr.",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-19T02:13Z",
-   "shortComment": "Washington rushed nine times for 43 yards in Sunday's 33-30 loss to the Bills. He added one catch for seven yards on one target.",
-   "longComment": "After touching the ball just two times in Week 5 against New England, Washington ended up leading the Raiders in rushing against Buffalo. His nine carries were just one fewer than Ashton Jeanty, though Jeanty remained a fixture in the passing game, seeing six targets. Washington remains one of the better fantasy bench stashes, as Jeanty continues to play at less than 100 percent health.",
-   "details": null
-  },
-  {
-   "id": "643179",
-   "name": "Tre Tucker",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-19T00:24Z",
-   "shortComment": "Tucker caught five of seven targets for 97 yards and two touchdowns in Sunday's 33-30 loss to the Bills.",
-   "longComment": "With Brock Bowers clamped in coverage for much of the afternoon until the second half, Tucker ended up leading the Raiders in receiving, while he also secured both of Kirk Cousins' touchdown passes via 11- and 44-yard scores. It was Tucker's second ceiling game in the first six weeks after he went 5-119-1 on seven targets in Week 2 against the Chargers. Tucker has been held under 50 yards with no touchdowns in Las Vegas' other four contests. He's a boom-or-bust type of fantasy player whose boom games are very difficult to pinpoint.",
-   "details": null
-  },
-  {
-   "id": "643145",
-   "name": "Darien Porter",
-   "pos": "CB",
-   "status": "Active",
-   "date": "2026-10-18T20:24Z",
-   "shortComment": "Porter is starting at outside cornerback in place of Hezekiah Masses in Sunday's game against the Bills, Sam Warren of The Athletic reports.",
-   "longComment": "Porter and Eric Stokes will be the starting cornerbacks, with Masses on the bench. Coach Klint Kubiak appears to be shaking up the defense after the team allowed 45 points to the Patriots in its Week 5 loss.",
-   "details": null
-  },
-  {
-   "id": "643120",
-   "name": "Trey Zuhn III",
-   "pos": "C",
-   "status": "Active",
-   "date": "2026-10-18T19:15Z",
-   "shortComment": "Zuhn (knee) is active for Sunday's game against the Bills.",
-   "longComment": "Zuhn has recovered enough from his knee injury to suit up for Sunday's contest. The offensive lineman will provide additional depth to the Raiders' offensive line as they take on the Bills.",
-   "details": null
-  },
-  {
-   "id": "643118",
+   "id": "654866",
    "name": "Aidan O'Connell",
    "pos": "QB",
-   "status": "Out",
-   "date": "2026-10-18T19:13Z",
-   "shortComment": "O'Connell (coach's decision) is inactive but will serve as the Raiders' emergency third quarterback against the Bills on Sunday.",
-   "longComment": "O'Connell remains the third option behind Kirk Cousins and Fernando Mendoza. The quarterback will only enter the game if both Cousins and Mendoza must leave the contest due to injury, illness or ejection.",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
+   "status": "Active",
+   "date": "2026-12-23T20:04Z",
+   "shortComment": "O'Connell and the Raiders agreed Wednesday on a three-year, $20 million extension, Ian Rapoport and Mike Garafolo of NFL Network report.",
+   "longComment": "O'Connell will receive $12 million guaranteed in the extension, which will keep him on the books as the backup to 2026 No. 1 overall pick Fernando Mendoza through the 2029 season. A 2023 fourth-round selection out of Purdue, O'Connell saw extensive action over his first two seasons in the league but has made just two total appearances since the start of the 2025 campaign while serving in a depth role behind the likes of Geno Smith, Kirk Cousins and Mendoza.",
+   "details": null
   },
   {
-   "id": "-2046602",
-   "name": "Cian Slone",
-   "pos": "DE",
-   "status": "Out",
-   "date": "2026-10-18T19:04Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
+   "id": "-2102335",
+   "name": "Darrell Luter Jr.",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-22T12:23Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
    "details": {
     "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2046598",
-   "name": "Tristin McCollum",
-   "pos": "S",
-   "status": "Out",
-   "date": "2026-10-18T19:04Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2046594",
-   "name": "Tonka Hemingway",
-   "pos": "DT",
-   "status": "Out",
-   "date": "2026-10-18T19:04Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Concussion",
-    "location": "Head",
-    "detail": "Concussion",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2046595",
-   "name": "Dalton Johnson",
-   "pos": "S",
-   "status": "Out",
-   "date": "2026-10-18T19:04Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2046592",
-   "name": "Bryce Cabeldue",
-   "pos": "G",
-   "status": "Out",
-   "date": "2026-10-18T19:04Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "642847",
-   "name": "Carter Runyon",
-   "pos": "TE",
-   "status": "Injured Reserve",
-   "date": "2026-10-17T02:53Z",
-   "shortComment": "Runyon (lower body) has been ruled out ahead of Sunday's game against the Bills, Sam Warren of The Athletic reports.",
-   "longComment": "Runyon opened the season on injured reserve due to a lower-body injury. His 21-day practice window opened Wednesday, and he was a limited practice participant in all three sessions during Week 6 prep. That's not quite enough for Runyon to make his 2026 debut, but his next opportunity to do so is Week 7 against the Rams on Sunday, Oct. 25.",
-   "details": {
-    "fantasyStatus": {
-     "description": "IR-R",
-     "abbreviation": "IR-R"
-    },
-    "type": "Lower Body",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "642748",
-   "name": "Dont'e Thornton Jr.",
-   "pos": "WR",
-   "status": "Injured Reserve",
-   "date": "2026-10-16T22:08Z",
-   "shortComment": "Thornton (hamstring) won't be activated from injured reserve for Sunday's game against the Bills,  Sam Warren of The Athletic reports.",
-   "longComment": "Thornton has been a full practice participant for two weeks, and he can practice for one more week before the Raiders have to make a decision on activating him from IR or leaving him there for the rest of the year. He'll likely be activated, but it isn't clear there's a role for him in the offense.",
-   "details": {
-    "fantasyStatus": {
-     "description": "IR-R",
-     "abbreviation": "IR-R"
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
     },
     "type": "Hamstring",
     "location": "Leg",
     "detail": "Not Specified",
     "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "returnDate": "2026-12-27"
    }
   },
   {
-   "id": "-2042687",
-   "name": "Folorunso Fatukasi",
-   "pos": "DT",
-   "status": "Active",
-   "date": "2026-10-16T00:34Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "642652",
-   "name": "Brock Bowers",
-   "pos": "TE",
-   "status": "Active",
-   "date": "2026-10-16T00:25Z",
-   "shortComment": "Bowers (knee) practiced fully Thursday. Ryan McFadden of ESPN.com reports.",
-   "longComment": "Bowers followed the same practice regimen last week, going from limited Wednesday to uncapped one day later. He appears to be in a maintenance program after missing the first two games of the season due to a meniscus trim, which so far has yielded a massive 24-312-3 line on 35 targets in his three appearances in 2026.",
-   "details": null
-  },
-  {
-   "id": "642555",
-   "name": "Patrick Johnson",
-   "pos": "DE",
-   "status": "Active",
-   "date": "2026-10-15T01:44Z",
-   "shortComment": "Johnson (stinger/neck) was a full participant in Wednesday's practice.",
-   "longComment": "Johnson exited the second quarter of the Raiders' Week 5 loss to the Patriots due to multiple injuries. The linebacker has recovered from his neck and stinger issues enough to be a full participant, meaning he will likely continue to practice throughout Week 6 in anticipation of Sunday's home game against the Bills.",
-   "details": null
-  },
-  {
-   "id": "642503",
-   "name": "Ashton Jeanty",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-14T23:54Z",
-   "shortComment": "Jeanty (foot) was listed as a full participant on Wednesday's injury report, Sam Warren of The Athletic reports.",
-   "longComment": "Jeanty was listed with both ankle and foot injuries last week, but it appears the former is no longer an issue, as only the latter accompanied his name on the first injury report the Raiders released this week. Head coach Klint Kubiak said earlier Wednesday that Jeanty is improving and will not be rested, and with a full practice under his belt there is little reason to believe otherwise.",
-   "details": null
-  },
-  {
-   "id": "642348",
-   "name": "Cody White",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-14T00:06Z",
-   "shortComment": "White caught two of four passes for 44 yards during Sunday's 45-17 loss to the Patriots.",
-   "longComment": "With Jalen Nailor (concussion) inactive, White stepped into the WR2 role, and his 37 offensive snaps were second-most among Raiders wide receivers behind Tre Tucker (45). White finished third on the team in receiving yards behind Brock Bowers (110) and Ashton Jeanty (50). White opened the regular season on the practice squad but has taken advantage of the absences of Dont'e Thornton (ankle) and Jack Bech (forearm), appearing in all five games and posting a 7-108-3 line on 14 targets. Week 7 offers a juicy matchup, as Buffalo has given up the second-most passing yards this season.",
-   "details": null
-  },
-  {
-   "id": "642267",
-   "name": "Michael Mayer",
-   "pos": "TE",
-   "status": "Active",
-   "date": "2026-10-13T01:16Z",
-   "shortComment": "Mayer caught his only target for two yards during Sunday's 45-17 loss to the Patriots.",
-   "longComment": "Mayer went from having 10 targets in the team's Week 4 loss to Kansas City to a season-low one target versus New England. Fellow tight end Brock Bowers (10) recorded double-digit targets for the third straight contest, and the Las Vegas passing attack primarily funnels through him. With a potential quarterback change from Kirk Cousins to Fernando Mendoza on the horizon, Mayer's outlook moving forward is uncertain.",
-   "details": null
-  },
-  {
-   "id": "-2038240",
+   "id": "-2102347",
    "name": "JJ Pegues",
    "pos": "DT",
-   "status": "Active",
-   "date": "2026-10-12T19:16Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
+   "status": "Questionable",
+   "date": "2026-12-22T12:23Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Elbow",
+    "location": "Arm",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
   },
   {
-   "id": "642157",
+   "id": "-2102302",
+   "name": "Jack Bech",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-22T12:23Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Concussion",
+    "location": "Head",
+    "detail": "Concussion",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "654595",
    "name": "Matt Gay",
    "pos": "PK",
    "status": "Active",
-   "date": "2026-10-12T14:27Z",
-   "shortComment": "Gay went 1-for-2 on field-goal attempts and converted both of his extra-point tries during the Raiders' 45-17 loss to the Patriots on Sunday.",
-   "longComment": "Gay entered Sunday's game having made all 10 of his previous field-goal tries, but his first attempt from late in the second quarter from 48 yards hit the left upright, and the Patriots' offense capitalized on the good field possession with a five-play touchdown drive. Gay connected on a 46-yard field goal midway through the third quarter, and the veteran kicker is now 11-for-12 on field-goal attempts and 11-for-11 on extra-point tries through the first five games of the regular season. Up next for the Raiders is a Week 6 home tilt Oct. 18 against the Bills, whose defense gives up the eighth-most points per game in the NFL (26.8).",
+   "date": "2026-12-22T02:00Z",
+   "shortComment": "Gay made all three of his field-goal attempts and all three PATs in the Raiders' 31-30 loss to the Broncos on Sunday.",
+   "longComment": "Gay made field goals from 23, 30 and 53 yards in Sunday's defeat. The kicker's perfect night kept the Raiders in it, and he had no negative influence on the team's one-point loss. Gay enters Week 16 at 32-for-35 on field-goal attempts and 29-for-29 on PATs over 14 games.",
    "details": null
   },
   {
-   "id": "642127",
-   "name": "Dylan Laube",
+   "id": "654591",
+   "name": "Jalen Nailor",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-22T01:49Z",
+   "shortComment": "Nailor did not draw any targets during Sunday's 31-30 loss versus the Broncos.",
+   "longComment": "Tight end Brock Bowers dominated the Raiders' passing attack in Week 15, drawing 10 of the team's 22 targets, and Nailor was not thrown to at all. Nailor now has gotten four targets over his last three games, and he'll aim to get more involved in a Week 16 matchup versus the Titans.",
+   "details": null
+  },
+  {
+   "id": "654590",
+   "name": "Michael Mayer",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-22T01:44Z",
+   "shortComment": "Mayer caught two of five targets for 18 yards during Sunday's 31-30 loss versus the Broncos.",
+   "longComment": "Mayer was one of just four Raiders players to catch a pass in Week 15, drawing five-plus targets for the third straight game. Las Vegas' passing attack was efficient overall Sunday, and it will have a very favorable matchup against a leaky Titans secondary in Week 16.",
+   "details": null
+  },
+  {
+   "id": "654548",
+   "name": "Maxx Crosby",
+   "pos": "DE",
+   "status": "Questionable",
+   "date": "2026-12-22T00:28Z",
+   "shortComment": "Head coach Klint Kubiak said Monday that Crosby is undergoing more imaging on his right shoulder injury that he sustained during the Raiders' 31-30 loss to the Broncos on Sunday, Ryan McFadden of ESPN.com reports.",
+   "longComment": "Crosby left during the third quarter of Sunday's game but was back on the field for the Raiders' final defensive possession, although Kubiak noted that decision was one he wouldn't have done with a do-over, per Sam Gordon of the Las Vegas Review-Journal. If Crosby were to miss time, then Patrick Johnson, Malcolm Koonce and Kwity Paye would all be in line for more defensive snaps.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Shoulder",
+    "location": "Arm",
+    "detail": "Not Specified",
+    "side": "Right",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "-2101790",
+   "name": "Carter Runyon",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-21T17:28Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2101786",
+   "name": "Dalton Johnson",
+   "pos": "S",
+   "status": "Active",
+   "date": "2026-12-21T17:28Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2101787",
+   "name": "Dont'e Thornton Jr.",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T17:28Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "654455",
+   "name": "Mike Washington Jr.",
    "pos": "RB",
    "status": "Active",
-   "date": "2026-10-12T02:33Z",
-   "shortComment": "Laube rushed four times for nine yards and a touchdown while also reeling in all three of his targets for 16 yards during Sunday's 45-17 loss to New England.",
-   "longComment": "Laube finished second on the team in carries behind starting running back Ashton Jeanty (10). Laube was able to notch his first career rushing touchdown in the fourth quarter, punching it in from two yards out. The running back also added 69 kickoff-return yards in the contest. Laube will likely remain third in the pecking order behind Jeanty and rookie Mike Washington heading into Week 6, giving him little to no fantasy value.",
+   "date": "2026-12-21T03:56Z",
+   "shortComment": "Washington turned his 12 carries into 64 yards during Sunday's 31-30 loss to the Broncos.",
+   "longComment": "Washington's first two carries of the contest went for 28 and 14 yards in the middle of the first quarter, but his remaining 10 rushes went for a combined 22 yards, with each one going for less than five yards. The 12 totes marked his second most of the season and only the second time he's reached double digits in the category, as he continued to play second fiddle out of the Raiders backfield to Ashton Jeanty (18 touches for 125 yards from scrimmage and one receiving TD in Week 15). Expect Washington to retain a similar role next Sunday versus the Titans.",
    "details": null
   },
   {
-   "id": "642103",
+   "id": "654436",
+   "name": "Tre Tucker",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T02:57Z",
+   "shortComment": "Tucker caught both of his targets for 10 yards and a touchdown while adding a five-yard rush during Sunday's 31-30 loss to Denver.",
+   "longComment": "Tucker was held to two or fewer catches for the fourth time in the team's last five contests, but he was able to reach the end zone for the second straight week. The wide receiver connected with quarterback Fernando Mendoza for a two-yard score in the second quarter, notching his sixth touchdown catch of the year. Tucker's production has been drastically reduced since Mendoza replaced Kirk Cousins as the team's starting quarterback in Week 10, as Tucker has caught 11 of 23 targets for 180 yards and two scores over five contests, and he'll have a good chance for a bounce-back effort in Week 16 against Tennessee.",
+   "details": null
+  },
+  {
+   "id": "654415",
    "name": "Fernando Mendoza",
    "pos": "QB",
    "status": "Active",
-   "date": "2026-10-12T01:06Z",
-   "shortComment": "Mendoza completed six of eight passes for 48 yards without a touchdown or turnover in Sunday's 45-17 loss to the Patriots. He added three yards on his only carry.",
-   "longComment": "With the game out of hand, Raiders head coach Klint Kubiak elected to give Mendoza his first NFL snaps on the team's final drive of the game, and the No. 1 overall pick acquitted himself well in a low-pressure situation, with his longest completion going for 16 yards to Tre Tucker. Mendoza even led Las Vegas into the red zone, but he came up just short on a fourth-and-4 from New England's 14-yard line as he scrambled for the sticks. It may be only a matter of time until Mendoza replaces Kirk Cousins under center on a permanent basis, but a switch may not be imminent with the veteran quarterback having led the team to a 3-2 record. Mendoza has at least given his coach some early confidence that he'll be ready when the time comes for him to start.",
+   "date": "2026-12-21T02:06Z",
+   "shortComment": "Mendoza completed 17 of 24 passes for 224 yards, two touchdowns and one interception and notched four carries for 70 yards and another TD during Sunday's 31-30 loss to the Broncos.",
+   "longComment": "After a nondescript performance last Sunday against the Chargers (17-for-33 passing for 211 yards and a 0:0 TD:INT), Mendoza notched the second outing of his brief career with three total touchdowns. His pair of scoring strikes went to WR Tre Tucker (two yards) and RB Ashton Jeanty (20 yards), but perhaps his most electrifying play in the NFL to date occurred in the third quarter, when he broke multiple tackles and made other Broncos defenders miss during a 56-yard TD run. Mendoza likely will lack consistency from week to week as he continues to get his feet wet at the pro level, but he has a favorable Week 16 matchup with the Titans next Sunday to put together an encore to this weekend.",
    "details": null
   },
   {
-   "id": "642099",
-   "name": "Kirk Cousins",
-   "pos": "QB",
+   "id": "654392",
+   "name": "Brock Bowers",
+   "pos": "TE",
    "status": "Active",
-   "date": "2026-10-12T01:00Z",
-   "shortComment": "Cousins completed 19 of 28 passes for 243 yards and a touchdown in Sunday's 45-17 loss to the Patriots.",
-   "longComment": "The lopsided result owed much more to the fact that the Raiders defense couldn't stop Drake Maye than it did to Cousins' performance, but it still provided coach Klint Kubiak with an opportunity to give Fernando Mendoza his first snaps in the NFL on the team's final drive. Las Vegas has lost two straight games with Cousins under center after a 3-0 start, and while the veteran QB has a more than respectable 12:4 TD:INT and 65.1 percent completion rate in his five starts, he was always going to be a placeholder until the first overall pick in the 2026 draft is deemed ready to take over. A switch at quarterback may not be imminent, but the clock may be ticking on Cousins' tenure as the starter heading into a Week 6 battle with the Bills.",
+   "date": "2026-12-21T01:18Z",
+   "shortComment": "Bowers gathered in nine of 10 targets for 110 yards during Sunday's 31-30 defeat to the Broncos.",
+   "longComment": "Bowers put an end to a two-game absence last Sunday against the Chargers, when he managed a 3-55-0 line on seven targets. In the meantime, head coach Klint Kubiak said Bowers was set for more snaps this time around, and the third-year pro resembled his pre-injury form by recording his fourth 100-yard effort in his 10 appearances this season while acting as QB Fernando Mendoza's favorite target (the tight end was looked at 10 times among his 24 passes). Bowers will aim to keep things rolling in the fantasy playoffs next Sunday versus the exploitable Titans defense.",
    "details": null
   },
   {
-   "id": "-2033322",
+   "id": "654387",
+   "name": "Ashton Jeanty",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-21T01:11Z",
+   "shortComment": "Jeanty tallied 14 carries for 39 yards and secured four of five targets for 86 yards and one touchdown during Sunday's 31-30 loss to the Broncos.",
+   "longComment": "Despite leading the Raiders in rush attempts, Jeanty finished third on the team in rushing behind QB Fernando Mendoza (70 yards) and fellow RB Mike Washington (64 yards). However, Jeanty salvaged his Week 15 with a 20-yard TD connection with Mendoza late in the third quarter en route to his second-highest single-game receiving yard total in his 14 appearances this season. Jeanty likely will have more room to operate as a ball carrier next Sunday against the Titans.",
+   "details": null
+  },
+  {
+   "id": "654373",
+   "name": "Bryce Cabeldue",
+   "pos": "G",
+   "status": "Questionable",
+   "date": "2026-12-21T00:14Z",
+   "shortComment": "Cabeldue (cramps) is questionable to return to Sunday's contest against the Broncos.",
+   "longComment": "Cabeldue is dealing with a bout of cramps. As a result, his status for the rest the game is now uncertain.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Undisclosed",
+    "location": "Other",
+    "detail": "Cramps",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "654326",
+   "name": "Trey Zuhn III",
+   "pos": "C",
+   "status": "Questionable",
+   "date": "2026-12-20T21:56Z",
+   "shortComment": "Zuhn (illness) is questionable to return to Sunday's matchup against Denver.",
+   "longComment": "Zuhn came down with the illness during the week and entered Sunday questionable to suit up. The rookie guard was ultimately active, but he was pulled  early in the contest and deemed questionable to return. Bryce Cabeldue has entered in Zuhn's stead.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Illness",
+    "location": "Other",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "654293",
+   "name": "Malik Benson",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-20T20:13Z",
+   "shortComment": "Benson is active for Sunday's Week 15 tilt against Denver.",
+   "longComment": "Benson didn't play in five of Las Vegas' past six games, but he'll be available Sunday. The rookie wideout will likely remain a depth option, but he could log some snaps on offense with Jack Bech (concussion/neck) inactive and Dont'e Thornton a healthy scratch. Benson may also factor in on punt returns Sunday.",
+   "details": null
+  },
+  {
+   "id": "654286",
+   "name": "Jeremy Chinn",
+   "pos": "S",
+   "status": "Active",
+   "date": "2026-12-20T20:03Z",
+   "shortComment": "Chinn (back/illness) is active for Sunday's game against the Broncos, Ryan McFadden of ESPN.com reports.",
+   "longComment": "Chinn was listed as questionable Saturday night due to a back injury and an illness. Both issues appeared to pop up Saturday, but Chinn has overcome them both in order to suit up for Sunday's AFC West divisional contest.",
+   "details": null
+  },
+  {
+   "id": "654022",
    "name": "Spencer Burford",
    "pos": "G",
    "status": "Active",
-   "date": "2026-10-09T18:55Z",
+   "date": "2026-12-19T02:53Z",
+   "shortComment": "Burford (concussion) does not have an injury designation for Sunday's game against the Broncos, Sam Warren of The Athletic reports.",
+   "longComment": "The lack of an injury designation indicates that Burford has cleared the league's concussion protocol, which he entered following the Raiders' Week 14 loss to the Chargers. He'll continue to start at left guard while Bryce Cabeldue and Caleb Rogers provide depth at the position.",
+   "details": null
+  },
+  {
+   "id": "-2099961",
+   "name": "Connor Heyward",
+   "pos": "FB",
+   "status": "Active",
+   "date": "2026-12-18T22:17Z",
    "shortComment": "",
    "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2096100",
+   "name": "Thomas Booker IV",
+   "pos": "DT",
+   "status": "Active",
+   "date": "2026-12-14T16:38Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "652548",
+   "name": "Jermod McCoy",
+   "pos": "CB",
+   "status": "Active",
+   "date": "2026-12-11T01:42Z",
+   "shortComment": "McCoy (knee) was a full participant at practice Thursday.",
+   "longComment": "McCoy didn't play in the Raiders' win at Cleveland in Week 12 because he felt discomfort in his knee just before kickoff, but it appears he'll be able to return to game action following a Week 13 bye. He projects to play a significant role in Las Vegas' secondary during Sunday's game versus the Chargers.",
+   "details": null
+  },
+  {
+   "id": "652362",
+   "name": "Adam Butler",
+   "pos": "DT",
+   "status": "Active",
+   "date": "2026-12-10T01:34Z",
+   "shortComment": "Butler (concussion) was a full participant at the Raiders' practice Wednesday, Paul Gutierrez of the team's official site reports.",
+   "longComment": "Butler was unavailable for the team's Week 12 win over the Browns while recovering from a concussion that he suffered one week prior. Now that he had an additional week to rest during the Raiders' bye week in Week 13, the defensive lineman appears to be poised to return to action Sunday versus the Chargers.",
    "details": null
   }
  ],
  "roster": [
+  {
+   "id": "4603186",
+   "name": "Jack Bech",
+   "pos": "WR",
+   "posGroup": "offense",
+   "jersey": "18",
+   "height": "6' 1\"",
+   "weight": "214 lbs",
+   "age": 24,
+   "status": "Active",
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T12:23Z"
+    }
+   ]
+  },
   {
    "id": "5150247",
    "name": "Malik Benson",
@@ -1202,7 +1179,7 @@
    "jersey": "89",
    "height": "6' 4\"",
    "weight": "235 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Active",
    "injuries": []
   },
@@ -1230,22 +1207,10 @@
    "status": "Active",
    "injuries": [
     {
-     "status": "Out",
-     "date": "2026-10-18T19:04Z"
+     "status": "Questionable",
+     "date": "2026-12-21T00:14Z"
     }
    ]
-  },
-  {
-   "id": "14880",
-   "name": "Kirk Cousins",
-   "pos": "QB",
-   "posGroup": "offense",
-   "jersey": "8",
-   "height": "6' 3\"",
-   "weight": "209 lbs",
-   "age": 38,
-   "status": "Active",
-   "injuries": []
   },
   {
    "id": "4606683",
@@ -1303,7 +1268,7 @@
    "jersey": "2",
    "height": "5' 8\"",
    "weight": "208 lbs",
-   "age": 22,
+   "age": 23,
    "status": "Active",
    "injuries": []
   },
@@ -1315,7 +1280,7 @@
    "jersey": "23",
    "height": "5' 9\"",
    "weight": "204 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Active",
    "injuries": []
   },
@@ -1401,23 +1366,6 @@
    "weight": "206 lbs",
    "age": 28,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T19:13Z"
-    }
-   ]
-  },
-  {
-   "id": "4875295",
-   "name": "Jackson Powers-Johnson",
-   "pos": "G",
-   "posGroup": "offense",
-   "jersey": "58",
-   "height": "6' 3\"",
-   "weight": "325 lbs",
-   "age": 23,
-   "status": "Active",
    "injuries": []
   },
   {
@@ -1428,6 +1376,18 @@
    "jersey": "76",
    "height": "6' 4\"",
    "weight": "312 lbs",
+   "age": 25,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "5155825",
+   "name": "Carter Runyon",
+   "pos": "TE",
+   "posGroup": "offense",
+   "jersey": "84",
+   "height": "6' 4\"",
+   "weight": "243 lbs",
    "age": 25,
    "status": "Active",
    "injuries": []
@@ -1445,14 +1405,14 @@
    "injuries": []
   },
   {
-   "id": "4374187",
-   "name": "Deven Thompkins",
+   "id": "4432775",
+   "name": "Dont'e Thornton Jr.",
    "pos": "WR",
    "posGroup": "offense",
-   "jersey": "83",
-   "height": "5' 8\"",
-   "weight": "155 lbs",
-   "age": 26,
+   "jersey": "10",
+   "height": "6' 5\"",
+   "weight": "205 lbs",
+   "age": 24,
    "status": "Active",
    "injuries": []
   },
@@ -1481,18 +1441,6 @@
    "injuries": []
   },
   {
-   "id": "4241983",
-   "name": "Cody White",
-   "pos": "WR",
-   "posGroup": "offense",
-   "jersey": "82",
-   "height": "6' 3\"",
-   "weight": "227 lbs",
-   "age": 27,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "4401805",
    "name": "Dareke Young",
    "pos": "WR",
@@ -1514,7 +1462,12 @@
    "weight": "319 lbs",
    "age": 24,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-20T21:56Z"
+    }
+   ]
   },
   {
    "id": "4360749",
@@ -1524,7 +1477,7 @@
    "jersey": "99",
    "height": "6' 3\"",
    "weight": "301 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Active",
    "injuries": []
   },
@@ -1562,7 +1515,12 @@
    "weight": "255 lbs",
    "age": 29,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T00:28Z"
+    }
+   ]
   },
   {
    "id": "4426340",
@@ -1572,7 +1530,7 @@
    "jersey": "17",
    "height": "5' 11\"",
    "weight": "230 lbs",
-   "age": 25,
+   "age": 26,
    "status": "Active",
    "injuries": []
   },
@@ -1601,6 +1559,18 @@
    "injuries": []
   },
   {
+   "id": "4372378",
+   "name": "Anthony Goodlow",
+   "pos": "DE",
+   "posGroup": "defense",
+   "jersey": "96",
+   "height": "6' 5\"",
+   "weight": "283 lbs",
+   "age": 26,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "4429109",
    "name": "Tonka Hemingway",
    "pos": "DT",
@@ -1608,14 +1578,9 @@
    "jersey": "97",
    "height": "6' 2\"",
    "weight": "284 lbs",
-   "age": 24,
+   "age": 25,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T19:04Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4682488",
@@ -1627,12 +1592,7 @@
    "weight": "198 lbs",
    "age": 23,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T19:04Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4243916",
@@ -1671,18 +1631,6 @@
    "injuries": []
   },
   {
-   "id": "4373956",
-   "name": "Jonah Laulu",
-   "pos": "DT",
-   "posGroup": "defense",
-   "jersey": "96",
-   "height": "6' 5\"",
-   "weight": "289 lbs",
-   "age": 26,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "4685126",
    "name": "Cody Lindenberg",
    "pos": "LB",
@@ -1704,7 +1652,12 @@
    "weight": "190 lbs",
    "age": 26,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T12:23Z"
+    }
+   ]
   },
   {
    "id": "4917354",
@@ -1728,12 +1681,7 @@
    "weight": "195 lbs",
    "age": 27,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T19:04Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "5157289",
@@ -1755,7 +1703,7 @@
    "jersey": "50",
    "height": "6' 2\"",
    "weight": "220 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Active",
    "injuries": []
   },
@@ -1767,7 +1715,7 @@
    "jersey": "95",
    "height": "6' 3\"",
    "weight": "265 lbs",
-   "age": 27,
+   "age": 28,
    "status": "Active",
    "injuries": []
   },
@@ -1779,9 +1727,14 @@
    "jersey": "92",
    "height": "6' 2\"",
    "weight": "325 lbs",
-   "age": 24,
+   "age": 25,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T12:23Z"
+    }
+   ]
   },
   {
    "id": "4259632",
@@ -1806,23 +1759,6 @@
    "age": 25,
    "status": "Active",
    "injuries": []
-  },
-  {
-   "id": "5153665",
-   "name": "Cian Slone",
-   "pos": "DE",
-   "posGroup": "defense",
-   "jersey": "48",
-   "height": "6' 3\"",
-   "weight": "239 lbs",
-   "age": 24,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T19:04Z"
-    }
-   ]
   },
   {
    "id": "4259561",
@@ -1861,6 +1797,18 @@
    "injuries": []
   },
   {
+   "id": "4034530",
+   "name": "Chris Williams",
+   "pos": "DT",
+   "posGroup": "defense",
+   "jersey": "72",
+   "height": "6' 2\"",
+   "weight": "298 lbs",
+   "age": 28,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "3686689",
    "name": "AJ Cole",
    "pos": "P",
@@ -1868,7 +1816,7 @@
    "jersey": "6",
    "height": "6' 4\"",
    "weight": "220 lbs",
-   "age": 30,
+   "age": 31,
    "status": "Active",
    "injuries": []
   },
@@ -1904,46 +1852,12 @@
    "jersey": "29",
    "height": "6' 1\"",
    "weight": "200 lbs",
-   "age": 25,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-08-22T20:31Z"
-    }
-   ]
-  },
-  {
-   "id": "4603186",
-   "name": "Jack Bech",
-   "pos": "WR",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "18",
-   "height": "6' 1\"",
-   "weight": "214 lbs",
-   "age": 23,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-09-29T22:27Z"
-    }
-   ]
-  },
-  {
-   "id": "4698191",
-   "name": "Chris Collier",
-   "pos": "RB",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "33",
-   "height": "5' 10\"",
-   "weight": "203 lbs",
    "age": 26,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-08-02T23:52Z"
+     "date": "2026-08-22T20:31Z"
     }
    ]
   },
@@ -1982,6 +1896,23 @@
    ]
   },
   {
+   "id": "4431414",
+   "name": "Tim Keenan III",
+   "pos": "DT",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "91",
+   "height": "6' 2\"",
+   "weight": "320 lbs",
+   "age": 24,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-11-29T01:46Z"
+    }
+   ]
+  },
+  {
    "id": "4688538",
    "name": "Justin Pickett",
    "pos": "G",
@@ -1989,7 +1920,7 @@
    "jersey": "77",
    "height": "6' 7\"",
    "weight": "317 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Day-To-Day",
    "injuries": [
     {
@@ -1999,55 +1930,33 @@
    ]
   },
   {
-   "id": "4433901",
-   "name": "Corey Rucker",
-   "pos": "WR",
+   "id": "4875295",
+   "name": "Jackson Powers-Johnson",
+   "pos": "G",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "82",
-   "height": "6' 0\"",
-   "weight": "213 lbs",
-   "age": 24,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-06-10T20:52Z"
-    }
-   ]
-  },
-  {
-   "id": "5155825",
-   "name": "Carter Runyon",
-   "pos": "TE",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "84",
-   "height": "6' 4\"",
-   "weight": "243 lbs",
-   "age": 25,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-10-17T02:53Z"
-    }
-   ]
-  },
-  {
-   "id": "4432775",
-   "name": "Dont'e Thornton Jr.",
-   "pos": "WR",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "10",
-   "height": "6' 5\"",
-   "weight": "205 lbs",
+   "jersey": "58",
+   "height": "6' 3\"",
+   "weight": "325 lbs",
    "age": 23,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-16T22:08Z"
+     "date": "2026-12-01T01:51Z"
     }
    ]
+  },
+  {
+   "id": "4689988",
+   "name": "Jason Brownlee",
+   "pos": "WR",
+   "posGroup": "practiceSquad",
+   "jersey": null,
+   "height": "6' 3\"",
+   "weight": "202 lbs",
+   "age": 27,
+   "status": "Practice Squad",
+   "injuries": []
   },
   {
    "id": "4685305",
@@ -2058,18 +1967,6 @@
    "height": "6' 4\"",
    "weight": "315 lbs",
    "age": 22,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "2579604",
-   "name": "Phillip Dorsett II",
-   "pos": "WR",
-   "posGroup": "practiceSquad",
-   "jersey": "13",
-   "height": "5' 10\"",
-   "weight": "185 lbs",
-   "age": 33,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2098,14 +1995,26 @@
    "injuries": []
   },
   {
-   "id": "4431414",
-   "name": "Tim Keenan III",
-   "pos": "DT",
+   "id": "4567135",
+   "name": "Amari Kight",
+   "pos": "OT",
    "posGroup": "practiceSquad",
    "jersey": null,
-   "height": "6' 1\"",
-   "weight": "327 lbs",
-   "age": 23,
+   "height": "6' 6\"",
+   "weight": "299 lbs",
+   "age": 26,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4430218",
+   "name": "Vershon Lee",
+   "pos": "G",
+   "posGroup": "practiceSquad",
+   "jersey": null,
+   "height": "6' 4\"",
+   "weight": "318 lbs",
+   "age": 25,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2129,18 +2038,6 @@
    "jersey": "57",
    "height": "6' 3\"",
    "weight": "236 lbs",
-   "age": 26,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4567134",
-   "name": "Evan Neal",
-   "pos": "G",
-   "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "6' 7\"",
-   "weight": "340 lbs",
    "age": 26,
    "status": "Practice Squad",
    "injuries": []
@@ -2170,42 +2067,49 @@
    "injuries": []
   },
   {
-   "id": "4565908",
-   "name": "Tyler Scott",
-   "pos": "WR",
+   "id": "3722362",
+   "name": "Brett Rypien",
+   "pos": "QB",
    "posGroup": "practiceSquad",
    "jersey": null,
-   "height": "5' 11\"",
-   "weight": "185 lbs",
-   "age": 25,
-   "status": "Practice Squad",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-12T23:28Z"
-    }
-   ]
-  },
-  {
-   "id": "4428678",
-   "name": "Jamari Thrash",
-   "pos": "WR",
-   "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "6' 0\"",
-   "weight": "190 lbs",
-   "age": 25,
+   "height": "6' 2\"",
+   "weight": "202 lbs",
+   "age": 30,
    "status": "Practice Squad",
    "injuries": []
   },
   {
-   "id": "4686337",
-   "name": "Greedy Vance",
+   "id": "5153665",
+   "name": "Cian Slone",
+   "pos": "DE",
+   "posGroup": "practiceSquad",
+   "jersey": "48",
+   "height": "6' 3\"",
+   "weight": "239 lbs",
+   "age": 24,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4374187",
+   "name": "Deven Thompkins",
+   "pos": "WR",
+   "posGroup": "practiceSquad",
+   "jersey": "83",
+   "height": "5' 8\"",
+   "weight": "155 lbs",
+   "age": 26,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4428932",
+   "name": "A.J. Woods",
    "pos": "CB",
    "posGroup": "practiceSquad",
-   "jersey": "22",
-   "height": "5' 9\"",
-   "weight": "177 lbs",
+   "jersey": null,
+   "height": "5' 11\"",
+   "weight": "195 lbs",
    "age": 25,
    "status": "Practice Squad",
    "injuries": []

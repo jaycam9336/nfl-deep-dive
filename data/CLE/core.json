@@ -1,8 +1,8 @@
 {
  "meta": {
   "source": "ESPN public API (site.api.espn.com) \u2014 teams, depthcharts, roster, injuries",
-  "fetched_at_ct": "Oct 19, 2026 12:30 AM CT",
-  "fetched_at_utc": "2026-10-19T05:30:09.904108+00:00",
+  "fetched_at_ct": "Dec 23, 2026 04:19 PM CT",
+  "fetched_at_utc": "2026-12-23T22:19:13.034480+00:00",
   "season": "2026"
  },
  "depth": [
@@ -54,12 +54,7 @@
        "rank": null,
        "pos": "LDT",
        "jersey": "94",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T16:24Z"
-        }
-       ]
+       "injuries": []
       },
       {
        "id": "4605792",
@@ -67,14 +62,6 @@
        "rank": null,
        "pos": "LDT",
        "jersey": "98",
-       "injuries": []
-      },
-      {
-       "id": "4034530",
-       "name": "Chris Williams",
-       "rank": null,
-       "pos": "LDT",
-       "jersey": "61",
        "injuries": []
       },
       {
@@ -86,7 +73,7 @@
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-10-17T03:55Z"
+         "date": "2026-10-28T00:26Z"
         }
        ]
       }
@@ -112,8 +99,8 @@
        "jersey": "51",
        "injuries": [
         {
-         "status": "Out",
-         "date": "2026-10-18T15:35Z"
+         "status": "Questionable",
+         "date": "2026-12-22T12:23Z"
         }
        ]
       },
@@ -124,19 +111,6 @@
        "pos": "RDT",
        "jersey": "92",
        "injuries": []
-      },
-      {
-       "id": "4429392",
-       "name": "Elijah Chatman",
-       "rank": null,
-       "pos": "RDT",
-       "jersey": "62",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-09-01T01:04Z"
-        }
-       ]
       }
      ]
     },
@@ -167,20 +141,17 @@
      "name": "WLB",
      "athletes": [
       {
-       "id": "5085888",
-       "name": "Easton Mascarenas-Arnold",
+       "id": "3110565",
+       "name": "Quincy Williams",
        "rank": null,
        "pos": "WLB",
-       "jersey": "42",
-       "injuries": []
-      },
-      {
-       "id": "4251125",
-       "name": "Winston Reid",
-       "rank": null,
-       "pos": "WLB",
-       "jersey": "59",
-       "injuries": []
+       "jersey": "5",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-21T19:45Z"
+        }
+       ]
       },
       {
        "id": "4258599",
@@ -202,12 +173,25 @@
      "name": "MLB",
      "athletes": [
       {
+       "id": "5085888",
+       "name": "Easton Mascarenas-Arnold",
+       "rank": null,
+       "pos": "MLB",
+       "jersey": "42",
+       "injuries": []
+      },
+      {
        "id": "4876017",
        "name": "Carson Schwesinger",
        "rank": null,
        "pos": "MLB",
        "jersey": "49",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-08T19:54Z"
+        }
+       ]
       },
       {
        "id": "4374280",
@@ -229,11 +213,11 @@
      "name": "SLB",
      "athletes": [
       {
-       "id": "3110565",
-       "name": "Quincy Williams",
+       "id": "4251125",
+       "name": "Winston Reid",
        "rank": null,
        "pos": "SLB",
-       "jersey": "5",
+       "jersey": "59",
        "injuries": []
       },
       {
@@ -242,12 +226,7 @@
        "rank": null,
        "pos": "SLB",
        "jersey": "17",
-       "injuries": [
-        {
-         "status": "Questionable",
-         "date": "2026-10-18T19:28Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -296,12 +275,7 @@
        "rank": null,
        "pos": "SS",
        "jersey": "9",
-       "injuries": [
-        {
-         "status": "Questionable",
-         "date": "2026-10-18T17:41Z"
-        }
-       ]
+       "injuries": []
       },
       {
        "id": "4837186",
@@ -309,14 +283,6 @@
        "rank": null,
        "pos": "SS",
        "jersey": "28",
-       "injuries": []
-      },
-      {
-       "id": "4035505",
-       "name": "Daniel Thomas",
-       "rank": null,
-       "pos": "SS",
-       "jersey": "24",
        "injuries": []
       }
      ]
@@ -331,6 +297,14 @@
        "rank": null,
        "pos": "FS",
        "jersey": "33",
+       "injuries": []
+      },
+      {
+       "id": "4035505",
+       "name": "Daniel Thomas",
+       "rank": null,
+       "pos": "FS",
+       "jersey": "24",
        "injuries": []
       },
       {
@@ -353,7 +327,12 @@
        "rank": null,
        "pos": "RCB",
        "jersey": "7",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-21T20:56Z"
+        }
+       ]
       },
       {
        "id": "4360677",
@@ -383,12 +362,7 @@
        "rank": null,
        "pos": "NB",
        "jersey": "20",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:35Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     }
@@ -444,12 +418,25 @@
      "name": "PR",
      "athletes": [
       {
+       "id": "4241424",
+       "name": "Tylan Wallace",
+       "rank": null,
+       "pos": "PR",
+       "jersey": "16",
+       "injuries": []
+      },
+      {
        "id": "4870653",
        "name": "KC Concepcion",
        "rank": null,
        "pos": "PR",
        "jersey": "1",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T21:53Z"
+        }
+       ]
       },
       {
        "id": "4832800",
@@ -466,14 +453,6 @@
        "pos": "PR",
        "jersey": "0",
        "injuries": []
-      },
-      {
-       "id": "4241424",
-       "name": "Tylan Wallace",
-       "rank": null,
-       "pos": "PR",
-       "jersey": "16",
-       "injuries": []
       }
      ]
     },
@@ -481,6 +460,14 @@
      "pos": "KR",
      "name": "KR",
      "athletes": [
+      {
+       "id": "4601080",
+       "name": "Raheim Sanders",
+       "rank": null,
+       "pos": "KR",
+       "jersey": "23",
+       "injuries": []
+      },
       {
        "id": "4613104",
        "name": "Malachi Corley",
@@ -490,30 +477,28 @@
        "injuries": []
       },
       {
+       "id": "4808839",
+       "name": "Isaiah Bond",
+       "rank": null,
+       "pos": "KR",
+       "jersey": "0",
+       "injuries": []
+      },
+      {
        "id": "5081397",
        "name": "Dylan Sampson",
        "rank": null,
        "pos": "KR",
        "jersey": "22",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-10-16T18:20Z"
-        }
-       ]
+       "injuries": []
       },
       {
-       "id": "4601080",
-       "name": "Raheim Sanders",
+       "id": "4708486",
+       "name": "Jimmy Horn Jr.",
        "rank": null,
        "pos": "KR",
-       "jersey": "23",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-10-13T21:00Z"
-        }
-       ]
+       "jersey": "19",
+       "injuries": []
       }
      ]
     },
@@ -541,19 +526,32 @@
      "name": "WR1",
      "athletes": [
       {
-       "id": "4832800",
-       "name": "Denzel Boston",
+       "id": "4870653",
+       "name": "KC Concepcion",
        "rank": null,
        "pos": "WR1",
-       "jersey": "12",
+       "jersey": "1",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T21:53Z"
+        }
+       ]
+      },
+      {
+       "id": "4613104",
+       "name": "Malachi Corley",
+       "rank": null,
+       "pos": "WR1",
+       "jersey": "11",
        "injuries": []
       },
       {
-       "id": "4808839",
-       "name": "Isaiah Bond",
+       "id": "4708486",
+       "name": "Jimmy Horn Jr.",
        "rank": null,
        "pos": "WR1",
-       "jersey": "0",
+       "jersey": "19",
        "injuries": []
       }
      ]
@@ -563,11 +561,11 @@
      "name": "WR2",
      "athletes": [
       {
-       "id": "4870653",
-       "name": "KC Concepcion",
+       "id": "4832800",
+       "name": "Denzel Boston",
        "rank": null,
        "pos": "WR2",
-       "jersey": "1",
+       "jersey": "12",
        "injuries": []
       },
       {
@@ -576,6 +574,14 @@
        "rank": null,
        "pos": "WR2",
        "jersey": "16",
+       "injuries": []
+      },
+      {
+       "id": "4808839",
+       "name": "Isaiah Bond",
+       "rank": null,
+       "pos": "WR2",
+       "jersey": "0",
        "injuries": []
       }
      ]
@@ -593,11 +599,11 @@
        "injuries": []
       },
       {
-       "id": "4613104",
-       "name": "Malachi Corley",
+       "id": "4712579",
+       "name": "Dillon Bell",
        "rank": null,
        "pos": "WR3",
-       "jersey": "11",
+       "jersey": "89",
        "injuries": []
       }
      ]
@@ -672,12 +678,7 @@
        "rank": null,
        "pos": "C",
        "jersey": "52",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:35Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -694,6 +695,14 @@
        "injuries": []
       },
       {
+       "id": "4433963",
+       "name": "Zak Zinter",
+       "rank": null,
+       "pos": "RG",
+       "jersey": "70",
+       "injuries": []
+      },
+      {
        "id": "4038457",
        "name": "Teven Jenkins",
        "rank": null,
@@ -701,8 +710,8 @@
        "jersey": "78",
        "injuries": [
         {
-         "status": "Out",
-         "date": "2026-10-18T15:35Z"
+         "status": "Injured Reserve",
+         "date": "2026-10-24T18:50Z"
         }
        ]
       }
@@ -718,7 +727,12 @@
        "rank": null,
        "pos": "RT",
        "jersey": "71",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T01:30Z"
+        }
+       ]
       },
       {
        "id": "4427637",
@@ -743,14 +757,6 @@
      "name": "QB",
      "athletes": [
       {
-       "id": "3122840",
-       "name": "Deshaun Watson",
-       "rank": null,
-       "pos": "QB",
-       "jersey": "4",
-       "injuries": []
-      },
-      {
        "id": "4432762",
        "name": "Shedeur Sanders",
        "rank": null,
@@ -759,28 +765,31 @@
        "injuries": []
       },
       {
-       "id": "4431325",
-       "name": "Taylen Green",
-       "rank": null,
-       "pos": "QB",
-       "jersey": "15",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T16:33Z"
-        }
-       ]
-      },
-      {
        "id": "4427238",
        "name": "Dillon Gabriel",
        "rank": null,
        "pos": "QB",
        "jersey": "6",
+       "injuries": []
+      },
+      {
+       "id": "4431325",
+       "name": "Taylen Green",
+       "rank": null,
+       "pos": "QB",
+       "jersey": "15",
+       "injuries": []
+      },
+      {
+       "id": "3122840",
+       "name": "Deshaun Watson",
+       "rank": null,
+       "pos": "QB",
+       "jersey": "4",
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-10-10T00:37Z"
+         "date": "2026-12-06T15:21Z"
         }
        ]
       }
@@ -815,6 +824,14 @@
        "injuries": []
       },
       {
+       "id": "4876006",
+       "name": "Zaire Mitchell-Paden",
+       "rank": null,
+       "pos": "TE",
+       "jersey": "80",
+       "injuries": []
+      },
+      {
        "id": "4565859",
        "name": "Joe Royer",
        "rank": null,
@@ -841,26 +858,10 @@
        "jersey": "10",
        "injuries": [
         {
-         "status": "Out",
-         "date": "2026-10-18T15:41Z"
+         "status": "Questionable",
+         "date": "2026-12-23T22:12Z"
         }
        ]
-      },
-      {
-       "id": "4722893",
-       "name": "Jaleel McLaughlin",
-       "rank": null,
-       "pos": "RB",
-       "jersey": "38",
-       "injuries": []
-      },
-      {
-       "id": "4569682",
-       "name": "Audric Estime",
-       "rank": null,
-       "pos": "RB",
-       "jersey": "36",
-       "injuries": []
       },
       {
        "id": "5081397",
@@ -868,12 +869,7 @@
        "rank": null,
        "pos": "RB",
        "jersey": "22",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-10-16T18:20Z"
-        }
-       ]
+       "injuries": []
       },
       {
        "id": "4601080",
@@ -881,12 +877,7 @@
        "rank": null,
        "pos": "RB",
        "jersey": "23",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-10-13T21:00Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -900,7 +891,12 @@
        "rank": null,
        "pos": "FB",
        "jersey": "34",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-11-14T18:01Z"
+        }
+       ]
       }
      ]
     }
@@ -909,53 +905,13 @@
  ],
  "injuries": [
   {
-   "id": "643226",
-   "name": "Denzel Boston",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-19T02:29Z",
-   "shortComment": "Boston caught one of five targets for 15 yards in Sunday's 13-10 win over the Ravens.",
-   "longComment": "It was easily the rookie wideout's least productive game of the season, but the Browns struggled as a whole to get anything going against Baltimore's pass defense. Deshaun Watson amassed just 164 passing yards. Boston was still second on the team in targets, seeing just one fewer than KC Concepcion. Boston will try to rebound in a softer matchup with the Titans next Sunday.",
-   "details": null
-  },
-  {
-   "id": "643208",
-   "name": "Jerry Jeudy",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-19T01:12Z",
-   "shortComment": "Jeudy caught all four targets for 69 yards in Sunday's 13-10 win over the Ravens.",
-   "longComment": "Jeudy's four targets were third on the team, but he made the most of them and ended up leading the Browns in receiving on a day Deshaun Watson threw for just 164 yards and no touchdowns. The veteran wideout entered Week 6 with just eight catches for 81 yards and can largely be ignored in fantasy as Cleveland's fourth or fifth option on offense most weeks.",
-   "details": null
-  },
-  {
-   "id": "643126",
-   "name": "Justin Jefferson",
-   "pos": "LB",
+   "id": "654910",
+   "name": "Quinshon Judkins",
+   "pos": "RB",
    "status": "Questionable",
-   "date": "2026-10-18T19:28Z",
-   "shortComment": "Jefferson (hip) is questionable to return to Sunday's game against the Ravens.",
-   "longComment": "Jefferson exited Sunday's contest in the third quarter with a hip injury. The linebacker's absence means Winston Reid is now the sole depth option behind Quincy Williams and Easton Mascarenas-Arnold for the Browns' defense.",
-   "details": {
-    "fantasyStatus": {
-     "description": "QUESTIONABLE",
-     "abbreviation": "QUESTIONABLE"
-    },
-    "type": "Hip",
-    "location": "Leg",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "643076",
-   "name": "Grant Delpit",
-   "pos": "S",
-   "status": "Questionable",
-   "date": "2026-10-18T17:41Z",
-   "shortComment": "Delpit (concussion) has been ruled out for the remainder of Sunday's game against the Ravens.",
-   "longComment": "Delpit has entered the NFL's five-step concussion protocol and will not return to Sunday's game. Emmanuel McNeil-Warren will likely finish out the game as the strong safety for the Browns' secondary.",
+   "date": "2026-12-23T22:12Z",
+   "shortComment": "Judkins (concussion) was listed as a full practice participant Wednesday, Cordell Woodland of 105.7 The Fan Baltimore reports.",
+   "longComment": "Coach Todd Monken noted earlier Wednesday that he's hopeful Judkins -- who has missed the Browns' last two games -- will return to action Sunday against the Ravens. The running back's full participation Wednesday on the heels of six straight DNPs through this past Friday, bodes well for his chances of heading into the weekend without a designation, with added clarity on that front slated to arrive following the team's next two practice report listings. If Judkins is indeed available versus Baltimore, he'd presumably reclaim his lead role in Cleveland's backfield, though we'd still expect Raheim Sanders and Dylan Sampson -- who shared the team's backfield duties in Judkins' absence -- to continue to be involved in the Week 16 offense.",
    "details": {
     "fantasyStatus": {
      "description": "QUESTIONABLE",
@@ -963,319 +919,299 @@
     },
     "type": "Concussion",
     "location": "Head",
-    "detail": "Not Specified",
+    "detail": "Concussion",
     "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "returnDate": "2026-12-27"
    }
   },
   {
-   "id": "643055",
-   "name": "Jaleel McLaughlin",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-18T16:37Z",
-   "shortComment": "McLaughlin was the first running back to take reps during pregame warmups and appears likely to draw the start Sunday against the Ravens, Daniel Oyefusi of ESPN.com reports.",
-   "longComment": "With Quinshon Judkins (ankle) inactive and both Raheim Sanders (hip) and Dylan Sampson (knee) on injured reserve, McLaughlin is the next man up out of the backfield for Cleveland. Cleveland signed Audric Estime off the Minnesota practice squad earlier in the week to provide another option at running back, but McLaughlin projects to serve as the lead ballcarrier as well as the team's top option on passing downs. In four games with the Browns since being signed to the roster, McLaughlin has played just 27 total snaps on offense, carrying twice for 31 yards and a touchdown while going without a catch on two targets.",
-   "details": null
-  },
-  {
-   "id": "643053",
-   "name": "Taylen Green",
-   "pos": "QB",
-   "status": "Out",
-   "date": "2026-10-18T16:33Z",
-   "shortComment": "Green (coach's decision) is listed as inactive but will serve as the Browns' emergency third quarterback for Sunday's game against the Ravens, Kelsey Russo of the Browns' official site reports.",
-   "longComment": "Green will once again act as the emergency third quarterback behind Deshaun Watson and Shedeur Sanders. Green will only enter the game if neither Watson nor Sanders can play.",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "643045",
-   "name": "Mason Graham",
-   "pos": "DT",
-   "status": "Out",
-   "date": "2026-10-18T16:24Z",
-   "shortComment": "Graham (knee/ankle) is inactive for Sunday's game against the Ravens.",
-   "longComment": "Graham was not expected to suit up for Sunday's game, as he remains limited with knee and ankle injuries. The defensive tackle will again be replaced by Adin Huntington as he continues to recover.",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Knee - MCL",
-    "location": "Leg",
-    "detail": "Sprain",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "643030",
-   "name": "Carson Schwesinger",
-   "pos": "LB",
-   "status": "Active",
-   "date": "2026-10-18T16:07Z",
-   "shortComment": "Schwesinger (ankle) is active for Sunday's game against the Ravens.",
-   "longComment": "Despite sustaining a Grade 1 right ankle sprain in last week's loss to the Jets and managing just one limited practice during Week 6 prep, Schwesinger has been cleared to suit up Sunday after making it through a pregame workout no worse for the wear. After taking home NFL Defensive Rookie of the Year honors in 2025, Schwesinger is off to another strong start to the current campaign, having compiled 43 tackles, including 1.0 sacks, a forced fumble and a pass breakup through five games.",
-   "details": null
-  },
-  {
-   "id": "643005",
-   "name": "Quinshon Judkins",
-   "pos": "RB",
-   "status": "Out",
-   "date": "2026-10-18T15:41Z",
-   "shortComment": "Judkins (ankle) is inactive for Sunday's game against the Ravens.",
-   "longComment": "Coming out of the Browns' Week 5 loss to the Jets, head coach Todd Monken labeled Judkins as day-to-day due to a right ankle injury. Judkins was held out of practices Wednesday and Thursday before returning to the field Friday as a limited participant, prompting the Browns to list him questionable heading into the weekend. After going through a pregame workout Sunday, Judkins wasn't able to show enough progress with his ankle to suit up, so he'll wind up being sidelined for the first time this season. The Browns will have Jaleel McLaughlin and Audric Estime as their available running backs for Week 6.",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Ankle",
-    "location": "Leg",
-    "detail": "Not Specified",
-    "side": "Right",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045461",
-   "name": "Mike Hall Jr.",
-   "pos": "DT",
-   "status": "Out",
-   "date": "2026-10-18T15:35Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Ankle",
-    "location": "Leg",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045463",
-   "name": "Noah Igbinoghene",
-   "pos": "CB",
-   "status": "Out",
-   "date": "2026-10-18T15:35Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045464",
-   "name": "Teven Jenkins",
-   "pos": "G",
-   "status": "Out",
-   "date": "2026-10-18T15:35Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Back",
-    "location": "Torso",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045456",
-   "name": "Parker Brailsford",
-   "pos": "C",
-   "status": "Out",
-   "date": "2026-10-18T15:35Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045450",
-   "name": "Derek Barnett",
-   "pos": "DE",
-   "status": "Active",
-   "date": "2026-10-18T15:35Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "642867",
-   "name": "Tytus Howard",
-   "pos": "OT",
-   "status": "Active",
-   "date": "2026-10-17T03:58Z",
-   "shortComment": "Howard (knee) does not have an injury designation against Baltimore on Sunday.",
-   "longComment": "Howard ended Week 6 prep with a full practice Friday. That's enough for him to avoid an injury tag for Sunday, and he'll continue to start at right tackle.",
-   "details": null
-  },
-  {
-   "id": "642866",
-   "name": "Kalia Davis",
-   "pos": "DT",
-   "status": "Injured Reserve",
-   "date": "2026-10-17T03:55Z",
-   "shortComment": "Davis (quadriceps) has been ruled out for Sunday's game against the Ravens.",
-   "longComment": "Davis was held out of practice all week, which isn't a great sign given that he was designated to return from injured reserve Oct. 6. If he's not activated from IR by the end of his 21-day window, then Davis would be required to miss the rest of the season. His next chance to play is Week 7 against the Titans on Sunday, Oct. 25.",
-   "details": {
-    "fantasyStatus": {
-     "description": "IR-R",
-     "abbreviation": "IR-R"
-    },
-    "type": "Quadriceps",
-    "location": "Leg",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "642819",
-   "name": "Tylan Wallace",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-17T01:49Z",
-   "shortComment": "Wallace (knee) does not have an injury designation for Sunday's game against Baltimore.",
-   "longComment": "Wallace has been given the green light to return from a two-game absence after logging a full practice Friday. He's unlikely to see much work offensively, given that he's behind KC Concepcion, Denzel Boston, Jerry Jeudy and Isaiah Bond on the depth chart.",
-   "details": null
-  },
-  {
-   "id": "642817",
-   "name": "Carsen Ryan",
-   "pos": "TE",
-   "status": "Active",
-   "date": "2026-10-17T01:48Z",
-   "shortComment": "Ryan (calf) does not carry an injury designation into Sunday's game against the Ravens.",
-   "longComment": "Ryan increased his practice participation over the course of Week 6 prep, and his full practice Friday was enough for the rookie seventh-rounder to fade an injury designation for Sunday's AFC South tilt. He has yet to log a catch this season, as he's been limited mostly to work on special teams while behind Harold Fannin and Blake Whiteheart on the tight end depth chart.",
-   "details": null
-  },
-  {
-   "id": "-2043536",
-   "name": "Maliek Collins",
-   "pos": "DT",
-   "status": "Active",
-   "date": "2026-10-16T20:20Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "642715",
+   "id": "654903",
    "name": "KC Concepcion",
    "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-16T18:27Z",
-   "shortComment": "Concepcion has cleared concussion protocol and will play Sunday against the Ravens, Daniel Oyefusi of ESPN.com reports.",
-   "longComment": "Concepcion sustained a concussion last Sunday when he took a big hit from Jets safety Minkah Fitzpatrick, with his helmet slamming into the turf afterward. However, Concepcion was able to make quick work of the protocol for head injuries this week and will be available to the Browns offense Sunday. Prior to his abbreviated outing in Week 5, the rookie first-rounder had a 17-144-0 line on 28 targets through the first four games of his career.",
-   "details": null
-  },
-  {
-   "id": "642713",
-   "name": "Dylan Sampson",
-   "pos": "RB",
-   "status": "Injured Reserve",
-   "date": "2026-10-16T18:20Z",
-   "shortComment": "Sampson (knee) won't be activated from injured reserve ahead of Sunday's contest against the Ravens, Zac Jackson of The Athletic reports.",
-   "longComment": "Sampson has been sidelined since injuring his left knee during a Week 1 loss to the Jaguars, and while he was designated to return from injured reserve Wednesday, he didn't do enough in practice since then to warrant activation. With Sampson still sidelined and Quinshon Judkins' (foot) status up in the air for Week 6, the Browns may be looking at a situation in which Jaleel McLaughlin and Audric Estime are powering the ground game this weekend.",
+   "status": "Questionable",
+   "date": "2026-12-23T21:53Z",
+   "shortComment": "The Browns listed Concepcion (knee) as a limited participant in Wednesday's practice.",
+   "longComment": "Concepcion sustained a left knee injury during Sunday's 21-13 loss to the Giants, though he was able to check back into the game after making a brief visit into the medical tent on the sideline. The rookie wideout ended up finishing the day with two catches for 36 yards on three targets while playing 45 of the Browns' 60 offensive snaps. Assuming his injury hasn't dramatically worsened since Sunday, Concepcion should be in a good shape to play this weekend at Baltimore.",
    "details": {
     "fantasyStatus": {
-     "description": "IR-R",
-     "abbreviation": "IR-R"
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
     },
     "type": "Knee",
     "location": "Leg",
     "detail": "Not Specified",
-    "side": "Left",
-    "returnDate": "2026-10-25"
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
    }
   },
   {
-   "id": "-2042197",
-   "name": "Elgton Jenkins",
+   "id": "654799",
+   "name": "Malachi Corley",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-23T02:10Z",
+   "shortComment": "Corley was not targeted during Sunday's 21-13 loss against the Giants.",
+   "longComment": "With rookie second-rounder Denzel Boston available after he suffered a quad injury in Week 14 versus the Falcons, Corley reverted to a minor role in Week 15, playing just seven offensive snaps. With Boston, KC Concepcion and Jerry Jeudy all expected to play in Week 16 at Baltimore, Corley's path to targets will be a narrow one come Sunday.",
+   "details": null
+  },
+  {
+   "id": "654798",
+   "name": "Tylan Wallace",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-23T02:06Z",
+   "shortComment": "Wallace returned two punts for 11 yards during Cleveland's loss to the Giants on Sunday",
+   "longComment": "Wallace played just four snaps on offense compared to 12 on special teams and wasn't targeted for the second time in the last three weeks. The 27-year-old has caught just nine passes for 77 yards across 12 games this season and should continue to see the bulk of his playing time on special teams.",
+   "details": null
+  },
+  {
+   "id": "-2102317",
+   "name": "Mike Hall Jr.",
+   "pos": "DT",
+   "status": "Questionable",
+   "date": "2026-12-22T12:23Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Concussion",
+    "location": "Head",
+    "detail": "Concussion",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "654640",
+   "name": "Andre Szmyt",
+   "pos": "PK",
+   "status": "Active",
+   "date": "2026-12-22T03:43Z",
+   "shortComment": "Szmyt made both of his field-goal attempts and his sole PAT in the Browns' 21-13 loss to the Giants.",
+   "longComment": "Szmyt made field goals from 27 and 32 yards in the contest. The kicker's seven points totaled over half of the Browns' scoring in the contest. Szmyt now is 29-for-32 on field-goal attempts and 23-for-24 on PATs over 14 games in 2026.",
+   "details": null
+  },
+  {
+   "id": "654592",
+   "name": "Jerry Jeudy",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-22T01:54Z",
+   "shortComment": "Jeudy caught his only target for 14 yards during Sunday's 21-13 loss against the Giants.",
+   "longComment": "For the first time since back in Week 8 at Pittsburgh, Jeudy failed to draw multiple targets in Week 15. Tight end Harold Fannin led the Browns in that category with seven, and rookie wide receiver Denzel Boston got five. Jeudy will be seeking more involvement in a Week 16 tilt at Baltimore.",
+   "details": null
+  },
+  {
+   "id": "654584",
+   "name": "Tytus Howard",
+   "pos": "OT",
+   "status": "Questionable",
+   "date": "2026-12-22T01:30Z",
+   "shortComment": "Howard (knee) is considered day-to-day ahead of the Browns' Week 16 matchup with the Ravens, Daniel Oyefusi of ESPN.com reports.",
+   "longComment": "Howard suffered a right knee injury during Sunday's 21-13 loss to the Giants, but he appears to have avoided a major injury. The offensive lineman's status at practice to open the week Wednesday will be worth keeping an eye on.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Knee",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Right",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "654519",
+   "name": "Tyson Campbell",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-21T20:56Z",
+   "shortComment": "Head coach Todd Monken said Monday that Campbell is week-to-week with a knee injury, Chris Easterling of the Akron Beacon Journal reports.",
+   "longComment": "Campbell was unable to return to Sunday's game against the Giants after sustaining an ankle injury in the second half. Mekhi Blackmon is expected to replace Campbell if he misses extended time. That could also leave room for additional opportunity for Noah Igbinoghene, who is currently the only reserve cornerback on the roster.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Knee",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "654508",
+   "name": "Quincy Williams",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-21T19:45Z",
+   "shortComment": "Head coach Todd Monken said Monday that Williams is in concussion protocol, Mary Kay Cabot of The Cleveland Plain Dealer reports.",
+   "longComment": "Williams exited early in Sunday's battle versus the Giants. There is a chance the 30-year-old could play in Week 16 if he clears concussion protocol. If he is unable to go, Winston Reid is the primary candidate for additional reps, with Krys Barnes and Germaine Pratt as options on the practice squad, Zac Jackson of The Athletic reports.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Concussion",
+    "location": "Head",
+    "detail": "Concussion",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "-2101700",
+   "name": "Parker Brailsford",
    "pos": "C",
    "status": "Active",
-   "date": "2026-10-15T21:02Z",
+   "date": "2026-12-21T17:11Z",
    "shortComment": "",
    "longComment": "",
    "details": null
   },
   {
-   "id": "642329",
-   "name": "Audric Estime",
-   "pos": "RB",
+   "id": "-2101701",
+   "name": "Justin Jefferson",
+   "pos": "LB",
    "status": "Active",
-   "date": "2026-10-13T21:45Z",
-   "shortComment": "The Browns signed Estime to the 53-man roster Tuesday.",
-   "longComment": "Estime signed to the Vikings practice squad in late September before signing with Cleveland. The 23-year-old will be behind Jaleel McLaughlin on the depth chart, who is the only other healthy running back on the Browns' roster. Dylan Sampson (knee) remains on injured reserve, and Quinshon Judkins (foot) and Raheim Sanders (hip) are both dealing with injuries after Sunday's 17-12 loss to the Jets.",
+   "date": "2026-12-21T17:11Z",
+   "shortComment": "",
+   "longComment": "",
    "details": null
   },
   {
-   "id": "642321",
-   "name": "Raheim Sanders",
-   "pos": "RB",
-   "status": "Injured Reserve",
-   "date": "2026-10-13T21:00Z",
-   "shortComment": "The Browns placed Sanders (hip) on injured reserve Tuesday.",
-   "longComment": "Sanders opened the year as Cleveland's No. 3 running back but saw his role increase after Dylan Sampson (knee) landed on IR. During the season's first four games, Sanders gained 42 yards on eight carries and added eight catches for 49 yards on nine targets before going down with a hip injury in Week 5. Sanders will be sidelined for at least the next four games.",
-   "details": {
-    "fantasyStatus": {
-     "description": "IR",
-     "abbreviation": "IR"
-    },
-    "type": "Hip",
-    "location": "Leg",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-11-15"
-   }
+   "id": "-2101702",
+   "name": "Toriano Pride Jr.",
+   "pos": "CB",
+   "status": "Active",
+   "date": "2026-12-21T17:11Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
   },
   {
-   "id": "642164",
-   "name": "Andre Szmyt",
-   "pos": "PK",
+   "id": "-2101697",
+   "name": "Isaiah Bond",
+   "pos": "WR",
    "status": "Active",
-   "date": "2026-10-12T14:52Z",
-   "shortComment": "Szmyt made both of his field-goal attempts but missed his lone extra-point try during Sunday's 17-12 loss to the Jets on Sunday.",
-   "longComment": "Szmyt paced the Browns' scoring in the first half with made field goals from 25 and 41 yards in the first and second quarter, respectively. He missed his first PAT of the season in the fourth quarter in what would have extended Cleveland's lead to 13-10, but both teams battled the elements during Sunday's contest at MetLife Stadium. Szmyt has made all 10 of his field-goal attempts and has gone 7-for-8 on extra-point tries through the first five games of the regular season, with two of his made field goals coming from 50-plus yards. The Browns will head back home for a Week 6 AFC North tilt against the Ravens on Oct. 18.",
+   "date": "2026-12-21T17:11Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "654480",
+   "name": "Denzel Boston",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T05:38Z",
+   "shortComment": "Boston caught one of five targets for 16 yards during Sunday's 21-13 loss to the Giants.",
+   "longComment": "Boston garnered his most targets in a contest since Week 9, but he was still limited to just one catch for 16 yards. The wide receiver has now caught four of eight targets for 47 yards over three contests with Shedeur Sanders as Cleveland's starting quarterback, and Boston will have to prove to have better chemistry with the QB before he can be confidently added back to fantasy starting lineups.",
+   "details": null
+  },
+  {
+   "id": "654397",
+   "name": "Shedeur Sanders",
+   "pos": "QB",
+   "status": "Active",
+   "date": "2026-12-21T01:31Z",
+   "shortComment": "Sanders completed 15 of 25 passes for 208 yards with no touchdowns and two interceptions and rushed eight times for 22 yards in the Browns' 21-13 loss to the Giants on Sunday. He also committed two fumbles, losing one and recovering the other.",
+   "longComment": "Sanders helped lead the Browns to a first-quarter field goal and helmed a 14-play, 67-yard drive in the second quarter that culminated in a Raheim Sanders one-yard TD run. However, the second-year signal-caller would go on to lose a fumble and throw an interception on Cleveland's final two first-half possessions, then threw another pick in Giants territory with just over nine minutes remaining in the game. The interceptions were Sanders' first of 2026, and he'll look to atone for the mistake-filled performance in a Week 16 road matchup against the Ravens next Sunday.",
+   "details": null
+  },
+  {
+   "id": "654393",
+   "name": "Raheim Sanders",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-21T01:23Z",
+   "shortComment": "Sanders rushed 11 times for 28 yards and a touchdown and brought in both targets for 14 yards in the Browns' 21-13 loss to the Giants on Sunday.",
+   "longComment": "Sanders and Dylan Sampson once again worked in tandem in Quinshon Judkins' second straight absence. Sanders recorded 20 fewer rushing yards despite logging two more carries than Sampson, but the former was the only one of the two to get into the end zone. Sanders' third rushing touchdown in the last two contests came on a one-yard run in the second quarter, but he couldn't do much else either as a runner or receiver. Sanders could see Judkins return in a Week 16 road matchup against the Ravens, a development that would lead to the former's workload being impacted to an uncertain degree.",
+   "details": null
+  },
+  {
+   "id": "654391",
+   "name": "Dylan Sampson",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-21T01:17Z",
+   "shortComment": "Sampson rushed nine times for 48 yards and brought in two of three targets for 14 yards in the Browns' 21-13 loss to the Giants on Sunday.",
+   "longComment": "Quinshon Judkins missed a second straight game because of his concussion, and Sampson and Raheim Sanders once again worked in tandem in his absence. Sampson logged two fewer carries than Sanders but gained 20 more rushing yards, and both backs produced identical receiving tallies. It remains to be seen what the division of labor in the Browns' ground attack will be once Judkins returns, which could occur in a Week 16 road matchup against the Ravens next Sunday.",
+   "details": null
+  },
+  {
+   "id": "654342",
+   "name": "Harold Fannin Jr.",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-20T23:21Z",
+   "shortComment": "Fannin brought in all seven targets for 113 yards in the Browns' 21-13 loss to the Giants on Sunday.",
+   "longComment": "Fannin comfortably led the Browns in receptions, receiving yards and targets across the board, and the second-year tight end's totals were spearheaded by a game-long 57-yard catch on the second play of the game. Fannin's yardage total was his second highest of the season and also locked in his second 100-yard effort of the campaign. Fannin has no fewer than five catches in five straight games heading into a Week 16 road matchup against the Ravens next Sunday.",
+   "details": null
+  },
+  {
+   "id": "654224",
+   "name": "Taylen Green",
+   "pos": "QB",
+   "status": "Active",
+   "date": "2026-12-20T17:22Z",
+   "shortComment": "Green (coach's decision) is inactive but will operate as the Browns' emergency third quarterback against the Giants on Sunday.",
+   "longComment": "As the emergency QB3, Green is not allowed to play Sunday unless both starter Shedeur Sanders and backup Dillon Gabriel leave the game due to injury, illness or ejection.",
+   "details": null
+  },
+  {
+   "id": "-2099852",
+   "name": "Elgton Jenkins",
+   "pos": "C",
+   "status": "Active",
+   "date": "2026-12-18T21:28Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2099856",
+   "name": "Maliek Collins",
+   "pos": "DT",
+   "status": "Active",
+   "date": "2026-12-18T21:28Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2098814",
+   "name": "Jared Verse",
+   "pos": "DE",
+   "status": "Active",
+   "date": "2026-12-17T21:57Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2098817",
+   "name": "Isaiah McGuire",
+   "pos": "DE",
+   "status": "Active",
+   "date": "2026-12-17T21:57Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2096019",
+   "name": "Dillon Bell",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-14T16:30Z",
+   "shortComment": "",
+   "longComment": "",
    "details": null
   }
  ],
@@ -1289,6 +1225,30 @@
    "height": "6' 7\"",
    "weight": "320 lbs",
    "age": 23,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4712579",
+   "name": "Dillon Bell",
+   "pos": "WR",
+   "posGroup": "offense",
+   "jersey": "89",
+   "height": "6' 0\"",
+   "weight": "209 lbs",
+   "age": 23,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4430949",
+   "name": "Austin Blaske",
+   "pos": "G",
+   "posGroup": "offense",
+   "jersey": "64",
+   "height": "6' 5\"",
+   "weight": "310 lbs",
+   "age": 25,
    "status": "Active",
    "injuries": []
   },
@@ -1312,7 +1272,7 @@
    "jersey": "12",
    "height": "6' 4\"",
    "weight": "215 lbs",
-   "age": 22,
+   "age": 23,
    "status": "Active",
    "injuries": []
   },
@@ -1324,24 +1284,7 @@
    "jersey": "52",
    "height": "6' 2\"",
    "weight": "290 lbs",
-   "age": 22,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:35Z"
-    }
-   ]
-  },
-  {
-   "id": "2515270",
-   "name": "Michael Burton",
-   "pos": "FB",
-   "posGroup": "offense",
-   "jersey": "34",
-   "height": "6' 0\"",
-   "weight": "247 lbs",
-   "age": 34,
+   "age": 23,
    "status": "Active",
    "injuries": []
   },
@@ -1355,7 +1298,12 @@
    "weight": "190 lbs",
    "age": 22,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-23T21:53Z"
+    }
+   ]
   },
   {
    "id": "4613104",
@@ -1366,18 +1314,6 @@
    "height": "5' 11\"",
    "weight": "215 lbs",
    "age": 24,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4569682",
-   "name": "Audric Estime",
-   "pos": "RB",
-   "posGroup": "offense",
-   "jersey": "36",
-   "height": "5' 11\"",
-   "weight": "227 lbs",
-   "age": 23,
    "status": "Active",
    "injuries": []
   },
@@ -1401,7 +1337,19 @@
    "jersey": "55",
    "height": "6' 6\"",
    "weight": "315 lbs",
-   "age": 21,
+   "age": 22,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4427238",
+   "name": "Dillon Gabriel",
+   "pos": "QB",
+   "posGroup": "offense",
+   "jersey": "6",
+   "height": "5' 11\"",
+   "weight": "205 lbs",
+   "age": 25,
    "status": "Active",
    "injuries": []
   },
@@ -1415,12 +1363,19 @@
    "weight": "230 lbs",
    "age": 24,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T16:33Z"
-    }
-   ]
+   "injuries": []
+  },
+  {
+   "id": "4708486",
+   "name": "Jimmy Horn Jr.",
+   "pos": "WR",
+   "posGroup": "offense",
+   "jersey": "19",
+   "height": "5' 8\"",
+   "weight": "174 lbs",
+   "age": 24,
+   "status": "Active",
+   "injuries": []
   },
   {
    "id": "3131498",
@@ -1432,7 +1387,12 @@
    "weight": "320 lbs",
    "age": 30,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T01:30Z"
+    }
+   ]
   },
   {
    "id": "3115485",
@@ -1445,23 +1405,6 @@
    "age": 30,
    "status": "Active",
    "injuries": []
-  },
-  {
-   "id": "4038457",
-   "name": "Teven Jenkins",
-   "pos": "G",
-   "posGroup": "offense",
-   "jersey": "78",
-   "height": "6' 6\"",
-   "weight": "321 lbs",
-   "age": 28,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:35Z"
-    }
-   ]
   },
   {
    "id": "4241463",
@@ -1483,7 +1426,7 @@
    "jersey": "77",
    "height": "6' 3\"",
    "weight": "315 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Active",
    "injuries": []
   },
@@ -1507,24 +1450,24 @@
    "jersey": "10",
    "height": "6' 0\"",
    "weight": "221 lbs",
-   "age": 22,
+   "age": 23,
    "status": "Active",
    "injuries": [
     {
-     "status": "Out",
-     "date": "2026-10-18T15:41Z"
+     "status": "Questionable",
+     "date": "2026-12-23T22:12Z"
     }
    ]
   },
   {
-   "id": "4722893",
-   "name": "Jaleel McLaughlin",
-   "pos": "RB",
+   "id": "4876006",
+   "name": "Zaire Mitchell-Paden",
+   "pos": "TE",
    "posGroup": "offense",
-   "jersey": "38",
-   "height": "5' 7\"",
-   "weight": "187 lbs",
-   "age": 26,
+   "jersey": "80",
+   "height": "6' 5\"",
+   "weight": "257 lbs",
+   "age": 27,
    "status": "Active",
    "injuries": []
   },
@@ -1537,6 +1480,30 @@
    "height": "6' 3\"",
    "weight": "255 lbs",
    "age": 23,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "5081397",
+   "name": "Dylan Sampson",
+   "pos": "RB",
+   "posGroup": "offense",
+   "jersey": "22",
+   "height": "5' 8\"",
+   "weight": "200 lbs",
+   "age": 22,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4601080",
+   "name": "Raheim Sanders",
+   "pos": "RB",
+   "posGroup": "offense",
+   "jersey": "23",
+   "height": "6' 0\"",
+   "weight": "230 lbs",
+   "age": 24,
    "status": "Active",
    "injuries": []
   },
@@ -1561,18 +1528,6 @@
    "height": "5' 11\"",
    "weight": "200 lbs",
    "age": 27,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "3122840",
-   "name": "Deshaun Watson",
-   "pos": "QB",
-   "posGroup": "offense",
-   "jersey": "4",
-   "height": "6' 3\"",
-   "weight": "223 lbs",
-   "age": 31,
    "status": "Active",
    "injuries": []
   },
@@ -1646,7 +1601,12 @@
    "weight": "195 lbs",
    "age": 26,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-21T20:56Z"
+    }
+   ]
   },
   {
    "id": "3040471",
@@ -1670,12 +1630,7 @@
    "weight": "208 lbs",
    "age": 28,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Questionable",
-     "date": "2026-10-18T17:41Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4873232",
@@ -1687,12 +1642,7 @@
    "weight": "315 lbs",
    "age": 23,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T16:24Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4600415",
@@ -1706,8 +1656,8 @@
    "status": "Active",
    "injuries": [
     {
-     "status": "Out",
-     "date": "2026-10-18T15:35Z"
+     "status": "Questionable",
+     "date": "2026-12-22T12:23Z"
     }
    ]
   },
@@ -1719,7 +1669,7 @@
    "jersey": "26",
    "height": "5' 11\"",
    "weight": "195 lbs",
-   "age": 24,
+   "age": 25,
    "status": "Active",
    "injuries": []
   },
@@ -1755,14 +1705,9 @@
    "jersey": "20",
    "height": "5' 11\"",
    "weight": "197 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:35Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "5150249",
@@ -1774,12 +1719,7 @@
    "weight": "223 lbs",
    "age": 23,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Questionable",
-     "date": "2026-10-18T19:28Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4033855",
@@ -1789,7 +1729,7 @@
    "jersey": "92",
    "height": "6' 0\"",
    "weight": "272 lbs",
-   "age": 28,
+   "age": 29,
    "status": "Active",
    "injuries": []
   },
@@ -1849,7 +1789,7 @@
    "jersey": "35",
    "height": "5' 10\"",
    "weight": "185 lbs",
-   "age": 22,
+   "age": 23,
    "status": "Active",
    "injuries": []
   },
@@ -1862,18 +1802,6 @@
    "height": "6' 0\"",
    "weight": "225 lbs",
    "age": 27,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4876017",
-   "name": "Carson Schwesinger",
-   "pos": "LB",
-   "posGroup": "defense",
-   "jersey": "49",
-   "height": "6' 3\"",
-   "weight": "242 lbs",
-   "age": 23,
    "status": "Active",
    "injuries": []
   },
@@ -1897,7 +1825,7 @@
    "jersey": "8",
    "height": "6' 4\"",
    "weight": "260 lbs",
-   "age": 25,
+   "age": 26,
    "status": "Active",
    "injuries": []
   },
@@ -1914,18 +1842,6 @@
    "injuries": []
   },
   {
-   "id": "4034530",
-   "name": "Chris Williams",
-   "pos": "DT",
-   "posGroup": "defense",
-   "jersey": "61",
-   "height": "6' 2\"",
-   "weight": "298 lbs",
-   "age": 28,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "3110565",
    "name": "Quincy Williams",
    "pos": "LB",
@@ -1935,7 +1851,12 @@
    "weight": "230 lbs",
    "age": 30,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-21T19:45Z"
+    }
+   ]
   },
   {
    "id": "4567242",
@@ -1986,19 +1907,19 @@
    "injuries": []
   },
   {
-   "id": "4429392",
-   "name": "Elijah Chatman",
-   "pos": "DT",
+   "id": "2515270",
+   "name": "Michael Burton",
+   "pos": "FB",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "62",
+   "jersey": "34",
    "height": "6' 0\"",
-   "weight": "278 lbs",
-   "age": 25,
+   "weight": "247 lbs",
+   "age": 34,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-09-01T01:04Z"
+     "date": "2026-11-14T18:01Z"
     }
    ]
   },
@@ -2015,24 +1936,24 @@
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-17T03:55Z"
+     "date": "2026-10-28T00:26Z"
     }
    ]
   },
   {
-   "id": "4427238",
-   "name": "Dillon Gabriel",
-   "pos": "QB",
+   "id": "4038457",
+   "name": "Teven Jenkins",
+   "pos": "G",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "6",
-   "height": "5' 11\"",
-   "weight": "205 lbs",
-   "age": 25,
+   "jersey": "78",
+   "height": "6' 6\"",
+   "weight": "321 lbs",
+   "age": 28,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-10T00:37Z"
+     "date": "2026-10-24T18:50Z"
     }
    ]
   },
@@ -2061,7 +1982,7 @@
    "jersey": "6",
    "height": "6' 2\"",
    "weight": "221 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Day-To-Day",
    "injuries": [
     {
@@ -2088,36 +2009,19 @@
    ]
   },
   {
-   "id": "5081397",
-   "name": "Dylan Sampson",
-   "pos": "RB",
+   "id": "4876017",
+   "name": "Carson Schwesinger",
+   "pos": "LB",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "22",
-   "height": "5' 8\"",
-   "weight": "200 lbs",
-   "age": 22,
+   "jersey": "49",
+   "height": "6' 3\"",
+   "weight": "242 lbs",
+   "age": 23,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-16T18:20Z"
-    }
-   ]
-  },
-  {
-   "id": "4601080",
-   "name": "Raheim Sanders",
-   "pos": "RB",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "23",
-   "height": "6' 0\"",
-   "weight": "230 lbs",
-   "age": 24,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-10-13T21:00Z"
+     "date": "2026-12-08T19:54Z"
     }
    ]
   },
@@ -2135,6 +2039,23 @@
     {
      "status": "Injured Reserve",
      "date": "2026-09-01T01:08Z"
+    }
+   ]
+  },
+  {
+   "id": "3122840",
+   "name": "Deshaun Watson",
+   "pos": "QB",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "4",
+   "height": "6' 3\"",
+   "weight": "223 lbs",
+   "age": 31,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-12-06T15:21Z"
     }
    ]
   },
@@ -2160,7 +2081,7 @@
    "name": "Krys Barnes",
    "pos": "LB",
    "posGroup": "practiceSquad",
-   "jersey": null,
+   "jersey": "43",
    "height": "6' 2\"",
    "weight": "229 lbs",
    "age": 28,
@@ -2176,18 +2097,6 @@
    "height": "5' 9\"",
    "weight": "184 lbs",
    "age": 25,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4361112",
-   "name": "Devin Culp",
-   "pos": "TE",
-   "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "6' 4\"",
-   "weight": "237 lbs",
-   "age": 26,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2216,38 +2125,38 @@
    "injuries": []
   },
   {
-   "id": "4379401",
-   "name": "John FitzPatrick",
-   "pos": "TE",
-   "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "6' 7\"",
-   "weight": "262 lbs",
-   "age": 26,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4708486",
-   "name": "Jimmy Horn Jr.",
+   "id": "4695910",
+   "name": "Xavier Guillory",
    "pos": "WR",
    "posGroup": "practiceSquad",
    "jersey": null,
-   "height": "5' 8\"",
-   "weight": "174 lbs",
-   "age": 24,
+   "height": "6' 2\"",
+   "weight": "203 lbs",
+   "age": 25,
    "status": "Practice Squad",
    "injuries": []
   },
   {
-   "id": "4430218",
-   "name": "Vershon Lee",
-   "pos": "G",
+   "id": "4372071",
+   "name": "Hassan Haskins",
+   "pos": "RB",
    "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "6' 4\"",
-   "weight": "318 lbs",
-   "age": 24,
+   "jersey": "27",
+   "height": "6' 2\"",
+   "weight": "228 lbs",
+   "age": 27,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4367699",
+   "name": "Isaiah Johnson",
+   "pos": "CB",
+   "posGroup": "practiceSquad",
+   "jersey": "38",
+   "height": "6' 3\"",
+   "weight": "205 lbs",
+   "age": 26,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2259,31 +2168,43 @@
    "jersey": "72",
    "height": "6' 4\"",
    "weight": "335 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Practice Squad",
    "injuries": []
   },
   {
-   "id": "4427985",
-   "name": "Bub Means",
-   "pos": "WR",
+   "id": "4690083",
+   "name": "Wes Pahl",
+   "pos": "P",
+   "posGroup": "practiceSquad",
+   "jersey": "36",
+   "height": "6' 4\"",
+   "weight": "207 lbs",
+   "age": 24,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "3116724",
+   "name": "Germaine Pratt",
+   "pos": "LB",
    "posGroup": "practiceSquad",
    "jersey": null,
-   "height": "6' 2\"",
-   "weight": "215 lbs",
-   "age": 25,
+   "height": "6' 3\"",
+   "weight": "250 lbs",
+   "age": 30,
    "status": "Practice Squad",
    "injuries": []
   },
   {
-   "id": "4362452",
-   "name": "Jaret Patterson",
-   "pos": "RB",
+   "id": "5213029",
+   "name": "Jay'viar Suggs",
+   "pos": "DT",
    "posGroup": "practiceSquad",
-   "jersey": "41",
-   "height": "5' 8\"",
-   "weight": "195 lbs",
-   "age": 26,
+   "jersey": "62",
+   "height": "6' 3\"",
+   "weight": "299 lbs",
+   "age": 25,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2296,6 +2217,18 @@
    "height": "6' 4\"",
    "weight": "264 lbs",
    "age": 23,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4427080",
+   "name": "Xavier Truss",
+   "pos": "OT",
+   "posGroup": "practiceSquad",
+   "jersey": null,
+   "height": "6' 7\"",
+   "weight": "320 lbs",
+   "age": 25,
    "status": "Practice Squad",
    "injuries": []
   },

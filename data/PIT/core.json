@@ -1,8 +1,8 @@
 {
  "meta": {
   "source": "ESPN public API (site.api.espn.com) \u2014 teams, depthcharts, roster, injuries",
-  "fetched_at_ct": "Oct 19, 2026 12:31 AM CT",
-  "fetched_at_utc": "2026-10-19T05:31:47.369377+00:00",
+  "fetched_at_ct": "Dec 23, 2026 04:19 PM CT",
+  "fetched_at_utc": "2026-12-23T22:19:13.034480+00:00",
   "season": "2026"
  },
  "depth": [
@@ -22,11 +22,19 @@
        "injuries": []
       },
       {
-       "id": "4431533",
-       "name": "Gabriel Rubio",
+       "id": "5084849",
+       "name": "Kevin Jobity Jr.",
        "rank": null,
        "pos": "LDE",
-       "jersey": "96",
+       "jersey": "92",
+       "injuries": []
+      },
+      {
+       "id": "2974348",
+       "name": "Dean Lowry",
+       "rank": null,
+       "pos": "LDE",
+       "jersey": null,
        "injuries": []
       },
       {
@@ -38,7 +46,7 @@
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-10-05T21:23Z"
+         "date": "2026-12-01T17:40Z"
         }
        ]
       }
@@ -54,7 +62,12 @@
        "rank": null,
        "pos": "NT",
        "jersey": "95",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-23T21:01Z"
+        }
+       ]
       },
       {
        "id": "3047495",
@@ -62,7 +75,12 @@
        "rank": null,
        "pos": "NT",
        "jersey": "69",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-10-23T00:28Z"
+        }
+       ]
       }
      ]
     },
@@ -79,17 +97,20 @@
        "injuries": []
       },
       {
-       "id": "5084849",
-       "name": "Kevin Jobity Jr.",
+       "id": "4431533",
+       "name": "Gabriel Rubio",
        "rank": null,
        "pos": "RDE",
-       "jersey": "92",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:42Z"
-        }
-       ]
+       "jersey": "96",
+       "injuries": []
+      },
+      {
+       "id": "4240759",
+       "name": "Esezi Otomewo",
+       "rank": null,
+       "pos": "RDE",
+       "jersey": "93",
+       "injuries": []
       },
       {
        "id": "4569474",
@@ -119,12 +140,17 @@
        "injuries": []
       },
       {
-       "id": "4429164",
-       "name": "Nick Herbig",
+       "id": "4431590",
+       "name": "Jack Sawyer",
        "rank": null,
        "pos": "WLB",
-       "jersey": "51",
-       "injuries": []
+       "jersey": "33",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T12:23Z"
+        }
+       ]
       }
      ]
     },
@@ -169,6 +195,14 @@
        "pos": "RILB",
        "jersey": "44",
        "injuries": []
+      },
+      {
+       "id": "4428909",
+       "name": "Jacoby Windmon",
+       "rank": null,
+       "pos": "RILB",
+       "jersey": "53",
+       "injuries": []
       }
      ]
     },
@@ -185,11 +219,11 @@
        "injuries": []
       },
       {
-       "id": "4431590",
-       "name": "Jack Sawyer",
+       "id": "4429164",
+       "name": "Nick Herbig",
        "rank": null,
        "pos": "SLB",
-       "jersey": "33",
+       "jersey": "51",
        "injuries": []
       }
      ]
@@ -199,38 +233,20 @@
      "name": "LCB",
      "athletes": [
       {
+       "id": "4685327",
+       "name": "Daylen Everette",
+       "rank": null,
+       "pos": "LCB",
+       "jersey": "23",
+       "injuries": []
+      },
+      {
        "id": "4363034",
        "name": "Asante Samuel Jr.",
        "rank": null,
        "pos": "LCB",
        "jersey": "22",
        "injuries": []
-      },
-      {
-       "id": "3932886",
-       "name": "Sean Murphy-Bunting",
-       "rank": null,
-       "pos": "LCB",
-       "jersey": "27",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:42Z"
-        }
-       ]
-      },
-      {
-       "id": "4360935",
-       "name": "Terell Smith",
-       "rank": null,
-       "pos": "LCB",
-       "jersey": "39",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:42Z"
-        }
-       ]
       }
      ]
     },
@@ -255,7 +271,7 @@
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-10-17T01:42Z"
+         "date": "2026-12-03T19:46Z"
         }
        ]
       }
@@ -274,11 +290,11 @@
        "injuries": []
       },
       {
-       "id": "2969961",
-       "name": "Rayshawn Jenkins",
+       "id": "4426882",
+       "name": "Sebastian Castro",
        "rank": null,
        "pos": "FS",
-       "jersey": "20",
+       "jersey": "49",
        "injuries": []
       }
      ]
@@ -293,14 +309,6 @@
        "rank": null,
        "pos": "RCB",
        "jersey": "35",
-       "injuries": []
-      },
-      {
-       "id": "4685327",
-       "name": "Daylen Everette",
-       "rank": null,
-       "pos": "RCB",
-       "jersey": "23",
        "injuries": []
       },
       {
@@ -344,10 +352,18 @@
        "rank": null,
        "pos": "NB",
        "jersey": "26",
+       "injuries": []
+      },
+      {
+       "id": "3932886",
+       "name": "Sean Murphy-Bunting",
+       "rank": null,
+       "pos": "NB",
+       "jersey": "27",
        "injuries": [
         {
          "status": "Questionable",
-         "date": "2026-10-18T19:07Z"
+         "date": "2026-12-22T12:23Z"
         }
        ]
       },
@@ -360,7 +376,7 @@
        "injuries": [
         {
          "status": "Out",
-         "date": "2026-09-01T00:02Z"
+         "date": "2026-12-19T02:17Z"
         }
        ]
       }
@@ -381,7 +397,12 @@
        "rank": null,
        "pos": "PK",
        "jersey": "9",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T12:23Z"
+        }
+       ]
       }
      ]
     },
@@ -418,6 +439,14 @@
      "name": "PR",
      "athletes": [
       {
+       "id": "4694237",
+       "name": "Max Hurleman",
+       "rank": null,
+       "pos": "PR",
+       "jersey": "84",
+       "injuries": []
+      },
+      {
        "id": "5081338",
        "name": "Kaden Wetjen",
        "rank": null,
@@ -426,17 +455,12 @@
        "injuries": []
       },
       {
-       "id": "4431492",
-       "name": "Roman Wilson",
+       "id": "4685261",
+       "name": "Germie Bernard",
        "rank": null,
        "pos": "PR",
-       "jersey": "14",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-10-17T19:27Z"
-        }
-       ]
+       "jersey": "17",
+       "injuries": []
       },
       {
        "id": "4608004",
@@ -447,7 +471,7 @@
        "injuries": [
         {
          "status": "Out",
-         "date": "2026-09-01T00:02Z"
+         "date": "2026-12-19T02:17Z"
         }
        ]
       }
@@ -458,6 +482,14 @@
      "name": "KR",
      "athletes": [
       {
+       "id": "4694237",
+       "name": "Max Hurleman",
+       "rank": null,
+       "pos": "KR",
+       "jersey": "84",
+       "injuries": []
+      },
+      {
        "id": "5081338",
        "name": "Kaden Wetjen",
        "rank": null,
@@ -466,17 +498,41 @@
        "injuries": []
       },
       {
+       "id": "4428119",
+       "name": "Lew Nichols",
+       "rank": null,
+       "pos": "KR",
+       "jersey": "31",
+       "injuries": []
+      },
+      {
+       "id": "4685261",
+       "name": "Germie Bernard",
+       "rank": null,
+       "pos": "KR",
+       "jersey": "17",
+       "injuries": []
+      },
+      {
+       "id": "4037457",
+       "name": "Travis Homer",
+       "rank": null,
+       "pos": "KR",
+       "jersey": "21",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-16T20:10Z"
+        }
+       ]
+      },
+      {
        "id": "5081508",
        "name": "Eli Heidenreich",
        "rank": null,
        "pos": "KR",
        "jersey": "29",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:59Z"
-        }
-       ]
+       "injuries": []
       },
       {
        "id": "4608004",
@@ -487,7 +543,7 @@
        "injuries": [
         {
          "status": "Out",
-         "date": "2026-09-01T00:02Z"
+         "date": "2026-12-19T02:17Z"
         }
        ]
       }
@@ -525,23 +581,23 @@
        "injuries": []
       },
       {
-       "id": "5081338",
-       "name": "Kaden Wetjen",
+       "id": "4431492",
+       "name": "Roman Wilson",
        "rank": null,
        "pos": "WR1",
-       "jersey": "10",
+       "jersey": "14",
        "injuries": []
       },
       {
-       "id": "4035687",
-       "name": "Michael Pittman Jr.",
+       "id": "4035656",
+       "name": "Ben Skowronek",
        "rank": null,
        "pos": "WR1",
-       "jersey": "11",
+       "jersey": "15",
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-10-10T19:52Z"
+         "date": "2026-11-26T22:43Z"
         }
        ]
       }
@@ -560,23 +616,23 @@
        "injuries": []
       },
       {
-       "id": "4240577",
-       "name": "Brandon Smith",
+       "id": "4694237",
+       "name": "Max Hurleman",
        "rank": null,
        "pos": "WR2",
-       "jersey": "87",
+       "jersey": "84",
        "injuries": []
       },
       {
-       "id": "4431492",
-       "name": "Roman Wilson",
+       "id": "5192448",
+       "name": "Cole Burgess",
        "rank": null,
        "pos": "WR2",
-       "jersey": "14",
+       "jersey": "85",
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-10-17T19:27Z"
+         "date": "2026-08-19T12:07Z"
         }
        ]
       }
@@ -587,38 +643,20 @@
      "name": "WR3",
      "athletes": [
       {
-       "id": "4035656",
-       "name": "Ben Skowronek",
+       "id": "4035687",
+       "name": "Michael Pittman Jr.",
        "rank": null,
        "pos": "WR3",
-       "jersey": "15",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:42Z"
-        }
-       ]
-      },
-      {
-       "id": "4035198",
-       "name": "Brandon Johnson",
-       "rank": null,
-       "pos": "WR3",
-       "jersey": "89",
+       "jersey": "11",
        "injuries": []
       },
       {
-       "id": "5192448",
-       "name": "Cole Burgess",
+       "id": "5081338",
+       "name": "Kaden Wetjen",
        "rank": null,
        "pos": "WR3",
-       "jersey": "85",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-08-19T12:07Z"
-        }
-       ]
+       "jersey": "10",
+       "injuries": []
       }
      ]
     },
@@ -662,11 +700,19 @@
      "name": "LG",
      "athletes": [
       {
-       "id": "4368304",
-       "name": "Mason McCormick",
+       "id": "4372056",
+       "name": "Spencer Anderson",
        "rank": null,
        "pos": "LG",
-       "jersey": "66",
+       "jersey": "74",
+       "injuries": []
+      },
+      {
+       "id": "4431258",
+       "name": "Gennings Dunker",
+       "rank": null,
+       "pos": "LG",
+       "jersey": "73",
        "injuries": []
       },
       {
@@ -678,15 +724,15 @@
        "injuries": []
       },
       {
-       "id": "4431258",
-       "name": "Gennings Dunker",
+       "id": "4368304",
+       "name": "Mason McCormick",
        "rank": null,
        "pos": "LG",
-       "jersey": "73",
+       "jersey": "66",
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-09-26T21:23Z"
+         "date": "2026-12-17T01:45Z"
         }
        ]
       }
@@ -763,11 +809,19 @@
      "name": "QB",
      "athletes": [
       {
-       "id": "8439",
-       "name": "Aaron Rodgers",
+       "id": "4429955",
+       "name": "Will Howard",
        "rank": null,
        "pos": "QB",
-       "jersey": "8",
+       "jersey": "18",
+       "injuries": []
+      },
+      {
+       "id": "4714771",
+       "name": "Drew Allar",
+       "rank": null,
+       "pos": "QB",
+       "jersey": "16",
        "injuries": []
       },
       {
@@ -776,31 +830,10 @@
        "rank": null,
        "pos": "QB",
        "jersey": "2",
-       "injuries": []
-      },
-      {
-       "id": "4429955",
-       "name": "Will Howard",
-       "rank": null,
-       "pos": "QB",
-       "jersey": "18",
        "injuries": [
         {
          "status": "Out",
-         "date": "2026-10-18T15:52Z"
-        }
-       ]
-      },
-      {
-       "id": "4714771",
-       "name": "Drew Allar",
-       "rank": null,
-       "pos": "QB",
-       "jersey": "16",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:55Z"
+         "date": "2026-12-23T16:02Z"
         }
        ]
       }
@@ -811,19 +844,19 @@
      "name": "TE",
      "athletes": [
       {
-       "id": "4430802",
-       "name": "Darnell Washington",
-       "rank": null,
-       "pos": "TE",
-       "jersey": "80",
-       "injuries": []
-      },
-      {
        "id": "4361411",
        "name": "Pat Freiermuth",
        "rank": null,
        "pos": "TE",
        "jersey": "88",
+       "injuries": []
+      },
+      {
+       "id": "4430802",
+       "name": "Darnell Washington",
+       "rank": null,
+       "pos": "TE",
+       "jersey": "80",
        "injuries": []
       },
       {
@@ -857,11 +890,11 @@
        "injuries": []
       },
       {
-       "id": "4037457",
-       "name": "Travis Homer",
+       "id": "4428119",
+       "name": "Lew Nichols",
        "rank": null,
        "pos": "RB",
-       "jersey": "21",
+       "jersey": "31",
        "injuries": []
       },
       {
@@ -870,20 +903,20 @@
        "rank": null,
        "pos": "RB",
        "jersey": "29",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:59Z"
-        }
-       ]
+       "injuries": []
       },
       {
-       "id": "4428119",
-       "name": "Lew Nichols",
+       "id": "4037457",
+       "name": "Travis Homer",
        "rank": null,
        "pos": "RB",
-       "jersey": "31",
-       "injuries": []
+       "jersey": "21",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-16T20:10Z"
+        }
+       ]
       }
      ]
     },
@@ -906,363 +939,333 @@
  ],
  "injuries": [
   {
-   "id": "643239",
-   "name": "Pat Freiermuth",
-   "pos": "TE",
-   "status": "Active",
-   "date": "2026-10-19T03:26Z",
-   "shortComment": "Freiermuth caught two of three targets for 11 yards in Sunday's 26-19 overtime win over the Bucs.",
-   "longComment": "Freiermuth entered Week 6 questionable due to a calf injury, but he ended up running 41 routes on Aaron Rodgers' 56 dropbacks. The tight end just didn't do much in the box score and was targeted on just 6.1 percent of Rodgers' 49 pass attempts. Freiermuth has already scored four touchdowns this season but has just 180 receiving yards on 21 grabs across 29 targets through six games. He's a touchdown-or-bust fantasy option.",
-   "details": null
+   "id": "654883",
+   "name": "Keeanu Benton",
+   "pos": "DT",
+   "status": "Injured Reserve",
+   "date": "2026-12-23T21:01Z",
+   "shortComment": "The Steelers placed Benton (lower leg) on injured reserve Wednesday, Teresa Varley of the Steelers' official site reports.",
+   "longComment": "Though the specifics of the injury are unclear, Benton was seen in a walking boot after Sunday's Week 15 tie to the Ravens. The 25-year-old will have to miss the Steelers' next four games, meaning he won't be available until the divisional round, should they make it to the playoffs. Benton has 33 tackles (12 solo), including 0.5 sacks and five pass deflections in 14 games.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR",
+     "abbreviation": "IR"
+    },
+    "type": "Lower Leg",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Right",
+    "returnDate": "2027-01-23"
+   }
   },
   {
-   "id": "643223",
-   "name": "DK Metcalf",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-19T02:15Z",
-   "shortComment": "Metcalf caught 11 of 15 targets for 93 yards in Sunday's 26-19 overtime win over the Buccaneers.",
-   "longComment": "The targets and catches were season highs for Metcalf, while the veteran WR came up just short of his second 100-yard performance in the last three weeks. Metcalf will take a 30-318-1 line on 52 targets into a Week 7 clash with the Saints in Paris.",
-   "details": null
+   "id": "654829",
+   "name": "Mason Rudolph",
+   "pos": "QB",
+   "status": "Out",
+   "date": "2026-12-23T16:02Z",
+   "shortComment": "The Steelers are expecting Rudolph (hamstring) to miss the remainder of the regular season, Ian Rapoport of NFL Network reports.",
+   "longComment": "Rudolph was able to play every snap in this past Sunday's 13-13 tie with the Ravens, but he tweaked his right hamstring on a scramble late in the third quarter and appeared to have limited mobility for the rest of the game. He underwent follow-up tests Monday that revealed a Grade 3 strain, an injury that typically entails a multi-week recovery timeline. Pittsburgh may avoid placing Rudolph on injured reserve to keep him eligible for the first round of the postseason if he's able to make a full recovery from the hamstring injury by then, but he looks set to be inactive for the final three contests of the regular season. Second-year quarterback Will Howard will take over as Pittsburgh's starter Sunday versus the Panthers, with rookie Drew Allar moving into the No. 2 role.",
+   "details": {
+    "fantasyStatus": {
+     "description": "OUT",
+     "abbreviation": "OUT"
+    },
+    "type": "Hamstring",
+    "location": "Leg",
+    "detail": "Strain",
+    "side": "Right",
+    "returnDate": "2027-01-16"
+   }
   },
   {
-   "id": "643221",
-   "name": "Rico Dowdle",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-19T02:12Z",
-   "shortComment": "Dowdle carried the ball seven times for 40 yards and caught three of four targets for nine yards in Sunday's 26-19 overtime win over the Buccaneers.",
-   "longComment": "Seeing his first action since Week 2 after recovering from a toe issue, Dowdle took a back seat to Jaylen Warren in terms of touches (16 to 10) and scrimmage yards (78 to 49). The volume was still encouraging for Dowdle given how dominant Warren had been during his absence, but the split doesn't help the fantasy value of either RB. Dowdle may need to get into the end zone to make an impact in Week 7 against the Saints in Paris.",
-   "details": null
-  },
-  {
-   "id": "643219",
-   "name": "Jaylen Warren",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-19T02:07Z",
-   "shortComment": "Warren carried the ball 14 times for 50 yards and caught two of four targets for 28 yards in Sunday's 26-19 overtime win over the Buccaneers.",
-   "longComment": "While Warren still led the Steelers' backfield, his touch volume and production took a dip as Rico Dowdle returned from a three-game absence due to a toe injury, with Dowdle turning 10 touches into 49 scrimmage yards. As long as coach Mike McCarthy insists on using a timeshare between the two, Warren will be hard-pressed to repeat the outstanding numbers he compiled while Dowdle was on the shelf. Warren will try to make a bigger impact in Week 7 against the Saints in Paris.",
-   "details": null
-  },
-  {
-   "id": "643217",
-   "name": "Aaron Rodgers",
+   "id": "654828",
+   "name": "Will Howard",
    "pos": "QB",
    "status": "Active",
-   "date": "2026-10-19T01:57Z",
-   "shortComment": "Rodgers completed 33 of 49 passes for 253 yards and two touchdowns with one interception in Sunday's 26-19 overtime win over the Buccaneers.",
-   "longComment": "Down 16-3 to begin the fourth quarter, Rodgers began the comeback with a five-yard TD pass to Darnell Washington before leading the Steelers on three straight field-goal drives. The veteran QB then put together a 12-play, 70-yard drive to begin OT that was capped with a six-yard score to Germie Bernard. Rodgers has tossed multiple touchdowns in four straight games, posting an 11:4 TD:INT over that stretch and giving him plenty of momentum heading into a Week 7 trip to Paris to face the Saints.",
+   "date": "2026-12-23T15:56Z",
+   "shortComment": "The Steelers are expecting Howard to start at quarterback for their next three games in place of the injured Mason Rudolph (hamstring), Ian Rapoport of NFL Network reports.",
+   "longComment": "Rudolph emerged from Sunday's 13-13 tie with the Ravens with a hamstring injury that will keep him out multiple weeks, and while the Steelers are hopeful to get him back for a potential playoff run, they're not planing on having him available for the remainder of the regular season. The loss of Rudolph paves the way for Howard, a 2025 sixth-round pick out of Ohio State, to see his first NFL action. At this point, the 25-year-old Howard doesn't project as a viable fantasy option outside of superflex formats, but he could bring more upside to the table than Rudolph, who averaged 217 passing yards per game and accounted for just three touchdowns (two throwing, one rushing) during his four-game run as a starter. During the preseason, Howard completed 26 of 39 passes for 229 yards, two touchdowns and three interceptions while adding two yards on one carry across three appearances.",
    "details": null
   },
   {
-   "id": "643206",
-   "name": "Darnell Washington",
-   "pos": "TE",
-   "status": "Active",
-   "date": "2026-10-19T01:10Z",
-   "shortComment": "Washington caught four of six targets for 25 yards and a touchdown in Sunday's 26-19 overtime win over the Bucs.",
-   "longComment": "The Steelers entered the fourth quarter trailing 16-3, but Washington sparked the comeback with a five-yard touchdown to make it 16-10. It was the big tight end's second touchdown of the season, and he's now recorded 15 grabs for 156 yards and the two scores on 22 targets through six games. He's on pace for a career year in the receiving department and is a preferred target of Aaron Rodgers near the goal line due to his sheer size advantage.",
-   "details": null
-  },
-  {
-   "id": "643182",
-   "name": "Germie Bernard",
+   "id": "654807",
+   "name": "Max Hurleman",
    "pos": "WR",
    "status": "Active",
-   "date": "2026-10-19T00:30Z",
-   "shortComment": "Bernard caught 11 of 12 targets for 87 yards and a touchdown in Sunday's 26-19 overtime win over the Bucs.",
-   "longComment": "With Michael Pittman (foot) and Roman Wilson (finger) out for the Steelers, Bernard was the clear WR2 behind DK Metcalf and actually ran a team-high 54 routes on Aaron Rodgers' 56 dropbacks. Metcalf edged Bernard out in targets 15 to 12, while both players caught 11 passes. Pittman and Wilson are both required to miss at least two and three more games, respectively, so Bernard is locked into an every-down role for the immediate future. Rodgers has sung the rookie wideout's praises early this season, and it's reasonable to expect Bernard to remain a key part of the passing offense moving forward. He should be rostered in all fantasy formats.",
+   "date": "2026-12-23T02:25Z",
+   "shortComment": "Hurleman caught one pass for 11 yards on two targets in Sunday's 13-13 tie with the Ravens.",
+   "longComment": "Hurleman logged just seven of 81 offensive snaps as the Steelers' WR5 behind DK Metcalf, Germie Bernard, Roman Wilson and Michael Pittman. Since catching six passes for 61 yards and a touchdown on seven targets in his regular-season NFL debut in Week 11 against the Eagles, Hurleman has three catches for 67 yards on five targets across his last four games.",
    "details": null
   },
   {
-   "id": "643112",
-   "name": "Brandin Echols",
-   "pos": "CB",
+   "id": "654805",
+   "name": "Roman Wilson",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-23T02:22Z",
+   "shortComment": "Wilson failed to catch either of his two targets in Sunday's 13-13 tie with the Ravens.",
+   "longComment": "The wide receiver played 29 of 81 offensive snaps, which was third-most at the position and six more than Michael Pittman, whose role has cratered after he opened the season as a starter. Despite playing 29 snaps, Wilson was unable to do anything in the box score, and things are unlikely to get better with Will Howard taking over under center at quarterback for the Steelers. Since the team cut Aaron Rodgers, Wilson has just three catches for 88 yards on five targets across four contests.",
+   "details": null
+  },
+  {
+   "id": "-2102354",
+   "name": "Jack Sawyer",
+   "pos": "LB",
    "status": "Questionable",
-   "date": "2026-10-18T19:07Z",
-   "shortComment": "Echols (hamstring) won't return to Sunday's game against Tampa Bay, Mike DeFabo of The Athletic reports.",
-   "longComment": "Echols was injured on a Buccaneers punt in the first half. He limped off the field and was eventually ruled out coming out of halftime due to a hamstring injury. With Echols done for the remainder of Week 6, rookie Daylen Everette will need to step up.",
+   "date": "2026-12-22T12:23Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
    "details": {
     "fantasyStatus": {
      "description": "QUESTIONABLE",
      "abbreviation": "QUESTIONABLE"
     },
-    "type": "Hamstring",
+    "type": "Knee",
     "location": "Leg",
     "detail": "Not Specified",
     "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "returnDate": "2026-12-27"
    }
   },
   {
-   "id": "643028",
-   "name": "Jalen Ramsey",
-   "pos": "CB",
-   "status": "Active",
-   "date": "2026-10-18T16:04Z",
-   "shortComment": "Ramsey (wrist) is active for Sunday's game against the Buccaneers.",
-   "longComment": "Ramsey played through his wrist injury during the Steelers' Week 5 win over the Colts. The slot cornerback will once again play through the issue, remaining a tough veteran presence for the team's secondary.",
-   "details": null
-  },
-  {
-   "id": "643026",
-   "name": "Jamel Dean",
-   "pos": "CB",
-   "status": "Active",
-   "date": "2026-10-18T16:02Z",
-   "shortComment": "Dean (ankle) is active for Sunday's game against the Buccaneers.",
-   "longComment": "Dean was a limited participant throughout Week 6 prep. The cornerback is all set to suit up in Sunday's contest, likely playing through the remains of his ankle injury.",
-   "details": null
-  },
-  {
-   "id": "643024",
-   "name": "Eli Heidenreich",
-   "pos": "RB",
-   "status": "Out",
-   "date": "2026-10-18T15:59Z",
-   "shortComment": "Heidenreich (coach's decision) is inactive for Sunday's game against the Buccaneers.",
-   "longComment": "The seventh-round rookie continues to be inactive behind Jaylen Warren, Rico Dowdle, Travis Homer and Lew Nichols. It remains unclear what Heidenreich's role is and whether he will remain on the roster throughout the 2026 season.",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "643020",
-   "name": "Drew Allar",
-   "pos": "QB",
-   "status": "Out",
-   "date": "2026-10-18T15:55Z",
-   "shortComment": "Allar (coach's decision) is inactive for Sunday's game against the Buccaneers.",
-   "longComment": "With Aaron Rodgers and Mason Rudolph as the active quarterbacks and Will Howard inactive as the emergency third option, there is no current place for the third-round rookie in the quarterback room. Allar will likely remain inactive unless one of the other three quarterbacks gets injured.",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "643016",
-   "name": "Will Howard",
-   "pos": "QB",
-   "status": "Out",
-   "date": "2026-10-18T15:52Z",
-   "shortComment": "Howard (coach's decision) is inactive for Sunday's game against the Buccaneers, though he is listed as the team's emergency quarterback.",
-   "longComment": "Howard remains in the emergency role, destined only to enter the game if starter Aaron Rodgers and backup Mason Rudolph both must exit the contest.",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045533",
-   "name": "Ben Skowronek",
-   "pos": "WR",
-   "status": "Out",
-   "date": "2026-10-18T15:42Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Calf",
-    "location": "Leg",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045534",
-   "name": "Terell Smith",
-   "pos": "CB",
-   "status": "Out",
-   "date": "2026-10-18T15:42Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045530",
+   "id": "-2102342",
    "name": "Sean Murphy-Bunting",
    "pos": "CB",
-   "status": "Out",
-   "date": "2026-10-18T15:42Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
+   "status": "Questionable",
+   "date": "2026-12-22T12:23Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
    "details": {
     "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
     },
-    "type": "Coach's Decision",
-    "location": "Other",
+    "type": "Quadriceps",
+    "location": "Leg",
     "detail": "Not Specified",
     "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "returnDate": "2026-12-27"
    }
   },
   {
-   "id": "-2045527",
-   "name": "Kevin Jobity Jr.",
-   "pos": "DT",
-   "status": "Out",
-   "date": "2026-10-18T15:42Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
+   "id": "-2102304",
+   "name": "Chris Boswell",
+   "pos": "PK",
+   "status": "Questionable",
+   "date": "2026-12-22T12:23Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
    "details": {
     "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
     },
-    "type": "Coach's Decision",
-    "location": "Other",
+    "type": "Back",
+    "location": "Torso",
     "detail": "Not Specified",
     "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "returnDate": "2026-12-27"
    }
   },
   {
-   "id": "-2045516",
-   "name": "Keeanu Benton",
+   "id": "654604",
+   "name": "Darnell Washington",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-22T02:21Z",
+   "shortComment": "Washington caught one of two targets for 10 yards during Sunday's 13-13 tie versus the Ravens.",
+   "longComment": "Washington drew exactly two targets for the third straight contest in Week 15, and he caught exactly one pass for the fifth time in his last eight games. He figures to continue to spend the majority of his time on offense blocking in a Week 16 tilt versus the Panthers.",
+   "details": null
+  },
+  {
+   "id": "654532",
+   "name": "Drew Allar",
+   "pos": "QB",
+   "status": "Active",
+   "date": "2026-12-22T00:03Z",
+   "shortComment": "With Mason Rudolph expected to miss the rest of the regular season due to a Grade 3 hamstring tear, Allar is poised to be the Steelers' backup quarterback behind Will Howard for Week 16 against the Panthers on Sunday, Tom Pelissero of Netflix reports.",
+   "longComment": "The Steelers elected to carry four quarterbacks on the 53-man roster for most of the season, but the team parted ways with Aaron Rodgers in late November and will be without Rudolph for at least three games. Pittsburgh will hand the keys to the offense to Howard for Week 16, which means Allar will be suited up and active for the first time this season.",
+   "details": null
+  },
+  {
+   "id": "-2101882",
+   "name": "Esezi Otomewo",
    "pos": "DT",
    "status": "Active",
-   "date": "2026-10-18T15:42Z",
+   "date": "2026-12-21T17:41Z",
    "shortComment": "",
    "longComment": "",
    "details": null
   },
   {
-   "id": "642956",
-   "name": "Brandon Smith",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-18T02:41Z",
-   "shortComment": "The Steelers elevated Smith from the practice squad Saturday ahead of Sunday's game against the Bucs.",
-   "longComment": "With Michael Pittman (foot), Roman Wilson (finger) and Ben Skowronek (calf) all injured and out for Week 6, Smith will bring up the rear of the Steelers' wideout depth chart behind DK Metcalf and rookie Germie Bernard.",
-   "details": null
-  },
-  {
-   "id": "642937",
-   "name": "Brandon Johnson",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-18T01:50Z",
-   "shortComment": "The Steelers have elevated Johnson from the practice squad ahead of Sunday's game against the Bucs.",
-   "longComment": "Johnson hasn't appeared in a regular-season NFL game since 2024, when he caught one pass for nine yards across three appearances with Pittsburgh. With Michael Pittman (foot) and Roman Wilson (finger) placed on injured reserve and Ben Skowronek (calf) ruled out, Johnson figures to be active against Tampa Bay.",
-   "details": null
-  },
-  {
-   "id": "642936",
-   "name": "Lew Nichols",
+   "id": "-2101884",
+   "name": "Eli Heidenreich",
    "pos": "RB",
    "status": "Active",
-   "date": "2026-10-18T01:48Z",
-   "shortComment": "The Steelers signed Nichols off their practice squad Saturday.",
-   "longComment": "After multiple standard elevations already this season, Nichols now has a spot on the 53-man roster in a five-man backfield for the Steelers. Nichols has carried the ball two times for six yards on 11 offensive snaps across three appearances this season.",
+   "date": "2026-12-21T17:41Z",
+   "shortComment": "",
+   "longComment": "",
    "details": null
   },
   {
-   "id": "642908",
-   "name": "Roman Wilson",
+   "id": "-2101885",
+   "name": "Kaden Wetjen",
    "pos": "WR",
-   "status": "Injured Reserve",
-   "date": "2026-10-17T19:27Z",
-   "shortComment": "Wilson (finger) was placed on injured reserve Saturday, Ray Fittipaldo of the Pittsburgh Post-Gazette reports.",
-   "longComment": "Wilson already had been ruled out for Sunday's game against Tampa Bay, but the move to IR means that the third-year pro will be required to miss at least four games. Since the Steelers are on a bye for Week 9, the earliest that Wilson can return is Week 11 against the Eagles on Sunday, Nov. 22. He joins Michael Pittman (foot) on injured reserve, which leaves rookie second-rounder Germie Bernard as the Steelers' WR2 behind DK Metcalf for the next few weeks.",
+   "status": "Active",
+   "date": "2026-12-21T17:41Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "654468",
+   "name": "Michael Pittman Jr.",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T04:51Z",
+   "shortComment": "Pittman caught one of three targets for minus-one yard during Sunday's 13-13 tie with the Ravens.",
+   "longComment": "Pittman was held to one catch for the third time in four contests since returning from injured reserve in Week 12 against the Broncos. The wide receiver will likely continue to have little to no fantasy value in Week 16 versus the Panthers.",
+   "details": null
+  },
+  {
+   "id": "654442",
+   "name": "Pat Freiermuth",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-21T03:25Z",
+   "shortComment": "Freiermuth caught all five of his targets for 42 yards and rushed three times for two yards during Sunday's 13-13 tie against the Ravens.",
+   "longComment": "Freiermuth has now reeled in at least four passes in each of the team's last three contests, compiling 13 catches for 122 yards and a touchdown over that stretch. Although the Steelers offense as a whole has struggled since Mason Rudolph took over as the starting quarterback in Week 12, Freiermuth has been a more consistent fantasy option with Rudolph at the helm. The tight end will have another positive matchup in Week 16 against the Panthers.",
+   "details": null
+  },
+  {
+   "id": "654439",
+   "name": "Germie Bernard",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T03:11Z",
+   "shortComment": "Bernard caught six of nine targets for 46 yards during Sunday's 13-13 tie against the Ravens.",
+   "longComment": "Bernard finished tied for the team lead in catches with fellow wideout DK Metcalf, and Bernard's nine targets were more than he had in the last three games combined (eight). The rookie has now caught 49 of 72 targets for 461 yards and a touchdown over 14 contests this season, and he'll remain an unappealing fantasy option in Week 16 against the Panthers.",
+   "details": null
+  },
+  {
+   "id": "654394",
+   "name": "DK Metcalf",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T01:25Z",
+   "shortComment": "Metcalf caught six of seven targets for 67 yards in Sunday's 13-13 tie against the Ravens.",
+   "longComment": "Metcalf paced the Steelers in receiving yards, but neither team recorded a touchdown through the air in a defensive battle that included 18 punts before mercifully concluding without a victor. Sunday marked only the second time Metcalf reached six catches in a game this season, and he has recorded at least 59 receiving yards in three consecutive games after reaching that mark only twice in Aaron Rodgers' 10 starts under center. Metcalf has cemented his spot as the top target for Mason Rudolph heading into a Week 16 home game against the Panthers.",
+   "details": null
+  },
+  {
+   "id": "654375",
+   "name": "Jaylen Warren",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-21T00:20Z",
+   "shortComment": "Warren rushed 13 times for 19 yards while catching both of his targets for 10 yards in Sunday's 13-13 tie against the Ravens.",
+   "longComment": "Warren had just six first-half rushing yards on four carries. He was busier in the second half and finished with the team lead in rushing attempts, but Warren remained bottled up while posting inferior efficiency compared to Rico Dowdle, who turned 12 carries and four targets into 58 yards. Warren should continue to platoon with Dowdle in Pittsburgh's Week 16 home game against the Panthers.",
+   "details": null
+  },
+  {
+   "id": "654374",
+   "name": "Rico Dowdle",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-21T00:19Z",
+   "shortComment": "Dowdle rushed 12 times for 38 yards while catching three of four targets for 20 yards in Sunday's 13-13 tie against the Ravens.",
+   "longComment": "Dowdle led the Steelers in rushing yards, doubling Jaylen Warren's total on one fewer carry than Warren. Mason Rudolph ran in Pittsburgh's lone touchdown in the low-scoring tie. Dowdle topped 50 scrimmage yards for the fourth time in 11 appearances but remains stuck on one touchdown while operating in a timeshare with Warren, who has demonstrated greater upside. Up next for Dowdle is a Week 16 home game against the Panthers, with whom he spent the 2025 campaign.",
+   "details": null
+  },
+  {
+   "id": "654000",
+   "name": "Donte Kent",
+   "pos": "CB",
+   "status": "Out",
+   "date": "2026-12-19T02:17Z",
+   "shortComment": "Kent (knee) has been ruled out for Sunday's game against the Ravens, Brooke Pryor of ESPN.com reports.",
+   "longComment": "Kent was a full participant in all three practices during Week 15 prep, but he's not quite ready to be activated from injured reserve. He is in the final stages of his recovery from a torn ACL that he suffered in December of 2025. Kent's next chance to play is Week 16 against the Panthers on Sunday, Dec. 27.",
    "details": {
     "fantasyStatus": {
-     "description": "IR",
-     "abbreviation": "IR"
+     "description": "PUP-R",
+     "abbreviation": "PUP-R"
     },
-    "type": "Finger",
-    "location": "Arm",
-    "detail": "Not Specified",
-    "side": "Left",
-    "returnDate": "2026-11-22"
+    "type": "Knee - ACL",
+    "location": "Leg",
+    "detail": "Surgery",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
    }
   },
   {
-   "id": "642814",
-   "name": "DeShon Elliott",
-   "pos": "S",
+   "id": "-2099600",
+   "name": "Zach Frazier",
+   "pos": "C",
+   "status": "Active",
+   "date": "2026-12-18T20:08Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "653745",
+   "name": "Brandin Echols",
+   "pos": "CB",
+   "status": "Active",
+   "date": "2026-12-17T21:01Z",
+   "shortComment": "Echols (quadriceps) was a full participant in Thursday's practice, Brooke Pryor of ESPN.com reports.",
+   "longComment": "The cornerback missed the previous two games and was limited in Wednesday's practice, but he's all set to return Sunday against the Ravens. Echols has logged six tackles (four solo) across nine appearances as a deep reserve and special-teamer this season.",
+   "details": null
+  },
+  {
+   "id": "-2098613",
+   "name": "Cole Holcomb",
+   "pos": "LB",
+   "status": "Active",
+   "date": "2026-12-17T21:00Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "653662",
+   "name": "Mason McCormick",
+   "pos": "G",
    "status": "Injured Reserve",
-   "date": "2026-10-17T01:42Z",
-   "shortComment": "Elliott (knee) has been ruled out ahead of Sunday's game against the Buccaneers, Adam Caplan of SiriusXM NFL Radio reports.",
-   "longComment": "Elliott's 21-day return window was opened Oct. 8. The safety did not play in the Steelers' Week 5 game against the Colts and has now been ruled out ahead of Week 6. Elliott was a limited participant in all three practices during Week 6 prep but is still not quite ready to return to the field.",
+   "date": "2026-12-17T01:45Z",
+   "shortComment": "McCormick (ankle) has been ruled out for Sunday's game against the Ravens, Ray Fittipaldo of the Pittsburgh Post-Gazette reports.",
+   "longComment": "Head coach Mike McCarthy reiterated Wednesday that McCormick is ahead of schedule in his recovery from an ankle injury that led to his placement on injured reserve in mid-November. The timeline to return is not clear, but there's a chance that the third-year offensive lineman will be back on the field before the end of the regular season.",
    "details": {
     "fantasyStatus": {
      "description": "IR-R",
      "abbreviation": "IR-R"
     },
-    "type": "Knee",
+    "type": "Ankle",
     "location": "Leg",
-    "detail": "Not Specified",
+    "detail": "Dislocated",
     "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "returnDate": "2026-12-27"
    }
   },
   {
-   "id": "642172",
-   "name": "Chris Boswell",
-   "pos": "PK",
-   "status": "Active",
-   "date": "2026-10-12T15:36Z",
-   "shortComment": "Boswell made both of his field-goal attempts and went 4-for-4 on extra-point tries during the Steelers' 34-22 win over the Colts on Sunday.",
-   "longComment": "Boswell's 48-yard field goal late in the second quarter gave the Steelers a 17-13 halftime lead, and the veteran kicker finished Sunday's scoring with a 54-yard field goal late in the fourth. The Steelers' offense under QB Aaron Rodgers has looked significantly better over the past three weeks, which will help with Boswell's scoring floor. He's 9-for-12 on field-goal attempts and 10-for-10 on extra-point tries through five games heading into a Week 6 road tilt against the Buccaneers on Oct. 18.",
-   "details": null
-  },
-  {
-   "id": "641760",
-   "name": "Michael Pittman Jr.",
-   "pos": "WR",
+   "id": "653539",
+   "name": "Travis Homer",
+   "pos": "RB",
    "status": "Injured Reserve",
-   "date": "2026-10-10T19:52Z",
-   "shortComment": "The Steelers placed Pittman (foot) on injured reserve Saturday.",
-   "longComment": "With the expected move now official, Pittman will be required to miss at least the next four games, making Week 10 against the Bengals on Sunday, Nov. 15 the earliest that the veteran wide receiver can return. Roman Wilson and Germie Bernard are both in line for more offensive snaps for as long as Pittman is sidelined.",
+   "date": "2026-12-16T20:10Z",
+   "shortComment": "Homer (ankle) was placed on injured reserve Wednesday.",
+   "longComment": "Homer's ankle injury suffered in the Monday Night Football loss to the Jaguars will end his regular season. The veteran had been a strong special teams contributor for the Steelers this season with 173 special teams snaps in 12 games.",
    "details": {
     "fantasyStatus": {
      "description": "IR",
      "abbreviation": "IR"
     },
-    "type": "Foot",
+    "type": "Ankle",
     "location": "Leg",
-    "detail": "Plantar Fasciitis",
-    "side": "Left",
-    "returnDate": "2026-11-15"
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2027-01-16"
    }
   }
  ],
@@ -1277,12 +1280,7 @@
    "weight": "228 lbs",
    "age": 22,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:55Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4372056",
@@ -1304,7 +1302,7 @@
    "jersey": "17",
    "height": "6' 1\"",
    "weight": "206 lbs",
-   "age": 22,
+   "age": 23,
    "status": "Active",
    "injuries": []
   },
@@ -1329,6 +1327,18 @@
    "height": "5' 11\"",
    "weight": "215 lbs",
    "age": 28,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4431258",
+   "name": "Gennings Dunker",
+   "pos": "G",
+   "posGroup": "offense",
+   "jersey": "73",
+   "height": "6' 5\"",
+   "weight": "319 lbs",
+   "age": 23,
    "status": "Active",
    "injuries": []
   },
@@ -1364,7 +1374,7 @@
    "jersey": "88",
    "height": "6' 5\"",
    "weight": "258 lbs",
-   "age": 27,
+   "age": 28,
    "status": "Active",
    "injuries": []
   },
@@ -1378,12 +1388,7 @@
    "weight": "198 lbs",
    "age": 23,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:59Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4241087",
@@ -1398,18 +1403,6 @@
    "injuries": []
   },
   {
-   "id": "4037457",
-   "name": "Travis Homer",
-   "pos": "RB",
-   "posGroup": "offense",
-   "jersey": "21",
-   "height": "5' 10\"",
-   "weight": "202 lbs",
-   "age": 28,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "4429955",
    "name": "Will Howard",
    "pos": "QB",
@@ -1419,12 +1412,19 @@
    "weight": "236 lbs",
    "age": 25,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:52Z"
-    }
-   ]
+   "injuries": []
+  },
+  {
+   "id": "4694237",
+   "name": "Max Hurleman",
+   "pos": "WR",
+   "posGroup": "offense",
+   "jersey": "84",
+   "height": "5' 11\"",
+   "weight": "200 lbs",
+   "age": 25,
+   "status": "Active",
+   "injuries": []
   },
   {
    "id": "5150136",
@@ -1434,19 +1434,7 @@
    "jersey": "71",
    "height": "6' 6\"",
    "weight": "321 lbs",
-   "age": 22,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4035198",
-   "name": "Brandon Johnson",
-   "pos": "WR",
-   "posGroup": "offense",
-   "jersey": "89",
-   "height": "6' 2\"",
-   "weight": "208 lbs",
-   "age": 28,
+   "age": 23,
    "status": "Active",
    "injuries": []
   },
@@ -1463,18 +1451,6 @@
    "injuries": []
   },
   {
-   "id": "4368304",
-   "name": "Mason McCormick",
-   "pos": "G",
-   "posGroup": "offense",
-   "jersey": "66",
-   "height": "6' 5\"",
-   "weight": "315 lbs",
-   "age": 26,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "4047650",
    "name": "DK Metcalf",
    "pos": "WR",
@@ -1482,7 +1458,19 @@
    "jersey": "4",
    "height": "6' 4\"",
    "weight": "229 lbs",
-   "age": 28,
+   "age": 29,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4426368",
+   "name": "Doug Nester",
+   "pos": "G",
+   "posGroup": "offense",
+   "jersey": "72",
+   "height": "6' 6\"",
+   "weight": "306 lbs",
+   "age": 26,
    "status": "Active",
    "injuries": []
   },
@@ -1511,14 +1499,14 @@
    "injuries": []
   },
   {
-   "id": "8439",
-   "name": "Aaron Rodgers",
-   "pos": "QB",
+   "id": "4035687",
+   "name": "Michael Pittman Jr.",
+   "pos": "WR",
    "posGroup": "offense",
-   "jersey": "8",
-   "height": "6' 2\"",
+   "jersey": "11",
+   "height": "6' 4\"",
    "weight": "223 lbs",
-   "age": 42,
+   "age": 29,
    "status": "Active",
    "injuries": []
   },
@@ -1532,36 +1520,12 @@
    "weight": "235 lbs",
    "age": 31,
    "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4035656",
-   "name": "Ben Skowronek",
-   "pos": "WR",
-   "posGroup": "offense",
-   "jersey": "15",
-   "height": "6' 3\"",
-   "weight": "224 lbs",
-   "age": 29,
-   "status": "Active",
    "injuries": [
     {
      "status": "Out",
-     "date": "2026-10-18T15:42Z"
+     "date": "2026-12-23T16:02Z"
     }
    ]
-  },
-  {
-   "id": "4240577",
-   "name": "Brandon Smith",
-   "pos": "WR",
-   "posGroup": "offense",
-   "jersey": "87",
-   "height": "6' 2\"",
-   "weight": "220 lbs",
-   "age": 27,
-   "status": "Active",
-   "injuries": []
   },
   {
    "id": "2975674",
@@ -1583,7 +1547,7 @@
    "jersey": "30",
    "height": "5' 8\"",
    "weight": "215 lbs",
-   "age": 27,
+   "age": 28,
    "status": "Active",
    "injuries": []
   },
@@ -1612,6 +1576,18 @@
    "injuries": []
   },
   {
+   "id": "4431492",
+   "name": "Roman Wilson",
+   "pos": "WR",
+   "posGroup": "offense",
+   "jersey": "14",
+   "height": "5' 10\"",
+   "weight": "186 lbs",
+   "age": 25,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "4426694",
    "name": "Keeanu Benton",
    "pos": "DT",
@@ -1621,7 +1597,12 @@
    "weight": "309 lbs",
    "age": 25,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-12-23T21:01Z"
+    }
+   ]
   },
   {
    "id": "4430947",
@@ -1660,6 +1641,18 @@
    "injuries": []
   },
   {
+   "id": "4426882",
+   "name": "Sebastian Castro",
+   "pos": "S",
+   "posGroup": "defense",
+   "jersey": "49",
+   "height": "5' 11\"",
+   "weight": "203 lbs",
+   "age": 26,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "3873935",
    "name": "Jamel Dean",
    "pos": "CB",
@@ -1681,12 +1674,7 @@
    "weight": "179 lbs",
    "age": 29,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Questionable",
-     "date": "2026-10-18T19:07Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4685327",
@@ -1708,7 +1696,7 @@
    "jersey": "51",
    "height": "6' 2\"",
    "weight": "240 lbs",
-   "age": 24,
+   "age": 25,
    "status": "Active",
    "injuries": []
   },
@@ -1749,18 +1737,6 @@
    "injuries": []
   },
   {
-   "id": "2969961",
-   "name": "Rayshawn Jenkins",
-   "pos": "S",
-   "posGroup": "defense",
-   "jersey": "20",
-   "height": "6' 1\"",
-   "weight": "220 lbs",
-   "age": 32,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "5084849",
    "name": "Kevin Jobity Jr.",
    "pos": "DT",
@@ -1769,23 +1745,6 @@
    "height": "6' 4\"",
    "weight": "300 lbs",
    "age": 23,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:42Z"
-    }
-   ]
-  },
-  {
-   "id": "3047495",
-   "name": "Sebastian Joseph-Day",
-   "pos": "DT",
-   "posGroup": "defense",
-   "jersey": "69",
-   "height": "6' 4\"",
-   "weight": "310 lbs",
-   "age": 31,
    "status": "Active",
    "injuries": []
   },
@@ -1801,10 +1760,22 @@
    "status": "Active",
    "injuries": [
     {
-     "status": "Out",
-     "date": "2026-10-18T15:42Z"
+     "status": "Questionable",
+     "date": "2026-12-22T12:23Z"
     }
    ]
+  },
+  {
+   "id": "4240759",
+   "name": "Esezi Otomewo",
+   "pos": "DT",
+   "posGroup": "defense",
+   "jersey": "93",
+   "height": "6' 5\"",
+   "weight": "282 lbs",
+   "age": 27,
+   "status": "Active",
+   "injuries": []
   },
   {
    "id": "4242207",
@@ -1826,7 +1797,7 @@
    "jersey": "5",
    "height": "6' 1\"",
    "weight": "211 lbs",
-   "age": 31,
+   "age": 32,
    "status": "Active",
    "injuries": []
   },
@@ -1864,7 +1835,12 @@
    "weight": "260 lbs",
    "age": 24,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T12:23Z"
+    }
+   ]
   },
   {
    "id": "4692628",
@@ -1874,26 +1850,9 @@
    "jersey": "40",
    "height": "6' 0\"",
    "weight": "190 lbs",
-   "age": 24,
+   "age": 25,
    "status": "Active",
    "injuries": []
-  },
-  {
-   "id": "4360935",
-   "name": "Terell Smith",
-   "pos": "CB",
-   "posGroup": "defense",
-   "jersey": "39",
-   "height": "6' 0\"",
-   "weight": "204 lbs",
-   "age": 27,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:42Z"
-    }
-   ]
   },
   {
    "id": "4820584",
@@ -1932,6 +1891,18 @@
    "injuries": []
   },
   {
+   "id": "4428909",
+   "name": "Jacoby Windmon",
+   "pos": "LB",
+   "posGroup": "defense",
+   "jersey": "53",
+   "height": "6' 2\"",
+   "weight": "250 lbs",
+   "age": 25,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "17372",
    "name": "Chris Boswell",
    "pos": "PK",
@@ -1941,7 +1912,12 @@
    "weight": "185 lbs",
    "age": 35,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T12:23Z"
+    }
+   ]
   },
   {
    "id": "3051397",
@@ -2002,23 +1978,6 @@
    ]
   },
   {
-   "id": "4431258",
-   "name": "Gennings Dunker",
-   "pos": "G",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "73",
-   "height": "6' 5\"",
-   "weight": "319 lbs",
-   "age": 23,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-09-26T21:23Z"
-    }
-   ]
-  },
-  {
    "id": "3929846",
    "name": "DeShon Elliott",
    "pos": "S",
@@ -2031,7 +1990,7 @@
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-17T01:42Z"
+     "date": "2026-12-03T19:46Z"
     }
    ]
   },
@@ -2065,24 +2024,41 @@
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-05T21:23Z"
+     "date": "2026-12-01T17:40Z"
     }
    ]
   },
   {
-   "id": "4694237",
-   "name": "Max Hurleman",
+   "id": "4037457",
+   "name": "Travis Homer",
    "pos": "RB",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "84",
-   "height": "5' 11\"",
-   "weight": "200 lbs",
-   "age": 24,
+   "jersey": "21",
+   "height": "5' 10\"",
+   "weight": "202 lbs",
+   "age": 28,
    "status": "Day-To-Day",
    "injuries": [
     {
-     "status": "Out",
-     "date": "2026-09-19T19:22Z"
+     "status": "Injured Reserve",
+     "date": "2026-12-16T20:10Z"
+    }
+   ]
+  },
+  {
+   "id": "3047495",
+   "name": "Sebastian Joseph-Day",
+   "pos": "DT",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "69",
+   "height": "6' 4\"",
+   "weight": "310 lbs",
+   "age": 31,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-10-23T00:28Z"
     }
    ]
   },
@@ -2099,7 +2075,7 @@
    "injuries": [
     {
      "status": "Out",
-     "date": "2026-09-01T00:02Z"
+     "date": "2026-12-19T02:17Z"
     }
    ]
   },
@@ -2121,38 +2097,50 @@
    ]
   },
   {
-   "id": "4035687",
-   "name": "Michael Pittman Jr.",
+   "id": "4368304",
+   "name": "Mason McCormick",
+   "pos": "G",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "66",
+   "height": "6' 5\"",
+   "weight": "315 lbs",
+   "age": 26,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-12-17T01:45Z"
+    }
+   ]
+  },
+  {
+   "id": "4035656",
+   "name": "Ben Skowronek",
    "pos": "WR",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "11",
-   "height": "6' 4\"",
-   "weight": "223 lbs",
+   "jersey": "15",
+   "height": "6' 3\"",
+   "weight": "224 lbs",
    "age": 29,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-10T19:52Z"
+     "date": "2026-11-26T22:43Z"
     }
    ]
   },
   {
-   "id": "4431492",
-   "name": "Roman Wilson",
-   "pos": "WR",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "14",
+   "id": "3123052",
+   "name": "Michael Badgley",
+   "pos": "PK",
+   "posGroup": "practiceSquad",
+   "jersey": "32",
    "height": "5' 10\"",
-   "weight": "186 lbs",
-   "age": 25,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-10-17T19:27Z"
-    }
-   ]
+   "weight": "183 lbs",
+   "age": 31,
+   "status": "Practice Squad",
+   "injuries": []
   },
   {
    "id": "4573443",
@@ -2162,19 +2150,43 @@
    "jersey": "65",
    "height": "6' 2\"",
    "weight": "305 lbs",
-   "age": 24,
+   "age": 25,
    "status": "Practice Squad",
    "injuries": []
   },
   {
-   "id": "4426882",
-   "name": "Sebastian Castro",
+   "id": "4427190",
+   "name": "AJ Finley",
    "pos": "S",
    "posGroup": "practiceSquad",
-   "jersey": "49",
-   "height": "5' 11\"",
-   "weight": "203 lbs",
+   "jersey": null,
+   "height": "6' 2\"",
+   "weight": "202 lbs",
+   "age": 25,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4689674",
+   "name": "Art Green",
+   "pos": "CB",
+   "posGroup": "practiceSquad",
+   "jersey": null,
+   "height": "6' 2\"",
+   "weight": "200 lbs",
    "age": 26,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4677281",
+   "name": "Kyonte Hamilton",
+   "pos": "DT",
+   "posGroup": "practiceSquad",
+   "jersey": null,
+   "height": "6' 4\"",
+   "weight": "304 lbs",
+   "age": 24,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2198,7 +2210,19 @@
    "jersey": null,
    "height": "6' 3\"",
    "weight": "200 lbs",
-   "age": 27,
+   "age": 28,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4035198",
+   "name": "Brandon Johnson",
+   "pos": "WR",
+   "posGroup": "practiceSquad",
+   "jersey": "89",
+   "height": "6' 2\"",
+   "weight": "208 lbs",
+   "age": 28,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2211,54 +2235,6 @@
    "height": "6' 5\"",
    "weight": "340 lbs",
    "age": 26,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4248899",
-   "name": "Marte Mapu",
-   "pos": "LB",
-   "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "6' 3\"",
-   "weight": "230 lbs",
-   "age": 26,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4566198",
-   "name": "Lake McRee",
-   "pos": "TE",
-   "posGroup": "practiceSquad",
-   "jersey": "81",
-   "height": "6' 4\"",
-   "weight": "243 lbs",
-   "age": 24,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4426368",
-   "name": "Doug Nester",
-   "pos": "G",
-   "posGroup": "practiceSquad",
-   "jersey": "72",
-   "height": "6' 6\"",
-   "weight": "306 lbs",
-   "age": 26,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4240759",
-   "name": "Esezi Otomewo",
-   "pos": "DT",
-   "posGroup": "practiceSquad",
-   "jersey": "93",
-   "height": "6' 5\"",
-   "weight": "282 lbs",
-   "age": 27,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2287,6 +2263,30 @@
    "injuries": []
   },
   {
+   "id": "4240577",
+   "name": "Brandon Smith",
+   "pos": "WR",
+   "posGroup": "practiceSquad",
+   "jersey": "87",
+   "height": "6' 2\"",
+   "weight": "220 lbs",
+   "age": 28,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4249836",
+   "name": "Pierre Strong Jr.",
+   "pos": "RB",
+   "posGroup": "practiceSquad",
+   "jersey": null,
+   "height": "5' 11\"",
+   "weight": "205 lbs",
+   "age": 28,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
    "id": "4917486",
    "name": "Car'lin Vigers",
    "pos": "CB",
@@ -2307,18 +2307,6 @@
    "height": "6' 6\"",
    "weight": "265 lbs",
    "age": 29,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4428909",
-   "name": "Jacoby Windmon",
-   "pos": "LB",
-   "posGroup": "practiceSquad",
-   "jersey": "53",
-   "height": "6' 2\"",
-   "weight": "250 lbs",
-   "age": 25,
    "status": "Practice Squad",
    "injuries": []
   }

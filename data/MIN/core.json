@@ -1,8 +1,8 @@
 {
  "meta": {
   "source": "ESPN public API (site.api.espn.com) \u2014 teams, depthcharts, roster, injuries",
-  "fetched_at_ct": "Oct 19, 2026 12:31 AM CT",
-  "fetched_at_utc": "2026-10-19T05:31:47.369377+00:00",
+  "fetched_at_ct": "Dec 23, 2026 04:19 PM CT",
+  "fetched_at_utc": "2026-12-23T22:19:13.034480+00:00",
   "season": "2026"
  },
  "depth": [
@@ -80,19 +80,24 @@
      "name": "WLB",
      "athletes": [
       {
-       "id": "3133487",
-       "name": "Andrew Van Ginkel",
-       "rank": null,
-       "pos": "WLB",
-       "jersey": "43",
-       "injuries": []
-      },
-      {
        "id": "16772",
        "name": "Kyle Van Noy",
        "rank": null,
        "pos": "WLB",
        "jersey": "17",
+       "injuries": [
+        {
+         "status": "Doubtful",
+         "date": "2026-12-22T00:55Z"
+        }
+       ]
+      },
+      {
+       "id": "4877652",
+       "name": "Jake Golday",
+       "rank": null,
+       "pos": "WLB",
+       "jersey": "41",
        "injuries": []
       },
       {
@@ -101,7 +106,25 @@
        "rank": null,
        "pos": "WLB",
        "jersey": "98",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-11-19T01:59Z"
+        }
+       ]
+      },
+      {
+       "id": "3133487",
+       "name": "Andrew Van Ginkel",
+       "rank": null,
+       "pos": "WLB",
+       "jersey": "43",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-15T22:47Z"
+        }
+       ]
       }
      ]
     },
@@ -118,11 +141,11 @@
        "injuries": []
       },
       {
-       "id": "4877652",
-       "name": "Jake Golday",
+       "id": "4430280",
+       "name": "Ivan Pace Jr.",
        "rank": null,
        "pos": "LILB",
-       "jersey": "41",
+       "jersey": "0",
        "injuries": []
       }
      ]
@@ -140,11 +163,11 @@
        "injuries": []
       },
       {
-       "id": "4430280",
-       "name": "Ivan Pace Jr.",
+       "id": "4258198",
+       "name": "Josh Ross",
        "rank": null,
        "pos": "RILB",
-       "jersey": "0",
+       "jersey": "56",
        "injuries": []
       },
       {
@@ -180,7 +203,12 @@
        "rank": null,
        "pos": "SLB",
        "jersey": "32",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T22:06Z"
+        }
+       ]
       },
       {
        "id": "4608794",
@@ -215,12 +243,7 @@
        "rank": null,
        "pos": "LCB",
        "jersey": "20",
-       "injuries": [
-        {
-         "status": "Questionable",
-         "date": "2026-10-13T17:10Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -267,19 +290,19 @@
        "injuries": []
       },
       {
-       "id": "4242436",
-       "name": "Theo Jackson",
-       "rank": null,
-       "pos": "FS",
-       "jersey": "26",
-       "injuries": []
-      },
-      {
        "id": "5082397",
        "name": "Jacob Thomas",
        "rank": null,
        "pos": "FS",
        "jersey": "29",
+       "injuries": []
+      },
+      {
+       "id": "4242436",
+       "name": "Theo Jackson",
+       "rank": null,
+       "pos": "FS",
+       "jersey": "26",
        "injuries": []
       }
      ]
@@ -294,7 +317,12 @@
        "rank": null,
        "pos": "RCB",
        "jersey": "23",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T00:34Z"
+        }
+       ]
       },
       {
        "id": "4695609",
@@ -386,6 +414,22 @@
        "pos": "PR",
        "jersey": "13",
        "injuries": []
+      },
+      {
+       "id": "4241983",
+       "name": "Cody White",
+       "rank": null,
+       "pos": "PR",
+       "jersey": "14",
+       "injuries": []
+      },
+      {
+       "id": "4360637",
+       "name": "Jeshaun Jones",
+       "rank": null,
+       "pos": "PR",
+       "jersey": "82",
+       "injuries": []
       }
      ]
     },
@@ -402,12 +446,41 @@
        "injuries": []
       },
       {
+       "id": "4565185",
+       "name": "Tai Felton",
+       "rank": null,
+       "pos": "KR",
+       "jersey": "13",
+       "injuries": []
+      },
+      {
+       "id": "4241983",
+       "name": "Cody White",
+       "rank": null,
+       "pos": "KR",
+       "jersey": "14",
+       "injuries": []
+      },
+      {
+       "id": "4240631",
+       "name": "DeeJay Dallas",
+       "rank": null,
+       "pos": "KR",
+       "jersey": "31",
+       "injuries": []
+      },
+      {
        "id": "4832846",
        "name": "Demond Claiborne",
        "rank": null,
        "pos": "KR",
        "jersey": "21",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-11-10T00:10Z"
+        }
+       ]
       }
      ]
     },
@@ -443,11 +516,11 @@
        "injuries": []
       },
       {
-       "id": "4565185",
-       "name": "Tai Felton",
+       "id": "4241983",
+       "name": "Cody White",
        "rank": null,
        "pos": "WR1",
-       "jersey": "13",
+       "jersey": "14",
        "injuries": []
       }
      ]
@@ -462,19 +535,14 @@
        "rank": null,
        "pos": "WR2",
        "jersey": "3",
-       "injuries": [
-        {
-         "status": "Questionable",
-         "date": "2026-10-13T17:10Z"
-        }
-       ]
+       "injuries": []
       },
       {
-       "id": "4430656",
-       "name": "Myles Price",
+       "id": "4565185",
+       "name": "Tai Felton",
        "rank": null,
        "pos": "WR2",
-       "jersey": "4",
+       "jersey": "13",
        "injuries": []
       }
      ]
@@ -484,11 +552,19 @@
      "name": "WR3",
      "athletes": [
       {
-       "id": "3886598",
-       "name": "Jauan Jennings",
+       "id": "4430656",
+       "name": "Myles Price",
        "rank": null,
        "pos": "WR3",
-       "jersey": "14",
+       "jersey": "4",
+       "injuries": []
+      },
+      {
+       "id": "4360637",
+       "name": "Jeshaun Jones",
+       "rank": null,
+       "pos": "WR3",
+       "jersey": "82",
        "injuries": []
       }
      ]
@@ -503,12 +579,7 @@
        "rank": null,
        "pos": "LT",
        "jersey": "71",
-       "injuries": [
-        {
-         "status": "Questionable",
-         "date": "2026-10-13T17:10Z"
-        }
-       ]
+       "injuries": []
       },
       {
        "id": "4239140",
@@ -530,6 +601,14 @@
        "rank": null,
        "pos": "LG",
        "jersey": "60",
+       "injuries": []
+      },
+      {
+       "id": "4592836",
+       "name": "Caleb Tiernan",
+       "rank": null,
+       "pos": "LG",
+       "jersey": "78",
        "injuries": []
       },
       {
@@ -603,11 +682,11 @@
        "injuries": []
       },
       {
-       "id": "4427140",
-       "name": "Trevor Keegan",
+       "id": "4592836",
+       "name": "Caleb Tiernan",
        "rank": null,
        "pos": "RG",
-       "jersey": "69",
+       "jersey": "78",
        "injuries": []
       }
      ]
@@ -639,6 +718,14 @@
      "name": "QB",
      "athletes": [
       {
+       "id": "14880",
+       "name": "Kirk Cousins",
+       "rank": null,
+       "pos": "QB",
+       "jersey": "8",
+       "injuries": []
+      },
+      {
        "id": "3917315",
        "name": "Kyler Murray",
        "rank": null,
@@ -652,7 +739,12 @@
        "rank": null,
        "pos": "QB",
        "jersey": "11",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T23:43Z"
+        }
+       ]
       },
       {
        "id": "4573398",
@@ -677,17 +769,9 @@
        "injuries": [
         {
          "status": "Questionable",
-         "date": "2026-10-11T17:42Z"
+         "date": "2026-12-22T21:57Z"
         }
        ]
-      },
-      {
-       "id": "4708049",
-       "name": "Gavin Bartholomew",
-       "rank": null,
-       "pos": "TE",
-       "jersey": "86",
-       "injuries": []
       },
       {
        "id": "4433959",
@@ -698,6 +782,27 @@
        "injuries": []
       },
       {
+       "id": "4361112",
+       "name": "Devin Culp",
+       "rank": null,
+       "pos": "TE",
+       "jersey": "48",
+       "injuries": []
+      },
+      {
+       "id": "4708049",
+       "name": "Gavin Bartholomew",
+       "rank": null,
+       "pos": "TE",
+       "jersey": "86",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-15T22:51Z"
+        }
+       ]
+      },
+      {
        "id": "3921690",
        "name": "Josh Oliver",
        "rank": null,
@@ -706,7 +811,7 @@
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-09-30T00:26Z"
+         "date": "2026-12-23T21:15Z"
         }
        ]
       }
@@ -717,12 +822,25 @@
      "name": "RB",
      "athletes": [
       {
+       "id": "4360569",
+       "name": "Jordan Mason",
+       "rank": null,
+       "pos": "RB",
+       "jersey": "27",
+       "injuries": []
+      },
+      {
        "id": "3042519",
        "name": "Aaron Jones Sr.",
        "rank": null,
        "pos": "RB",
        "jersey": "33",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T22:01Z"
+        }
+       ]
       },
       {
        "id": "4240631",
@@ -738,18 +856,10 @@
        "rank": null,
        "pos": "RB",
        "jersey": "21",
-       "injuries": []
-      },
-      {
-       "id": "4360569",
-       "name": "Jordan Mason",
-       "rank": null,
-       "pos": "RB",
-       "jersey": "27",
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-10-15T16:29Z"
+         "date": "2026-11-10T00:10Z"
         }
        ]
       }
@@ -774,324 +884,334 @@
  ],
  "injuries": [
   {
-   "id": "642561",
-   "name": "Jordan Mason",
-   "pos": "RB",
-   "status": "Injured Reserve",
-   "date": "2026-10-15T16:29Z",
-   "shortComment": "The Vikings are hopeful that Mason (thumb) will be ready to return from injured reserve for their Week 7 game versus the Colts, Jeremy Fowler of ESPN.com reports.",
-   "longComment": "Mason has already missed the required four games after landing on injured reserve following the Vikings' season-opening win over the Packers, and he'll get additional time to recover from thumb surgery while the team is on bye Week 6. Assuming that Mason's thumb has healed as expected following the five-week absence, he'll likely be designated for return from IR and resume practicing coming out of the bye. Aaron Jones has shouldered the load out of the Minnesota backfield over the past four games, but Mason should reclaim the bulk of the snaps on early downs once he's reinstated from IR.",
-   "details": {
-    "fantasyStatus": {
-     "description": "IR",
-     "abbreviation": "IR"
-    },
-    "type": "Thumb",
-    "location": "Arm",
-    "detail": "Surgery",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2039330",
-   "name": "Christian Darrisaw",
-   "pos": "OT",
-   "status": "Questionable",
-   "date": "2026-10-13T17:10Z",
-   "shortComment": "questionable",
-   "longComment": "questionable",
-   "details": {
-    "fantasyStatus": {
-     "description": "QUESTIONABLE",
-     "abbreviation": "QUESTIONABLE"
-    },
-    "type": "Concussion",
-    "location": "Head",
-    "detail": "Concussion",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2039333",
-   "name": "Charles Demmings",
-   "pos": "CB",
-   "status": "Questionable",
-   "date": "2026-10-13T17:10Z",
-   "shortComment": "questionable",
-   "longComment": "questionable",
-   "details": {
-    "fantasyStatus": {
-     "description": "QUESTIONABLE",
-     "abbreviation": "QUESTIONABLE"
-    },
-    "type": "Hamstring",
-    "location": "Leg",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2039314",
-   "name": "Jordan Addison",
-   "pos": "WR",
-   "status": "Questionable",
-   "date": "2026-10-13T17:10Z",
-   "shortComment": "questionable",
-   "longComment": "questionable",
-   "details": {
-    "fantasyStatus": {
-     "description": "QUESTIONABLE",
-     "abbreviation": "QUESTIONABLE"
-    },
-    "type": "Hamstring",
-    "location": "Leg",
-    "detail": "Soreness",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "642260",
-   "name": "Jauan Jennings",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-13T00:43Z",
-   "shortComment": "Jennings did not reel in his only target during Sunday's 23-13 win at New Orleans.",
-   "longComment": "Jennings again got the second most snaps at wide receiver for the Vikings (47) in Week 5 with Jordan Addison (hamstring) out, but it only translated to one target on the afternoon. Jennings has failed to draw more than two targets in any game so far this season, and his role could be further diminished after Minnesota's bye in Week 6 if Addison is able to return to action.",
-   "details": null
-  },
-  {
-   "id": "-2038301",
-   "name": "Elijah Williams",
-   "pos": "DE",
-   "status": "Active",
-   "date": "2026-10-12T19:22Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "-2038296",
-   "name": "Jakobe Thomas",
-   "pos": "S",
-   "status": "Active",
-   "date": "2026-10-12T19:22Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "-2038297",
-   "name": "Max Brosmer",
-   "pos": "QB",
-   "status": "Active",
-   "date": "2026-10-12T19:22Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "642168",
-   "name": "Will Reichard",
-   "pos": "PK",
-   "status": "Active",
-   "date": "2026-10-12T15:13Z",
-   "shortComment": "Reichard made all three of his field-goal attempts and both extra-point tries during the Vikings' 23-13 win over the Saints on Sunday.",
-   "longComment": "Reichard got the Vikings on the board early in the first quarter on a 40-yard field goal before connecting on kicks from 54 and 55 yards in the second and fourth quarter, respectively. Reichard has made at least three field goals in each of his last four games and is 15-for-15 on field-goal tries through five games, which is second-best in the NFL behind Spencer Shrader (16-for-16). Reichard is also one of five kickers who have made at least five field goals from 50-plus yards. The Vikings will be on a bye for Week 6 before welcoming in the Colts for Week 7 on Sunday, Oct. 25.",
-   "details": null
-  },
-  {
-   "id": "642013",
-   "name": "Kyler Murray",
-   "pos": "QB",
-   "status": "Active",
-   "date": "2026-10-11T21:32Z",
-   "shortComment": "Murray completed 24 of 30 passes for 229 yards with a touchdown and no interceptions while adding 10 rushes for 51 yards in the Vikings' 23-13 win over the Saints on Sunday. He also recovered a fumble.",
-   "longComment": "Murray completed a season-high 80.0 percent of his passes while patiently carving up the Saints defense Sunday, and the returning Justin Jefferson unsurprisingly accounted for a significant chunk of the quarterback's production through the air with a 6-79-1 line on seven targets. Murray's yardage total was his second-highest of the season as well, trailing only the 247 he generated against the Dolphins in Week 4. The 2019 first overall pick may be starting to hit his stride in head coach Kevin O'Connell's offense, and he'll look to further master the scheme during a Week 6 bye before returning to action in a Week 7 home matchup against the Colts on Sunday, Oct. 25.",
-   "details": null
-  },
-  {
-   "id": "642011",
-   "name": "Aaron Jones Sr.",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-11T21:26Z",
-   "shortComment": "Jones rushed 25 times for 113 yards and a touchdown and brought in all three targets for four yards in the Vikings' 23-13 win over the Saints on Sunday.",
-   "longComment": "Jones continued handling the workhorse role in Minnesota's backfield, and he finished Sunday's contest with a new season high in carries despite exiting the game for a spell due to a leg issue. Jones added his second rushing touchdown of the season on an eight-yard run early in the fourth quarter, while the 100-yard effort was his second of the campaign. Sunday marked Jones' backfield mate Jordan Mason's fourth absence while on injured reserve due to a thumb injury, and it remains to be seen if the latter will be ready to suit up and put a dent in Jones' opportunities during a Week 7 home matchup against the Colts on Sunday, Oct. 25, following a Week 6 bye.",
-   "details": null
-  },
-  {
-   "id": "641996",
-   "name": "Justin Jefferson",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-11T20:27Z",
-   "shortComment": "Jefferson (ankle) brought in six of seven targets for 79 yards and a touchdown and rushed once for minus-11 yards in the Vikings' 23-13 win over the Saints on Sunday. He also committed a fumble that remained with Minnesota.",
-   "longComment": "Making his return from a one-game absence due to an ankle injury, Jefferson capitalized on an opportunity to perform in front of his home-state crowd. The perennial Pro Bowler was expected to be busy due to Jordan Addison's (hamstring) inactive status, and Jefferson ultimately led the Vikings across the board in receptions, receiving yards and targets. The veteran receiver added his first touchdown since Week 1 when he recorded an impressive 15-yard scoring grab in the back corner of the end zone to cap off the first possession of the second half, and Jefferson will next set his sights on a vulnerable Colts defense in a Week 7 home matchup on Sunday, Oct. 25 following a Week 6 bye.",
-   "details": null
-  },
-  {
-   "id": "641923",
-   "name": "T.J. Hockenson",
-   "pos": "TE",
-   "status": "Questionable",
-   "date": "2026-10-11T17:42Z",
-   "shortComment": "The Vikings downgraded Hockenson to out for Sunday's game against the Saints due to a concussion.",
-   "longComment": "After recording a seven-yard reception on the Vikings' opening possession, Hockenson immediately headed to the locker room to get checked for a head injury. With Minnesota confirming that he has sustained a concussion, Hockenson will be shut down for the rest of the afternoon and will now be subject to the NFL's five-step protocol. Minnesota is on bye in Week 6, so Hockenson's next chance to play will come against the Colts on Oct. 25.",
-   "details": {
-    "fantasyStatus": {
-     "description": "QUESTIONABLE",
-     "abbreviation": "QUESTIONABLE"
-    },
-    "type": "Concussion",
-    "location": "Head",
-    "detail": "Concussion",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "641913",
-   "name": "Michael Jurgens",
-   "pos": "C",
-   "status": "Active",
-   "date": "2026-10-11T16:56Z",
-   "shortComment": "Jurgens (elbow) is active for Sunday's game against the Saints, Craig Peters of the Vikings' official site reports.",
-   "longComment": "Jurgens was activated from IR on Saturday. The offensive lineman has recovered from his elbow injury and is all set to suit up for Sunday's game.",
-   "details": null
-  },
-  {
-   "id": "641912",
-   "name": "Brian O'Neill",
-   "pos": "OT",
-   "status": "Active",
-   "date": "2026-10-11T16:54Z",
-   "shortComment": "O'Neill (knee) is active for Sunday's game against the Saints, Craig Peters of the Vikings' official site reports.",
-   "longComment": "O'Neill was limited in practice all week with a knee injury but has recovered enough to suit up for Sunday's contest.",
-   "details": null
-  },
-  {
-   "id": "641891",
-   "name": "Ben Yurosek",
-   "pos": "TE",
-   "status": "Active",
-   "date": "2026-10-11T16:20Z",
-   "shortComment": "Yurosek (ankle) is listed as active for Sunday's game against the Saints, Craig Peters of the Vikings' official site reports.",
-   "longComment": "Yurosek was activated from the Vikings' injured reserve Saturday, just in time for Week 5. The 24-year-old has yet to play in the 2026 season. He is expected to add depth behind T.J. Hockenson and Gavin Bartholomew versus the Saints.",
-   "details": null
-  },
-  {
-   "id": "641484",
-   "name": "Brett Thorson",
-   "pos": "P",
-   "status": "Active",
-   "date": "2026-10-09T01:10Z",
-   "shortComment": "Thorson (hamstring) was a full participant in practice Wednesday and Thursday.",
-   "longComment": "Thorson missed Sunday's Week 4 win over Miami due to his hamstring injury. However, with a pair of full practices to begin Week 5 prep, he's probably good to go for Week 5 versus New Orleans. Thorson should thus reclaim his role as the Vikings' punter.",
-   "details": null
-  },
-  {
-   "id": "641124",
-   "name": "Blake Cashman",
-   "pos": "LB",
-   "status": "Active",
-   "date": "2026-10-07T01:04Z",
-   "shortComment": "Cashman recorded eight tackles (three solo) and a fumble recovery during Sunday's 15-10 win versus the Dolphins.",
-   "longComment": "In a game where Miami's offense simply couldn't stay on the field, Cashman only played 38 defensive snaps. Nevertheless, he managed to rack up seven-plus tackles for his 15th straight contest going back to last season. He's a solid IDP consideration in most formats going into a Week 5 tilt at New Orleans.",
-   "details": null
-  },
-  {
-   "id": "641113",
-   "name": "Donovan Jackson",
-   "pos": "G",
-   "status": "Injured Reserve",
-   "date": "2026-10-07T00:34Z",
-   "shortComment": "Jackson (knee) was placed on injured reserve by the Vikings on Tuesday.",
-   "longComment": "Jackson suffered a torn meniscus during Sunday's 15-10 win over Miami, and he was already set to miss the rest of the regular season, so Tuesday's move to the IR comes as no surprise. Joe Huber is the top candidate to take over as Minnesota's starting left guard in Jackson's absence.",
-   "details": {
-    "fantasyStatus": {
-     "description": "IR",
-     "abbreviation": "IR"
-    },
-    "type": "Knee - Meniscus",
-    "location": "Leg",
-    "detail": "Surgery",
-    "side": "Not Specified",
-    "returnDate": "2027-01-17"
-   }
-  },
-  {
-   "id": "641034",
-   "name": "Demond Claiborne",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-06T03:41Z",
-   "shortComment": "Claiborne carried the ball three times for 12 yards during Minnesota's win over the Dolphins on Sunday.",
-   "longComment": "Claiborne continued to serve a limited role behind Aaron Jones even with Jordan Mason (thumb) on injured reserve. Claiborne will look to be more involved offensively during next week's matchup versus the Saints.",
-   "details": null
-  },
-  {
-   "id": "639955",
-   "name": "Joshua Metellus",
-   "pos": "S",
-   "status": "Active",
-   "date": "2026-09-30T04:44Z",
-   "shortComment": "Metellus recorded nine tackles (four solo), including 0.5 sacks, and a defensed pass Sunday against Tampa Bay in a 23-16 victory.",
-   "longComment": "Metellus logged the second-most tackles on Minnesota behind Eric Wilson (11). One of his stops was an assisted sack of Baker Mayfield on the first play of the fourth quarter. Metellus has played every defensive snap for the Vikings so far this season and has racked up 20 tackles and two pass defenses through three contests.",
-   "details": null
-  },
-  {
-   "id": "639951",
-   "name": "Isaiah Rodgers",
-   "pos": "CB",
-   "status": "Active",
-   "date": "2026-09-30T04:28Z",
-   "shortComment": "Rodgers logged six tackles (two solo) and an interception in Sunday's 23-16 victory over Tampa Bay.",
-   "longComment": "Minnesota led by seven points late in the fourth quarter when Rodgers picked off rookie Jalon Daniels on a last-second heave that drifted just short of the end zone. It was Rodgers' first interception of the season and the fifth of his six-year career. The veteran cornerback emerged as a key starter for Minnesota last season and has played nearly every defensive snap for the team so far in 2026.",
-   "details": null
-  },
-  {
-   "id": "639949",
-   "name": "Eric Wilson",
-   "pos": "LB",
-   "status": "Active",
-   "date": "2026-09-30T04:04Z",
-   "shortComment": "Wilson finished Sunday's 23-16 victory over Tampa Bay with 10 tackles, including 1.5 sacks, and one defensed pass.",
-   "longComment": "Wilson not only led Minnesota with 10 stops, he was also responsible for 1.5 of the team's six total sacks. The veteran linebacker recorded a career-high 6.5 sacks across 17 regular-season games with the Vikings last year, as he's benefitted statistically from being in defensive coordinator Brian Flores' blitz-happy system. Wilson also surpassed 100 tackles for the second time in his career last year and is on pace to do so again in 2026 with 20 stops through three contests.",
-   "details": null
-  },
-  {
-   "id": "639872",
+   "id": "654886",
    "name": "Josh Oliver",
    "pos": "TE",
    "status": "Injured Reserve",
-   "date": "2026-09-30T00:26Z",
-   "shortComment": "The Vikings placed Oliver (biceps) on injured reserve Tuesday, Craig Peters of the team's official site reports.",
-   "longComment": "Oliver's move to IR was expected after the tight end was diagnosed with a torn bicep Monday. The tight end will likely miss most, if not all, of the 2026 season as he recovers from surgery. T.J. Hockenson and Gavin Bartholomew are now the only tight ends on the Vikings' roster, meaning practice-squad elevations ahead of Week 4 will likely include at least one more option at the position. The Vikings signed linebacker Kyle Van Noy to the 53-man roster in a corresponding move.",
+   "date": "2026-12-23T21:15Z",
+   "shortComment": "The Vikings designated Oliver (biceps) to return from injured reserve Wednesday, Ben Goessling of The Minnesota Star Tribune reports.",
+   "longComment": "Oliver hasn't played since tearing his bicep in Week 3 versus the Buccaneers. The 29-year-old's expected return will allow for more depth at the tight end position and likely help broaden the offensive play calls. Oliver has 21 days to be activated off injured reserve and return for a playoff push.",
    "details": {
     "fantasyStatus": {
-     "description": "IR",
-     "abbreviation": "IR"
+     "description": "IR-R",
+     "abbreviation": "IR-R"
     },
     "type": "Biceps",
     "location": "Arm",
     "detail": "Surgery",
     "side": "Not Specified",
-    "returnDate": "2027-01-17"
+    "returnDate": "2026-12-26"
    }
   },
   {
-   "id": "639870",
+   "id": "654820",
+   "name": "Ben Yurosek",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-23T02:58Z",
+   "shortComment": "Yurosek hauled in his only target for 20 yards during Minnesota's loss to the Lions on Sunday.",
+   "longComment": "Yurosek has now amassed 58 receiving yards across his last two outings after catching just four passes for 53 yards across his first eight games, as he's benefited from Gavin Bartholomew's (knee) absence. The 24-year-old should continue to serve as the team's No. 2 tight end behind T.J. Hockenson for the remainder of the regular season.",
+   "details": null
+  },
+  {
+   "id": "654819",
+   "name": "Cody White",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-23T02:57Z",
+   "shortComment": "White caught both of two targets for 16 yards during Sunday's 27-24 loss versus Detroit.",
+   "longComment": "With Myles Price returning from a two-game absence due to a groin injury in Week 15, White was fourth among Vikings wide receivers in offensive snaps Sunday. With that said, he still drew multiple targets for the first time since back in Week 7 versus the Rams. He'll try to stay involved in a Week 16 tilt versus the Commanders.",
+   "details": null
+  },
+  {
+   "id": "654817",
+   "name": "Tai Felton",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-23T02:52Z",
+   "shortComment": "Felton caught his only target for six yards during Sunday's 27-24 loss versus Detroit.",
+   "longComment": "Felton played just four of the Vikings' 71 offensive snaps in Week 15, his lowest offensive snap count since Week 8, also against the Lions. He also ceded kick-return duties entirely to Myles Price. Felton will hope to be more involved in a Week 16 tilt versus the Commanders.",
+   "details": null
+  },
+  {
+   "id": "654722",
+   "name": "Carson Wentz",
+   "pos": "QB",
+   "status": "Questionable",
+   "date": "2026-12-22T23:43Z",
+   "shortComment": "Wentz (back) was a limited participant in Tuesday's practice estimate.",
+   "longComment": "Wentz was a late addition to the Vikings' Week 15 injury report, with back spasms preventing him from being available as the team's emergency No. 3 quarterback for Sunday's 27-24 loss to the Lions. The veteran signal-caller is operating with some restrictions to begin Week 16 prep, but if he can upgrade to full participation by Thursday, he should be an option for the Vikings in Saturday's game versus the Commanders.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Back",
+    "location": "Torso",
+    "detail": "Spasms",
+    "side": "Not Specified",
+    "returnDate": "2026-12-26"
+   }
+  },
+  {
+   "id": "-2102588",
+   "name": "Chaz Chambliss",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-22T22:06Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Illness",
+    "location": "Other",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-26"
+   }
+  },
+  {
+   "id": "654714",
+   "name": "Aaron Jones Sr.",
+   "pos": "RB",
+   "status": "Questionable",
+   "date": "2026-12-22T22:01Z",
+   "shortComment": "The Vikings listed Jones as a limited participant for Tuesday's practice estimate due to a knee injury.",
+   "longComment": "Jones is making his first appearance on the Minnesota injury report since Week 8, when he was also listed with a knee issue. The Vikings haven't indicated whether he's dealing with any kind of setback with the knee coming out of this past Sunday's 27-24 loss to the Lions, or if he's merely receiving some extra maintenance while the team faces a quick turnaround for Week 16. Provided he continues practicing on at least a limited basis over the next two days, Jones should be ready to share the load with Jordan Mason out of the backfield in Saturday's matchup with the Commanders.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Knee",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-26"
+   }
+  },
+  {
+   "id": "654712",
+   "name": "T.J. Hockenson",
+   "pos": "TE",
+   "status": "Questionable",
+   "date": "2026-12-22T21:57Z",
+   "shortComment": "The Vikings listed Hockenson (chest) as a limited participant for Tuesday's practice estimate.",
+   "longComment": "Minnesota listed Hockenson as questionable for its Week 15 matchup with Detroit due to both a chest injury and an illness, but he proceeded to play through both health concerns and finished with six catches for 32 yards and a touchdown on eight targets in a 27-24 loss. He seems to have fully moved past the illness, though  Hockenson looks like he'll still have to manage the chest issue leading up to this Saturday's game against the Commanders. With the Vikings having provided no indication that Hockenson experienced any setbacks with the injury against Detroit, the expectation is that he'll be ready to play Saturday.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Chest",
+    "location": "Torso",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-26"
+   }
+  },
+  {
+   "id": "654657",
+   "name": "Myles Price",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-22T05:05Z",
+   "shortComment": "Price reeled in all five targets for 20 yards during Sunday's 27-24 defeat to the Lions. He also had two kick returns for 51 yards and four fair catches in the contest.",
+   "longComment": "Despite sitting out Weeks 13 and 14 due to a groin injury, Price is one of five players in the NFL with at least 1,000 yards on kick returns (1,062, to be exact), and his 30.3 average paces the entire league for players with at least 12 appearances. That said, he also got in the act as a pass catcher for the first time since Week 11, and his catch and target counts doubled as season highs. Price's return ability will continue to be on full display Saturday against the Commanders, with the chance to also be involved in the Vikings' passing game.",
+   "details": null
+  },
+  {
+   "id": "654636",
+   "name": "Will Reichard",
+   "pos": "PK",
+   "status": "Active",
+   "date": "2026-12-22T03:34Z",
+   "shortComment": "Reichard made his sole field-goal attempt and all three PATs in the Vikings' 27-24 loss to the Lions on Sunday night.",
+   "longComment": "Reichard knocked a 49-yard field goal through to keep the Vikings in a close game that could decide the NFC North title, or at very least wild-card seeding. The kicker moves to 29-for-34 on field-goal attempts and remains a perfect 25-for-25 on PATs over 14 games in 2026.",
+   "details": null
+  },
+  {
+   "id": "654563",
    "name": "Kyle Van Noy",
    "pos": "LB",
+   "status": "Doubtful",
+   "date": "2026-12-22T00:55Z",
+   "shortComment": "Van Noy suffered a hamstring injury during Sunday night's 27-24 loss to the Lions, Emily Leiker of The Minnesota Star Tribune reports.",
+   "longComment": "Van Noy compiled two total tackles (one solo) during the contest, and he is now considered week-to-week with the hamstring injury according to head coach Kevin O'Connell. With Minnesota set to play Saturday versus the Commanders, Van Noy seems likely to be unavailable, and if that's the case, Jake Golday would be a top candidate to draw a start at weak-side linebacker.",
+   "details": {
+    "fantasyStatus": {
+     "description": "DOUBTFUL",
+     "abbreviation": "DOUBTFUL"
+    },
+    "type": "Hamstring",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-26"
+   }
+  },
+  {
+   "id": "654553",
+   "name": "James Pierre",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-22T00:34Z",
+   "shortComment": "Pierre entered concussion protocol following Sunday night's 27-24 loss to the Lions, Emily Leiker of The Minnesota Star Tribune reports.",
+   "longComment": "Pierre appears to have picked up a concussion in Week 15, and with Minnesota next playing Saturday versus the Commanders, there's a good chance that the cornerback is unavailable for Week 16. If that is the case, Charles Demmings and Zemaiah Vaughn would both be candidates to draw a start in Minnesota's secondary against Washington.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Concussion",
+    "location": "Head",
+    "detail": "Concussion",
+    "side": "Not Specified",
+    "returnDate": "2026-12-26"
+   }
+  },
+  {
+   "id": "-2101825",
+   "name": "Jakobe Thomas",
+   "pos": "S",
    "status": "Active",
-   "date": "2026-09-30T00:20Z",
-   "shortComment": "The Vikings signed Van Noy from the practice squad to the active roster Tuesday, Craig Peters of the team's official site reports.",
-   "longComment": "The Vikings burned through Van Noy's practice-squad elevations by playing the veteran linebacker in each of the team's three wins to start the 2026 regular season. Van Noy logged 59 defensive snaps over the three contests, totaling seven tackles (five solo), including 1.5 sacks. The 35-year-old will now serve as a key rotational edge rusher for the team, this time on the 53-man roster.",
+   "date": "2026-12-21T17:33Z",
+   "shortComment": "",
+   "longComment": "",
    "details": null
+  },
+  {
+   "id": "-2101826",
+   "name": "Max Brosmer",
+   "pos": "QB",
+   "status": "Active",
+   "date": "2026-12-21T17:33Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2101828",
+   "name": "Jeshaun Jones",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T17:33Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2101832",
+   "name": "Josh Ross",
+   "pos": "LB",
+   "status": "Active",
+   "date": "2026-12-21T17:33Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2101833",
+   "name": "Keshawn Banks",
+   "pos": "DE",
+   "status": "Active",
+   "date": "2026-12-21T17:33Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "654478",
+   "name": "Jordan Mason",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-21T05:35Z",
+   "shortComment": "Mason rushed eight times for 26 yards while catching his lone target for two yards in Sunday's 27-24 loss to the Lions.",
+   "longComment": "Mason matched Aaron Jones' eight carries, but the latter had a six-yard edge on the ground. Neither Vikings running back scored, as Mason had a three-game touchdown streak snapped Sunday. Mason will continue to split carries with Jones against the Commanders on Saturday, barring an injury setback for either RB.",
+   "details": null
+  },
+  {
+   "id": "654473",
+   "name": "Jordan Addison",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T05:15Z",
+   "shortComment": "Addison caught seven of nine targets for 91 yards and a touchdown in Sunday's 27-24 loss to the Lions. He also rushed once for 15 yards.",
+   "longComment": "Addison scored his first touchdown since Week 3 on a 28-yard catch in the first quarter and ultimately paced the Vikings in receiving yards while finishing one catch and one target shy of Justin Jefferson's team-leading totals. After struggling to build a rhythm while battling injuries for much of the season, Addison has found his best form of the campaign with 151 receiving yards over the past two games. His season totals in touchdown catches and receiving yards have dropped with each passing season since Addison's 911-yard, 10-touchdown rookie regular season in 2023, but he still has three opportunities left to improve on his 2026 totals of 449 receiving yards and two TDs, starting with Saturday's home game against the Commanders.",
+   "details": null
+  },
+  {
+   "id": "654472",
+   "name": "Kirk Cousins",
+   "pos": "QB",
+   "status": "Active",
+   "date": "2026-12-21T05:14Z",
+   "shortComment": "Cousins completed 35 of 44 passes for 262 yards, three touchdowns and two interceptions in Sunday's 27-24 loss to the Lions. He also rushed once for three yards.",
+   "longComment": "Cousins threw touchdown passes of 28 yards to Jordan Addison, seven yards to Justin Jefferson and one yard to T.J. Hockenson, but the veteran QB's three-touchdown performance was overshadowed by his pair of costly fourth-quarter interceptions. D.J. Reed returned Cousins' first interception for a 32-yard touchdown to break a 17-17 tie, and Cousins' second interception ended Minnesota's final drive as the Vikings were attempting to get in range for a game-tying field-goal attempt. Cousins dropped to 4-2 as Minnesota's starter after posting a 4-5 record with Vegas, and his 8:8 TD:INT with the Vikings is far less impressive than the 20:8 mark he had with the Raiders. He'll face one of his former teams Saturday when the Commanders come to town.",
+   "details": null
+  },
+  {
+   "id": "654463",
+   "name": "Justin Jefferson",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T04:36Z",
+   "shortComment": "Jefferson caught eight of 10 targets for 54 yards and a touchdown in Sunday's 27-24 loss to the Lions.",
+   "longComment": "Jefferson led the Vikings in targets and catches, though he was overshadowed by Jordan Addison, who caught seven of nine targets for a team-high 91 receiving yards while scoring a TD of his own. Kirk Cousins' return to Minnesota has elevated the passing game enough for multiple productive targets to coexist, though Jefferson remains atop the pecking order heading into Saturday's home game against the Commanders. Jefferson has secured 52 of 78 targets for 590 yards and two touchdowns in six games since being reunited with Cousins. The star wideout's touchdown Sunday night came on a seven-yard catch in the third quarter.",
+   "details": null
+  },
+  {
+   "id": "653653",
+   "name": "Isaiah Rodgers",
+   "pos": "CB",
+   "status": "Active",
+   "date": "2026-12-17T01:30Z",
+   "shortComment": "Rodgers (thigh) was a full participant at the Vikings' practice Wednesday.",
+   "longComment": "Rodgers made his return to practice for the first time since suffering a thigh injury ahead of Week 11, and he appears to be set to return to action in Week 15 after missing the team's last four contests. The 28-year-old will be back in his starting role at cornerback during the team's important divisional matchup with Detroit on Sunday Night Football.",
+   "details": null
+  },
+  {
+   "id": "653611",
+   "name": "Devin Culp",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-17T00:21Z",
+   "shortComment": "The Vikings signed Culp off their practice squad Wednesday.",
+   "longComment": "Culp was elevated from the Vikings' practice squad once this season, when he played 13 snaps on special teams in a Week 10 win over the Packers. He's now a member of the 53-man roster and will provide depth at tight end behind T.J. Hockenson (illness) and Ben Yurosek in the absence of Gavin Bartholomew (knee), who was placed on injured reserve Tuesday after sustaining a sprained MCL.",
+   "details": null
+  },
+  {
+   "id": "653451",
+   "name": "Kyler Murray",
+   "pos": "QB",
+   "status": "Active",
+   "date": "2026-12-16T01:29Z",
+   "shortComment": "Murray was active as Minnesota's backup quarterback but didn't play any snaps during the Vikings' 10-9 win over the Patriots on Thursday night.",
+   "longComment": "Murray hasn't played a snap since returning from a hamstring injury in Week 12 versus the Falcons. He'll continue to operate in a reserve role as long as starter Kirk Cousins is available for Minnesota.",
+   "details": null
+  },
+  {
+   "id": "653418",
+   "name": "Gavin Bartholomew",
+   "pos": "TE",
+   "status": "Injured Reserve",
+   "date": "2026-12-15T22:51Z",
+   "shortComment": "The Vikings placed Bartholomew (knee) on injured reserve Tuesday, Rob Kleifield of the Vikings' official site reports.",
+   "longComment": "Bartholomew sustained an MCL sprain in Week 14 and will now miss the Vikings' next four games. Should Minnesota clinch a playoff spot, the 23-year-old could have a chance of returning. T.J. Hockenson and Ben Yurosek are currently the only two healthy tight ends on Minnesota's active roster.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR",
+     "abbreviation": "IR"
+    },
+    "type": "Knee - MCL",
+    "location": "Leg",
+    "detail": "Sprain",
+    "side": "Not Specified",
+    "returnDate": "2027-01-16"
+   }
   }
  ],
  "roster": [
@@ -1104,47 +1224,6 @@
    "height": "5' 11\"",
    "weight": "179 lbs",
    "age": 24,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Questionable",
-     "date": "2026-10-13T17:10Z"
-    }
-   ]
-  },
-  {
-   "id": "4708049",
-   "name": "Gavin Bartholomew",
-   "pos": "TE",
-   "posGroup": "offense",
-   "jersey": "86",
-   "height": "6' 5\"",
-   "weight": "249 lbs",
-   "age": 23,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "16733",
-   "name": "Odell Beckham Jr.",
-   "pos": "WR",
-   "posGroup": "offense",
-   "jersey": "9",
-   "height": "5' 11\"",
-   "weight": "198 lbs",
-   "age": 33,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4712579",
-   "name": "Dillon Bell",
-   "pos": "WR",
-   "posGroup": "offense",
-   "jersey": "89",
-   "height": "6' 0\"",
-   "weight": "209 lbs",
-   "age": 22,
    "status": "Active",
    "injuries": []
   },
@@ -1185,14 +1264,38 @@
    "injuries": []
   },
   {
-   "id": "4832846",
-   "name": "Demond Claiborne",
-   "pos": "RB",
+   "id": "4367995",
+   "name": "Henry Byrd",
+   "pos": "G",
    "posGroup": "offense",
-   "jersey": "21",
-   "height": "5' 10\"",
-   "weight": "188 lbs",
-   "age": 23,
+   "jersey": "68",
+   "height": "6' 5\"",
+   "weight": "314 lbs",
+   "age": 27,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "14880",
+   "name": "Kirk Cousins",
+   "pos": "QB",
+   "posGroup": "offense",
+   "jersey": "8",
+   "height": "6' 3\"",
+   "weight": "209 lbs",
+   "age": 38,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4361112",
+   "name": "Devin Culp",
+   "pos": "TE",
+   "posGroup": "offense",
+   "jersey": "48",
+   "height": "6' 4\"",
+   "weight": "237 lbs",
+   "age": 26,
    "status": "Active",
    "injuries": []
   },
@@ -1218,12 +1321,7 @@
    "weight": "315 lbs",
    "age": 27,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Questionable",
-     "date": "2026-10-13T17:10Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4565185",
@@ -1262,7 +1360,7 @@
    "injuries": [
     {
      "status": "Questionable",
-     "date": "2026-10-11T17:42Z"
+     "date": "2026-12-22T21:57Z"
     }
    ]
   },
@@ -1291,18 +1389,6 @@
    "injuries": []
   },
   {
-   "id": "3886598",
-   "name": "Jauan Jennings",
-   "pos": "WR",
-   "posGroup": "offense",
-   "jersey": "14",
-   "height": "6' 3\"",
-   "weight": "212 lbs",
-   "age": 29,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "4360637",
    "name": "Jeshaun Jones",
    "pos": "WR",
@@ -1310,7 +1396,7 @@
    "jersey": "82",
    "height": "6' 1\"",
    "weight": "188 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Active",
    "injuries": []
   },
@@ -1322,9 +1408,14 @@
    "jersey": "33",
    "height": "5' 10\"",
    "weight": "208 lbs",
-   "age": 31,
+   "age": 32,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T22:01Z"
+    }
+   ]
   },
   {
    "id": "4362010",
@@ -1339,14 +1430,14 @@
    "injuries": []
   },
   {
-   "id": "4427140",
-   "name": "Trevor Keegan",
-   "pos": "G",
+   "id": "4360569",
+   "name": "Jordan Mason",
+   "pos": "RB",
    "posGroup": "offense",
-   "jersey": "69",
-   "height": "6' 6\"",
-   "weight": "320 lbs",
-   "age": 26,
+   "jersey": "27",
+   "height": "5' 11\"",
+   "weight": "230 lbs",
+   "age": 27,
    "status": "Active",
    "injuries": []
   },
@@ -1382,7 +1473,7 @@
    "jersey": "4",
    "height": "5' 9\"",
    "weight": "183 lbs",
-   "age": 24,
+   "age": 25,
    "status": "Active",
    "injuries": []
   },
@@ -1419,6 +1510,23 @@
    "height": "6' 5\"",
    "weight": "237 lbs",
    "age": 33,
+   "status": "Active",
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T23:43Z"
+    }
+   ]
+  },
+  {
+   "id": "4241983",
+   "name": "Cody White",
+   "pos": "WR",
+   "posGroup": "offense",
+   "jersey": "14",
+   "height": "6' 3\"",
+   "weight": "215 lbs",
+   "age": 28,
    "status": "Active",
    "injuries": []
   },
@@ -1466,9 +1574,14 @@
    "jersey": "32",
    "height": "6' 1\"",
    "weight": "244 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T22:06Z"
+    }
+   ]
   },
   {
    "id": "5091793",
@@ -1480,12 +1593,19 @@
    "weight": "193 lbs",
    "age": 23,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Questionable",
-     "date": "2026-10-13T17:10Z"
-    }
-   ]
+   "injuries": []
+  },
+  {
+   "id": "4574008",
+   "name": "Kenny Dyson Jr.",
+   "pos": "LB",
+   "posGroup": "defense",
+   "jersey": "54",
+   "height": "6' 3\"",
+   "weight": "235 lbs",
+   "age": 25,
+   "status": "Active",
+   "injuries": []
   },
   {
    "id": "4877652",
@@ -1567,7 +1687,7 @@
    "jersey": "0",
    "height": "5' 10\"",
    "weight": "236 lbs",
-   "age": 25,
+   "age": 26,
    "status": "Active",
    "injuries": []
   },
@@ -1581,7 +1701,12 @@
    "weight": "185 lbs",
    "age": 30,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T00:34Z"
+    }
+   ]
   },
   {
    "id": "4360277",
@@ -1592,18 +1717,6 @@
    "height": "6' 3\"",
    "weight": "305 lbs",
    "age": 27,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4875564",
-   "name": "Bo Richter",
-   "pos": "LB",
-   "posGroup": "defense",
-   "jersey": "98",
-   "height": "6' 1\"",
-   "weight": "248 lbs",
-   "age": 26,
    "status": "Active",
    "injuries": []
   },
@@ -1628,6 +1741,18 @@
    "height": "6' 2\"",
    "weight": "307 lbs",
    "age": 26,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4258198",
+   "name": "Josh Ross",
+   "pos": "LB",
+   "posGroup": "defense",
+   "jersey": "56",
+   "height": "6' 0\"",
+   "weight": "229 lbs",
+   "age": 27,
    "status": "Active",
    "injuries": []
   },
@@ -1668,18 +1793,6 @@
    "injuries": []
   },
   {
-   "id": "4334405",
-   "name": "Tavierre Thomas",
-   "pos": "S",
-   "posGroup": "defense",
-   "jersey": "37",
-   "height": "5' 10\"",
-   "weight": "212 lbs",
-   "age": 30,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "4565190",
    "name": "Dallas Turner",
    "pos": "LB",
@@ -1688,18 +1801,6 @@
    "height": "6' 3\"",
    "weight": "247 lbs",
    "age": 23,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "3133487",
-   "name": "Andrew Van Ginkel",
-   "pos": "LB",
-   "posGroup": "defense",
-   "jersey": "43",
-   "height": "6' 4\"",
-   "weight": "242 lbs",
-   "age": 31,
    "status": "Active",
    "injuries": []
   },
@@ -1713,7 +1814,12 @@
    "weight": "255 lbs",
    "age": 35,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Doubtful",
+     "date": "2026-12-22T00:55Z"
+    }
+   ]
   },
   {
    "id": "4695609",
@@ -1736,6 +1842,18 @@
    "height": "6' 1\"",
    "weight": "190 lbs",
    "age": 26,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "3115914",
+   "name": "Jihad Ward",
+   "pos": "LB",
+   "posGroup": "defense",
+   "jersey": "53",
+   "height": "6' 5\"",
+   "weight": "285 lbs",
+   "age": 32,
    "status": "Active",
    "injuries": []
   },
@@ -1817,6 +1935,23 @@
    ]
   },
   {
+   "id": "4708049",
+   "name": "Gavin Bartholomew",
+   "pos": "TE",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "86",
+   "height": "6' 5\"",
+   "weight": "249 lbs",
+   "age": 23,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-12-15T22:51Z"
+    }
+   ]
+  },
+  {
    "id": "4608794",
    "name": "Tyler Batty",
    "pos": "LB",
@@ -1834,6 +1969,23 @@
    ]
   },
   {
+   "id": "4832846",
+   "name": "Demond Claiborne",
+   "pos": "RB",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "21",
+   "height": "5' 10\"",
+   "weight": "188 lbs",
+   "age": 23,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-11-10T00:10Z"
+    }
+   ]
+  },
+  {
    "id": "4431553",
    "name": "Donovan Jackson",
    "pos": "G",
@@ -1841,29 +1993,12 @@
    "jersey": "74",
    "height": "6' 4\"",
    "weight": "324 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
      "date": "2026-10-07T00:34Z"
-    }
-   ]
-  },
-  {
-   "id": "4360569",
-   "name": "Jordan Mason",
-   "pos": "RB",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "27",
-   "height": "5' 11\"",
-   "weight": "230 lbs",
-   "age": 27,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-10-15T16:29Z"
     }
    ]
   },
@@ -1892,7 +2027,24 @@
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-09-30T00:26Z"
+     "date": "2026-12-23T21:15Z"
+    }
+   ]
+  },
+  {
+   "id": "4875564",
+   "name": "Bo Richter",
+   "pos": "LB",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "98",
+   "height": "6' 1\"",
+   "weight": "248 lbs",
+   "age": 26,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-11-19T01:59Z"
     }
    ]
   },
@@ -1914,6 +2066,23 @@
    ]
   },
   {
+   "id": "3133487",
+   "name": "Andrew Van Ginkel",
+   "pos": "LB",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "43",
+   "height": "6' 4\"",
+   "weight": "242 lbs",
+   "age": 31,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-12-15T22:47Z"
+    }
+   ]
+  },
+  {
    "id": "4705513",
    "name": "Da'Veawn Armstead",
    "pos": "CB",
@@ -1921,7 +2090,7 @@
    "jersey": "38",
    "height": "6' 1\"",
    "weight": "183 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -1930,10 +2099,22 @@
    "name": "Keshawn Banks",
    "pos": "DE",
    "posGroup": "practiceSquad",
-   "jersey": null,
+   "jersey": "57",
    "height": "6' 3\"",
    "weight": "251 lbs",
-   "age": 26,
+   "age": 27,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4876378",
+   "name": "Damon Bankston",
+   "pos": "RB",
+   "posGroup": "practiceSquad",
+   "jersey": null,
+   "height": "5' 10\"",
+   "weight": "186 lbs",
+   "age": 23,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -1950,6 +2131,30 @@
    "injuries": []
   },
   {
+   "id": "16733",
+   "name": "Odell Beckham Jr.",
+   "pos": "WR",
+   "posGroup": "practiceSquad",
+   "jersey": "9",
+   "height": "5' 11\"",
+   "weight": "198 lbs",
+   "age": 34,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4608386",
+   "name": "D'Anthony Bell",
+   "pos": "S",
+   "posGroup": "practiceSquad",
+   "jersey": null,
+   "height": "6' 1\"",
+   "weight": "211 lbs",
+   "age": 30,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
    "id": "4688418",
    "name": "Michael Briscoe",
    "pos": "WR",
@@ -1959,41 +2164,22 @@
    "weight": "209 lbs",
    "age": 24,
    "status": "Practice Squad",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Out",
+     "date": "2026-10-28T23:37Z"
+    }
+   ]
   },
   {
-   "id": "4367995",
-   "name": "Henry Byrd",
-   "pos": "G",
-   "posGroup": "practiceSquad",
-   "jersey": "68",
-   "height": "6' 5\"",
-   "weight": "314 lbs",
-   "age": 27,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4574008",
-   "name": "Kenny Dyson Jr.",
-   "pos": "LB",
-   "posGroup": "practiceSquad",
-   "jersey": "54",
-   "height": "6' 3\"",
-   "weight": "235 lbs",
-   "age": 25,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4700712",
-   "name": "Cam Grandy",
-   "pos": "TE",
+   "id": "4043016",
+   "name": "Dee Eskridge",
+   "pos": "WR",
    "posGroup": "practiceSquad",
    "jersey": null,
-   "height": "6' 5\"",
-   "weight": "253 lbs",
-   "age": 26,
+   "height": "5' 9\"",
+   "weight": "190 lbs",
+   "age": 29,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2006,6 +2192,30 @@
    "height": "6' 2\"",
    "weight": "235 lbs",
    "age": 25,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4819215",
+   "name": "Josh Kattus",
+   "pos": "TE",
+   "posGroup": "practiceSquad",
+   "jersey": "48",
+   "height": "6' 4\"",
+   "weight": "245 lbs",
+   "age": 22,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4687486",
+   "name": "Matt Lauter",
+   "pos": "TE",
+   "posGroup": "practiceSquad",
+   "jersey": "46",
+   "height": "6' 3\"",
+   "weight": "245 lbs",
+   "age": null,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2054,6 +2264,18 @@
    "height": "6' 4\"",
    "weight": "290 lbs",
    "age": 23,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "3916945",
+   "name": "Darius Slayton",
+   "pos": "WR",
+   "posGroup": "practiceSquad",
+   "jersey": "89",
+   "height": "6' 1\"",
+   "weight": "198 lbs",
+   "age": 29,
    "status": "Practice Squad",
    "injuries": []
   }

@@ -1,8 +1,8 @@
 {
  "meta": {
   "source": "ESPN public API (site.api.espn.com) \u2014 teams, depthcharts, roster, injuries",
-  "fetched_at_ct": "Oct 19, 2026 12:31 AM CT",
-  "fetched_at_utc": "2026-10-19T05:31:47.369377+00:00",
+  "fetched_at_ct": "Dec 23, 2026 04:19 PM CT",
+  "fetched_at_utc": "2026-12-23T22:19:13.034480+00:00",
   "season": "2026"
  },
  "depth": [
@@ -34,26 +34,8 @@
        "name": "Wesley Williams",
        "rank": null,
        "pos": "LDE",
-       "jersey": "90",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T12:02Z"
-        }
-       ]
-      },
-      {
-       "id": "4875266",
-       "name": "B.J. Green II",
-       "rank": null,
-       "pos": "LDE",
-       "jersey": "95",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-09-17T00:17Z"
-        }
-       ]
+       "jersey": "97",
+       "injuries": []
       }
      ]
     },
@@ -70,12 +52,25 @@
        "injuries": []
       },
       {
+       "id": "4430271",
+       "name": "Ruke Orhorhoro",
+       "rank": null,
+       "pos": "LDT",
+       "jersey": "99",
+       "injuries": []
+      },
+      {
        "id": "3134316",
        "name": "Matt Dickerson",
        "rank": null,
        "pos": "LDT",
        "jersey": "93",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-10T16:14Z"
+        }
+       ]
       }
      ]
     },
@@ -84,19 +79,19 @@
      "name": "RDT",
      "athletes": [
       {
-       "id": "3915520",
-       "name": "DaVon Hamilton",
+       "id": "4381558",
+       "name": "Jordan Davis",
        "rank": null,
        "pos": "RDT",
-       "jersey": "52",
+       "jersey": "90",
        "injuries": []
       },
       {
-       "id": "4430271",
-       "name": "Ruke Orhorhoro",
+       "id": "3115383",
+       "name": "Davon Godchaux",
        "rank": null,
        "pos": "RDT",
-       "jersey": "99",
+       "jersey": "94",
        "injuries": []
       },
       {
@@ -105,10 +100,18 @@
        "rank": null,
        "pos": "RDT",
        "jersey": "98",
+       "injuries": []
+      },
+      {
+       "id": "3915520",
+       "name": "DaVon Hamilton",
+       "rank": null,
+       "pos": "RDT",
+       "jersey": "52",
        "injuries": [
         {
-         "status": "Out",
-         "date": "2026-10-18T12:02Z"
+         "status": "Injured Reserve",
+         "date": "2026-11-04T01:05Z"
         }
        ]
       }
@@ -144,6 +147,19 @@
         {
          "status": "Injured Reserve",
          "date": "2026-08-30T23:11Z"
+        }
+       ]
+      },
+      {
+       "id": "4875266",
+       "name": "B.J. Green II",
+       "rank": null,
+       "pos": "RDE",
+       "jersey": "95",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-03T02:29Z"
         }
        ]
       }
@@ -224,7 +240,12 @@
        "rank": null,
        "pos": "SLB",
        "jersey": "35",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T12:23Z"
+        }
+       ]
       },
       {
        "id": "4426646",
@@ -251,7 +272,12 @@
        "rank": null,
        "pos": "LCB",
        "jersey": "12",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T21:26Z"
+        }
+       ]
       },
       {
        "id": "4241278",
@@ -259,14 +285,6 @@
        "rank": null,
        "pos": "LCB",
        "jersey": null,
-       "injuries": []
-      },
-      {
-       "id": "4432440",
-       "name": "Jabbar Muhammad",
-       "rank": null,
-       "pos": "LCB",
-       "jersey": "37",
        "injuries": []
       }
      ]
@@ -276,31 +294,44 @@
      "name": "SS",
      "athletes": [
       {
+       "id": "3919512",
+       "name": "Jessie Bates III",
+       "rank": null,
+       "pos": "SS",
+       "jersey": "0",
+       "injuries": []
+      },
+      {
+       "id": "4360502",
+       "name": "Kaevon Merriweather",
+       "rank": null,
+       "pos": "SS",
+       "jersey": "26",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T12:23Z"
+        }
+       ]
+      },
+      {
+       "id": "4683347",
+       "name": "Caleb Ransaw",
+       "rank": null,
+       "pos": "SS",
+       "jersey": "27",
+       "injuries": []
+      },
+      {
        "id": "2970716",
        "name": "Eric Murray",
        "rank": null,
        "pos": "SS",
        "jersey": "29",
-       "injuries": []
-      },
-      {
-       "id": "4880675",
-       "name": "Rayuan Lane III",
-       "rank": null,
-       "pos": "SS",
-       "jersey": "25",
-       "injuries": []
-      },
-      {
-       "id": "4912185",
-       "name": "Jalen Huskey",
-       "rank": null,
-       "pos": "SS",
-       "jersey": "22",
        "injuries": [
         {
-         "status": "Out",
-         "date": "2026-10-18T12:02Z"
+         "status": "Injured Reserve",
+         "date": "2026-11-04T01:11Z"
         }
        ]
       }
@@ -319,30 +350,25 @@
        "injuries": [
         {
          "status": "Questionable",
-         "date": "2026-10-18T16:57Z"
+         "date": "2026-12-23T21:18Z"
         }
        ]
       },
       {
-       "id": "4360502",
-       "name": "Kaevon Merriweather",
+       "id": "4880675",
+       "name": "Rayuan Lane III",
        "rank": null,
        "pos": "FS",
-       "jersey": "26",
+       "jersey": "25",
        "injuries": []
       },
       {
-       "id": "4683347",
-       "name": "Caleb Ransaw",
+       "id": "4912185",
+       "name": "Jalen Huskey",
        "rank": null,
        "pos": "FS",
-       "jersey": "27",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-10-07T00:42Z"
-        }
-       ]
+       "jersey": "22",
+       "injuries": []
       }
      ]
     },
@@ -356,12 +382,7 @@
        "rank": null,
        "pos": "RCB",
        "jersey": "1",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T12:01Z"
-        }
-       ]
+       "injuries": []
       },
       {
        "id": "4426448",
@@ -369,15 +390,12 @@
        "rank": null,
        "pos": "RCB",
        "jersey": "4",
-       "injuries": []
-      },
-      {
-       "id": "4577494",
-       "name": "Alijah Huzzie",
-       "rank": null,
-       "pos": "RCB",
-       "jersey": "21",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-05T02:38Z"
+        }
+       ]
       }
      ]
     },
@@ -399,7 +417,12 @@
        "rank": null,
        "pos": "NB",
        "jersey": "4",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-05T02:38Z"
+        }
+       ]
       }
      ]
     }
@@ -455,6 +478,14 @@
      "name": "PR",
      "athletes": [
       {
+       "id": "4879194",
+       "name": "Josh Cameron",
+       "rank": null,
+       "pos": "PR",
+       "jersey": "19",
+       "injuries": []
+      },
+      {
        "id": "4432620",
        "name": "Parker Washington",
        "rank": null,
@@ -463,17 +494,20 @@
        "injuries": []
       },
       {
+       "id": "2576336",
+       "name": "Ameer Abdullah",
+       "rank": null,
+       "pos": "PR",
+       "jersey": "20",
+       "injuries": []
+      },
+      {
        "id": "5085024",
        "name": "CJ Williams",
        "rank": null,
        "pos": "PR",
        "jersey": "18",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T12:02Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -509,19 +543,6 @@
        "rank": null,
        "pos": "LS",
        "jersey": "46",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T12:02Z"
-        }
-       ]
-      },
-      {
-       "id": "3925443",
-       "name": "Jacob Bobenmoyer",
-       "rank": null,
-       "pos": "LS",
-       "jersey": "55",
        "injuries": []
       }
      ]
@@ -571,7 +592,12 @@
        "rank": null,
        "pos": "WR2",
        "jersey": "12",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T21:26Z"
+        }
+       ]
       }
      ]
     },
@@ -593,12 +619,7 @@
        "rank": null,
        "pos": "WR3",
        "jersey": "18",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T12:02Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -607,12 +628,41 @@
      "name": "LT",
      "athletes": [
       {
-       "id": "4242554",
-       "name": "Walker Little",
+       "id": "4431463",
+       "name": "Wyatt Milum",
        "rank": null,
        "pos": "LT",
-       "jersey": "72",
+       "jersey": "64",
        "injuries": []
+      },
+      {
+       "id": "3863820",
+       "name": "Patrick Mekari",
+       "rank": null,
+       "pos": "LT",
+       "jersey": "65",
+       "injuries": []
+      },
+      {
+       "id": "3916414",
+       "name": "Geron Christian",
+       "rank": null,
+       "pos": "LT",
+       "jersey": "61",
+       "injuries": []
+      },
+      {
+       "id": "4035791",
+       "name": "Cole Van Lanen",
+       "rank": null,
+       "pos": "LT",
+       "jersey": "70",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-22T21:17Z"
+        }
+       ]
       },
       {
        "id": "4692525",
@@ -623,7 +673,20 @@
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-10-13T19:12Z"
+         "date": "2026-10-24T01:25Z"
+        }
+       ]
+      },
+      {
+       "id": "4242554",
+       "name": "Walker Little",
+       "rank": null,
+       "pos": "LT",
+       "jersey": "72",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-05T02:42Z"
         }
        ]
       }
@@ -647,7 +710,12 @@
        "rank": null,
        "pos": "LG",
        "jersey": "68",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-20T20:46Z"
+        }
+       ]
       },
       {
        "id": "4684542",
@@ -669,19 +737,19 @@
      "name": "C",
      "athletes": [
       {
-       "id": "4242391",
-       "name": "Robert Hainsey",
-       "rank": null,
-       "pos": "C",
-       "jersey": "73",
-       "injuries": []
-      },
-      {
        "id": "4430481",
        "name": "Jonah Monheim",
        "rank": null,
        "pos": "C",
        "jersey": "60",
+       "injuries": []
+      },
+      {
+       "id": "4242391",
+       "name": "Robert Hainsey",
+       "rank": null,
+       "pos": "C",
+       "jersey": "73",
        "injuries": []
       },
       {
@@ -725,12 +793,7 @@
        "rank": null,
        "pos": "RG",
        "jersey": "65",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-08-31T23:21Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -739,20 +802,54 @@
      "name": "RT",
      "athletes": [
       {
+       "id": "4360964",
+       "name": "Daniel Faalele",
+       "rank": null,
+       "pos": "RT",
+       "jersey": "68",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-20T20:46Z"
+        }
+       ]
+      },
+      {
+       "id": "3863820",
+       "name": "Patrick Mekari",
+       "rank": null,
+       "pos": "RT",
+       "jersey": "65",
+       "injuries": []
+      },
+      {
+       "id": "4431463",
+       "name": "Wyatt Milum",
+       "rank": null,
+       "pos": "RT",
+       "jersey": "64",
+       "injuries": []
+      },
+      {
+       "id": "3916414",
+       "name": "Geron Christian",
+       "rank": null,
+       "pos": "RT",
+       "jersey": "61",
+       "injuries": []
+      },
+      {
        "id": "4035791",
        "name": "Cole Van Lanen",
        "rank": null,
        "pos": "RT",
        "jersey": "70",
-       "injuries": []
-      },
-      {
-       "id": "4242554",
-       "name": "Walker Little",
-       "rank": null,
-       "pos": "RT",
-       "jersey": "72",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-22T21:17Z"
+        }
+       ]
       }
      ]
     },
@@ -766,7 +863,12 @@
        "rank": null,
        "pos": "QB",
        "jersey": "16",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T21:29Z"
+        }
+       ]
       },
       {
        "id": "4889929",
@@ -774,7 +876,12 @@
        "rank": null,
        "pos": "QB",
        "jersey": "10",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T21:29Z"
+        }
+       ]
       }
      ]
     },
@@ -799,19 +906,19 @@
        "injuries": []
       },
       {
-       "id": "4244049",
-       "name": "Quintin Morris",
-       "rank": null,
-       "pos": "TE",
-       "jersey": "80",
-       "injuries": []
-      },
-      {
        "id": "4917427",
        "name": "Tanner Koziol",
        "rank": null,
        "pos": "TE",
        "jersey": "88",
+       "injuries": []
+      },
+      {
+       "id": "4244049",
+       "name": "Quintin Morris",
+       "rank": null,
+       "pos": "TE",
+       "jersey": "80",
        "injuries": []
       }
      ]
@@ -826,14 +933,19 @@
        "rank": null,
        "pos": "RB",
        "jersey": "33",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T21:35Z"
+        }
+       ]
       },
       {
-       "id": "4362619",
-       "name": "Chris Rodriguez Jr.",
+       "id": "4241985",
+       "name": "J.K. Dobbins",
        "rank": null,
        "pos": "RB",
-       "jersey": "24",
+       "jersey": "27",
        "injuries": []
       },
       {
@@ -842,7 +954,12 @@
        "rank": null,
        "pos": "RB",
        "jersey": "5",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-20T20:28Z"
+        }
+       ]
       },
       {
        "id": "2576336",
@@ -851,6 +968,19 @@
        "pos": "RB",
        "jersey": "20",
        "injuries": []
+      },
+      {
+       "id": "4362619",
+       "name": "Chris Rodriguez Jr.",
+       "rank": null,
+       "pos": "RB",
+       "jersey": "24",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T21:37Z"
+        }
+       ]
       }
      ]
     }
@@ -859,93 +989,33 @@
  ],
  "injuries": [
   {
-   "id": "643228",
-   "name": "Brenton Strange",
-   "pos": "TE",
-   "status": "Active",
-   "date": "2026-10-19T02:36Z",
-   "shortComment": "Strange caught five of seven targets for 44 yards during Sunday's 34-31 loss to the Texans.",
-   "longComment": "Strange finished tied for the team lead in catches with wide receiver Jakobi Meyers while his seven targets were third behind Meyers (10) and Parker Washington (11). The tight end has now reeled in at least five passes in three straight contests, compiling 207 receiving yards on 19 catches in those games. The Jaguars are off in Week 7, so his next chance to continue his momentum will come Nov. 1 against the Colts.",
-   "details": null
-  },
-  {
-   "id": "643220",
+   "id": "654894",
    "name": "Chris Rodriguez Jr.",
    "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-19T02:07Z",
-   "shortComment": "Rodriguez rushed 11 times for 55 yards while failing to reel in his only target during Sunday's 34-31 loss to Houston.",
-   "longComment": "Rodriguez led the team in rushing yards, out producing fellow running back Bhayshul Tuten's 39 yards on 12 carries. Although the two split the carries almost evenly, Tuten caught all four of his targets for 48 yards and two scores in the contest. Rodriguez has now compiled 168 yards on 39 carries while catching one pass for his yards over six contests to open the 2026 campaign.",
-   "details": null
+   "status": "Questionable",
+   "date": "2026-12-23T21:37Z",
+   "shortComment": "Rodriguez (neck) was a limited participant in Wednesday's practice.",
+   "longComment": "Rodriguez had previously been listed on the Jaguars' Week 15 injury report with the same neck issue, though it didn't cost him any practice time. The 26-year-old may be a feeling a bit banged up coming out of a 16-10 win over the Texans on Sunday, when he carried four times for 15 yards while playing 10 snaps on offense. As long as he can maintain or increase his practice activity over the next two days, Rodriguez should approach Sunday's game in Dallas without an injury designation.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Neck",
+    "location": "Head",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
   },
   {
-   "id": "643083",
-   "name": "Travis Hunter",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-18T17:56Z",
-   "shortComment": "Hunter caught all four of his targets for 59 yards and a touchdown in Sunday's 34-31 loss to the Texans. He also recorded three tackles and an interception.",
-   "longComment": "The two-way player is beginning to flash the talent that made him the second overall pick in the 2025 NFL Draft. Hunter's receiving numbers were by far a season high -- he had only two catches coming into Sunday -- and his day on offense was capped by a seven-yard TD toss from Trevor Lawrence in the fourth quarter that brought the Jaguars to within a field goal at 31-28. Hunter then made an impact on the very next possession, picking off a C.J. Stroud pass in the end zone with just under four minutes left on the clock to keep his team in the game. The touchdown and interception were each the second of his career in his 13th NFL game, and Hunter became the first player since 2002 to have one of each in the same game. Jacksonville's WR room is crowded with Parker Washington, Jakobi Meyers and Brian Thomas at the top of the depth chart, but coach Liam Coen hinted after the game that Hunter's role on offense could continue to grow on the other side of the team's Week 7 bye.",
-   "details": null
-  },
-  {
-   "id": "643081",
-   "name": "Brian Thomas Jr.",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-18T17:53Z",
-   "shortComment": "Thomas didn't haul in either of his two targets during Sunday's 34-31 loss to the Texans in London.",
-   "longComment": "Per ESPN Research, Thomas logged 15 offensive snaps in the first half but none after halftime, while all of fellow WRs Parker Washington (11 targets), Jakobi Meyers (10) and Travis Hunter (four) had major roles in the Jaguars offense. Thomas maintained a regular workload in the first five games of the season, with his snap shares ranging from 35 to 62 percent en route to a 9-105-1 line on 18 targets. Sunday's development could be a sign of things to come for Thomas without the team mentioning any sort of injury during or after Sunday's contest.",
-   "details": null
-  },
-  {
-   "id": "643078",
-   "name": "Jakobi Meyers",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-18T17:43Z",
-   "shortComment": "Meyers caught five of 10 targets for 83 yards in Sunday's 34-31 loss to the Texans.",
-   "longComment": "While Parker Washington led the Jaguars with 11 looks from Trevor Lawrence, Meyers paced the club in catches and receiving yards on his largest target volume of the season. The 83 yards were also a season best for Meyers, and the veteran wideout will take a 20-285-2 line on 28 targets into a bye before clashing with the Colts in Week 8.",
-   "details": null
-  },
-  {
-   "id": "643075",
-   "name": "Parker Washington",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-18T17:39Z",
-   "shortComment": "Washington caught four of 11 targets for 64 yards in Sunday's 34-31 loss to the Texans.",
-   "longComment": "Despite leading the Jaguars in targets, Washington finished second to Jakobi Meyers in both catches and receiving yards, and he wasn't on the other end of any of Trevor Lawrence's four TDs. It's the third time in the last four games that Washington has failed to reach five grabs or 70 yards, but the fourth contest featured a 6-124-2 line from the fourth-year wideout. Washington will take a 26-416-4 line on 46 targets into a bye before facing the Colts in Week 8.",
-   "details": null
-  },
-  {
-   "id": "643072",
-   "name": "Trevor Lawrence",
-   "pos": "QB",
-   "status": "Active",
-   "date": "2026-10-18T17:36Z",
-   "shortComment": "Lawrence completed 24 of 41 passes for 306 yards and four touchdowns with one interception in Sunday's 34-31 loss to the Texans. He added 11 rushing yards on three carries.",
-   "longComment": "The Jaguars had to open things up in the second half after falling behind 24-14 following the Texans' first possession of the third quarter, and Lawrence wound up attempting 40-plus passes for the first time this season while tying his 2026 high in TD passes with two scores to Bhayshul Tuten, and one each to Travis Hunter and rookie tight end Nate Boerkircher. He also topped 300 passing yards for a second straight game. Lawrence will take a 14:4 TD:INT into a bye before clashing with the Colts in Week 8.",
-   "details": null
-  },
-  {
-   "id": "643070",
+   "id": "654893",
    "name": "Bhayshul Tuten",
    "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-18T17:31Z",
-   "shortComment": "Tuten carried the ball 12 times for 39 yards and caught all four of his targets for 48 yards and two touchdowns in Sunday's 34-31 loss to the Texans.",
-   "longComment": "While the Houston front seven kept him bottled up on the ground -- Tuten's longest run went for just five yards -- the second-year RB made an impact through the air, turning a dump pass from Trevor Lawrence into a 27-yard score in the second quarter before catching another two-yard TD before halftime. The receiving touchdowns were his first of the season and tied his total from all of 2025, and Tuten topped 80 scrimmage yards for the fourth straight game. The Jaguars will get a bye before facing the Colts in Week 8.",
-   "details": null
-  },
-  {
-   "id": "643064",
-   "name": "Antonio Johnson",
-   "pos": "S",
    "status": "Questionable",
-   "date": "2026-10-18T16:57Z",
-   "shortComment": "Johnson (ankle) didn't return to second half of Sunday's 34-31 loss to the Texans, Brent Martineau of CBS 47 Jacksonville reports.",
-   "longComment": "The Jaguars had listed Johnson as questionable to return after he left in the second quarter due to the ankle injury, but though he was spotted on the sideline in the second half, he never checked back into the contest. Kaevon Merriweather ended up serving as the primary replacement at safety for Johnson, who will have a Week 7 bye to recover from his injury before potentially returning to action Nov. 1 versus the Colts. Johnson accrued six tackles prior to his departure.",
+   "date": "2026-12-23T21:35Z",
+   "shortComment": "Tuten (ankle/foot) was listed as a limited participant in Wednesday's practice.",
+   "longComment": "Tuten continues to manage ankle and foot issues that caused him to miss Week 12 and Week 13 action, but since then he's been available and has logged 20 and 21 carries, respectively, in his last two outings. With no reported setbacks, we'll operate under the assumption that Tuten's listed limitations Wednesday were maintenance-related and that his status for Sunday's game against the Cowboys is in no danger.",
    "details": {
     "fantasyStatus": {
      "description": "QUESTIONABLE",
@@ -955,237 +1025,327 @@
     "location": "Leg",
     "detail": "Not Specified",
     "side": "Not Specified",
-    "returnDate": "2026-11-01"
+    "returnDate": "2026-12-27"
    }
   },
   {
-   "id": "-2045905",
-   "name": "Ameer Abdullah",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-18T16:34Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
+   "id": "654891",
+   "name": "Quinn Ewers",
+   "pos": "QB",
+   "status": "Questionable",
+   "date": "2026-12-23T21:29Z",
+   "shortComment": "The Jaguars listed Ewers as a limited participant in Wednesday's practice due to a hip injury.",
+   "longComment": "Ewers is nursing the injury coming out of his first start of the season in a 16-10 win over the Texans this past Sunday, when he completed 11 of 23 pass attempts for 80 yards and an interception while gaining seven yards on four carries. Trevor Lawrence (concussion) was a full participant in Wednesday's practice and appears to be trending toward a return to action this weekend versus the Cowboys, so Ewers will likely be headed back to a backup role if he's able to move past his hip issue prior to Sunday's game.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Hip",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
   },
   {
-   "id": "-2045147",
-   "name": "CJ Williams",
+   "id": "654890",
+   "name": "Trevor Lawrence",
+   "pos": "QB",
+   "status": "Questionable",
+   "date": "2026-12-23T21:29Z",
+   "shortComment": "Lawrence (concussion) was listed as a full participant in Wednesday's practice.",
+   "longComment": "Mike Garafolo of NFL Network noted earlier Wednesday via coach Liam Coen that Lawrence is still in concussion protocol, but the QB's full participation in Wednesday's session illustrates that he's making progress as Sunday night's game against the Cowboys approaches. Lawrence's status will continue to be monitored, but assuming no issues following the work he did Wednesday, he's trending in the right direction ahead of Week 16 action.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Concussion",
+    "location": "Head",
+    "detail": "Concussion",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "654889",
+   "name": "Travis Hunter",
    "pos": "WR",
-   "status": "Out",
-   "date": "2026-10-18T12:02Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
+   "status": "Questionable",
+   "date": "2026-12-23T21:26Z",
+   "shortComment": "Hunter didn't practice Wednesday due to a thumb injury.",
+   "longComment": "Hunter was sidelined in practice for the first time all season after he apparently emerged from this past Sunday's 16-10 win over the Texans with an injury. Head coach Liam Coen hasn't yet indicated that the thumb issue is anything that will keep Hunter from playing Week 16 versus the Cowboys, but the two-way player may need to put in a full practice by Friday to avoid taking a designation into the weekend.",
    "details": {
     "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
     },
-    "type": "Coach's Decision",
-    "location": "Other",
+    "type": "Thumb",
+    "location": "Arm",
     "detail": "Not Specified",
     "side": "Not Specified",
-    "returnDate": "2026-11-01"
+    "returnDate": "2026-12-27"
    }
   },
   {
-   "id": "-2045148",
-   "name": "Wesley Williams",
-   "pos": "DE",
-   "status": "Out",
-   "date": "2026-10-18T12:02Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
+   "id": "-2103090",
+   "name": "Antonio Johnson",
+   "pos": "S",
+   "status": "Questionable",
+   "date": "2026-12-23T21:18Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
    "details": {
     "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-11-01"
-   }
-  },
-  {
-   "id": "-2045145",
-   "name": "Albert Regis",
-   "pos": "DT",
-   "status": "Out",
-   "date": "2026-10-18T12:02Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-11-01"
-   }
-  },
-  {
-   "id": "-2045142",
-   "name": "Ross Matiscik",
-   "pos": "LS",
-   "status": "Out",
-   "date": "2026-10-18T12:02Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
     },
     "type": "Shoulder",
     "location": "Arm",
     "detail": "Not Specified",
     "side": "Not Specified",
-    "returnDate": "2026-11-01"
+    "returnDate": "2026-12-27"
    }
   },
   {
-   "id": "-2045138",
-   "name": "Jalen Huskey",
-   "pos": "S",
-   "status": "Out",
-   "date": "2026-10-18T12:02Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-11-01"
-   }
-  },
-  {
-   "id": "-2045124",
-   "name": "Montaric Brown",
-   "pos": "CB",
-   "status": "Out",
-   "date": "2026-10-18T12:01Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Hamstring",
-    "location": "Leg",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-11-01"
-   }
-  },
-  {
-   "id": "642796",
-   "name": "Eric Murray",
-   "pos": "S",
+   "id": "654794",
+   "name": "Ameer Abdullah",
+   "pos": "RB",
    "status": "Active",
-   "date": "2026-10-17T00:55Z",
-   "shortComment": "Murray (concussion) does not have an injury designation ahead of Sunday's game against the Texans.",
-   "longComment": "Murray has cleared the NFL's five-step concussion protocol ahead of Sunday's game. The strong safety has been cleared for full contact by an independent neurologist and is all set to suit up alongside Jaguars' free safety Antonio Johnson when the team takes on the Texans.",
+   "date": "2026-12-23T01:57Z",
+   "shortComment": "Abdullah played eight snaps on special teams but did not show up in the box score otherwise during the Jaguars' 16-10 win over the Texans on Sunday.",
+   "longComment": "It was the first time since Week 11 that Abdullah didn't log a single offensive snap. That's not much of a surprise, given that Bhayshul Tuten (34 snaps), J.K. Dobbins (22) and Chris Rodriguez (10) are all ahead of Abdullah on the running back depth chart. LeQuint Allen is nursing a shoulder injury, so there's a chance Abdullah sees a sprinkle of work on offense in Week 16 against the Cowboys if Allen is not cleared to play in that game.",
    "details": null
   },
   {
-   "id": "642790",
-   "name": "Nate Boerkircher",
-   "pos": "TE",
-   "status": "Active",
-   "date": "2026-10-17T00:40Z",
-   "shortComment": "Boerkircher (back) does not have any injury designation ahead of Sunday's game against the Texans.",
-   "longComment": "Boerkircher upgraded to a full participant in Friday's practice after being limited to start Week 6 prep. The tight end is all set to suit up for Sunday's game as the No. 2 tight end behind Brenton Strange.",
-   "details": null
-  },
-  {
-   "id": "-2043247",
+   "id": "654703",
    "name": "Cole Van Lanen",
    "pos": "OT",
-   "status": "Active",
-   "date": "2026-10-16T18:44Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "-2043248",
-   "name": "Emmanuel Pregnon",
-   "pos": "G",
-   "status": "Active",
-   "date": "2026-10-16T18:44Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "-2043249",
-   "name": "Jarrian Jones",
-   "pos": "CB",
-   "status": "Active",
-   "date": "2026-10-16T18:44Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "-2043251",
-   "name": "Jourdan Lewis",
-   "pos": "CB",
-   "status": "Active",
-   "date": "2026-10-16T18:44Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "642360",
-   "name": "Josh Cameron",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-14T00:58Z",
-   "shortComment": "Cameron caught three of six targets for 43 yards during the Jaguars' 19-17 win over the Eagles on Sunday in London. He also returned one kickoff for 18 yards and added a tackle on special teams.",
-   "longComment": "Cameron opened Sunday's game in style, when he took the first kickoff of the contest 90 yards to the house for a touchdown, but that score ended up being nullified by a holding penalty on the Jaguars. The rookie sixth-rounder still managed to contribute offensively and finished third on the Jaguars in catches, targets and receiving yards, including a 32-yard catch early in the third quarter. Cameron's 22 offensive snaps were fourth-most among Jacksonville wide receivers, but his 6-97-1 receiving line (10 targets) over the last three weeks is noticeably better than Brian Thomas (3-25-1 on six targets) in that same span. The Jaguars will stay in London for a Week 6 AFC South showdown against the Texans on Oct. 18.",
-   "details": null
-  },
-  {
-   "id": "642312",
-   "name": "Anton Harrison",
-   "pos": "OT",
    "status": "Injured Reserve",
-   "date": "2026-10-13T19:12Z",
-   "shortComment": "Harrison is slated to undergo arthroscopic surgery on his right knee next week and could be out for 3-to-5 weeks or 3-to-4 months, depending on what surgeons find while performing the procedure, Michael DiRocco and Ian Rapoport of ESPN report.",
-   "longComment": "The Jaguars have yet to confirm the report, but the left tackle can be safely ruled out for Sunday's game against the Texans in London and could be at risk of missing additional time following the team's Week 7 bye. After Harrison was unable to check back into this past Sunday's win over the Eagles, Walker Little stepped in as his replacement at left tackle. Little could be headed for a start in Week 6 if the Jaguars opt to keep starting right tackle Cole Van Lanen at his current position.",
+   "date": "2026-12-22T21:17Z",
+   "shortComment": "The Jaguars placed Van Lanen (ankle) on injured reserve Tuesday.",
+   "longComment": "Jaguars head coach Liam Coen previously stated Van Lanen was expected to miss the final three games of the regular season. The move to IR will force the 28-year-old to miss at least the first round of the playoffs, should Jacksonville make it that far. Wyatt Milum is expected to start in Van Lanen's place.",
    "details": {
     "fantasyStatus": {
      "description": "IR",
      "abbreviation": "IR"
     },
-    "type": "Knee",
+    "type": "Ankle",
     "location": "Leg",
     "detail": "Surgery",
     "side": "Right",
-    "returnDate": "2026-11-22"
+    "returnDate": "2027-01-16"
    }
   },
   {
-   "id": "-2038226",
-   "name": "Daniel Faalele",
-   "pos": "G",
+   "id": "-2102338",
+   "name": "Jalen McLeod",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-22T12:23Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Concussion",
+    "location": "Head",
+    "detail": "Concussion",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "-2102339",
+   "name": "Kaevon Merriweather",
+   "pos": "S",
+   "status": "Questionable",
+   "date": "2026-12-22T12:23Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Foot",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "654607",
+   "name": "Cam Little",
+   "pos": "PK",
    "status": "Active",
-   "date": "2026-10-12T19:15Z",
+   "date": "2026-12-22T02:26Z",
+   "shortComment": "Little made all three of his field-goal attempts and his sole PAT in the Jaguars' 16-10 win over the Texans on Sunday.",
+   "longComment": "Little made field goals from 23, 42 and 47 yards in Sunday's contest. The kicker totaled 10 of the Jaguars' 16 points, matching the Texans' total for the game. Little now is 31-for-33 on field-goal attempts and 37-for-39 on PATs over 14 regular-season games in 2026.",
+   "details": null
+  },
+  {
+   "id": "654586",
+   "name": "J.K. Dobbins",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-22T01:35Z",
+   "shortComment": "Dobbins rushed 14 times for 53 yards and caught his only target for three yards during Sunday's 16-10 win over the Texans.",
+   "longComment": "Dobbins finished second on the team in carries behind starting running back Bhayshul Tuten (21) and ahead of Chris Rodriguez (four). Dobbins now has turned 23 rushes into 100 yards over two contests with Jacksonville, and he appears to be the team's unquestioned top reserve option behind Tuten in the backfield.",
+   "details": null
+  },
+  {
+   "id": "654569",
+   "name": "Josh Cameron",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-22T01:03Z",
+   "shortComment": "Cameron brought in both of his targets for 25 yards during the Jaguars' 16-10 win over the Texans on Sunday.",
+   "longComment": "The Jaguars' passing game struggled with Quinn Ewers under center in place of Trevor Lawrence (concussion), with the former completing 11 of 23 passes for only 80 yards (3.5 YPA) and an interception. That resulted in Cameron's lowest output since Week 9 against the Ravens, but he still finished second on the Jaguars in receiving yards behind Parker Washington (33), who was making his return from a three-game absence due to a shoulder injury. With Washington back in the fold, Cameron has moved back to the Jaguars' WR4, but the the return of Lawrence would give the offense a significant boost for Week 16 against the Cowboys, whose defense gives up the most total yards per game (382.8) this season.",
+   "details": null
+  },
+  {
+   "id": "-2101772",
+   "name": "Bryan Thomas Jr.",
+   "pos": "DE",
+   "status": "Active",
+   "date": "2026-12-21T17:24Z",
    "shortComment": "",
    "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2101774",
+   "name": "CJ Williams",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T17:24Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2101775",
+   "name": "Jalen Huskey",
+   "pos": "S",
+   "status": "Active",
+   "date": "2026-12-21T17:24Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2101770",
+   "name": "Albert Regis",
+   "pos": "DT",
+   "status": "Active",
+   "date": "2026-12-21T17:24Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "654471",
+   "name": "Brenton Strange",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-21T05:13Z",
+   "shortComment": "Strange caught both of his targets for 20 yards during Sunday's 16-10 win over the Texans.",
+   "longComment": "Strange finished tied for second on the team in catches with wide receiver Josh Cameron, behind only wideout Parker Washington (five). Quinn Ewers drew the start at quarterback with Trevor Lawrence (concussion) unavailable, and Strange and the rest of the pass catchers saw fewer opportunities as a result. Strange and the rest of the offense may benefit from a great matchup against the Cowboys in Week 16.",
+   "details": null
+  },
+  {
+   "id": "654470",
+   "name": "Jakobi Meyers",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T05:07Z",
+   "shortComment": "Meyers failed to catch any of his five targets during Sunday's 16-10 win over Houston.",
+   "longComment": "Meyers was expected to take a step back in production with Parker Washington returning to action following a three-game absence with a shoulder injury, but the drop in production was rather steep for Meyers. It didn't help that backup quarterback Quinn Ewers was starting in place of Trevor Lawrence (concussion), and partially as a result, the wide receiver went without a catch for the first time this season. With Washington now back in action, Meyers will be more of a WR3 option from a fantasy perspective moving forward.",
+   "details": null
+  },
+  {
+   "id": "654456",
+   "name": "Brian Thomas Jr.",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T03:57Z",
+   "shortComment": "Thomas didn't catch either of his targets during Sunday's 16-10 win over the Texans.",
+   "longComment": "Thomas remained a non-factor on offense, even with backup quarterback Quinn Ewers drawing the start while starter Trevor Lawrence (concussion) was inactive. The wide receiver has caught one or zero passes in nine of the team's last 10 contests, and he should stay on the bench for fantasy managers in Week 16 versus Dallas.",
+   "details": null
+  },
+  {
+   "id": "654407",
+   "name": "Parker Washington",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T01:52Z",
+   "shortComment": "Washington caught five of eight targets for 33 yards in Sunday's 16-10 win over the Texans.",
+   "longComment": "Making his return from a three-game absence due to a shoulder injury, Washington led the Jaguars in catches and targets, but the volume didn't amount to much with Quinn Ewers throwing those passes instead of Trevor Lawrence (concussion). Jacksonville clinched the AFC South title with the win, so the team may not feel any pressure to rush Lawrence back into the lineup, but no matter who Washington is catching passes from in Week 16 he seems likely to produce better numbers against an awful Cowboys secondary.",
+   "details": null
+  },
+  {
+   "id": "654308",
+   "name": "Daniel Faalele",
+   "pos": "G",
+   "status": "Questionable",
+   "date": "2026-12-20T20:46Z",
+   "shortComment": "Faalele (ankle) has been ruled out for the remainder of Sunday's game against the Texans.",
+   "longComment": "Faalele got rolled up on during a first-half run play and was escorted off the field by trainers. Wyatt Milum will finish out the game at right tackle.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Ankle",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "654299",
+   "name": "LeQuint Allen Jr.",
+   "pos": "RB",
+   "status": "Questionable",
+   "date": "2026-12-20T20:28Z",
+   "shortComment": "Allen (shoulder) has been ruled out for the rest of Sunday's clash against Houston.",
+   "longComment": "Allen was hurt in the first half and was initially deemed questionable to return. He's was then ruled out after halftime. Allen will finish Sunday's matchup without any touches or targets. Jacksonville still has Bhayshul Tuten, J.K. Dobbins, Ameer Abdullah and Chris Rodriguez available to handle backfield snaps.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Shoulder",
+    "location": "Arm",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "-2099733",
+   "name": "Dennis Gardeck",
+   "pos": "LB",
+   "status": "Active",
+   "date": "2026-12-18T20:50Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "653503",
+   "name": "Tanner Koziol",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-16T04:00Z",
+   "shortComment": "Koziol didn't record any stats during Monday night's 27-9 win over Pittsburgh.",
+   "longComment": "Koziol took a step back in workload with Brenton Strange (concussion) returning to action in Week 14. Koziol's seven offensive snaps ranked fourth at tight end for Jacksonville behind Strange (43), Nate Boerkircher (31) and Quintin Morris (11) in the contest, and Koziol was also on the field for four snaps with the special-teams unit. The rookie will continue to be an unappealing fantasy option in Week 15 versus the Texans.",
    "details": null
   }
  ],
@@ -1212,7 +1372,12 @@
    "weight": "201 lbs",
    "age": 22,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-20T20:28Z"
+    }
+   ]
   },
   {
    "id": "4686248",
@@ -1239,6 +1404,18 @@
    "injuries": []
   },
   {
+   "id": "3916414",
+   "name": "Geron Christian",
+   "pos": "OT",
+   "posGroup": "offense",
+   "jersey": "61",
+   "height": "6' 6\"",
+   "weight": "315 lbs",
+   "age": 30,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "4048231",
    "name": "Ezra Cleveland",
    "pos": "G",
@@ -1246,6 +1423,30 @@
    "jersey": "76",
    "height": "6' 6\"",
    "weight": "312 lbs",
+   "age": 28,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4426981",
+   "name": "Eli Cox",
+   "pos": "C",
+   "posGroup": "offense",
+   "jersey": "66",
+   "height": "6' 4\"",
+   "weight": "309 lbs",
+   "age": 26,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4241985",
+   "name": "J.K. Dobbins",
+   "pos": "RB",
+   "posGroup": "offense",
+   "jersey": "27",
+   "height": "5' 10\"",
+   "weight": "212 lbs",
    "age": 28,
    "status": "Active",
    "injuries": []
@@ -1260,7 +1461,12 @@
    "weight": "209 lbs",
    "age": 23,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-23T21:29Z"
+    }
+   ]
   },
   {
    "id": "4360964",
@@ -1270,9 +1476,14 @@
    "jersey": "68",
    "height": "6' 8\"",
    "weight": "380 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-20T20:46Z"
+    }
+   ]
   },
   {
    "id": "4242391",
@@ -1296,7 +1507,12 @@
    "weight": "185 lbs",
    "age": 23,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-23T21:26Z"
+    }
+   ]
   },
   {
    "id": "4917427",
@@ -1320,19 +1536,12 @@
    "weight": "220 lbs",
    "age": 27,
    "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4242554",
-   "name": "Walker Little",
-   "pos": "OT",
-   "posGroup": "offense",
-   "jersey": "72",
-   "height": "6' 7\"",
-   "weight": "325 lbs",
-   "age": 27,
-   "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-23T21:29Z"
+    }
+   ]
   },
   {
    "id": "3916433",
@@ -1342,7 +1551,7 @@
    "jersey": "3",
    "height": "6' 2\"",
    "weight": "200 lbs",
-   "age": 29,
+   "age": 30,
    "status": "Active",
    "injuries": []
   },
@@ -1383,18 +1592,6 @@
    "injuries": []
   },
   {
-   "id": "3059989",
-   "name": "Nick Mullens",
-   "pos": "QB",
-   "posGroup": "offense",
-   "jersey": "14",
-   "height": "6' 0\"",
-   "weight": "210 lbs",
-   "age": 31,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "4608929",
    "name": "Emmanuel Pregnon",
    "pos": "G",
@@ -1416,7 +1613,12 @@
    "weight": "224 lbs",
    "age": 27,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-23T21:37Z"
+    }
+   ]
   },
   {
    "id": "4430539",
@@ -1452,19 +1654,12 @@
    "weight": "209 lbs",
    "age": 23,
    "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4035791",
-   "name": "Cole Van Lanen",
-   "pos": "OT",
-   "posGroup": "offense",
-   "jersey": "70",
-   "height": "6' 5\"",
-   "weight": "312 lbs",
-   "age": 28,
-   "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-23T21:35Z"
+    }
+   ]
   },
   {
    "id": "4432620",
@@ -1486,14 +1681,9 @@
    "jersey": "18",
    "height": "6' 1\"",
    "weight": "205 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T12:02Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "2971275",
@@ -1503,7 +1693,19 @@
    "jersey": "91",
    "height": "6' 7\"",
    "weight": "290 lbs",
-   "age": 32,
+   "age": 33,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "3919512",
+   "name": "Jessie Bates III",
+   "pos": "S",
+   "posGroup": "defense",
+   "jersey": "0",
+   "height": "6' 1\"",
+   "weight": "210 lbs",
+   "age": 29,
    "status": "Active",
    "injuries": []
   },
@@ -1517,12 +1719,7 @@
    "weight": "190 lbs",
    "age": 27,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T12:01Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4572704",
@@ -1537,14 +1734,14 @@
    "injuries": []
   },
   {
-   "id": "3134316",
-   "name": "Matt Dickerson",
-   "pos": "DE",
+   "id": "4381558",
+   "name": "Jordan Davis",
+   "pos": "DT",
    "posGroup": "defense",
-   "jersey": "93",
-   "height": "6' 5\"",
-   "weight": "300 lbs",
-   "age": 30,
+   "jersey": "90",
+   "height": "6' 6\"",
+   "weight": "336 lbs",
+   "age": 26,
    "status": "Active",
    "injuries": []
   },
@@ -1561,14 +1758,14 @@
    "injuries": []
   },
   {
-   "id": "3915520",
-   "name": "DaVon Hamilton",
+   "id": "3115383",
+   "name": "Davon Godchaux",
    "pos": "DT",
    "posGroup": "defense",
-   "jersey": "52",
-   "height": "6' 4\"",
-   "weight": "335 lbs",
-   "age": 29,
+   "jersey": "94",
+   "height": "6' 3\"",
+   "weight": "330 lbs",
+   "age": 32,
    "status": "Active",
    "injuries": []
   },
@@ -1594,23 +1791,6 @@
    "weight": "196 lbs",
    "age": 23,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T12:02Z"
-    }
-   ]
-  },
-  {
-   "id": "4577494",
-   "name": "Alijah Huzzie",
-   "pos": "CB",
-   "posGroup": "defense",
-   "jersey": "21",
-   "height": "5' 10\"",
-   "weight": "195 lbs",
-   "age": 25,
-   "status": "Active",
    "injuries": []
   },
   {
@@ -1621,26 +1801,14 @@
    "jersey": "6",
    "height": "6' 2\"",
    "weight": "198 lbs",
-   "age": 24,
+   "age": 25,
    "status": "Active",
    "injuries": [
     {
      "status": "Questionable",
-     "date": "2026-10-18T16:57Z"
+     "date": "2026-12-23T21:18Z"
     }
    ]
-  },
-  {
-   "id": "4426448",
-   "name": "Jarrian Jones",
-   "pos": "CB",
-   "posGroup": "defense",
-   "jersey": "4",
-   "height": "5' 11\"",
-   "weight": "190 lbs",
-   "age": 25,
-   "status": "Active",
-   "injuries": []
   },
   {
    "id": "4047655",
@@ -1688,7 +1856,12 @@
    "weight": "236 lbs",
    "age": 24,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T12:23Z"
+    }
+   ]
   },
   {
    "id": "4360502",
@@ -1698,9 +1871,14 @@
    "jersey": "26",
    "height": "6' 0\"",
    "weight": "212 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T12:23Z"
+    }
+   ]
   },
   {
    "id": "4240610",
@@ -1723,18 +1901,6 @@
    "height": "5' 10\"",
    "weight": "185 lbs",
    "age": 24,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "2970716",
-   "name": "Eric Murray",
-   "pos": "S",
-   "posGroup": "defense",
-   "jersey": "29",
-   "height": "5' 11\"",
-   "weight": "199 lbs",
-   "age": 32,
    "status": "Active",
    "injuries": []
   },
@@ -1763,6 +1929,18 @@
    "injuries": []
   },
   {
+   "id": "4683347",
+   "name": "Caleb Ransaw",
+   "pos": "S",
+   "posGroup": "defense",
+   "jersey": "27",
+   "height": "6' 0\"",
+   "weight": "196 lbs",
+   "age": 24,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "4612298",
    "name": "Albert Regis",
    "pos": "DT",
@@ -1772,12 +1950,19 @@
    "weight": "295 lbs",
    "age": 23,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T12:02Z"
-    }
-   ]
+   "injuries": []
+  },
+  {
+   "id": "4877475",
+   "name": "Cam'Ron Silmon-Craig",
+   "pos": "S",
+   "posGroup": "defense",
+   "jersey": "42",
+   "height": "5' 10\"",
+   "weight": "185 lbs",
+   "age": 24,
+   "status": "Active",
+   "injuries": []
   },
   {
    "id": "4573319",
@@ -1823,7 +2008,7 @@
    "jersey": "44",
    "height": "6' 5\"",
    "weight": "272 lbs",
-   "age": 25,
+   "age": 26,
    "status": "Active",
    "injuries": []
   },
@@ -1832,27 +2017,10 @@
    "name": "Wesley Williams",
    "pos": "DE",
    "posGroup": "defense",
-   "jersey": "90",
+   "jersey": "97",
    "height": "6' 3\"",
    "weight": "256 lbs",
    "age": 22,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T12:02Z"
-    }
-   ]
-  },
-  {
-   "id": "3925443",
-   "name": "Jacob Bobenmoyer",
-   "pos": "LS",
-   "posGroup": "specialTeam",
-   "jersey": "55",
-   "height": "6' 0\"",
-   "weight": "235 lbs",
-   "age": 29,
    "status": "Active",
    "injuries": []
   },
@@ -1890,12 +2058,7 @@
    "weight": "240 lbs",
    "age": 30,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T12:02Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4426646",
@@ -1911,6 +2074,23 @@
     {
      "status": "Injured Reserve",
      "date": "2026-08-19T12:07Z"
+    }
+   ]
+  },
+  {
+   "id": "3134316",
+   "name": "Matt Dickerson",
+   "pos": "DE",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "93",
+   "height": "6' 5\"",
+   "weight": "300 lbs",
+   "age": 31,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-12-10T16:14Z"
     }
    ]
   },
@@ -1961,7 +2141,24 @@
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-09-17T00:17Z"
+     "date": "2026-12-03T02:29Z"
+    }
+   ]
+  },
+  {
+   "id": "3915520",
+   "name": "DaVon Hamilton",
+   "pos": "DT",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "52",
+   "height": "6' 4\"",
+   "weight": "335 lbs",
+   "age": 29,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-11-04T01:05Z"
     }
    ]
   },
@@ -1978,7 +2175,7 @@
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-13T19:12Z"
+     "date": "2026-10-24T01:25Z"
     }
    ]
   },
@@ -1996,6 +2193,40 @@
     {
      "status": "Injured Reserve",
      "date": "2026-08-19T12:07Z"
+    }
+   ]
+  },
+  {
+   "id": "4426448",
+   "name": "Jarrian Jones",
+   "pos": "CB",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "4",
+   "height": "5' 11\"",
+   "weight": "190 lbs",
+   "age": 25,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-12-05T02:38Z"
+    }
+   ]
+  },
+  {
+   "id": "4242554",
+   "name": "Walker Little",
+   "pos": "OT",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "72",
+   "height": "6' 7\"",
+   "weight": "325 lbs",
+   "age": 27,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-12-05T02:42Z"
     }
    ]
   },
@@ -2026,10 +2257,22 @@
    "weight": "305 lbs",
    "age": 29,
    "status": "Day-To-Day",
+   "injuries": []
+  },
+  {
+   "id": "2970716",
+   "name": "Eric Murray",
+   "pos": "S",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "29",
+   "height": "5' 11\"",
+   "weight": "199 lbs",
+   "age": 32,
+   "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-08-31T23:21Z"
+     "date": "2026-11-04T01:11Z"
     }
    ]
   },
@@ -2051,33 +2294,21 @@
    ]
   },
   {
-   "id": "4683347",
-   "name": "Caleb Ransaw",
-   "pos": "S",
+   "id": "4035791",
+   "name": "Cole Van Lanen",
+   "pos": "OT",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "27",
-   "height": "6' 0\"",
-   "weight": "196 lbs",
-   "age": 23,
+   "jersey": "70",
+   "height": "6' 5\"",
+   "weight": "312 lbs",
+   "age": 28,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-07T00:42Z"
+     "date": "2026-12-22T21:17Z"
     }
    ]
-  },
-  {
-   "id": "5151948",
-   "name": "Joey Aguilar",
-   "pos": "QB",
-   "posGroup": "practiceSquad",
-   "jersey": "17",
-   "height": "6' 3\"",
-   "weight": "225 lbs",
-   "age": 25,
-   "status": "Practice Squad",
-   "injuries": []
   },
   {
    "id": "4362603",
@@ -2099,30 +2330,42 @@
    "jersey": "94",
    "height": "6' 2\"",
    "weight": "305 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Practice Squad",
    "injuries": []
   },
   {
-   "id": "3916414",
-   "name": "Geron Christian",
+   "id": "4362260",
+   "name": "Carter Bradley",
+   "pos": "QB",
+   "posGroup": "practiceSquad",
+   "jersey": "10",
+   "height": "6' 3\"",
+   "weight": "221 lbs",
+   "age": 26,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "3707061",
+   "name": "Cody Ford",
    "pos": "OT",
    "posGroup": "practiceSquad",
    "jersey": "61",
-   "height": "6' 6\"",
-   "weight": "315 lbs",
-   "age": 30,
+   "height": "6' 3\"",
+   "weight": "345 lbs",
+   "age": 29,
    "status": "Practice Squad",
    "injuries": []
   },
   {
-   "id": "4426981",
-   "name": "Eli Cox",
-   "pos": "C",
+   "id": "4577494",
+   "name": "Alijah Huzzie",
+   "pos": "CB",
    "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "6' 4\"",
-   "weight": "309 lbs",
+   "jersey": "21",
+   "height": "5' 10\"",
+   "weight": "195 lbs",
    "age": 25,
    "status": "Practice Squad",
    "injuries": []
@@ -2136,6 +2379,18 @@
    "height": "6' 1\"",
    "weight": "200 lbs",
    "age": 28,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4428125",
+   "name": "Maema Njongmeta",
+   "pos": "LB",
+   "posGroup": "practiceSquad",
+   "jersey": null,
+   "height": "6' 0\"",
+   "weight": "230 lbs",
+   "age": 25,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2156,7 +2411,7 @@
    "name": "BJ Ojulari",
    "pos": "LB",
    "posGroup": "practiceSquad",
-   "jersey": null,
+   "jersey": "51",
    "height": "6' 2\"",
    "weight": "248 lbs",
    "age": 24,
@@ -2176,18 +2431,6 @@
    "injuries": []
   },
   {
-   "id": "4877475",
-   "name": "Cam'Ron Silmon-Craig",
-   "pos": "S",
-   "posGroup": "practiceSquad",
-   "jersey": "42",
-   "height": "5' 10\"",
-   "weight": "185 lbs",
-   "age": 23,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
    "id": "4713118",
    "name": "J'Mari Taylor",
    "pos": "RB",
@@ -2200,6 +2443,18 @@
    "injuries": []
   },
   {
+   "id": "4243332",
+   "name": "Keith Taylor",
+   "pos": "CB",
+   "posGroup": "practiceSquad",
+   "jersey": "32",
+   "height": "6' 3\"",
+   "weight": "195 lbs",
+   "age": 27,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
    "id": "4244856",
    "name": "Austin Trammell",
    "pos": "WR",
@@ -2208,6 +2463,18 @@
    "height": "5' 10\"",
    "weight": "185 lbs",
    "age": 28,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "3120502",
+   "name": "Olisaemeka Udoh",
+   "pos": "OT",
+   "posGroup": "practiceSquad",
+   "jersey": null,
+   "height": "6' 6\"",
+   "weight": "320 lbs",
+   "age": 29,
    "status": "Practice Squad",
    "injuries": []
   },

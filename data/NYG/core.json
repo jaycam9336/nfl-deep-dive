@@ -1,8 +1,8 @@
 {
  "meta": {
   "source": "ESPN public API (site.api.espn.com) \u2014 teams, depthcharts, roster, injuries",
-  "fetched_at_ct": "Oct 19, 2026 12:31 AM CT",
-  "fetched_at_utc": "2026-10-19T05:31:47.369377+00:00",
+  "fetched_at_ct": "Dec 23, 2026 04:19 PM CT",
+  "fetched_at_utc": "2026-12-23T22:19:13.034480+00:00",
   "season": "2026"
  },
  "depth": [
@@ -22,11 +22,11 @@
        "injuries": []
       },
       {
-       "id": "5159928",
-       "name": "Bobby Jamison-Travis",
+       "id": "4426542",
+       "name": "Darius Alexander",
        "rank": null,
        "pos": "LDE",
-       "jersey": "97",
+       "jersey": "91",
        "injuries": []
       },
       {
@@ -62,12 +62,7 @@
        "rank": null,
        "pos": "NT",
        "jersey": "99",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:54Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -76,19 +71,11 @@
      "name": "RDE",
      "athletes": [
       {
-       "id": "4426542",
-       "name": "Darius Alexander",
+       "id": "5159928",
+       "name": "Bobby Jamison-Travis",
        "rank": null,
        "pos": "RDE",
-       "jersey": "91",
-       "injuries": []
-      },
-      {
-       "id": "3115914",
-       "name": "Jihad Ward",
-       "rank": null,
-       "pos": "RDE",
-       "jersey": "53",
+       "jersey": "97",
        "injuries": []
       },
       {
@@ -100,7 +87,7 @@
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-10-11T01:28Z"
+         "date": "2026-12-13T20:00Z"
         }
        ]
       }
@@ -116,6 +103,14 @@
        "rank": null,
        "pos": "WLB",
        "jersey": "5",
+       "injuries": []
+      },
+      {
+       "id": "4427207",
+       "name": "Trace Ford",
+       "rank": null,
+       "pos": "WLB",
+       "jersey": "48",
        "injuries": []
       },
       {
@@ -168,19 +163,6 @@
      "name": "RILB",
      "athletes": [
       {
-       "id": "3929950",
-       "name": "Tremaine Edmunds",
-       "rank": null,
-       "pos": "RILB",
-       "jersey": "49",
-       "injuries": [
-        {
-         "status": "Questionable",
-         "date": "2026-10-18T21:47Z"
-        }
-       ]
-      },
-      {
        "id": "4371961",
        "name": "Micah McFadden",
        "rank": null,
@@ -195,6 +177,19 @@
        "pos": "RILB",
        "jersey": "46",
        "injuries": []
+      },
+      {
+       "id": "3929950",
+       "name": "Tremaine Edmunds",
+       "rank": null,
+       "pos": "RILB",
+       "jersey": "49",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-10-24T23:28Z"
+        }
+       ]
       }
      ]
     },
@@ -211,11 +206,19 @@
        "injuries": []
       },
       {
-       "id": "4427207",
-       "name": "Trace Ford",
+       "id": "3042476",
+       "name": "Dawuane Smoot",
        "rank": null,
        "pos": "SLB",
-       "jersey": "48",
+       "jersey": "96",
+       "injuries": []
+      },
+      {
+       "id": "13976",
+       "name": "Von Miller",
+       "rank": null,
+       "pos": "SLB",
+       "jersey": "38",
        "injuries": []
       }
      ]
@@ -230,31 +233,23 @@
        "rank": null,
        "pos": "LCB",
        "jersey": "2",
-       "injuries": []
-      },
-      {
-       "id": "4921249",
-       "name": "Colton Hood",
-       "rank": null,
-       "pos": "LCB",
-       "jersey": "12",
        "injuries": [
         {
-         "status": "Out",
-         "date": "2026-10-18T15:54Z"
+         "status": "Questionable",
+         "date": "2026-12-20T18:50Z"
         }
        ]
       },
       {
-       "id": "4242547",
-       "name": "Paulson Adebo",
+       "id": "4429281",
+       "name": "Korie Black",
        "rank": null,
        "pos": "LCB",
-       "jersey": "21",
+       "jersey": "23",
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-09-19T00:15Z"
+         "date": "2026-12-20T02:09Z"
         }
        ]
       },
@@ -270,6 +265,19 @@
          "date": "2026-05-15T00:04Z"
         }
        ]
+      },
+      {
+       "id": "4368350",
+       "name": "Rico Payton",
+       "rank": null,
+       "pos": "LCB",
+       "jersey": "36",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-07-08T21:21Z"
+        }
+       ]
       }
      ]
     },
@@ -278,24 +286,19 @@
      "name": "SS",
      "athletes": [
       {
-       "id": "4430261",
-       "name": "Tyler Nubin",
+       "id": "4362492",
+       "name": "Ar'Darius Washington",
        "rank": null,
        "pos": "SS",
-       "jersey": "27",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:54Z"
-        }
-       ]
+       "jersey": "24",
+       "injuries": []
       },
       {
-       "id": "4240706",
-       "name": "Jason Pinnock",
+       "id": "3932901",
+       "name": "Elijah Campbell",
        "rank": null,
        "pos": "SS",
-       "jersey": "25",
+       "jersey": "28",
        "injuries": []
       }
      ]
@@ -313,19 +316,11 @@
        "injuries": []
       },
       {
-       "id": "4362492",
-       "name": "Ar'Darius Washington",
+       "id": "4430261",
+       "name": "Tyler Nubin",
        "rank": null,
        "pos": "FS",
-       "jersey": "24",
-       "injuries": []
-      },
-      {
-       "id": "3932901",
-       "name": "Elijah Campbell",
-       "rank": null,
-       "pos": "FS",
-       "jersey": "28",
+       "jersey": "27",
        "injuries": []
       }
      ]
@@ -335,6 +330,27 @@
      "name": "RCB",
      "athletes": [
       {
+       "id": "4242547",
+       "name": "Paulson Adebo",
+       "rank": null,
+       "pos": "RCB",
+       "jersey": "21",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T19:57Z"
+        }
+       ]
+      },
+      {
+       "id": "4921249",
+       "name": "Colton Hood",
+       "rank": null,
+       "pos": "RCB",
+       "jersey": "12",
+       "injuries": []
+      },
+      {
        "id": "4361266",
        "name": "Greg Newsome II",
        "rank": null,
@@ -342,34 +358,8 @@
        "jersey": "20",
        "injuries": [
         {
-         "status": "Questionable",
-         "date": "2026-10-18T19:26Z"
-        }
-       ]
-      },
-      {
-       "id": "4429281",
-       "name": "Korie Black",
-       "rank": null,
-       "pos": "RCB",
-       "jersey": "38",
-       "injuries": [
-        {
          "status": "Injured Reserve",
-         "date": "2026-08-31T23:50Z"
-        }
-       ]
-      },
-      {
-       "id": "4368350",
-       "name": "Rico Payton",
-       "rank": null,
-       "pos": "RCB",
-       "jersey": "36",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-07-08T21:21Z"
+         "date": "2026-11-25T00:42Z"
         }
        ]
       },
@@ -407,14 +397,6 @@
        "pos": "NB",
        "jersey": "31",
        "injuries": []
-      },
-      {
-       "id": "4691043",
-       "name": "Nikko Reed",
-       "rank": null,
-       "pos": "NB",
-       "jersey": "35",
-       "injuries": []
       }
      ]
     }
@@ -427,6 +409,14 @@
      "pos": "PK",
      "name": "PK",
      "athletes": [
+      {
+       "id": "4566158",
+       "name": "Ben Sauls",
+       "rank": null,
+       "pos": "PK",
+       "jersey": "30",
+       "injuries": []
+      },
       {
        "id": "5082424",
        "name": "Dominic Zvada",
@@ -470,11 +460,11 @@
      "name": "PR",
      "athletes": [
       {
-       "id": "4257188",
-       "name": "Charlie Jones",
+       "id": "4427278",
+       "name": "Xavier Gipson",
        "rank": null,
        "pos": "PR",
-       "jersey": "89",
+       "jersey": "80",
        "injuries": []
       },
       {
@@ -483,6 +473,14 @@
        "rank": null,
        "pos": "PR",
        "jersey": "8",
+       "injuries": []
+      },
+      {
+       "id": "4921249",
+       "name": "Colton Hood",
+       "rank": null,
+       "pos": "PR",
+       "jersey": "12",
        "injuries": []
       },
       {
@@ -531,19 +529,19 @@
      "name": "KR",
      "athletes": [
       {
-       "id": "4257188",
-       "name": "Charlie Jones",
+       "id": "4427278",
+       "name": "Xavier Gipson",
        "rank": null,
        "pos": "KR",
-       "jersey": "89",
+       "jersey": "80",
        "injuries": []
       },
       {
-       "id": "4360516",
-       "name": "Tyrone Tracy Jr.",
+       "id": "4921249",
+       "name": "Colton Hood",
        "rank": null,
        "pos": "KR",
-       "jersey": "29",
+       "jersey": "12",
        "injuries": []
       },
       {
@@ -552,6 +550,19 @@
        "rank": null,
        "pos": "KR",
        "jersey": "2",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-20T18:50Z"
+        }
+       ]
+      },
+      {
+       "id": "4360516",
+       "name": "Tyrone Tracy Jr.",
+       "rank": null,
+       "pos": "KR",
+       "jersey": "29",
        "injuries": []
       },
       {
@@ -601,23 +612,23 @@
        "injuries": []
       },
       {
-       "id": "4257188",
-       "name": "Charlie Jones",
+       "id": "4692590",
+       "name": "Jalin Hyatt",
        "rank": null,
        "pos": "WR1",
-       "jersey": "89",
+       "jersey": "81",
        "injuries": []
       },
       {
-       "id": "4424106",
-       "name": "Gunner Olszewski",
+       "id": "3123075",
+       "name": "Braxton Berrios",
        "rank": null,
        "pos": "WR1",
-       "jersey": "80",
+       "jersey": "87",
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-06-02T00:10Z"
+         "date": "2026-10-14T21:17Z"
         }
        ]
       }
@@ -636,15 +647,23 @@
        "injuries": []
       },
       {
-       "id": "4243389",
-       "name": "Calvin Austin III",
+       "id": "4427278",
+       "name": "Xavier Gipson",
        "rank": null,
        "pos": "WR2",
-       "jersey": "82",
+       "jersey": "80",
+       "injuries": []
+      },
+      {
+       "id": "4424106",
+       "name": "Gunner Olszewski",
+       "rank": null,
+       "pos": "WR2",
+       "jersey": "80",
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-08-27T22:48Z"
+         "date": "2026-06-02T00:10Z"
         }
        ]
       }
@@ -663,20 +682,20 @@
        "injuries": [
         {
          "status": "Questionable",
-         "date": "2026-10-18T19:33Z"
+         "date": "2026-12-22T12:23Z"
         }
        ]
       },
       {
-       "id": "3123075",
-       "name": "Braxton Berrios",
+       "id": "4243389",
+       "name": "Calvin Austin III",
        "rank": null,
        "pos": "WR3",
-       "jersey": "87",
+       "jersey": "82",
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-10-14T21:17Z"
+         "date": "2026-08-27T22:48Z"
         }
        ]
       }
@@ -692,6 +711,14 @@
        "rank": null,
        "pos": "LT",
        "jersey": "78",
+       "injuries": []
+      },
+      {
+       "id": "4686362",
+       "name": "Marcus Mbow",
+       "rank": null,
+       "pos": "LT",
+       "jersey": "71",
        "injuries": []
       },
       {
@@ -714,6 +741,19 @@
        "rank": null,
        "pos": "LG",
        "jersey": "76",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T00:57Z"
+        }
+       ]
+      },
+      {
+       "id": "4039243",
+       "name": "Josh Sills",
+       "rank": null,
+       "pos": "LG",
+       "jersey": "67",
        "injuries": []
       },
       {
@@ -731,20 +771,33 @@
      "name": "C",
      "athletes": [
       {
-       "id": "4426489",
-       "name": "Bryan Hudson",
-       "rank": null,
-       "pos": "C",
-       "jersey": "60",
-       "injuries": []
-      },
-      {
        "id": "4240771",
        "name": "John Michael Schmitz Jr.",
        "rank": null,
        "pos": "C",
        "jersey": "61",
        "injuries": []
+      },
+      {
+       "id": "4240548",
+       "name": "Kendrick Green",
+       "rank": null,
+       "pos": "C",
+       "jersey": "73",
+       "injuries": []
+      },
+      {
+       "id": "4426489",
+       "name": "Bryan Hudson",
+       "rank": null,
+       "pos": "C",
+       "jersey": "60",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-18T01:45Z"
+        }
+       ]
       }
      ]
     },
@@ -758,6 +811,19 @@
        "rank": null,
        "pos": "RG",
        "jersey": "65",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T12:23Z"
+        }
+       ]
+      },
+      {
+       "id": "4039243",
+       "name": "Josh Sills",
+       "rank": null,
+       "pos": "RG",
+       "jersey": "67",
        "injuries": []
       },
       {
@@ -780,12 +846,7 @@
        "rank": null,
        "pos": "RT",
        "jersey": "72",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-19T05:01Z"
-        }
-       ]
+       "injuries": []
       },
       {
        "id": "4686362",
@@ -802,14 +863,6 @@
      "name": "QB",
      "athletes": [
       {
-       "id": "2969939",
-       "name": "Jameis Winston",
-       "rank": null,
-       "pos": "QB",
-       "jersey": "19",
-       "injuries": []
-      },
-      {
        "id": "4433970",
        "name": "J.J. McCarthy",
        "rank": null,
@@ -818,17 +871,12 @@
        "injuries": []
       },
       {
-       "id": "4243322",
-       "name": "Jake Haener",
+       "id": "2969939",
+       "name": "Jameis Winston",
        "rank": null,
        "pos": "QB",
-       "jersey": "13",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T16:15Z"
-        }
-       ]
+       "jersey": "19",
+       "injuries": []
       },
       {
        "id": "4689114",
@@ -839,7 +887,7 @@
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-09-30T20:35Z"
+         "date": "2026-12-23T20:41Z"
         }
        ]
       }
@@ -858,24 +906,19 @@
        "injuries": []
       },
       {
-       "id": "4429148",
-       "name": "Theo Johnson",
-       "rank": null,
-       "pos": "TE",
-       "jersey": "84",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:54Z"
-        }
-       ]
-      },
-      {
        "id": "2531358",
        "name": "Chris Manhertz",
        "rank": null,
        "pos": "TE",
        "jersey": "85",
+       "injuries": []
+      },
+      {
+       "id": "4429148",
+       "name": "Theo Johnson",
+       "rank": null,
+       "pos": "TE",
+       "jersey": "84",
        "injuries": []
       },
       {
@@ -898,14 +941,6 @@
        "rank": null,
        "pos": "RB",
        "jersey": "44",
-       "injuries": []
-      },
-      {
-       "id": "4241457",
-       "name": "Najee Harris",
-       "rank": null,
-       "pos": "RB",
-       "jersey": "23",
        "injuries": []
       },
       {
@@ -945,103 +980,63 @@
  ],
  "injuries": [
   {
-   "id": "-2047556",
-   "name": "Jermaine Eluemunor",
-   "pos": "OT",
-   "status": "Out",
-   "date": "2026-10-19T05:01Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
+   "id": "654875",
+   "name": "Jaxson Dart",
+   "pos": "QB",
+   "status": "Injured Reserve",
+   "date": "2026-12-23T20:41Z",
+   "shortComment": "Giants head coach John Harbaugh confirmed that while Dart (knee) did some throwing Saturday and took part in rehab work during Wednesday's practice, nothing has changed regarding his long-term outlook, Jordan Raanan of ESPN.com reports.",
+   "longComment": "In other words, the Giants still aren't counting on Dart being available at any point during the playoffs, with Harbaugh noting that the topic hasn't even been broached among the organization's brain trust. Dart, who is on the mend from Sept. 25 surgery to repair his MCL and meniscus, is still \"not 100 percent by any stretch,\" though he should be at or near full strength by the time OTAs begin during the spring. The Giants will continue to lean on J.J. McCarthy as their starting quarterback for their final three games of the regular season and the duration of their postseason run, should they secure a playoff spot.",
    "details": {
     "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
+     "description": "IR",
+     "abbreviation": "IR"
     },
-    "type": "Calf",
+    "type": "Knee - Meniscus",
     "location": "Leg",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "detail": "Surgery",
+    "side": "Left",
+    "returnDate": "2027-02-15"
    }
   },
   {
-   "id": "643216",
-   "name": "Isaiah Likely",
-   "pos": "TE",
-   "status": "Active",
-   "date": "2026-10-19T01:35Z",
-   "shortComment": "Likely caught six of 11 targets for 99 yards and a touchdown in Sunday's 34-27 loss to the Saints.",
-   "longComment": "The tight end came through with another big performance and connected with J.J. McCarthy on a 24-yard TD in the fourth quarter after the young QB had replaced Jameis Winston under center. It's reassuring that Likely remained involved even after the switch at quarterback, and he's seen double-digit targets in three straight games, delivering a 24-259-3 line on 36 targets as the team's No. 2 pass catcher behind Malik Nabers. Likely will look to keep rolling in Week 7 against the Texans, regardless of who is throwing him the ball.",
-   "details": null
-  },
-  {
-   "id": "643215",
-   "name": "Cam Skattebo",
+   "id": "654803",
+   "name": "Devin Singletary",
    "pos": "RB",
    "status": "Active",
-   "date": "2026-10-19T01:31Z",
-   "shortComment": "Skattebo played only six snaps and got zero carries or targets in the Giants' 34-27 loss to the Saints on Sunday.",
-   "longComment": "One week after losing a key fumble in a 27-27 tie to the Commanders, Skattebo was removed from his starting job as the Giants' backfield devolved into a four-man committee. Tyrone Tracy was the team's most productive back, scoring one rushing and one receiving TD but managing just 45 scrimmage yards on eight touches, while Devin Singletary had 33 yards on five touches and Najee Harris eked out just two rushing yards on four carries. With no one really stepping up in his place, Skattebo could return to a more significant role in Week 7 against the Texans, but it will be hard to trust any New York RB in fantasy lineups until one of them emerges from the pack.",
+   "date": "2026-12-23T02:18Z",
+   "shortComment": "Singletary returned one kick for 24 yards during the Giants' 21-13 win over the Browns on Sunday.",
+   "longComment": "Singletary didn't play a single offensive snap for the first time this season. His only time on the field came on three snaps on special teams, and his lone contribution in the box score was a 24-yard return on the opening kickoff of the second half. The Giants will hit the road for Week 16 against the Lions on Monday, and Singletary is unlikely to be involved in the offensive gameplan unless one of Cam Skattebo or Tyrone Tracy were unavailable.",
    "details": null
   },
   {
-   "id": "643211",
-   "name": "J.J. McCarthy",
-   "pos": "QB",
-   "status": "Active",
-   "date": "2026-10-19T01:20Z",
-   "shortComment": "McCarthy replaced Jameis Winston in the fourth quarter of Sunday's 34-27 loss to the Saints, completing 11 of 21 passes for 243 yards and one touchdown with one interception.",
-   "longComment": "After Winston tossed his second pick of the game, this one in New York territory, New Orleans turned the ensuing possession into a two-play TD drive to go ahead 34-10. McCarthy stepped in and immediately threw an INT of his own on his first drive, but he settled in after that and led the Giants on three straight scoring drives as they mounted a desperate, but ultimately unsuccessful, comeback. It's not clear which QB will get the start in Week 7 against the Texans, but coach John Harbaugh may view a Week 8 bye as a better time to make a permanent switch to McCarthy.",
-   "details": null
-  },
-  {
-   "id": "643205",
-   "name": "Jameis Winston",
-   "pos": "QB",
-   "status": "Active",
-   "date": "2026-10-19T01:10Z",
-   "shortComment": "Winston completed 14 of 26 passes for 152 yards and one touchdown with two interceptions before being benched in favor of J.J. McCarthy during Sunday's 34-27 loss to the Saints.",
-   "longComment": "After Winston's second INT of the game in the fourth quarter, he got the hook and watched McCarthy nearly lead a comeback from a 34-10 deficit. The performance by McCarthy could well earn him his first start as a Giant in Week 7 against the Texans, or coach John Harbaugh could stick with Winston for another week until re-evaluating the situation during the team's Week 8 bye. If Winston is back under center, he'll be sporting a 7:5 TD:INT through five games",
-   "details": null
-  },
-  {
-   "id": "643199",
-   "name": "Malik Nabers",
+   "id": "654800",
+   "name": "Jalin Hyatt",
    "pos": "WR",
    "status": "Active",
-   "date": "2026-10-19T00:57Z",
-   "shortComment": "Nabers caught 12 of 15 targets for 165 yards in Sunday's 34-27 loss to the Saints.",
-   "longComment": "Jameis Winston got benched in favor of J.J. McCarthy in the fourth quarter after throwing his second interception of the day, but Nabers stayed busy no matter who was under center for the Giants, leading the team in catches, targets and receiving yards. The third-year wideout topped 100 yards for a third straight game, a stretch in which he's racked up a 29-398-2 line on 42 targets, but a potential full-time switch to McCarthy under center will create a little extra uncertainty for Nabers heading into a Week 7 tilt against the Texans.",
+   "date": "2026-12-23T02:13Z",
+   "shortComment": "Hyatt played 27 snaps (24 on offense, three on special teams) and failed to haul in his lone target during the Giants' 21-13 win over the Browns on Sunday.",
+   "longComment": "With Darnell Mooney (knee) sidelined, Hyatt stepped into the Giants' WR3 role behind Malik Nabers and rookie third-rounder Malachi Fields. Hyatt played a season-high 24 snaps on offense but failed to connect on his lone target from J.J. McCarthy late in the second quarter. Hyatt would revert to a reserve role at wide receiver if Mooney is cleared to return in Week 16 against the Lions on Monday.",
    "details": null
   },
   {
-   "id": "643186",
-   "name": "Tyrone Tracy Jr.",
-   "pos": "RB",
+   "id": "654746",
+   "name": "Ben Sauls",
+   "pos": "PK",
    "status": "Active",
-   "date": "2026-10-19T00:39Z",
-   "shortComment": "Tracy rushed six times for 18 yards and a touchdown in Sunday's 34-27 loss to the Saints. He added two catches for 27 yards and an additional touchdown on three targets.",
-   "longComment": "With Cam Skattebo seemingly benched after losing a fumble in overtime against the Commanders last Sunday, Tracy played a season-high 29 offensive snaps and led the team with six rushing attempts. Only Devin Singletary (31 snaps) played more on offense, as Najee Harris (11 snaps) got the nominal start. Skattebo was in for just six offensive plays. It's unclear if the Giants will continue to punish Skattebo next Sunday against the Texans, but this looks like a backfield to avoid in fantasy.",
+   "date": "2026-12-23T00:33Z",
+   "shortComment": "Sauls reverted to the Giants' practice squad Monday, per the NFL's transaction log.",
+   "longComment": "Sauls joined the Giants' practice squad Dec. 15 and replaced Dominic Zvada as the team's starting kicker for Sunday's 21-13 win over the Browns. Sauls made all three of his extra-point attempts in that contest, but his 40-yard field-goal attempt on the final play of the second quarter was blocked. He'll likely be the Giants' kicker for Week 16 against the Lions on Monday.",
    "details": null
   },
   {
-   "id": "643155",
-   "name": "Andrew Thomas",
-   "pos": "OT",
-   "status": "Active",
-   "date": "2026-10-18T21:50Z",
-   "shortComment": "Thomas did not sustain a concussion in the Giants' 34-27 loss to the Saints on Sunday, Ryan Dunleavy of the New York Post reports.",
-   "longComment": "Thomas did not finish the game after exiting the fourth quarter with a possible concussion, however he was cleared from having a concussion after the contest.",
-   "details": null
-  },
-  {
-   "id": "643154",
-   "name": "Tremaine Edmunds",
-   "pos": "LB",
+   "id": "654689",
+   "name": "Paulson Adebo",
+   "pos": "CB",
    "status": "Questionable",
-   "date": "2026-10-18T21:47Z",
-   "shortComment": "Edmuns (shoulder) suffered an injury on the final Saints' offensive play of Sunday's game, Dan Duggan of The Athletic reports.",
-   "longComment": "The Giants' starting inside linebacker played 100 percent of the team's defensive snaps and logged nine tackles (six solo), including 1.0 sacks, in the contest. Edmunds suffered a shoulder injury on the final play of the game, and it is unclear how significant the injury is.",
+   "date": "2026-12-22T19:57Z",
+   "shortComment": "Adebo sustained a shoulder injury in Sunday's win over the Browns, making his status for Week 16 uncertain, Dan Duggan of The Athletic reports.",
+   "longComment": "Adebo's shoulder injury is not expected to be season-ending. He is set to undergo further tests to determine if he needs to miss any time. The Giants are already weak in the secondary, as Adebo was starting in place of Greg Newsome (ankle), who was moved to injured reserve on Nov. 24. Deonte Banks (concussion) was also injured in Week 15, and his status is in question against the Lions.",
    "details": {
     "fantasyStatus": {
      "description": "QUESTIONABLE",
@@ -1050,246 +1045,266 @@
     "type": "Shoulder",
     "location": "Arm",
     "detail": "Not Specified",
-    "side": "Left",
-    "returnDate": "2026-10-25"
+    "side": "Not Specified",
+    "returnDate": "2026-12-28"
    }
   },
   {
-   "id": "643129",
+   "id": "-2102337",
+   "name": "Francis Mauigoa",
+   "pos": "OT",
+   "status": "Questionable",
+   "date": "2026-12-22T12:23Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Shoulder",
+    "location": "Arm",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-28"
+   }
+  },
+  {
+   "id": "-2102340",
    "name": "Darnell Mooney",
    "pos": "WR",
    "status": "Questionable",
-   "date": "2026-10-18T19:33Z",
-   "shortComment": "Mooney (neck) is questionable to return to Sunday's game against the Saints, Ross Jackson of WWL Louisiana reports.",
-   "longComment": "Mooney sustained a neck injury in the second half of Sunday's game. The wide receiver will need to be thoroughly vetted for a significant injury before potentially being allowed to return to the contest. Charlie Jones will operate as the Giants' No. 3 wide receiver while Mooney is absent.",
+   "date": "2026-12-22T12:23Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
    "details": {
     "fantasyStatus": {
      "description": "QUESTIONABLE",
      "abbreviation": "QUESTIONABLE"
     },
-    "type": "Neck",
-    "location": "Head",
+    "type": "Knee",
+    "location": "Leg",
     "detail": "Not Specified",
     "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "returnDate": "2026-12-28"
    }
   },
   {
-   "id": "643125",
-   "name": "Greg Newsome II",
-   "pos": "CB",
+   "id": "654617",
+   "name": "Malachi Fields",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-22T02:50Z",
+   "shortComment": "Fields caught one of two targets for five yards during Sunday's 21-13 win versus the Browns.",
+   "longComment": "Fields' two targets in Week 15 were his fewest since back in Week 5 at Washington, and his one catch was his lowest total of the season so far. On the bright side, he still led the Giants in snaps at wide receiver with 46, with Malik Nabers (41) trailing just behind him. Fields will aim to bounce back against a lackluster Detroit secondary in Week 16.",
+   "details": null
+  },
+  {
+   "id": "654564",
+   "name": "Jon Runyan",
+   "pos": "G",
    "status": "Questionable",
-   "date": "2026-10-18T19:26Z",
-   "shortComment": "Newsome (concussion) has been ruled out for the remainder of Sunday's game against the Saints, Jordan Raanan of ESPN.com reports.",
-   "longComment": "Newsome exited Sunday's game with a head injury. The cornerback was diagnosed with a concussion and has now entered the NFL's five-step concussion protocol. Newsome will need to be cleared by an independent neurologist to return to full-contact football activities.",
+   "date": "2026-12-22T00:57Z",
+   "shortComment": "Runyan (ankle) underwent testing Monday and is considered day-to-day, Jordan Raanan of ESPN.com reports.",
+   "longComment": "Coach John Harbaugh said that Runyan was day-to-day with the ankle injury he sustained in the Giants' Week 15 win over the Browns, Jordan Raanan of ESPN.com reports. Josh Sills is set to fill in at left guard if Runyan can't play in Monday's game against the Lions, but Aaron Stinnie could draw a start as well if Francis Mauigoa (shoulder) also misses Monday's contest.",
    "details": {
     "fantasyStatus": {
      "description": "QUESTIONABLE",
      "abbreviation": "QUESTIONABLE"
     },
-    "type": "Concussion",
-    "location": "Head",
-    "detail": "Concussion",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "type": "Ankle",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Left",
+    "returnDate": "2026-12-28"
    }
   },
   {
-   "id": "643041",
-   "name": "Abdul Carter",
+   "id": "-2101858",
+   "name": "Von Miller",
    "pos": "LB",
    "status": "Active",
-   "date": "2026-10-18T16:18Z",
-   "shortComment": "Carter (calf) is active for Sunday's game against the Saints, Dan Salomone of the team's official site reports.",
-   "longComment": "Carter was absent for the first two practices of Week 6 prep before upgrading to a limited participant in Friday's session. The strongside linebacker looked great in practice and has recovered in time to suit up for Sunday's game against the Saints.",
-   "details": null
-  },
-  {
-   "id": "643037",
-   "name": "Jake Haener",
-   "pos": "QB",
-   "status": "Out",
-   "date": "2026-10-18T16:15Z",
-   "shortComment": "Haener is inactive for Sunday's game against the Saints but is listed as the Giants' emergency quarterback, Dan Salomone of the team's official site reports.",
-   "longComment": "Haener will once again be the third quarterback option behind Jameis Winston and J.J. McCarthy. Haener will only enter the game if both Winston and McCarthy cannot return due to injury, illness or ejection.",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045710",
-   "name": "Tyler Nubin",
-   "pos": "S",
-   "status": "Out",
-   "date": "2026-10-18T15:54Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Neck",
-    "location": "Head",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045711",
-   "name": "CJ Okoye",
-   "pos": "DT",
-   "status": "Out",
-   "date": "2026-10-18T15:54Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045706",
-   "name": "Colton Hood",
-   "pos": "CB",
-   "status": "Out",
-   "date": "2026-10-18T15:54Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Concussion",
-    "location": "Head",
-    "detail": "Concussion",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045707",
-   "name": "Theo Johnson",
-   "pos": "TE",
-   "status": "Out",
-   "date": "2026-10-18T15:54Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Neck",
-    "location": "Head",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "642993",
-   "name": "Najee Harris",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-18T14:08Z",
-   "shortComment": "Harris is expected to serve as the Giants' starting running back in Sunday's game against the Saints, Jeremy Fowler of ESPN.com reports.",
-   "longComment": "As Jordan Raanan of ESPN.com notes, the Giants plan to shake up their running-back rotation in Week 6 after lead option Cam Skattebo fumbled four times (losing one) and averaged 3.6 yards per carry through the first five games. Though Harris looks poised to start and should take on a larger role overall after averaging seven touches per game over the prior four contests, he could be part of a messy four-man committee that includes Skattebo, Tyrone Tracy and Devin Singletary. As such, it's difficult to include Harris in fantasy lineups with much confidence, especially while he's struggled to find open running room in his own right. Harris enters Sunday's contest having matched Skattebo with an average of 3.6 YPC and a lost fumble while seeing far less involvement than Skattebo in the passing game (one catch for five yards on one target over 50 total snaps).",
-   "details": null
-  },
-  {
-   "id": "642882",
-   "name": "Jason Pinnock",
-   "pos": "S",
-   "status": "Active",
-   "date": "2026-10-17T04:47Z",
-   "shortComment": "Pinnock (concussion) doesn't carry an injury designation for Sunday's game against the Saints.",
-   "longComment": "After missing Weeks 1 and 2, Pinnock made his season debut in Week 3 against the Titans but suffered a concussion the following week and missed last Sunday's tie with the Commanders. The 27-year-old has accrued three tackles (three solo) on 62 defensive snaps and another 10 on special teams this season.",
-   "details": null
-  },
-  {
-   "id": "-2043850",
-   "name": "Malik Harrison",
-   "pos": "LB",
-   "status": "Active",
-   "date": "2026-10-16T21:16Z",
+   "date": "2026-12-21T17:38Z",
    "shortComment": "",
    "longComment": "",
    "details": null
   },
   {
-   "id": "642440",
-   "name": "Braxton Berrios",
+   "id": "-2101855",
+   "name": "J.C. Davis",
+   "pos": "OT",
+   "status": "Active",
+   "date": "2026-12-21T17:38Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2101856",
+   "name": "Dominic Zvada",
+   "pos": "PK",
+   "status": "Active",
+   "date": "2026-12-21T17:38Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "654459",
+   "name": "Isaiah Likely",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-21T04:23Z",
+   "shortComment": "Likely caught two of five targets for 20 yards during Sunday's 21-13 win over Cleveland.",
+   "longComment": "Likely took a major step back in production in Week 15, failing to exceed 20 receiving yards for the first time since Week 7. The tight end combined to catch 14 of 23 targets for 123 yards and two scores over the team's last two contests entering Sunday, but he was unable to keep it going in a positive matchup against the Browns. Likely and the rest of the Giants offense will have a chance to return to form in Week 16 against the Lions on the road.",
+   "details": null
+  },
+  {
+   "id": "654424",
+   "name": "Tyrone Tracy Jr.",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-21T02:25Z",
+   "shortComment": "Tracy rushed 12 times for 52 yards and a touchdown and brought in his only target for nine yards in the Giants' 21-13 win over the Browns on Sunday.",
+   "longComment": "The Giants' ground attack spearheaded the offense Sunday, and there was enough work to go around for both Cam Skattebo (18 carries, one target) and Tracy, the latter who logged a season high in rush attempts. Tracy added his third rushing touchdown of the campaign on a 13-yard run early in the fourth quarter, and he should continue operating in a relatively robust complementary role during a Week 16 road matchup against the Lions on Monday, Dec. 28.",
+   "details": null
+  },
+  {
+   "id": "654399",
+   "name": "J.J. McCarthy",
+   "pos": "QB",
+   "status": "Active",
+   "date": "2026-12-21T01:35Z",
+   "shortComment": "McCarthy completed 11 of 18 passes for 133 yards with one touchdown and no interceptions and rushed seven times for minus-8 yards in the Giants' 21-13 win over the Browns on Sunday.",
+   "longComment": "The running game and the defense did the heavy lifting for the Giants in the comeback win, but McCarthy contributed a key 18-yard scoring strike to Malik Nabers at the 3:34 mark of the fourth quarter to extend what had been a narrow 14-10 lead. McCarthy connected with a tight circle of five targets, and he has back-to-back sub-200-yard efforts heading into a Week 16 road showdown against the Lions on Monday night, Dec. 28.",
+   "details": null
+  },
+  {
+   "id": "654345",
+   "name": "Malik Nabers",
    "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-20T23:26Z",
+   "shortComment": "Nabers brought in six of eight targets for 94 yards and a touchdown in the Giants' 21-13 win over the Browns on Sunday.",
+   "longComment": "Nabers' 18-yard touchdown reception with 3:34 remaining extended the Giants' 14-10 lead at a critical juncture and served as the gifted receiver's fourth score of the campaign. Nabers also comfortably led New York in all of receptions, receiving yards and targets, and his middle total was also his highest since way back in Week 7. Nabers crossed the 1,000-yard mark for the season with Sunday's production as well, affording him plenty of momentum heading into a Week 16 road showdown against the Lions on Monday night, Dec. 28.",
+   "details": null
+  },
+  {
+   "id": "654340",
+   "name": "Cam Skattebo",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-20T23:13Z",
+   "shortComment": "Skattebo rushed 18 times for 117 yards and a touchdown and brought in his only target for five yards in the Giants' 21-13 win over the Browns on Sunday.",
+   "longComment": "Skattebo recorded his fifth rushing touchdown of the season on a four-yard run with just under six minutes remaining in the third quarter, and he would have had another score had he not purposely gone down at the Browns' two-yard line at the end of a 41-yard run just past the two-minute warning. That run sealed the win for New York and locked in Skattebo's second 100-yard tally of the season, putting him at 745 rushing yards across 12 games heading into a Week 16 road showdown against the Lions on Monday night, Dec. 28.",
+   "details": null
+  },
+  {
+   "id": "654300",
+   "name": "Jevon Holland",
+   "pos": "S",
+   "status": "Active",
+   "date": "2026-12-20T20:30Z",
+   "shortComment": "Holland (shoulder) has returned to Sunday's game against the Browns, Charlotte Carroll of The Athletic reports.",
+   "longComment": "Holland returned to the second half of Sunday's game. The safety left the first half with a shoulder injury but has returned to resume his duties at free safety. Tyler Nubin should revert to a depth role for the remainder of Sunday's contest.",
+   "details": null
+  },
+  {
+   "id": "654253",
+   "name": "Deonte Banks",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-20T18:50Z",
+   "shortComment": "Banks is being evaluated for a potential concussion and is questionable to return to Sunday's game against the Browns, Evan Barnes of Newsday reports.",
+   "longComment": "Banks exited the first half of Sunday's contest with a potential head injury. The NFL's independent neurologist will thoroughly evaluate the cornerback, and Banks will be ruled out if he is found to have sustained a concussion. Colton Hood is set to take over opposite Paulson Adebo if Banks cannot return to the contest.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Concussion",
+    "location": "Head",
+    "detail": "Concussion",
+    "side": "Not Specified",
+    "returnDate": "2026-12-28"
+   }
+  },
+  {
+   "id": "654204",
+   "name": "Theo Johnson",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-20T16:52Z",
+   "shortComment": "Johnson is active for Sunday's game against the Browns, Dan Salomone of the Giants' official site reports.",
+   "longComment": "A healthy inactive for the Giants' previous three games, Johnson will suit up for the first time since Week 11, as the team is in need of more pass-catching depth with wideout Darnell Mooney (knee) sidelined. Johnson will be one of four tight ends active in Week 15, though his receiving skills could result in him being prioritized ahead of Chris Manhertz and Thomas Fidone, but behind starter Isaiah Likely.",
+   "details": null
+  },
+  {
+   "id": "654140",
+   "name": "Korie Black",
+   "pos": "CB",
    "status": "Injured Reserve",
-   "date": "2026-10-14T21:17Z",
-   "shortComment": "Berrios (foot) underwent successful surgery Friday to repair a Lisfranc injury, Jordan Raanan of ESPN.com reports.",
-   "longComment": "Berrios suffered a foot injury in the Week 5 victory over the Cardinals. He has since been ruled out for the remainder of the 2026 season and is currently occupying a spot on injured reserve. It's unknown if Berrios will be cleared to suit up for the start of the 2027 campaign, but while he is sidelined this season, Charlie Jones is projected to handle most of the return duties.",
+   "date": "2026-12-20T02:09Z",
+   "shortComment": "Black (groin) was not activated from injured reserve and has been ruled out for Sunday's game against the Browns, Dan Salomone and Matt Citak of the Giants' official site report.",
+   "longComment": "Black strung together three-straight full practices during Week 15 prep, but the second-year defensive back is not quite ready to be activated from injured reserve. He's in the final stages of his recovery from a groin injury that landed him on IR to open the regular season. Black's next chance to play is Week 16 against the Lions on Monday, Dec. 28.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR-R",
+     "abbreviation": "IR-R"
+    },
+    "type": "Groin",
+    "location": "Groin",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-28"
+   }
+  },
+  {
+   "id": "653976",
+   "name": "Xavier Gipson",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-19T01:27Z",
+   "shortComment": "Gipson (knee) does not have an injury designation for Sunday's game against the Browns.",
+   "longComment": "Gipson ended Week 15 prep with a full practice, so he's been cleared to play Sunday after previously managing a knee issue. His presence will be even more important given that Darnell Mooney (knee) has been ruled out, which opens the door for Gipson to serve as the Giants' WR3 behind Malik Nabers and Malachi Fields while also operating as the team's primary returner on kickoffs and punts.",
+   "details": null
+  },
+  {
+   "id": "-2099901",
+   "name": "Jermaine Eluemunor",
+   "pos": "OT",
+   "status": "Active",
+   "date": "2026-12-18T21:54Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "653823",
+   "name": "Bryan Hudson",
+   "pos": "C",
+   "status": "Injured Reserve",
+   "date": "2026-12-18T01:45Z",
+   "shortComment": "The Giants placed Hudson (ankle) on injured reserve Thursday, Dan Salomone of the team's official site reports.",
+   "longComment": "Hudson is expected to undergo season-ending ankle surgery in the coming days to address a sprain, so his move to IR comes as no surprise. John Michael Schmitz figures to continue operating as the Giants' starting center down the home stretch of the 2026 campaign.",
    "details": {
     "fantasyStatus": {
      "description": "IR",
      "abbreviation": "IR"
     },
-    "type": "Foot",
+    "type": "Ankle",
     "location": "Leg",
     "detail": "Surgery",
-    "side": "Not Specified",
+    "side": "Left",
     "returnDate": "2027-02-15"
    }
   },
   {
-   "id": "642373",
-   "name": "Malachi Fields",
-   "pos": "WR",
+   "id": "-2096179",
+   "name": "Aaron Stinnie",
+   "pos": "G",
    "status": "Active",
-   "date": "2026-10-14T01:38Z",
-   "shortComment": "Fields hauled in both of his targets for 20 yards during the Giants' 27-27 tie with the Commanders on Sunday.",
-   "longComment": "The rookie third-rounder has caught exactly two passes in each of the first five games of his NFL career, and he's turned that into 146 yards and a touchdown (on 17 targets). Fields' 64 offensive snaps were second-most on the Giants on Sunday, but he's well below both Malik Nabers and Isaiah Likely on Jameis Winston's priority target list in the passing game. The Giants will stay home for Week 6 against the Saints on Oct. 18.",
-   "details": null
-  },
-  {
-   "id": "642340",
-   "name": "Dru Phillips",
-   "pos": "CB",
-   "status": "Active",
-   "date": "2026-10-13T23:07Z",
-   "shortComment": "Phillips had five total tackles (five solo) and 2.0 sacks in Sunday's 27-27 tie with the Commanders.",
-   "longComment": "Phillips hadn't recorded a sack since his rookie campaign. However, the 24-year-old got to Jayden Daniels twice in Week 5, with his second sack resulting in a Commanders punt and eventually a 17-yard touchdown from Malik Nabers to tie the game at the end of the fourth quarter.",
-   "details": null
-  },
-  {
-   "id": "-2038371",
-   "name": "Nikko Reed",
-   "pos": "CB",
-   "status": "Active",
-   "date": "2026-10-12T19:30Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "-2038365",
-   "name": "J.C. Davis",
-   "pos": "OT",
-   "status": "Active",
-   "date": "2026-10-12T19:30Z",
+   "date": "2026-12-14T16:44Z",
    "shortComment": "",
    "longComment": "",
    "details": null
@@ -1328,14 +1343,9 @@
    "jersey": "72",
    "height": "6' 4\"",
    "weight": "338 lbs",
-   "age": 31,
+   "age": 32,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-19T05:01Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4590292",
@@ -1362,6 +1372,30 @@
    "injuries": []
   },
   {
+   "id": "4427278",
+   "name": "Xavier Gipson",
+   "pos": "WR",
+   "posGroup": "offense",
+   "jersey": "80",
+   "height": "5' 9\"",
+   "weight": "189 lbs",
+   "age": 25,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4240548",
+   "name": "Kendrick Green",
+   "pos": "C",
+   "posGroup": "offense",
+   "jersey": "73",
+   "height": "6' 4\"",
+   "weight": "315 lbs",
+   "age": 28,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "4243322",
    "name": "Jake Haener",
    "pos": "QB",
@@ -1371,33 +1405,16 @@
    "weight": "200 lbs",
    "age": 27,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T16:15Z"
-    }
-   ]
-  },
-  {
-   "id": "4241457",
-   "name": "Najee Harris",
-   "pos": "RB",
-   "posGroup": "offense",
-   "jersey": "23",
-   "height": "6' 1\"",
-   "weight": "232 lbs",
-   "age": 28,
-   "status": "Active",
    "injuries": []
   },
   {
-   "id": "4426489",
-   "name": "Bryan Hudson",
-   "pos": "C",
+   "id": "4692590",
+   "name": "Jalin Hyatt",
+   "pos": "WR",
    "posGroup": "offense",
-   "jersey": "60",
-   "height": "6' 5\"",
-   "weight": "305 lbs",
+   "jersey": "81",
+   "height": "6' 0\"",
+   "weight": "185 lbs",
    "age": 25,
    "status": "Active",
    "injuries": []
@@ -1412,23 +1429,6 @@
    "weight": "264 lbs",
    "age": 25,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:54Z"
-    }
-   ]
-  },
-  {
-   "id": "4257188",
-   "name": "Charlie Jones",
-   "pos": "WR",
-   "posGroup": "offense",
-   "jersey": "89",
-   "height": "6' 0\"",
-   "weight": "190 lbs",
-   "age": 27,
-   "status": "Active",
    "injuries": []
   },
   {
@@ -1440,6 +1440,18 @@
    "height": "6' 4\"",
    "weight": "241 lbs",
    "age": 26,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4431562",
+   "name": "Phil Mafah",
+   "pos": "RB",
+   "posGroup": "offense",
+   "jersey": "36",
+   "height": "6' 1\"",
+   "weight": "232 lbs",
+   "age": 24,
    "status": "Active",
    "injuries": []
   },
@@ -1465,7 +1477,12 @@
    "weight": "335 lbs",
    "age": 21,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T12:23Z"
+    }
+   ]
   },
   {
    "id": "4686362",
@@ -1499,12 +1516,12 @@
    "jersey": "17",
    "height": "5' 11\"",
    "weight": "177 lbs",
-   "age": 28,
+   "age": 29,
    "status": "Active",
    "injuries": [
     {
      "status": "Questionable",
-     "date": "2026-10-18T19:33Z"
+     "date": "2026-12-22T12:23Z"
     }
    ]
   },
@@ -1542,7 +1559,12 @@
    "weight": "307 lbs",
    "age": 29,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T00:57Z"
+    }
+   ]
   },
   {
    "id": "4240771",
@@ -1552,6 +1574,18 @@
    "jersey": "61",
    "height": "6' 4\"",
    "weight": "320 lbs",
+   "age": 27,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4039243",
+   "name": "Josh Sills",
+   "pos": "G",
+   "posGroup": "offense",
+   "jersey": "67",
+   "height": "6' 6\"",
+   "weight": "325 lbs",
    "age": 27,
    "status": "Active",
    "injuries": []
@@ -1612,7 +1646,7 @@
    "jersey": "29",
    "height": "5' 11\"",
    "weight": "210 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Active",
    "injuries": []
   },
@@ -1627,6 +1661,23 @@
    "age": 32,
    "status": "Active",
    "injuries": []
+  },
+  {
+   "id": "4242547",
+   "name": "Paulson Adebo",
+   "pos": "CB",
+   "posGroup": "defense",
+   "jersey": "21",
+   "height": "6' 1\"",
+   "weight": "192 lbs",
+   "age": 27,
+   "status": "Active",
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T19:57Z"
+    }
+   ]
   },
   {
    "id": "4426542",
@@ -1650,7 +1701,12 @@
    "weight": "200 lbs",
    "age": 25,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-20T18:50Z"
+    }
+   ]
   },
   {
    "id": "4362234",
@@ -1687,23 +1743,6 @@
    "age": 23,
    "status": "Active",
    "injuries": []
-  },
-  {
-   "id": "3929950",
-   "name": "Tremaine Edmunds",
-   "pos": "LB",
-   "posGroup": "defense",
-   "jersey": "49",
-   "height": "6' 4\"",
-   "weight": "251 lbs",
-   "age": 28,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Questionable",
-     "date": "2026-10-18T21:47Z"
-    }
-   ]
   },
   {
    "id": "4427207",
@@ -1763,12 +1802,7 @@
    "weight": "195 lbs",
    "age": 21,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:54Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "5159928",
@@ -1807,6 +1841,30 @@
    "injuries": []
   },
   {
+   "id": "4258237",
+   "name": "Raheem Layne",
+   "pos": "S",
+   "posGroup": "defense",
+   "jersey": "43",
+   "height": "5' 11\"",
+   "weight": "192 lbs",
+   "age": 27,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "2974348",
+   "name": "Dean Lowry",
+   "pos": "DE",
+   "posGroup": "defense",
+   "jersey": "75",
+   "height": "6' 6\"",
+   "weight": "296 lbs",
+   "age": 32,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "4371961",
    "name": "Micah McFadden",
    "pos": "LB",
@@ -1819,21 +1877,16 @@
    "injuries": []
   },
   {
-   "id": "4361266",
-   "name": "Greg Newsome II",
-   "pos": "CB",
+   "id": "13976",
+   "name": "Von Miller",
+   "pos": "LB",
    "posGroup": "defense",
-   "jersey": "20",
-   "height": "6' 0\"",
-   "weight": "192 lbs",
-   "age": 26,
+   "jersey": "38",
+   "height": "6' 3\"",
+   "weight": "245 lbs",
+   "age": 37,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Questionable",
-     "date": "2026-10-18T19:26Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4430261",
@@ -1845,12 +1898,7 @@
    "weight": "210 lbs",
    "age": 25,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:54Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "5144942",
@@ -1860,14 +1908,9 @@
    "jersey": "99",
    "height": "6' 6\"",
    "weight": "370 lbs",
-   "age": 24,
+   "age": 25,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:54Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4431321",
@@ -1877,19 +1920,7 @@
    "jersey": "22",
    "height": "5' 11\"",
    "weight": "180 lbs",
-   "age": 24,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4240706",
-   "name": "Jason Pinnock",
-   "pos": "S",
-   "posGroup": "defense",
-   "jersey": "25",
-   "height": "6' 0\"",
-   "weight": "200 lbs",
-   "age": 27,
+   "age": 25,
    "status": "Active",
    "injuries": []
   },
@@ -1906,18 +1937,6 @@
    "injuries": []
   },
   {
-   "id": "4691043",
-   "name": "Nikko Reed",
-   "pos": "CB",
-   "posGroup": "defense",
-   "jersey": "35",
-   "height": "5' 10\"",
-   "weight": "180 lbs",
-   "age": 23,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "4950400",
    "name": "Arvell Reese",
    "pos": "LB",
@@ -1930,6 +1949,18 @@
    "injuries": []
   },
   {
+   "id": "3042476",
+   "name": "Dawuane Smoot",
+   "pos": "LB",
+   "posGroup": "defense",
+   "jersey": "96",
+   "height": "6' 3\"",
+   "weight": "264 lbs",
+   "age": 31,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "4426326",
    "name": "Kayvon Thibodeaux",
    "pos": "LB",
@@ -1937,19 +1968,7 @@
    "jersey": "5",
    "height": "6' 5\"",
    "weight": "258 lbs",
-   "age": 25,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "3115914",
-   "name": "Jihad Ward",
-   "pos": "LB",
-   "posGroup": "defense",
-   "jersey": "53",
-   "height": "6' 5\"",
-   "weight": "285 lbs",
-   "age": 32,
+   "age": 26,
    "status": "Active",
    "injuries": []
   },
@@ -1961,7 +1980,7 @@
    "jersey": "24",
    "height": "5' 8\"",
    "weight": "180 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Active",
    "injuries": []
   },
@@ -1997,26 +2016,9 @@
    "jersey": "34",
    "height": "6' 3\"",
    "weight": "187 lbs",
-   "age": 22,
+   "age": 23,
    "status": "Active",
    "injuries": []
-  },
-  {
-   "id": "4242547",
-   "name": "Paulson Adebo",
-   "pos": "CB",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "21",
-   "height": "6' 1\"",
-   "weight": "192 lbs",
-   "age": 27,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-09-19T00:15Z"
-    }
-   ]
   },
   {
    "id": "4243389",
@@ -2074,7 +2076,7 @@
    "name": "Korie Black",
    "pos": "CB",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "38",
+   "jersey": "23",
    "height": "6' 0\"",
    "weight": "190 lbs",
    "age": 24,
@@ -2082,7 +2084,7 @@
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-08-31T23:50Z"
+     "date": "2026-12-20T02:09Z"
     }
    ]
   },
@@ -2116,7 +2118,7 @@
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-09-30T20:35Z"
+     "date": "2026-12-23T20:41Z"
     }
    ]
   },
@@ -2138,6 +2140,23 @@
    ]
   },
   {
+   "id": "3929950",
+   "name": "Tremaine Edmunds",
+   "pos": "LB",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "49",
+   "height": "6' 4\"",
+   "weight": "251 lbs",
+   "age": 28,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-10-24T23:28Z"
+    }
+   ]
+  },
+  {
    "id": "4036132",
    "name": "Chauncey Golston",
    "pos": "DE",
@@ -2150,7 +2169,24 @@
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-11T01:28Z"
+     "date": "2026-12-13T20:00Z"
+    }
+   ]
+  },
+  {
+   "id": "4426489",
+   "name": "Bryan Hudson",
+   "pos": "C",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "60",
+   "height": "6' 5\"",
+   "weight": "305 lbs",
+   "age": 25,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-12-18T01:45Z"
     }
    ]
   },
@@ -2172,6 +2208,23 @@
    ]
   },
   {
+   "id": "4361266",
+   "name": "Greg Newsome II",
+   "pos": "CB",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "20",
+   "height": "6' 0\"",
+   "weight": "192 lbs",
+   "age": 26,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-11-25T00:42Z"
+    }
+   ]
+  },
+  {
    "id": "4424106",
    "name": "Gunner Olszewski",
    "pos": "WR",
@@ -2179,7 +2232,7 @@
    "jersey": "80",
    "height": "6' 0\"",
    "weight": "190 lbs",
-   "age": 29,
+   "age": 30,
    "status": "Day-To-Day",
    "injuries": [
     {
@@ -2196,7 +2249,7 @@
    "jersey": "36",
    "height": "6' 0\"",
    "weight": "182 lbs",
-   "age": 26,
+   "age": 27,
    "status": "Day-To-Day",
    "injuries": [
     {
@@ -2223,6 +2276,18 @@
    ]
   },
   {
+   "id": "4426817",
+   "name": "Jarvis Brownlee Jr.",
+   "pos": "CB",
+   "posGroup": "practiceSquad",
+   "jersey": "39",
+   "height": "5' 10\"",
+   "weight": "194 lbs",
+   "age": 25,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
    "id": "5393270",
    "name": "Grant Finley",
    "pos": "FB",
@@ -2242,7 +2307,7 @@
    "jersey": "37",
    "height": "6' 2\"",
    "weight": "180 lbs",
-   "age": 24,
+   "age": 25,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2271,52 +2336,21 @@
    "injuries": []
   },
   {
-   "id": "4240548",
-   "name": "Kendrick Green",
-   "pos": "C",
-   "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "6' 4\"",
-   "weight": "315 lbs",
-   "age": 27,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4692590",
-   "name": "Jalin Hyatt",
+   "id": "4257188",
+   "name": "Charlie Jones",
    "pos": "WR",
    "posGroup": "practiceSquad",
-   "jersey": "13",
+   "jersey": "89",
    "height": "6' 0\"",
-   "weight": "185 lbs",
-   "age": 25,
+   "weight": "190 lbs",
+   "age": 28,
    "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4258237",
-   "name": "Raheem Layne",
-   "pos": "S",
-   "posGroup": "practiceSquad",
-   "jersey": "43",
-   "height": "5' 11\"",
-   "weight": "192 lbs",
-   "age": 27,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "4431562",
-   "name": "Phil Mafah",
-   "pos": "RB",
-   "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "6' 1\"",
-   "weight": "232 lbs",
-   "age": 23,
-   "status": "Practice Squad",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Out",
+     "date": "2026-12-12T00:09Z"
+    }
+   ]
   },
   {
    "id": "4695086",
@@ -2326,19 +2360,19 @@
    "jersey": "55",
    "height": "6' 0\"",
    "weight": "230 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Practice Squad",
    "injuries": []
   },
   {
-   "id": "4700676",
-   "name": "C.J. Ravenell",
-   "pos": "DE",
+   "id": "4691043",
+   "name": "Nikko Reed",
+   "pos": "CB",
    "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "6' 5\"",
-   "weight": "300 lbs",
-   "age": 26,
+   "jersey": "35",
+   "height": "5' 10\"",
+   "weight": "180 lbs",
+   "age": 23,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2347,9 +2381,21 @@
    "name": "Jaden Robinson",
    "pos": "CB",
    "posGroup": "practiceSquad",
-   "jersey": null,
+   "jersey": "33",
    "height": "6' 0\"",
    "weight": "193 lbs",
+   "age": 26,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4566158",
+   "name": "Ben Sauls",
+   "pos": "PK",
+   "posGroup": "practiceSquad",
+   "jersey": "30",
+   "height": "5' 10\"",
+   "weight": "185 lbs",
    "age": 25,
    "status": "Practice Squad",
    "injuries": []
@@ -2367,30 +2413,6 @@
    "injuries": []
   },
   {
-   "id": "3042476",
-   "name": "Dawuane Smoot",
-   "pos": "DE",
-   "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "6' 3\"",
-   "weight": "275 lbs",
-   "age": 31,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "2979632",
-   "name": "Josh Tupou",
-   "pos": "DT",
-   "posGroup": "practiceSquad",
-   "jersey": "94",
-   "height": "6' 3\"",
-   "weight": "350 lbs",
-   "age": 32,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
    "id": "4875981",
    "name": "Geno VanDeMark",
    "pos": "OL",
@@ -2401,6 +2423,23 @@
    "age": 24,
    "status": "Practice Squad",
    "injuries": []
+  },
+  {
+   "id": "4690143",
+   "name": "LaJohntay Wester",
+   "pos": "WR",
+   "posGroup": "practiceSquad",
+   "jersey": null,
+   "height": "5' 9\"",
+   "weight": "170 lbs",
+   "age": 24,
+   "status": "Practice Squad",
+   "injuries": [
+    {
+     "status": "Out",
+     "date": "2026-12-05T02:35Z"
+    }
+   ]
   }
  ]
 }

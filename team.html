@@ -12,19 +12,22 @@ main{padding:0 16px 30px}.card{background:#132c4d;border-radius:14px;padding:16p
 input,select{padding:14px;font-size:16px;border-radius:10px;width:100%;margin:6px 0}
 .src{font-size:13px;color:#cfe3ff;background:#0f243f;padding:12px;border-radius:10px}
 .pos{font-weight:800;color:#69be28;margin-top:18px}
-</style></head><body>
-<header><a class="back" href="index.html">← All 32 teams</a><h1 id="title">Team</h1><div id="meta"></div></header>
+</style></head><body data-page="team">
+<link rel="stylesheet" href="preview.css">
+<header style="padding-top:8px"><div id="teamswitch" class="teamswitch"></div><h1 id="title">Team</h1><div id="meta"></div></header>
 <div id="shell"></div>
 <div id="hub" style="display:none">
-<nav class="tabs"><button data-t="depth" class="on">Depth + Injuries</button><button data-t="history">History</button><button data-t="draft">Draft History</button><button data-t="records">Franchise Records</button><button data-t="matchups">Vs Others</button><button data-t="playoffs">Playoffs</button><button data-t="statsdb">Stats Database</button><button data-t="college">College</button><button data-t="origins">Origins & Ownership</button></nav>
+<nav class="tabs"><button data-t="depth" class="on">Depth + Injuries</button><button data-t="history">History</button><button data-t="draft">Draft History</button><button data-t="records">Franchise Records</button><button data-t="matchups">Vs Others</button><button data-t="playoffs">Playoffs</button><button data-t="statsdb">Stats Database</button><button data-t="college">College</button><button data-t="origins">Origins & Ownership</button><button data-t="oldgames" id="oldgamesBtn" style="display:none">Older Games</button></nav>
 <main>
-<section id="depth"></section><section id="history" style="display:none"></section><section id="draft" style="display:none"></section><section id="records" style="display:none"></section><section id="matchups" style="display:none"></section><section id="playoffs" style="display:none"></section><section id="statsdb" style="display:none"></section><section id="college" style="display:none"></section><section id="origins" style="display:none"></section>
+<section id="depth"></section><section id="history" style="display:none"></section><section id="draft" style="display:none"></section><section id="records" style="display:none"></section><section id="matchups" style="display:none"></section><section id="playoffs" style="display:none"></section><section id="statsdb" style="display:none"></section><section id="college" style="display:none"></section><section id="origins" style="display:none"></section><section id="oldgames" style="display:none"></section>
 </main></div>
 <script>
 const p=new URLSearchParams(location.search), abbr=(p.get('abbr')||'').toUpperCase(), name=p.get('name')||abbr;
 title.textContent=name;
-const tabs=['depth','history','draft','records','matchups','playoffs','statsdb','college','origins'];
-document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');tabs.forEach(s=>document.getElementById(s).style.display=s==b.dataset.t?'block':'none')});
+const tabs=['depth','history','draft','records','matchups','playoffs','statsdb','college','origins','oldgames'];
+function showTab(t,push){ if(!tabs.includes(t)) t='depth'; document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x.dataset.t===t)); tabs.forEach(s=>document.getElementById(s).style.display=s==t?'block':'none'); const on=document.querySelector('.tabs button.on'); if(on&&on.scrollIntoView) on.scrollIntoView({inline:'center',block:'nearest'}); if(push){ const u=new URL(location.href); u.searchParams.set('tab',t); u.hash=''; history.replaceState(null,'',u); } window.scrollTo(0,0); }
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>showTab(b.dataset.t,true));
+const wantTab=(p.get('tab')||location.hash.replace('#','')||'depth');
 const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;');
 async function getj(u){let r=await fetch(u); if(!r.ok) throw new Error(u+' '+r.status); return r.json()}
 (async()=>{
@@ -35,7 +38,7 @@ async function getj(u){let r=await fetch(u); if(!r.ok) throw new Error(u+' '+r.s
    shell.innerHTML=`<main><div class="card"><h3>Data expanding soon</h3><p>This hub for ${esc(name)} is a shell. Complete hubs are marked ★ on the home screen.</p><p>We don't fabricate depth, draft, or records data, so this page stays empty until verified data is loaded.</p></div></main>`; return;
  }
  hub.style.display='block';
- try{ await load(); }catch(e){ shell.innerHTML=`<main><div class="card"><h3>Data load error</h3><p>${esc(e.message)}</p></div></main>`; }
+ try{ await load(); showTab(wantTab==='oldgames'&&document.getElementById('oldgamesBtn').style.display==='none'?'depth':wantTab,false); applyFind(); }catch(e){ shell.innerHTML=`<main><div class="card"><h3>Data load error</h3><p>${esc(e.message)}</p></div></main>`; }
 })();
 async function load(){
  const base=`data/${abbr}/`;
@@ -58,12 +61,14 @@ async function load(){
  <div class="card"><h3>Overview</h3><p>${infoHtml||'Infobox not parsed — see Wikipedia source.'}</p>${(hist.intro||[]).map(x=>`<p>${esc(x)}</p>`).join('')}<p><b>Wikipedia history sections:</b> ${esc((hist.headings||[]).join(' • '))}</p></div>
  <div class="card"><h3>Season-by-season (Wikipedia table as fetched)</h3><div style="overflow-x:auto"><table>${seas}</table></div></div>`;
  // draft
+ let dmeta=null; try{ dmeta=await getj(base+'staged_draft_meta.json'); }catch(e){}
+ const dver={}; ((dmeta&&dmeta.picks_1976_1979)||[]).forEach(x=>{ dver[x.year+'|'+x.pick+'|'+x.player]=(x.verification||'').replace(/_/g,' '); });
  let dmin=draft.length?Math.min(...draft.map(x=>x.year)):null, dmax=draft.length?Math.max(...draft.map(x=>x.year)):null;
  document.getElementById('draft').innerHTML=`<div class="src">Source: nflverse draft_picks dataset (github.com/nflverse/nflverse-data, sourced from Pro-Football-Reference)<br>VERIFICATION: ${esc(ccDraft.status||'')} — matched on player+pick: ${ccDraft.matched_on_player_and_pick??'n/a'} of ${ccDraft.draft_first_count??'n/a'} first-rounders in this file; true disagreements listed in data/${abbr}/crosscheck.json (${(ccDraft.true_disagreements||[]).length}). Unmatched first-rounders + all rounds 2–7 are SINGLE-SOURCE (nflverse/PFR) pending cross-check.<br>Coverage: <b>${dmin}–${dmax} in this file — ${draft.length} picks</b>. Drafts before ${dmin} are NOT in this dataset, not claimed. Franchise code/year-range mapping used for relocated teams is in scripts/build_all.py.<br>Last updated: ${esc(core.meta.fetched_at_ct)} CT</div>
- <div class="card"><label>Search player/college<input id="dq" placeholder="Search…"></label><label>Year<select id="dy"><option value="">All years</option></select></label><label>Round<select id="dr"><option value="">All rounds</option></select></label><label>Position<select id="dp"><option value="">All positions</option></select></label><div id="dcount"></div><table><thead><tr><th>Year</th><th>Rd</th><th>Pick</th><th>Player</th><th>Pos</th><th>College</th></tr></thead><tbody id="db"></tbody></table></div>`;
+ <div class="card"><label>Search player/college<input id="dq" placeholder="Search…"></label><label>Year<select id="dy"><option value="">All years</option></select></label><label>Round<select id="dr"><option value="">All rounds</option></select></label><label>Position<select id="dp"><option value="">All positions</option></select></label><div id="dcount"></div><table><thead><tr><th>Year</th><th>Rd</th><th>Pick</th><th>Player</th><th>Pos</th><th>College</th>${dmeta?'<th>Check (1976–79)</th>':''}</tr></thead><tbody id="db"></tbody></table>${dmeta&&dmeta.added_1976_1979_count?`<p class="small">Draft history covers ${dmin}–${dmax}. Picks before 1980 were added from DraftHistory.com and Wikipedia (AFL drafts 1960–1966 mostly from Wikipedia). Check column covers 1976–1979 only: ${dmeta.added_1976_1979_count} picks from 1976–1979 (${dmeta.added_multi_source} multi-source, ${dmeta.added_single_source} single-source). Source: ${esc(dmeta.source_1976_1979)}. Updated ${esc(dmeta.last_updated_ct)}.</p>`:''}</div>`;
  let years=[...new Set(draft.map(x=>x.year))].sort((a,b)=>b-a), rounds=[...new Set(draft.map(x=>x.round))].sort((a,b)=>a-b), poss=[...new Set(draft.map(x=>x.pos).filter(Boolean))].sort();
  dy.innerHTML+=years.map(y=>`<option>${y}</option>`).join(''); dr.innerHTML+=rounds.map(r=>`<option>${r}</option>`).join(''); dp.innerHTML+=poss.map(x=>`<option>${esc(x)}</option>`).join('');
- function rd(){let q=dq.value.toLowerCase(), f=draft.filter(x=>(!dy.value||x.year==dy.value)&&(!dr.value||x.round==dr.value)&&(!dp.value||x.pos==dp.value)&&(!q||x.player.toLowerCase().includes(q)||(x.college||'').toLowerCase().includes(q)));dcount.innerHTML=`<b>${f.length} picks</b>`;db.innerHTML=f.map(x=>`<tr><td>${x.year}</td><td>${x.round}</td><td>${x.pick}</td><td><b>${esc(x.player)}</b></td><td>${esc(x.pos)}</td><td>${esc(x.college)}</td></tr>`).join('')}
+ function rd(){let q=dq.value.toLowerCase(), f=draft.filter(x=>(!dy.value||x.year==dy.value)&&(!dr.value||x.round==dr.value)&&(!dp.value||x.pos==dp.value)&&(!q||x.player.toLowerCase().includes(q)||(x.college||'').toLowerCase().includes(q)));dcount.innerHTML=`<b>${f.length} picks</b>`;db.innerHTML=f.map(x=>`<tr><td>${x.year}</td><td>${x.round}</td><td>${x.pick}</td><td><b>${esc(x.player)}</b></td><td>${esc(x.pos)}</td><td>${esc(x.college)}</td>${dmeta?`<td>${esc(dver[x.year+'|'+x.pick+'|'+x.player]||'')}</td>`:''}</tr>`).join('')}
  [dq,dy,dr,dp].forEach(e=>e.oninput=rd); rd();
  // records
  let cats=[...new Set(records.records.map(r=>r.section))];
@@ -122,4 +127,27 @@ async function load(){
   document.getElementById('cq').oninput=rc; rc();
  }
 }
-</script></body></html>
+</script>
+<script src="preview.js"></script>
+<script>
+// ---- preview navigation helpers ----
+function applyFind(){ applyFindNow(); }
+function applyFindNow(){ const f=p.get('find'); if(!f) return; const t=wantTab;
+  const later=()=>{ if(window.__nddTries=(window.__nddTries||0)+1, window.__nddTries<20) setTimeout(applyFindNow,150); };
+  const map={draft:'dq',college:'cq',records:'sq',statsdb:'sq',matchups:'mq'}; let id=map[t];
+  let el=id&&document.getElementById(id);
+  if(!el && t==='depth'){
+    const hit=[...document.querySelectorAll('#depth p')].find(x=>x.textContent.toLowerCase().includes(f.toLowerCase()));
+    if(hit){ hit.style.outline='3px solid #69be28'; hit.scrollIntoView({block:'center'}); } return; }
+  if(el){ el.value=f; el.dispatchEvent(new Event('input')); el.scrollIntoView({block:'center'}); } else if(t!=='depth'){ later(); } }
+(async()=>{ try{ const ts=await getj('data/teams.json'); const order=[...ts].sort((a,b)=>a.name.localeCompare(b.name)); const i=order.findIndex(t=>t.abbr===abbr);
+  if(i<0) return; if(window.nddRecent) nddRecent.add(abbr);
+  const link=(t,tab)=>'team.html?abbr='+t.abbr+'&id='+t.id+'&name='+encodeURIComponent(t.name)+(tab?'&tab='+tab:'');
+  const cur=p.get('tab')||''; const prev=order[(i-1+order.length)%order.length], next=order[(i+1)%order.length];
+  document.getElementById('teamswitch').innerHTML='<a href="'+link(prev,cur)+'" aria-label="Previous team: '+prev.name+'">‹</a><select id="tsel" aria-label="Switch team">'+order.map(t=>'<option value="'+t.abbr+'" '+(t.abbr===abbr?'selected':'')+'>'+t.short||t.name+'</option>').join('')+'</select><a href="'+link(next,cur)+'" aria-label="Next team: '+next.name+'">›</a><a href="search.html?team='+abbr+'" aria-label="Search within this team" style="font-size:18px">🔎</a>';
+  document.getElementById('tsel').onchange=e=>{ const t=order.find(x=>x.abbr===e.target.value); const tb=document.querySelector('.tabs button.on'); location.href=link(t, tb?tb.dataset.t:cur); };
+}catch(e){} })();
+</script>
+<script src="preview-oldgames.js"></script>
+<script src="preview-staged.js"></script>
+</body></html>

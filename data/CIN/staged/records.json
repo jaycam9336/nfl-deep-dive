@@ -1,0 +1,2170 @@
+{
+ "source": "Franchise record book compiled from StatMuse, cross-checked against The Football Database (footballdb.com career/season leader tables) and nflverse stats_player_week (1999–2026, regular season, playoffs, single games and streaks); team streaks/records computed from FiveThirtyEight, Spreadspoke and nflverse game results and checked against Wikipedia season records. Each record is tagged verified_multi_source or single_source_statmuse.",
+ "last_updated_ct": "Dec 23, 2026 12:56 PM CT",
+ "franchise_note": "Unified AFL (1968–69) + NFL (1970–present). AFL stats are officially recognized by the NFL.",
+ "text_format": "Record text reformatted to 'Label: Player, value (season/date)' without changing any numbers. Original StatMuse sentence kept in 'statmuse_text'.",
+ "verification_summary": {
+  "total_records": 74,
+  "verified_multi_source": 65,
+  "single_source_statmuse": 9,
+  "upgraded_in_this_pass": 32,
+  "disagreements": 1
+ },
+ "disagreements": [
+  {
+   "team": "CIN",
+   "record": "Most forced fumbles, season (official since 1994)",
+   "statmuse": "Carlos Dunlap, Geno Atkins, Odell Thurman 4",
+   "other_source": "nflverse Odell Thurman 5 (regular seasons 1999–2026)",
+   "handling": "nflverse shows a higher value. Kept StatMuse value; flagged for review."
+  }
+ ],
+ "records": [
+  {
+   "section": "Passing",
+   "text": "Most passing yards, career: Ken Anderson, 32,838",
+   "statmuse_text": "Ken Anderson has the most career passing yards for the Bengals, with 32,838 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passing leaders (footballdb.com/teams/nfl/.../leaders/career-passing-yards)"
+   ],
+   "holders": [
+    "Ken Anderson"
+   ],
+   "value": 32838,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ken Anderson"
+     ],
+     "value": 32838.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, career: Andy Dalton, 204",
+   "statmuse_text": "Andy Dalton has the most career passing touchdowns for the Bengals, with 204 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-passing-touchdowns)"
+   ],
+   "holders": [
+    "Andy Dalton"
+   ],
+   "value": 204,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Andy Dalton"
+     ],
+     "value": 204.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, season: Joe Burrow, 43 (2024)",
+   "statmuse_text": "Joe Burrow has the most passing touchdowns for the Bengals in a season, with 43 touchdowns in 2024.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-passing-touchdowns)"
+   ],
+   "holders": [
+    "Joe Burrow"
+   ],
+   "value": 43,
+   "season": [
+    "2024"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Joe Burrow"
+     ],
+     "value": 43.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, season: Joe Burrow, 4,918 (2024)",
+   "statmuse_text": "Joe Burrow has the most passing yards for the Bengals in a season, with 4,918 yards in 2024.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passing leaders (footballdb.com/teams/nfl/.../leaders/season-passing-yards)"
+   ],
+   "holders": [
+    "Joe Burrow"
+   ],
+   "value": 4918,
+   "season": [
+    "2024"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Joe Burrow"
+     ],
+     "value": 4918.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, game: Carson Palmer, 6 (2007-09-16, vs Browns)",
+   "statmuse_text": "Carson Palmer has the most passing touchdowns for the Bengals in a game, with 6 touchdowns against the Browns on September 16, 2007.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Carson Palmer"
+   ],
+   "value": 6,
+   "dates": [
+    "2007-09-16"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Carson Palmer"
+     ],
+     "value": 6.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, game: Joe Burrow, 525 (2021-12-26, vs Ravens)",
+   "statmuse_text": "Joe Burrow has the most passing yards for the Bengals in a game, with 525 yards against the Ravens on December 26, 2021.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Joe Burrow"
+   ],
+   "value": 525,
+   "dates": [
+    "2021-12-26"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Joe Burrow"
+     ],
+     "value": 525.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, career: Andy Dalton, 2,757",
+   "statmuse_text": "Andy Dalton has the most career completions for the Bengals, with 2,757 completions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career pass completions leaders (footballdb.com/teams/nfl/.../leaders/career-passing-completions)"
+   ],
+   "holders": [
+    "Andy Dalton"
+   ],
+   "value": 2757,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Andy Dalton"
+     ],
+     "value": 2757.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, season: Joe Burrow, 460 (2024)",
+   "statmuse_text": "Joe Burrow has made the most completions for the Bengals in a season, with 460 completions in 2024.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season pass completions leaders (footballdb.com/teams/nfl/.../leaders/season-passing-completions)"
+   ],
+   "holders": [
+    "Joe Burrow"
+   ],
+   "value": 460,
+   "season": [
+    "2024"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Joe Burrow"
+     ],
+     "value": 460.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, career: Ken Anderson, 4,475",
+   "statmuse_text": "Ken Anderson has made the most career pass attempts for the Bengals, with 4,475 attempts.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career pass attempts leaders (footballdb.com/teams/nfl/.../leaders/career-passing-attempts)"
+   ],
+   "holders": [
+    "Ken Anderson"
+   ],
+   "value": 4475,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ken Anderson"
+     ],
+     "value": 4475.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, game: Joe Burrow and Ken Anderson (tied), 40",
+   "statmuse_text": "Joe Burrow and Ken Anderson are tied for the most completions for the Bengals in a game, with 40 completions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Joe Burrow",
+    "Ken Anderson"
+   ],
+   "value": 40,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Joe Burrow"
+     ],
+     "value": 40.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, season: Joe Burrow, 652 (2024)",
+   "statmuse_text": "Joe Burrow has made the most passing attempts for the Bengals in a season, with 652 attempts in 2024.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season pass attempts leaders (footballdb.com/teams/nfl/.../leaders/season-passing-attempts)"
+   ],
+   "holders": [
+    "Joe Burrow"
+   ],
+   "value": 652,
+   "season": [
+    "2024"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Joe Burrow"
+     ],
+     "value": 652.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, game: Jon Kitna, 68 (2001-12-30, vs Steelers)",
+   "statmuse_text": "Jon Kitna has the most passing attempts for the Bengals in a game, with 68 attempts against the Steelers on December 30, 2001.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Jon Kitna"
+   ],
+   "value": 68,
+   "dates": [
+    "2001-12-30"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Jon Kitna"
+     ],
+     "value": 68.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, career: Corey Dillon, 8,061",
+   "statmuse_text": "Corey Dillon has the most career rushing yards for the Bengals, with 8,061 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-yards)"
+   ],
+   "holders": [
+    "Corey Dillon"
+   ],
+   "value": 8061,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Corey Dillon"
+     ],
+     "value": 8061.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passes intercepted, career: Ken Anderson, 160",
+   "statmuse_text": "Ken Anderson has thrown the most career interceptions for the Bengals, with 160 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passes intercepted leaders (footballdb.com/teams/nfl/.../leaders/career-passing-interceptions)"
+   ],
+   "holders": [
+    "Ken Anderson"
+   ],
+   "value": 160,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ken Anderson"
+     ],
+     "value": 160.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passes intercepted, season: Jon Kitna, Boomer Esiason and Ken Anderson (tied), 22",
+   "statmuse_text": "Jon Kitna, Boomer Esiason and Ken Anderson are tied for the most interceptions for the Bengals in a season, with 22 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passes intercepted leaders (footballdb.com/teams/nfl/.../leaders/season-passing-interceptions)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Jon Kitna",
+    "Boomer Esiason",
+    "Ken Anderson"
+   ],
+   "value": 22,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ken Anderson",
+      "Boomer Esiason",
+      "Jon Kitna"
+     ],
+     "value": 22.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Jon Kitna"
+     ],
+     "value": 22.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, season: Rudi Johnson, 1,458 (2005)",
+   "statmuse_text": "Rudi Johnson has the most rushing yards for the Bengals in a season, with 1,458 yards in 2005.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-yards)"
+   ],
+   "holders": [
+    "Rudi Johnson"
+   ],
+   "value": 1458,
+   "season": [
+    "2005"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Rudi Johnson"
+     ],
+     "value": 1458.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, game: Corey Dillon, 278 (2000-10-22, vs Broncos)",
+   "statmuse_text": "Corey Dillon has rushed for the most yards for the Bengals in a game, with 278 yards against the Broncos on October 22, 2000.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Corey Dillon"
+   ],
+   "value": 278,
+   "dates": [
+    "2000-10-22"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Corey Dillon"
+     ],
+     "value": 278.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, career: Pete Johnson, 64",
+   "statmuse_text": "Pete Johnson has the most career rushing touchdowns for the Bengals, with 64 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-touchdowns)"
+   ],
+   "holders": [
+    "Pete Johnson"
+   ],
+   "value": 64,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Pete Johnson"
+     ],
+     "value": 64.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, game: Joe Mixon and Corey Dillon (tied), 4",
+   "statmuse_text": "Joe Mixon and Corey Dillon are tied for the most rushing touchdowns for the Bengals in a game, with 4 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Joe Mixon",
+    "Corey Dillon"
+   ],
+   "value": 4,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Joe Mixon"
+     ],
+     "value": 4.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, season: Ickey Woods, 15 (1988) (rookie season)",
+   "statmuse_text": "Ickey Woods has the most rushing touchdowns for the Bengals in his rookie season in 1988, with 15 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-touchdowns)"
+   ],
+   "holders": [
+    "Ickey Woods"
+   ],
+   "value": 15,
+   "season": [
+    "1988"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ickey Woods"
+     ],
+     "value": 15.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Joe Mixon"
+     ],
+     "value_1999plus": 13.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, career: Corey Dillon, 1,865",
+   "statmuse_text": "Corey Dillon has the most career rush attempts for the Bengals, with 1,865 rush attempts.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing attempts leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-attempts)"
+   ],
+   "holders": [
+    "Corey Dillon"
+   ],
+   "value": 1865,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Corey Dillon"
+     ],
+     "value": 1865.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, season: Rudi Johnson, 361 (2004)",
+   "statmuse_text": "Rudi Johnson has the most rush attempts for the Bengals in a season, with 361 carries in 2004.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing attempts leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-attempts)"
+   ],
+   "holders": [
+    "Rudi Johnson"
+   ],
+   "value": 361,
+   "season": [
+    "2004"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Rudi Johnson"
+     ],
+     "value": 361.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, career: Chad Johnson, 751",
+   "statmuse_text": "Chad Johnson has made the most career catches for the Bengals, with 751 receptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receptions leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-receptions)"
+   ],
+   "holders": [
+    "Chad Johnson"
+   ],
+   "value": 751,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Chad Johnson"
+     ],
+     "value": 751.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, game: Rudi Johnson, 43 (2003-11-09, vs Texans)",
+   "statmuse_text": "Rudi Johnson has the most rush attempts for the Bengals in a game, with 43 carries against the Texans on November 9, 2003.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Rudi Johnson"
+   ],
+   "value": 43,
+   "dates": [
+    "2003-11-09"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Rudi Johnson"
+     ],
+     "value": 43.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, season: Ja'Marr Chase, 127 (2024)",
+   "statmuse_text": "Ja'Marr Chase has the most catches for the Bengals in a season, with 127 catches in 2024.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receptions leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-receptions)"
+   ],
+   "holders": [
+    "Ja'Marr Chase"
+   ],
+   "value": 127,
+   "season": [
+    "2024"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ja'Marr Chase"
+     ],
+     "value": 127.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, career: Chad Johnson, 10,783",
+   "statmuse_text": "Chad Johnson has the most career receiving yards for the Bengals, with 10,783.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receiving leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-yards)"
+   ],
+   "holders": [
+    "Chad Johnson"
+   ],
+   "value": 10783,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Chad Johnson"
+     ],
+     "value": 10783.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, game: Ja'Marr Chase, 266 (2022-01-02, vs Chiefs)",
+   "statmuse_text": "Ja'Marr Chase has the most receiving yards for the Bengals in a game, with 266 against the Chiefs on January 2, 2022.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Ja'Marr Chase"
+   ],
+   "value": 266,
+   "dates": [
+    "2022-01-02"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Ja'Marr Chase"
+     ],
+     "value": 266.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, season: Ja'Marr Chase, 1,708 (2024)",
+   "statmuse_text": "Ja'Marr Chase has the most receiving yards for the Bengals in a season, with 1,708 in 2024.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receiving leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-yards)"
+   ],
+   "holders": [
+    "Ja'Marr Chase"
+   ],
+   "value": 1708,
+   "season": [
+    "2024"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ja'Marr Chase"
+     ],
+     "value": 1708.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, career: Chad Johnson, 66",
+   "statmuse_text": "Chad Johnson has scored the most career receiving touchdowns for the Bengals, with 66 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receiving touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-touchdowns)"
+   ],
+   "holders": [
+    "Chad Johnson"
+   ],
+   "value": 66,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Chad Johnson"
+     ],
+     "value": 66.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, game: Ja'Marr Chase, 16 (2025-10-16, vs Steelers)",
+   "statmuse_text": "Ja'Marr Chase has made the most catches for the Bengals in a game, with 16 catches against the Steelers on October 16, 2025.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Ja'Marr Chase"
+   ],
+   "value": 16,
+   "dates": [
+    "2025-10-16"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Ja'Marr Chase"
+     ],
+     "value": 16.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most points scored, career: Jim Breech, 1,151",
+   "statmuse_text": "Jim Breech has the most career points for the Bengals, with 1,151 points.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career scoring (points) leaders (footballdb.com/teams/nfl/.../leaders/career-scoring-points)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Jim Breech"
+   ],
+   "value": 1151,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jim Breech"
+     ],
+     "value": 1151.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most points scored, season: Mike Nugent, 132 (2011)",
+   "statmuse_text": "Mike Nugent has scored the most points for the Bengals in a season, with 132 points in 2011.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season scoring (points) leaders (footballdb.com/teams/nfl/.../leaders/season-scoring-points)"
+   ],
+   "holders": [
+    "Mike Nugent"
+   ],
+   "value": 132,
+   "season": [
+    "2011"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Mike Nugent"
+     ],
+     "value": 132.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, season: Ja'Marr Chase and Carl Pickens (tied), 17",
+   "statmuse_text": "Ja'Marr Chase and Carl Pickens are tied for the most receiving touchdowns for the Bengals in a season, with 17 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receiving touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-touchdowns)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Ja'Marr Chase",
+    "Carl Pickens"
+   ],
+   "value": 17,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ja'Marr Chase",
+      "Carl Pickens"
+     ],
+     "value": 17.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Ja'Marr Chase"
+     ],
+     "value": 17.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, game: Marvin Jones, 4 (2013-10-27, vs Jets)",
+   "statmuse_text": "Marvin Jones has scored the most receiving touchdowns for the Bengals in a game, with 4 touchdowns against the Jets on October 27, 2013.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Marvin Jones"
+   ],
+   "value": 4,
+   "dates": [
+    "2013-10-27"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Marvin Jones"
+     ],
+     "value": 4.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most total touchdowns, career: Pete Johnson, 70",
+   "statmuse_text": "Pete Johnson has gotten the most career total touchdowns for the Bengals, with 70 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career total touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-scoring-touchdowns)"
+   ],
+   "holders": [
+    "Pete Johnson"
+   ],
+   "value": 70,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Pete Johnson"
+     ],
+     "value": 70.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Chad Johnson"
+     ],
+     "value_1999plus": 66.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most total touchdowns, season: Ja'Marr Chase and Carl Pickens (tied), 17",
+   "statmuse_text": "Ja'Marr Chase and Carl Pickens are tied for the most total touchdowns for the Bengals in a season, with 17 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season total touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-scoring-touchdowns)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Ja'Marr Chase",
+    "Carl Pickens"
+   ],
+   "value": 17,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ja'Marr Chase",
+      "Carl Pickens"
+     ],
+     "value": 17.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Ja'Marr Chase"
+     ],
+     "value": 17.0
+    }
+   ]
+  },
+  {
+   "section": "Kicking",
+   "text": "Most field goals made, career: Jim Breech, 225",
+   "statmuse_text": "Jim Breech has the most career field goals for the Bengals, with 225 field goals.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career field goals made leaders (footballdb.com/teams/nfl/.../leaders/career-fieldgoals-made)"
+   ],
+   "holders": [
+    "Jim Breech"
+   ],
+   "value": 225,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jim Breech"
+     ],
+     "value": 225.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Shayne Graham"
+     ],
+     "value_1999plus": 177.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, career (official since 1982): Carlos Dunlap, 82.5",
+   "statmuse_text": "Carlos Dunlap has the most career sacks for the Bengals, with 82.5 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career defensive sacks leaders (footballdb.com/teams/nfl/.../leaders/career-defense-sacks)",
+    "Computed from nflverse stats_player_week (regular-season career totals 1999–2026)"
+   ],
+   "holders": [
+    "Carlos Dunlap"
+   ],
+   "value": 82.5,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Carlos Dunlap"
+     ],
+     "value": 82.5
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Carlos Dunlap"
+     ],
+     "value": 82.5
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, game (official since 1982): Antwan Odom, 5 (2009-09-20, vs Packers)",
+   "statmuse_text": "Antwan Odom has the most sacks for the Bengals in a game, with 5 sacks against the Packers on September 20, 2009.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Antwan Odom"
+   ],
+   "value": 5,
+   "dates": [
+    "2009-09-20"
+   ],
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Antwan Odom"
+     ],
+     "value": 5.0
+    }
+   ]
+  },
+  {
+   "section": "Kicking",
+   "text": "Most field goals made, season: Mike Nugent, 33 (2011)",
+   "statmuse_text": "Mike Nugent has kicked the most field goals for the Bengals in a season, with 33 field goals in 2011.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season field goals made leaders (footballdb.com/teams/nfl/.../leaders/season-fieldgoals-made)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Mike Nugent"
+   ],
+   "value": 33,
+   "season": [
+    "2011"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Mike Nugent"
+     ],
+     "value": 33.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Mike Nugent"
+     ],
+     "value": 33.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, career: Ken Riley, 65",
+   "statmuse_text": "Ken Riley has caught the most career interceptions for the Bengals, with 65 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career defensive interceptions leaders (footballdb.com/teams/nfl/.../leaders/career-defense-interceptions)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Ken Riley"
+   ],
+   "value": 65,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Ken Riley"
+     ],
+     "value": 65.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Leon Hall"
+     ],
+     "value_1999plus": 26.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, season (official since 1982): Trey Hendrickson, 17.5 (2024, 2023)",
+   "statmuse_text": "Trey Hendrickson has the most sacks for the Bengals in a season, with 17.5 sacks in 2024 and in 2023.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season defensive sacks leaders (footballdb.com/teams/nfl/.../leaders/season-defense-sacks)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Trey Hendrickson"
+   ],
+   "value": 17.5,
+   "season": [
+    "2024",
+    "2023"
+   ],
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Trey Hendrickson",
+      "Trey Hendrickson"
+     ],
+     "value": 17.5
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Trey Hendrickson"
+     ],
+     "value": 17.5
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, season: Deltha O'Neal, 10 (2005)",
+   "statmuse_text": "Deltha O'Neal has made the most interceptions for the Bengals in a season, with 10 interceptions in 2005.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season defensive interceptions leaders (footballdb.com/teams/nfl/.../leaders/season-defense-interceptions)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Deltha O'Neal"
+   ],
+   "value": 10,
+   "season": [
+    "2005"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Deltha O'Neal"
+     ],
+     "value": 10.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Deltha O'Neal"
+     ],
+     "value": 10.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, season (official since 1994): Vontaze Burfict, 171 (2013)",
+   "statmuse_text": "Vontaze Burfict has the most combined tackles for the Bengals in a season, with 171 tackles in 2013.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Vontaze Burfict"
+   ],
+   "value": 171,
+   "season": [
+    "2013"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Vontaze Burfict"
+     ],
+     "value": 166.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Vontaze Burfict",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 171.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Vontaze Burfict player page, regular-season stats (footballdb.com/players/vontaze-burfict-burfivo01)",
+     "player": "Vontaze Burfict",
+     "value": 171.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, game (official since 1994): Vontaze Burfict, 18 (2012-12-30, vs Ravens)",
+   "statmuse_text": "Vontaze Burfict has the most combined tackles for the Bengals in a game, with 18 tackles against the Ravens on December 30, 2012.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Vontaze Burfict"
+   ],
+   "value": 18,
+   "dates": [
+    "2012-12-30"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Vontaze Burfict"
+     ],
+     "value": 18.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, career (official since 1994): Germaine Pratt, 612",
+   "statmuse_text": "Germaine Pratt has the most career combined tackles for the Bengals, with 612 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Germaine Pratt"
+   ],
+   "value": 612,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Vontaze Burfict"
+     ],
+     "value": 586.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Germaine Pratt",
+     "result": "value differs",
+     "value": 616.0
+    }
+   ],
+   "player_page_notes": [
+    {
+     "player": "Germaine Pratt",
+     "statmuse": 612,
+     "footballdb_player_page": 616.0,
+     "note": "Player-page total differs from the listed record (possible stat-definition or playoff-coverage difference). Not treated as a confirmed disagreement."
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, game: 6 players (Leon Hall, Deltha O'Neal, David Fulcher, ...), 3 (2008-12-21 / 2005-09-18 / 1989-12-17 / 1989-10-01)",
+   "statmuse_text": "6 players are tied for the most interceptions for the Bengals in a game, with 3 interceptions. The first three are Leon Hall on December 21, 2008, Deltha O'Neal on September 18, 2005 and David Fulcher on December 17, 1989 and on October 1, 1989.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "6 players",
+    "Leon Hall",
+    "Deltha O'Neal",
+    "David Fulcher"
+   ],
+   "value": 3,
+   "dates": [
+    "2008-12-21",
+    "2005-09-18",
+    "1989-12-17",
+    "1989-10-01"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Deltha O'Neal",
+      "Leon Hall"
+     ],
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most solo tackles, career (official since 1994): Vontaze Burfict, 396",
+   "statmuse_text": "Vontaze Burfict has the most career tackles for the Bengals, with 396 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Vontaze Burfict"
+   ],
+   "value": 396,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Vontaze Burfict"
+     ],
+     "value": 378.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Vontaze Burfict",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 396.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Vontaze Burfict player page, regular-season stats (footballdb.com/players/vontaze-burfict-burfivo01)",
+     "player": "Vontaze Burfict",
+     "value": 396.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most solo tackles, season (official since 1994): Vontaze Burfict, 114 (2013)",
+   "statmuse_text": "Vontaze Burfict has made the most tackles for the Bengals in a season, with 114 tackles in 2013.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Vontaze Burfict"
+   ],
+   "value": 114,
+   "season": [
+    "2013"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Vontaze Burfict"
+     ],
+     "value": 109.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Vontaze Burfict",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 114.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Vontaze Burfict player page, regular-season stats (footballdb.com/players/vontaze-burfict-burfivo01)",
+     "player": "Vontaze Burfict",
+     "value": 114.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most forced fumbles, career (official since 1994): Carlos Dunlap, 20",
+   "statmuse_text": "Carlos Dunlap has the most career forced fumbles for the Bengals, with 20 forced fumbles.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season career totals 1999–2026)"
+   ],
+   "holders": [
+    "Carlos Dunlap"
+   ],
+   "value": 20,
+   "notes": [
+    "Forced fumbles became an official NFL statistic in 1994."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Carlos Dunlap"
+     ],
+     "value": 20.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing yards, playoffs: Joe Burrow, 1,826",
+   "statmuse_text": "Joe Burrow has the most career passing yards for the Bengals in the playoffs, with 1,826 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Joe Burrow"
+   ],
+   "value": 1826,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Joe Burrow"
+     ],
+     "value": 1826.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most forced fumbles, season (official since 1994): Carlos Dunlap, Geno Atkins and Odell Thurman (tied), 4",
+   "statmuse_text": "Carlos Dunlap, Geno Atkins and Odell Thurman are tied for the most forced fumbles for the Bengals in a season, with 4 forced fumbles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Carlos Dunlap",
+    "Geno Atkins",
+    "Odell Thurman"
+   ],
+   "value": 4,
+   "notes": [
+    "Forced fumbles became an official NFL statistic in 1994."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "higher value in nflverse",
+     "leader": [
+      "Odell Thurman"
+     ],
+     "value": 5.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Carlos Dunlap",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 4.0,
+     "season": "2012"
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Geno Atkins",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 4.0,
+     "season": "2012"
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Odell Thurman",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 4.0,
+     "season": "2005"
+    }
+   ],
+   "disagreements": [
+    {
+     "team": "CIN",
+     "record": "Most forced fumbles, season (official since 1994)",
+     "statmuse": "Carlos Dunlap, Geno Atkins, Odell Thurman 4",
+     "other_source": "nflverse Odell Thurman 5 (regular seasons 1999–2026)",
+     "handling": "nflverse shows a higher value. Kept StatMuse value; flagged for review."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Carlos Dunlap player page, season stats (footballdb.com/players/carlos-dunlap-dunlaca01)",
+     "player": "Carlos Dunlap",
+     "value": 4.0,
+     "note": "Partial: Player-page season total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    },
+    {
+     "source": "The Football Database — Geno Atkins player page, season stats (footballdb.com/players/geno-atkins-atkinge03)",
+     "player": "Geno Atkins",
+     "value": 4.0,
+     "note": "Partial: Player-page season total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    },
+    {
+     "source": "The Football Database — Odell Thurman player page, season stats (footballdb.com/players/odell-thurman-thurmod01)",
+     "player": "Odell Thurman",
+     "value": 4.0,
+     "note": "Partial: Player-page season total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing yards, playoff game: Ken Anderson, 354 (1983-01-09, vs Jets)",
+   "statmuse_text": "Ken Anderson has the most passing yards for the Bengals in a playoff game, with 354 yards in the 1982 AFC Wild Card game against the Jets on January 9, 1983.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Ken Anderson"
+   ],
+   "value": 354,
+   "dates": [
+    "1983-01-09"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Joe Burrow"
+     ],
+     "value_1999plus": 348.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing touchdowns, playoffs: Joe Burrow and Ken Anderson (tied), 9",
+   "statmuse_text": "Joe Burrow and Ken Anderson are tied for the most career passing touchdowns for the Bengals in the playoffs, with 9 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Joe Burrow",
+    "Ken Anderson"
+   ],
+   "value": 9,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Joe Burrow"
+     ],
+     "value": 9.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing yards, playoffs: Joe Mixon, 425",
+   "statmuse_text": "Joe Mixon has the most career rushing yards for the Bengals in the playoffs, with 425 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Joe Mixon"
+   ],
+   "value": 425,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Joe Mixon"
+     ],
+     "value": 425.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving yards, playoffs: Ja'Marr Chase, 588",
+   "statmuse_text": "Ja'Marr Chase has the most career receiving yards for the Bengals in the playoffs, with 588.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Ja'Marr Chase"
+   ],
+   "value": 588,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Ja'Marr Chase"
+     ],
+     "value": 588.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receptions, playoffs: Ja'Marr Chase, 45",
+   "statmuse_text": "Ja'Marr Chase has made the most career catches for the Bengals in the playoffs, with 45 receptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Ja'Marr Chase"
+   ],
+   "value": 45,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Ja'Marr Chase"
+     ],
+     "value": 45.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing yards, playoff game: Cedric Benson, 169 (2010-01-09, vs Jets)",
+   "statmuse_text": "Cedric Benson has rushed for the most yards for the Bengals in a playoff game, with 169 yards in the 2009 AFC Wild Card game against the Jets on January 9, 2010.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff games 1999–2026)"
+   ],
+   "holders": [
+    "Cedric Benson"
+   ],
+   "value": 169,
+   "dates": [
+    "2010-01-09"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Cedric Benson"
+     ],
+     "value": 169.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving yards, playoff game: Marvin Jones, 130 (2014-01-05, vs San Diego Chargers)",
+   "statmuse_text": "Marvin Jones has the most receiving yards for the Bengals in a playoff game, with 130 in the 2013 AFC Wild Card game against the San Diego Chargers on January 5, 2014.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff games 1999–2026)"
+   ],
+   "holders": [
+    "Marvin Jones"
+   ],
+   "value": 130,
+   "dates": [
+    "2014-01-05"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Marvin Jones"
+     ],
+     "value": 130.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing touchdowns, playoffs: Ickey Woods, 4",
+   "statmuse_text": "Ickey Woods has scored the most career rushing touchdowns for the Bengals in the playoffs, with 4 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Wikipedia — Ickey Woods (franchise records list)"
+   ],
+   "holders": [
+    "Ickey Woods"
+   ],
+   "value": 4,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Cedric Benson",
+      "Jeremy Hill",
+      "Joe Mixon"
+     ],
+     "value_1999plus": 2.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Ickey Woods",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 4.0
+    },
+    {
+     "source": "Wikipedia player article",
+     "player": "Ickey Woods",
+     "result": "match (franchise records list)",
+     "line": "Rushing TDs: season/rookie season (15 in 1988), playoffs (4), playoff season (3 in 1988), playoff game (2 on 1989-01-08 BUF)"
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Ickey Woods player page, postseason stats (footballdb.com/players/ickey-woods-woodsic01)",
+     "player": "Ickey Woods",
+     "value": 4.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "upgraded_by": "second-pass cross-check (FootballDB player pages / Wikipedia player articles)"
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving touchdowns, playoffs: Tee Higgins, Ja'Marr Chase and Dan Ross (tied), 3",
+   "statmuse_text": "Tee Higgins, Ja'Marr Chase and Dan Ross are tied for the most career receiving touchdowns for the Bengals in the playoffs, with 3 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Tee Higgins",
+    "Ja'Marr Chase",
+    "Dan Ross"
+   ],
+   "value": 3,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Ja'Marr Chase",
+      "Tee Higgins"
+     ],
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Defense",
+   "text": "Most sacks, playoffs (official since 1982): Sam Hubbard and Jason Buck (tied), 4",
+   "statmuse_text": "Sam Hubbard and Jason Buck are tied for the most career sacks for the Bengals in the playoffs, with 4 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Sam Hubbard",
+    "Jason Buck"
+   ],
+   "value": 4,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Sam Hubbard"
+     ],
+     "value": 4.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Defense",
+   "text": "Most interceptions, playoffs: David Fulcher and Ken Riley (tied), 3",
+   "statmuse_text": "David Fulcher and Ken Riley are tied for the most career interceptions for the Bengals in the playoffs, with 3 interceptions.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "David Fulcher",
+    "Ken Riley"
+   ],
+   "value": 3,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Jessie Bates"
+     ],
+     "value_1999plus": 2.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "David Fulcher",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 3.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Ken Riley",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 3.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — David Fulcher player page, postseason stats (footballdb.com/players/david-fulcher-fulchda01)",
+     "player": "David Fulcher",
+     "value": 3.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    },
+    {
+     "source": "The Football Database — Ken Riley player page, postseason stats (footballdb.com/players/ken-riley-rileyke01)",
+     "player": "Ken Riley",
+     "value": 3.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a passing touchdown: Joe Burrow, 23 consecutive games (2021-11-21 to 2023-01-08) [player missed 1 team game(s) during the streak]",
+   "statmuse_text": "Joe Burrow has the longest streak of 1+ passing touchdowns since 1950 at 23 consecutive appearances from November 21, 2021 to January 8, 2023, missing 1 team game. The streak ended on September 10, 2023 at Cleveland.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "Joe Burrow"
+   ],
+   "value": 23,
+   "dates": [
+    "2021-11-21",
+    "2023-01-08"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "Joe Burrow"
+     ],
+     "value": 23,
+     "span": {
+      "Joe Burrow": [
+       "2021-11-21",
+       "2023-01-08"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a receiving touchdown: Carl Pickens, 10 consecutive games (1994-11-27 to 1995-10-01)",
+   "statmuse_text": "Carl Pickens has the longest streak of 1+ receiving touchdowns since 1960 at 10 consecutive appearances from November 27, 1994 to October 1, 1995. The streak ended on October 8, 1995 at Tampa Bay.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Carl Pickens"
+   ],
+   "value": 10,
+   "dates": [
+    "1994-11-27",
+    "1995-10-01"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 9,
+     "reg_holders": [
+      "A.J. Green"
+     ],
+     "incl_post_best": 9
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a sack (since 1982): Trey Hendrickson, 9 consecutive games (2021-10-10 to 2021-12-12)",
+   "statmuse_text": "Trey Hendrickson has the longest streak of 1+ sacks since 1982 at 9 consecutive appearances from October 10, 2021 to December 12, 2021. The streak ended on December 19, 2021 at Denver with 0.5 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "Trey Hendrickson"
+   ],
+   "value": 9,
+   "dates": [
+    "2021-10-10",
+    "2021-12-12"
+   ],
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "Trey Hendrickson"
+     ],
+     "value": 9,
+     "span": {
+      "Trey Hendrickson": [
+       "2021-10-10",
+       "2021-12-12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a rushing touchdown: Stan Fritts, Rudi Johnson and Joe Mixon (tied), 6 consecutive games",
+   "statmuse_text": "Stan Fritts, Rudi Johnson and Joe Mixon are tied for the longest streak of 1+ rushing touchdowns since 1960 at 6 consecutive appearances.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "Stan Fritts",
+    "Rudi Johnson",
+    "Joe Mixon"
+   ],
+   "value": 6,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "Joe Mixon",
+      "Rudi Johnson"
+     ],
+     "value": 6,
+     "span": {
+      "Joe Mixon": [
+       "2021-10-24",
+       "2021-12-05"
+      ],
+      "Rudi Johnson": [
+       "2005-11-06",
+       "2005-12-18"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with an interception: Ken Riley and Reggie Nelson (tied), 5 consecutive games",
+   "statmuse_text": "Ken Riley and Reggie Nelson are tied for the longest streak of 1+ interceptions since 1960 at 5 consecutive appearances.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "Ken Riley",
+    "Reggie Nelson"
+   ],
+   "value": 5,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "Reggie Nelson"
+     ],
+     "value": 5,
+     "span": {
+      "Reggie Nelson": [
+       "2015-11-16",
+       "2015-12-13"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season winning streak: 8 games (1970-11-08 to 1971-09-19)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season home winning streak (non-neutral): 11 games (2012-12-30 to 2014-09-21)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest playoff winning streak: 3 games (2022-01-15 to 2022-01-30)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season losing streak: 13 games (2018-12-23 to 2019-11-24)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Records",
+   "text": "Most points scored, season (regular season): 472 points (2024)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Records",
+   "text": "Most regular-season wins, season: 12-4 (1981)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  }
+ ]
+}

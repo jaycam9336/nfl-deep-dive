@@ -1,0 +1,130 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matchups & Trends — NFL Deep Dive</title>
+<link rel="stylesheet" href="preview.css">
+<style>
+.gtabs{display:flex;gap:8px;padding:4px 12px}
+.gtabs button{flex:1;min-height:50px;border-radius:12px;border:2px solid #69be28;background:#132c4d;color:#fff;font-weight:800;font-size:15px}
+.gtabs button.on{background:#69be28;color:#002244}
+details.game{background:#132c4d;border:1px solid #2a4a73;border-radius:14px;margin:10px 12px}
+details.game>summary{list-style:none;cursor:pointer;padding:12px;min-height:70px}
+details.game>summary::-webkit-details-marker{display:none}
+.grow{display:flex;align-items:center;gap:8px}
+.grow .tm{flex:1;display:flex;align-items:center;gap:8px;font-weight:800;font-size:17px}
+.grow .tm.r{flex-direction:row-reverse;text-align:right}
+.grow img{width:40px;height:40px;object-fit:contain;background:#fff;border-radius:50%;padding:3px}
+.grow .at{color:#9fd8ff;font-weight:900}
+.gsub{color:#cfe3ff;font-size:13px;margin-top:6px;display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:#0f243f;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}
+.gbody{padding:0 12px 12px}
+.gbody h4{margin:14px 0 6px;color:#69be28;font-size:16px}
+table.mt{width:100%;border-collapse:collapse;font-size:13px}
+table.mt td:first-child,table.mt th:first-child{position:static!important}
+.gbody .tw{max-height:none}
+table.mt td,table.mt th{padding:6px 4px;border-bottom:1px solid #2a4a73;text-align:left;vertical-align:top}
+.edge-off{color:#9be36b;font-weight:800}.edge-def{color:#ffb36b;font-weight:800}.edge-even{color:#cfe3ff}
+.pl{border-top:1px solid #2a4a73;padding:8px 0;font-size:14px}
+.pl .nm{font-weight:800;font-size:15px}
+.st{display:inline-block;padding:1px 7px;border-radius:6px;font-size:12px;font-weight:800;background:#9a6b00;color:#fff}
+.st.Out,.st.IR{background:#8b2a2a}.st.Doubtful{background:#a04a00}
+.more{color:#9fd8ff;font-size:13px}
+.erow{padding:6px 0;border-bottom:1px solid #2a4a73;font-size:14px}
+.cmp{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:2px 6px;font-size:13px}
+.cmp div{padding:5px 2px;border-bottom:1px solid #2a4a73}
+.cmp .hd{font-weight:800;color:#9fd8ff}
+.day{margin:14px 12px 2px;color:#9fd8ff;font-weight:900;font-size:17px}
+</style></head><body data-page="matchups">
+<main>
+<div class="src" id="note">Loading matchup data…</div>
+<div class="gtabs" id="views"><button data-v="holiday" class="on">🎄 Holiday slate</button><button data-v="w17">Week 17</button><button data-v="teams">Team ranks</button><button data-v="players">Player trends</button></div>
+<section id="games"></section>
+<section id="teams" style="display:none">
+ <div class="card"><label>Ranking view<select id="tside"><option value="def">Defense (fewest allowed = rank 1)</option><option value="off">Offense (most = rank 1)</option></select></label>
+ <p class="small">Tap a column header to sort. Rank shown in parentheses. Through the last completed week.</p>
+ <div id="ttable"></div></div>
+</section>
+<section id="players" style="display:none">
+ <div class="card"><label>Team<select id="pteam"><option value="">All teams</option></select></label>
+ <div class="chips" id="ppos" style="padding-left:0"><button data-p="" class="on">All</button><button data-p="QB">QB</button><button data-p="RB">RB</button><button data-p="WR">WR</button><button data-p="TE">TE</button></div>
+ <label>Stat<select id="pstat"></select></label>
+ <input id="pq" placeholder="Find a player…">
+ <p class="small" id="pcount"></p><div id="ptable"></div></div>
+</section>
+</main>
+<script src="preview.js"></script>
+<script>
+const E=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+const N=(x,d=1)=>x==null?'–':(typeof x==='number'&&!Number.isInteger(x)?x.toFixed(d):x);
+const pill=v=>/verified_multi/.test(v||'')?'<span class="pill multi">✓ multi-source</span>':v?'<span class="pill single">'+E(String(v).replace(/_/g,' '))+'</span>':'';
+let MU,RK,PL,INJ,TEAMS={};
+Promise.all(['matchups.json','team_rankings_2026.json','player_trends_2026.json','injuries_all_32.json'].map(f=>fetch('data/trends/'+f).then(r=>r.json())).concat([fetch('data/teams.json').then(r=>r.json())]))
+.then(([mu,rk,pl,inj,ts])=>{MU=mu;RK=rk;PL=pl;INJ=inj;ts.forEach(t=>TEAMS[t.abbr]=t);
+ note.innerHTML='<b>Matchups &amp; Trends.</b> Fetched '+E(mu.fetched_at_ct)+' (US Central). Stats through Week '+mu.stats_through_week+'.<br>'+E(mu.week_note)+'<br>Sources: ESPN public API (schedule, scores, standings, injuries, depth charts, season stats) + nflverse (games, weekly team &amp; player stats). Records and scores verified against both. Injury statuses are ESPN-only (single-source) and can change before kickoff.';
+ renderGames('holiday'); renderTeams(); setupPlayers();
+}).catch(e=>{note.textContent='Could not load matchup data: '+e.message});
+const logo=a=>TEAMS[a]?'<img src="'+E(TEAMS[a].logo)+'" alt="">':'';
+function injCount(a){return INJ.teams[a]?INJ.teams[a].non_active:0}
+function renderGames(which){
+ const list = which==='holiday'?MU.games:MU.week17_official_games;
+ let h='', day='';
+ list.forEach((g,i)=>{ const dk=g.kickoff_ct.replace(/ \d+:\d+ [AP]M CT$/,''); if(dk!==day){day=dk; h+='<div class="day">'+E(dk)+'</div>';}
+  h+='<details class="game"><summary><div class="grow"><div class="tm">'+logo(g.away)+'<span>'+E(g.away)+' <small>'+E(g.away_team.record)+'</small></span></div><div class="at">@</div><div class="tm r">'+logo(g.home)+'<span>'+E(g.home)+' <small>'+E(g.home_team.record)+'</small></span></div></div>'
+  +'<div class="gsub"><span class="chip">🕒 '+E(g.kickoff_ct.replace(/^\w+ /,''))+'</span><span class="chip">'+E(g.venue||'')+' • '+E(g.venue_type)+'</span><span class="chip">Injuries: '+E(g.away)+' '+injCount(g.away)+' • '+E(g.home)+' '+injCount(g.home)+'</span><span class="chip more">Tap for breakdown ▾</span></div></summary><div class="gbody">'+gameBody(g)+'</div></details>';
+ });
+ games.innerHTML=h;
+}
+function edgeCls(e){return e==='offense edge'?'edge-off':e==='defense edge'?'edge-def':'edge-even'}
+function edges(list,off,def){return list.map(e=>'<div class="erow"><b>'+E(e.area)+'</b><br>'+E(off)+' offense #'+e.offense_rank+' ('+N(e.offense_value)+') vs '+E(def)+' defense #'+e.defense_rank+' ('+N(e.defense_value)+') → <span class="'+edgeCls(e.edge)+'">'+E(e.edge)+'</span></div>').join('')}
+function injList(list,team){ if(!list.length) return '<p class="small">'+E(team)+': no non-Active injuries listed.</p>';
+ return list.map(x=>'<p style="margin:6px 0"><span class="st '+E(x.status).replace('Injured Reserve','IR')+'">'+E(x.status)+'</span> <b>'+E(team)+' '+E(x.name)+'</b> '+E(x.pos||'')+(x.depth_chart_starter?' • starter':'')+(x.injury?' — '+E(x.injury):'')+(x.next_on_depth_chart&&x.next_on_depth_chart.length?'<br><small class="more">Next on depth chart: '+E(x.next_on_depth_chart.join('; '))+'</small>':'')+'</p>').join('')}
+function pstats(p){const s=p.season,l5=p.last5,l3=p.last3,hm=p.home,aw=p.away;
+ const row=(lab,k)=>'<tr><td>'+lab+'</td><td>'+N(s[k]?.avg)+'</td><td>'+N(l5[k]?.avg)+'</td><td>'+N(l3[k]?.avg)+'</td><td>'+N(hm[k]?.avg)+'</td><td>'+N(aw[k]?.avg)+'</td><td>'+N(s[k]?.median)+'</td><td>'+N(s[k]?.min)+'–'+N(s[k]?.max)+'</td></tr>';
+ let rows = p.pos==='QB'? row('Pass yds','pass_yds')+row('Pass TD','pass_td')+row('Pass att','pass_att')+row('Rush yds','rush_yds')
+   : p.pos==='RB'? row('Rush yds','rush_yds')+row('Rush att','rush_att')+row('Receptions','receptions')+row('Targets','targets')+row('Rec yds','rec_yds')+row('Rush+rec yds','rush_rec_yds')
+   : row('Rec yds','rec_yds')+row('Receptions','receptions')+row('Targets','targets')+row('Rec TD','rec_td');
+ const key=p.pos==='QB'?'pass_yds':p.pos==='RB'?'rush_yds':'rec_yds';
+ const log=p.last5_log.map(x=>'W'+x.week+' '+(x.home_away==='away'?'@':'vs')+' '+x.opp+': '+x[key]).join(' • ');
+ return '<div class="pl"><div class="nm">'+E(p.name)+' <small>'+E(p.team)+' '+E(p.pos)+' • '+p.games_played+' GP</small> '+(p.injury?'<span class="st '+E(p.injury.status).replace('Injured Reserve','IR')+'">'+E(p.injury.status)+(p.injury.injury?' – '+E(p.injury.injury):'')+'</span>':'')+' '+pill(p.verification)+'</div>'
+ +'<table class="mt"><thead><tr><th>Per game</th><th>Season</th><th>L5</th><th>L3</th><th>Home</th><th>Away</th><th>Median</th><th>Floor–ceil</th></tr></thead><tbody>'+rows+'</tbody></table><div class="more">Last games ('+(p.pos==='QB'?'pass':p.pos==='RB'?'rush':'rec')+' yds): '+E(log)+'</div></div>'}
+function gameBody(g){const a=g.away_team,h=g.home_team,hh=g.head_to_head_all_time;
+ const tr=(lab,fa,fh)=>'<tr><td>'+lab+'</td><td>'+fa+'</td><td>'+fh+'</td></tr>';
+ const c=(lab,fa,fh)=>'<div>'+lab+'</div><div>'+fa+'</div><div>'+fh+'</div>';
+ let s='<div class="cmp"><div class="hd"></div><div class="hd">'+E(g.away)+'</div><div class="hd">'+E(g.home)+'</div>'
+ +c('Record',E(a.record)+' '+pill(a.record_verification),E(h.record)+' '+pill(h.record_verification))
+ +c('Last 5',E(a.last5_record)+'<br><small>'+E(a.last5_results.join('; '))+'</small>',E(h.last5_record)+'<br><small>'+E(h.last5_results.join('; '))+'</small>')
+ +c('Home / road (ESPN)',E(a.home_record_espn)+' / '+E(a.road_record_espn),E(h.home_record_espn)+' / '+E(h.road_record_espn))
+ +c('Points/g (rank)',N(a.per_game.points_for_pg)+' (#'+a.ranks.points_for_pg+')',N(h.per_game.points_for_pg)+' (#'+h.ranks.points_for_pg+')')
+ +c('Points allowed/g (rank)',N(a.per_game.points_against_pg)+' (#'+a.ranks.points_against_pg+')',N(h.per_game.points_against_pg)+' (#'+h.ranks.points_against_pg+')')
+ +c('Pass yds allowed/g',N(a.per_game.pass_yards_against_pg)+' (#'+a.ranks.pass_yards_against_pg+')',N(h.per_game.pass_yards_against_pg)+' (#'+h.ranks.pass_yards_against_pg+')')
+ +c('Rush yds allowed/g',N(a.per_game.rush_yards_against_pg)+' (#'+a.ranks.rush_yards_against_pg+')',N(h.per_game.rush_yards_against_pg)+' (#'+h.ranks.rush_yards_against_pg+')')
+ +c('Sacks by D / allowed',a.season_totals.sacks_for+' (#'+a.ranks.sacks_for+') / '+a.season_totals.sacks_allowed+' (#'+a.ranks.sacks_allowed+')',h.season_totals.sacks_for+' (#'+h.ranks.sacks_for+') / '+h.season_totals.sacks_allowed+' (#'+h.ranks.sacks_allowed+')')
+ +c('Takeaways / giveaways',a.season_totals.takeaways+' / '+a.season_totals.giveaways,h.season_totals.takeaways+' / '+h.season_totals.giveaways)
+ +'</div>';
+ s+='<h4>Offense vs defense ranks</h4><div>'+edges(g.edges_away_offense_vs_home_defense,g.away,g.home)+edges(g.edges_home_offense_vs_away_defense,g.home,g.away)+'</div><p class="small">Edge flagged when the offense rank and defense rank differ by 10 or more.</p>';
+ s+='<h4>All-time head-to-head (from '+E(g.away)+' side)</h4><p>'+hh.meetings+' meetings • Regular season '+E(hh.regular_season)+' • Playoffs '+E(hh.playoffs)+'<br><small>Last 5: '+hh.last5_meetings.map(x=>E(x.date+(x.playoff?' (playoff)':'')+' '+x.score)).join('; ')+'</small></p>';
+ s+='<h4>Key injuries &amp; depth-chart replacements</h4>'+injList(g.key_injuries_away,g.away)+injList(g.key_injuries_home,g.home);
+ const un=[...(g.unavailable_top_players_away||[]).map(x=>g.away+' '+x.name+' ('+x.pos+')'),...(g.unavailable_top_players_home||[]).map(x=>g.home+' '+x.name+' ('+x.pos+')')];
+ if(un.length) s+='<p class="small">Unavailable top skill players (IR/out or off roster): '+E(un.join(', '))+'</p>';
+ s+='<h4>Top skill players — prop trends</h4>'+g.top_players_away.map(pstats).join('')+g.top_players_home.map(pstats).join('');
+ s+='<p class="small"><a href="team.html?abbr='+E(g.away)+'&id='+(TEAMS[g.away]?.id||'')+'&name='+encodeURIComponent(TEAMS[g.away]?.name||g.away)+'">'+E(g.away)+' hub</a> • <a href="team.html?abbr='+E(g.home)+'&id='+(TEAMS[g.home]?.id||'')+'&name='+encodeURIComponent(TEAMS[g.home]?.name||g.home)+'">'+E(g.home)+' hub</a></p>';
+ return s}
+views.onclick=e=>{const b=e.target.closest('button'); if(!b) return; [...views.children].forEach(x=>x.classList.toggle('on',x===b)); const v=b.dataset.v;
+ games.style.display=(v==='holiday'||v==='w17')?'block':'none'; teams.style.display=v==='teams'?'block':'none'; players.style.display=v==='players'?'block':'none';
+ if(v==='holiday'||v==='w17') renderGames(v); if(window.nddTables) nddTables();};
+const DEF=[['points_against_pg','Pts allowed/g'],['total_yards_against_pg','Yds allowed/g'],['pass_yards_against_pg','Pass yds allowed/g'],['rush_yards_against_pg','Rush yds allowed/g'],['yards_per_carry_allowed','Yds/carry allowed'],['pass_tds_allowed','Pass TD allowed'],['sacks_for','Sacks by D'],['sacks_allowed','Sacks allowed'],['takeaways','Takeaways'],['allowed_wr_rec_yards_pg','WR rec yds allowed/g'],['allowed_te_rec_yards_pg','TE rec yds allowed/g'],['allowed_rb_rush_yards_pg','RB rush yds allowed/g']];
+const OFF=[['points_for_pg','Pts/g'],['total_yards_for_pg','Yds/g'],['pass_yards_for_pg','Pass yds/g'],['rush_yards_for_pg','Rush yds/g'],['yards_per_carry_for','Yds/carry'],['giveaways','Giveaways'],['sacks_allowed','Sacks allowed'],['turnover_differential','TO diff']];
+function renderTeams(){const cols=tside.value==='def'?DEF:OFF; const T=Object.values(RK.teams).sort((a,b)=>a.ranks[cols[0][0]]-b.ranks[cols[0][0]]);
+ ttable.innerHTML='<table><thead><tr><th>Team</th><th>Record</th>'+cols.map(c=>'<th>'+c[1]+'</th>').join('')+'<th>Check</th></tr></thead><tbody>'+T.map(t=>'<tr><td><span class="teamtag">'+logo(t.team)+E(t.team)+'</span></td><td>'+E(t.record)+'</td>'+cols.map(c=>'<td>'+N(t.stats[c[0]],2)+' (#'+t.ranks[c[0]]+')</td>').join('')+'<td>'+pill(t.verification)+'</td></tr>').join('')+'</tbody></table>';
+ if(window.nddTables) nddTables();}
+tside.onchange=renderTeams;
+const PSTATS={QB:[['pass_yds','Pass yds'],['pass_td','Pass TD'],['pass_att','Pass att'],['pass_cmp','Completions'],['pass_int','INT'],['rush_yds','Rush yds']],RB:[['rush_yds','Rush yds'],['rush_att','Rush att'],['rush_td','Rush TD'],['receptions','Receptions'],['targets','Targets'],['rec_yds','Rec yds'],['rush_rec_yds','Rush+rec yds']],WR:[['rec_yds','Rec yds'],['receptions','Receptions'],['targets','Targets'],['rec_td','Rec TD']],TE:[['rec_yds','Rec yds'],['receptions','Receptions'],['targets','Targets'],['rec_td','Rec TD']],'':[['rush_rec_yds','Rush+rec yds'],['rec_yds','Rec yds'],['pass_yds','Pass yds'],['targets','Targets']]};
+let pposSel='';
+function setupPlayers(){[...new Set(PL.players.map(p=>p.team))].sort().forEach(t=>pteam.insertAdjacentHTML('beforeend','<option>'+E(t)+'</option>')); fillStats(); renderPlayers();}
+function fillStats(){pstat.innerHTML=PSTATS[pposSel].map(s=>'<option value="'+s[0]+'">'+s[1]+'</option>').join('')}
+function renderPlayers(){const k=pstat.value, t=pteam.value, q=pq.value.toLowerCase();
+ const rows=PL.players.filter(p=>(!t||p.team===t)&&(!pposSel||p.pos===pposSel)&&(!q||p.name.toLowerCase().includes(q))).sort((a,b)=>(b.season[k]?.avg??-1)-(a.season[k]?.avg??-1));
+ pcount.innerHTML='<b>'+rows.length+' players</b> — '+E(pstat.options[pstat.selectedIndex]?.text||'')+' per game';
+ ptable.innerHTML='<table><thead><tr><th>Player</th><th>Pos</th><th>GP</th><th>Season</th><th>L5</th><th>L3</th><th>Home</th><th>Away</th><th>Median</th><th>Floor</th><th>Ceil</th><th>Check</th></tr></thead><tbody>'+rows.map(p=>'<tr><td>'+E(p.name)+' <small>'+E(p.team)+'</small>'+(p.injury?' <span class="st">'+E(p.injury.status)+'</span>':'')+'</td><td>'+E(p.pos)+'</td><td>'+p.games_played+'</td><td>'+N(p.season[k]?.avg)+'</td><td>'+N(p.last5[k]?.avg)+'</td><td>'+N(p.last3[k]?.avg)+'</td><td>'+N(p.home[k]?.avg)+'</td><td>'+N(p.away[k]?.avg)+'</td><td>'+N(p.season[k]?.median)+'</td><td>'+N(p.season[k]?.min)+'</td><td>'+N(p.season[k]?.max)+'</td><td>'+pill(p.verification)+'</td></tr>').join('')+'</tbody></table>';
+ if(window.nddTables) nddTables();}
+ppos.onclick=e=>{const b=e.target.closest('button'); if(!b) return; [...ppos.children].forEach(x=>x.classList.toggle('on',x===b)); pposSel=b.dataset.p; fillStats(); renderPlayers();};
+[pteam,pstat,pq].forEach(el=>el.oninput=renderPlayers);
+</script></body></html>

@@ -1,8 +1,8 @@
 {
  "meta": {
   "source": "ESPN public API (site.api.espn.com) \u2014 teams, depthcharts, roster, injuries",
-  "fetched_at_ct": "Oct 19, 2026 12:31 AM CT",
-  "fetched_at_utc": "2026-10-19T05:31:47.369377+00:00",
+  "fetched_at_ct": "Dec 23, 2026 04:19 PM CT",
+  "fetched_at_utc": "2026-12-23T22:19:13.034480+00:00",
   "season": "2026"
  },
  "depth": [
@@ -36,14 +36,6 @@
      "name": "NT",
      "athletes": [
       {
-       "id": "3134362",
-       "name": "Vita Vea",
-       "rank": null,
-       "pos": "NT",
-       "jersey": "50",
-       "injuries": []
-      },
-      {
        "id": "4430478",
        "name": "Elijah Simmons",
        "rank": null,
@@ -52,12 +44,17 @@
        "injuries": []
       },
       {
-       "id": "2575453",
-       "name": "Rakeem Nunez-Roches",
+       "id": "3134362",
+       "name": "Vita Vea",
        "rank": null,
        "pos": "NT",
-       "jersey": "56",
-       "injuries": []
+       "jersey": "50",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-23T16:54Z"
+        }
+       ]
       }
      ]
     },
@@ -74,17 +71,12 @@
        "injuries": []
       },
       {
-       "id": "4429007",
-       "name": "DeMonte Capehart",
+       "id": "2575453",
+       "name": "Rakeem Nunez-Roches",
        "rank": null,
        "pos": "RDE",
-       "jersey": "90",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:52Z"
-        }
-       ]
+       "jersey": "56",
+       "injuries": []
       }
      ]
     },
@@ -109,17 +101,12 @@
        "injuries": []
       },
       {
-       "id": "4427677",
-       "name": "Mohamed Kamara",
+       "id": "4837252",
+       "name": "Jack Pyburn",
        "rank": null,
        "pos": "WLB",
-       "jersey": "59",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-09-01T03:50Z"
-        }
-       ]
+       "jersey": null,
+       "injuries": []
       }
      ]
     },
@@ -180,19 +167,19 @@
        "injuries": []
       },
       {
-       "id": "3894856",
-       "name": "Anthony Nelson",
-       "rank": null,
-       "pos": "SLB",
-       "jersey": "98",
-       "injuries": []
-      },
-      {
        "id": "5085355",
        "name": "David Walker",
        "rank": null,
        "pos": "SLB",
        "jersey": "51",
+       "injuries": []
+      },
+      {
+       "id": "3894856",
+       "name": "Anthony Nelson",
+       "rank": null,
+       "pos": "SLB",
+       "jersey": "98",
        "injuries": []
       }
      ]
@@ -253,8 +240,8 @@
        "jersey": "31",
        "injuries": [
         {
-         "status": "Out",
-         "date": "2026-10-18T15:52Z"
+         "status": "Questionable",
+         "date": "2026-12-23T20:48Z"
         }
        ]
       },
@@ -265,6 +252,14 @@
        "pos": "FS",
        "jersey": "5",
        "injuries": []
+      },
+      {
+       "id": "4566165",
+       "name": "JJ Roberts",
+       "rank": null,
+       "pos": "FS",
+       "jersey": "36",
+       "injuries": []
       }
      ]
     },
@@ -273,17 +268,12 @@
      "name": "RCB",
      "athletes": [
       {
-       "id": "4816107",
-       "name": "Benjamin Morrison",
+       "id": "4912847",
+       "name": "Jacob Parrish",
        "rank": null,
        "pos": "RCB",
-       "jersey": "21",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T16:11Z"
-        }
-       ]
+       "jersey": "25",
+       "injuries": []
       },
       {
        "id": "4890885",
@@ -294,15 +284,15 @@
        "injuries": []
       },
       {
-       "id": "4248533",
-       "name": "Josh Hayes",
+       "id": "4816107",
+       "name": "Benjamin Morrison",
        "rank": null,
        "pos": "RCB",
-       "jersey": "32",
+       "jersey": "21",
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-09-08T20:42Z"
+         "date": "2026-11-29T00:07Z"
         }
        ]
       }
@@ -312,14 +302,6 @@
      "pos": "NB",
      "name": "NB",
      "athletes": [
-      {
-       "id": "4912847",
-       "name": "Jacob Parrish",
-       "rank": null,
-       "pos": "NB",
-       "jersey": "25",
-       "injuries": []
-      },
       {
        "id": "5093694",
        "name": "Keionte Scott",
@@ -390,20 +372,25 @@
        "injuries": []
       },
       {
-       "id": "5097554",
-       "name": "Kameron Johnson",
-       "rank": null,
-       "pos": "PR",
-       "jersey": "19",
-       "injuries": []
-      },
-      {
        "id": "4568024",
        "name": "Josh Williams",
        "rank": null,
        "pos": "PR",
        "jersey": "18",
        "injuries": []
+      },
+      {
+       "id": "5097554",
+       "name": "Kameron Johnson",
+       "rank": null,
+       "pos": "PR",
+       "jersey": "19",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-23T19:39Z"
+        }
+       ]
       }
      ]
     },
@@ -412,11 +399,11 @@
      "name": "KR",
      "athletes": [
       {
-       "id": "5097554",
-       "name": "Kameron Johnson",
+       "id": "4430871",
+       "name": "Sean Tucker",
        "rank": null,
        "pos": "KR",
-       "jersey": "19",
+       "jersey": "44",
        "injuries": []
       },
       {
@@ -428,20 +415,38 @@
        "injuries": []
       },
       {
-       "id": "4371733",
-       "name": "Kenny Gainwell",
-       "rank": null,
-       "pos": "KR",
-       "jersey": "1",
-       "injuries": []
-      },
-      {
        "id": "4568024",
        "name": "Josh Williams",
        "rank": null,
        "pos": "KR",
        "jersey": "18",
        "injuries": []
+      },
+      {
+       "id": "4371733",
+       "name": "Kenny Gainwell",
+       "rank": null,
+       "pos": "KR",
+       "jersey": "1",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-02T21:06Z"
+        }
+       ]
+      },
+      {
+       "id": "5097554",
+       "name": "Kameron Johnson",
+       "rank": null,
+       "pos": "KR",
+       "jersey": "19",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-23T19:39Z"
+        }
+       ]
       }
      ]
     },
@@ -483,19 +488,6 @@
        "pos": "WR1",
        "jersey": "15",
        "injuries": []
-      },
-      {
-       "id": "4430834",
-       "name": "Jalen McMillan",
-       "rank": null,
-       "pos": "WR1",
-       "jersey": "11",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-09-30T14:34Z"
-        }
-       ]
       }
      ]
     },
@@ -504,19 +496,19 @@
      "name": "WR2",
      "athletes": [
       {
+       "id": "5220680",
+       "name": "Ted Hurst III",
+       "rank": null,
+       "pos": "WR2",
+       "jersey": "17",
+       "injuries": []
+      },
+      {
        "id": "3116165",
        "name": "Chris Godwin Jr.",
        "rank": null,
        "pos": "WR2",
        "jersey": "14",
-       "injuries": []
-      },
-      {
-       "id": "5097554",
-       "name": "Kameron Johnson",
-       "rank": null,
-       "pos": "WR2",
-       "jersey": "19",
        "injuries": []
       }
      ]
@@ -526,23 +518,23 @@
      "name": "WR3",
      "athletes": [
       {
-       "id": "5220680",
-       "name": "Ted Hurst III",
+       "id": "4430834",
+       "name": "Jalen McMillan",
        "rank": null,
        "pos": "WR3",
-       "jersey": "17",
+       "jersey": "11",
        "injuries": []
       },
       {
-       "id": "3871102",
-       "name": "David Sills V",
+       "id": "5097554",
+       "name": "Kameron Johnson",
        "rank": null,
        "pos": "WR3",
-       "jersey": "80",
+       "jersey": "19",
        "injuries": [
         {
          "status": "Injured Reserve",
-         "date": "2026-10-17T01:18Z"
+         "date": "2026-12-23T19:39Z"
         }
        ]
       }
@@ -553,20 +545,38 @@
      "name": "LT",
      "athletes": [
       {
-       "id": "4240589",
-       "name": "Tristan Wirfs",
-       "rank": null,
-       "pos": "LT",
-       "jersey": "78",
-       "injuries": []
-      },
-      {
        "id": "4690787",
        "name": "Benjamin Chukwuma",
        "rank": null,
        "pos": "LT",
        "jersey": "70",
        "injuries": []
+      },
+      {
+       "id": "3915777",
+       "name": "Justin Skule",
+       "rank": null,
+       "pos": "LT",
+       "jersey": "77",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T12:23Z"
+        }
+       ]
+      },
+      {
+       "id": "4240589",
+       "name": "Tristan Wirfs",
+       "rank": null,
+       "pos": "LT",
+       "jersey": "78",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-23T19:50Z"
+        }
+       ]
       }
      ]
     },
@@ -588,12 +598,15 @@
        "rank": null,
        "pos": "LG",
        "jersey": "75",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:52Z"
-        }
-       ]
+       "injuries": []
+      },
+      {
+       "id": "4427140",
+       "name": "Trevor Keegan",
+       "rank": null,
+       "pos": "LG",
+       "jersey": "64",
+       "injuries": []
       }
      ]
     },
@@ -638,19 +651,6 @@
        "pos": "RG",
        "jersey": "65",
        "injuries": []
-      },
-      {
-       "id": "4686884",
-       "name": "Luke Haggard",
-       "rank": null,
-       "pos": "RG",
-       "jersey": "72",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:52Z"
-        }
-       ]
       }
      ]
     },
@@ -667,12 +667,25 @@
        "injuries": []
       },
       {
+       "id": "4690787",
+       "name": "Benjamin Chukwuma",
+       "rank": null,
+       "pos": "RT",
+       "jersey": "70",
+       "injuries": []
+      },
+      {
        "id": "3915777",
        "name": "Justin Skule",
        "rank": null,
        "pos": "RT",
        "jersey": "77",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T12:23Z"
+        }
+       ]
       }
      ]
     },
@@ -686,12 +699,7 @@
        "rank": null,
        "pos": "QB",
        "jersey": "6",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T15:52Z"
-        }
-       ]
+       "injuries": []
       },
       {
        "id": "4596472",
@@ -732,19 +740,19 @@
        "injuries": []
       },
       {
-       "id": "4034779",
-       "name": "Ko Kieft",
-       "rank": null,
-       "pos": "TE",
-       "jersey": "41",
-       "injuries": []
-      },
-      {
        "id": "4890373",
        "name": "Bauer Sharp",
        "rank": null,
        "pos": "TE",
        "jersey": "84",
+       "injuries": []
+      },
+      {
+       "id": "4034779",
+       "name": "Ko Kieft",
+       "rank": null,
+       "pos": "TE",
+       "jersey": "41",
        "injuries": []
       }
      ]
@@ -759,15 +767,12 @@
        "rank": null,
        "pos": "RB",
        "jersey": "7",
-       "injuries": []
-      },
-      {
-       "id": "4371733",
-       "name": "Kenny Gainwell",
-       "rank": null,
-       "pos": "RB",
-       "jersey": "1",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Doubtful",
+         "date": "2026-12-23T20:21Z"
+        }
+       ]
       },
       {
        "id": "4430871",
@@ -775,12 +780,7 @@
        "rank": null,
        "pos": "RB",
        "jersey": "44",
-       "injuries": [
-        {
-         "status": "Out",
-         "date": "2026-10-18T16:21Z"
-        }
-       ]
+       "injuries": []
       },
       {
        "id": "4568024",
@@ -789,6 +789,27 @@
        "pos": "RB",
        "jersey": "18",
        "injuries": []
+      },
+      {
+       "id": "4421446",
+       "name": "Craig Reynolds",
+       "rank": null,
+       "pos": "RB",
+       "jersey": "30",
+       "injuries": []
+      },
+      {
+       "id": "4371733",
+       "name": "Kenny Gainwell",
+       "rank": null,
+       "pos": "RB",
+       "jersey": "1",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-12-02T21:06Z"
+        }
+       ]
       }
      ]
     }
@@ -797,333 +818,313 @@
  ],
  "injuries": [
   {
-   "id": "643241",
+   "id": "654879",
+   "name": "Antoine Winfield Jr.",
+   "pos": "S",
+   "status": "Questionable",
+   "date": "2026-12-23T20:48Z",
+   "shortComment": "Winfield (ankle) returned to practice Wednesday as a limited participant, Brianna Dix of the Buccaneers' official site reports.",
+   "longComment": "Winfield took on-field reps for the first time since injuring his ankle in a Week 9 loss to the Bears. Given the length of his absence in addition to the Buccaneers being eliminated from playoff contention, Winfield will likely need to upgrade to full practice participation before he's cleared for game action. Once deemed ready to play, Winfield should take back a starting role at safety from Ifeatu Melifonwu, who has been serving as his primary replacement in the secondary over the last five games.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Ankle",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "654869",
+   "name": "Bucky Irving",
+   "pos": "RB",
+   "status": "Doubtful",
+   "date": "2026-12-23T20:21Z",
+   "shortComment": "Irving (ankle/personal) didn't practice Wednesday, Brianna Dix of the Buccaneers' official site reports.",
+   "longComment": "Irving wasn't spotted during the open portion of Wednesday's session, and his lack of activity to begin Week 16 prep has been confirmed. He was sidelined this past Sunday against the Saints after a week in which he made concerning social-media posts, but he then showed up at the Buccaneers facility Friday before his Week 15 absence. Head coach Todd Bowles told River Wells of SI.com on Wednesday, \"The optimism is that he's getting better and hopefully he can join us,\" with regard to Irving. For as long as Irving is sidelined, Sean Tucker and Josh Williams will man Tampa Bay's backfield.",
+   "details": {
+    "fantasyStatus": {
+     "description": "DOUBTFUL",
+     "abbreviation": "DOUBTFUL"
+    },
+    "type": "Personal",
+    "location": "Other",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "654865",
+   "name": "Craig Reynolds",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-23T20:02Z",
+   "shortComment": "Reynolds signed to the Buccaneers' active roster Wednesday.",
+   "longComment": "With Bucky Irving (personal) doubtful and Kenny Gainwell (shoulder) on injured reserve, Reynolds joins Sean Tucker and Josh Williams as the only two other healthy running backs on the Buccaneers' 53-man roster. This could signal the team may be preparing to be without Irving for the remainder of the season. Reynolds has played in just one game this season, recording four yards on two attempts.",
+   "details": null
+  },
+  {
+   "id": "654862",
+   "name": "Tristan Wirfs",
+   "pos": "OT",
+   "status": "Injured Reserve",
+   "date": "2026-12-23T19:50Z",
+   "shortComment": "The Buccaneers placed Wirfs (knee) on injured reserve Wednesday.",
+   "longComment": "Wirfs is out for the remainder of the season with the Buccaneers mathematically eliminated from playoff contention. The exact injury still isn't clear, but head coach Todd Bowles does not believe the 27-year-old's knee injury will impact his availability for OTAs, per Scott Smith of the Buccaneers' official site. Benjamin Chukwuma is expected to start at left tackle in Wirfs' place.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR",
+     "abbreviation": "IR"
+    },
+    "type": "Knee",
+    "location": "Leg",
+    "detail": "Soreness",
+    "side": "Not Specified",
+    "returnDate": "2027-02-15"
+   }
+  },
+  {
+   "id": "654858",
+   "name": "Kameron Johnson",
+   "pos": "WR",
+   "status": "Injured Reserve",
+   "date": "2026-12-23T19:39Z",
+   "shortComment": "The Buccaneers placed Johnson (ankle) on injured reserve Wednesday.",
+   "longComment": "Johnson was already expected to miss the remainder of the season after exiting Week 15 with an ankle injury, the move to IR makes it official. The 24-year-old contributed most on special teams as a returner. Tez Johnson and Josh Williams will likely take over Johnson's role for the remainder of 2026.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR",
+     "abbreviation": "IR"
+    },
+    "type": "Ankle",
+    "location": "Leg",
+    "detail": "Fracture",
+    "side": "Left",
+    "returnDate": "2027-02-15"
+   }
+  },
+  {
+   "id": "654836",
+   "name": "Vita Vea",
+   "pos": "DT",
+   "status": "Injured Reserve",
+   "date": "2026-12-23T16:54Z",
+   "shortComment": "Head coach Todd Bowles said that Vea was placed on injured reserve Wednesday due to a knee injury, Brianna Dix of the Buccaneers' official site reports.",
+   "longComment": "Bowles indicated that Vea sustained the injury at some point during Sunday's 32-20 loss to the Saints. The Buccaneers are still looking into whether Vea will require surgery to address the injury, but he'll be shut down for the final three games of the season in any case now that Tampa Bay has been officially eliminated from playoff contention. Whether Vea undergoes surgery or not, Bowles said that the nose tackle's availability for OTAs is unlikely to be affected, per Scott Smith of the Buccaneers' official site. After agreeing to a one-year, $30 million extension with Tampa Bay in August, Vea played in each of the team's first 14 games of the season. He'll finish his ninth NFL campaign with 26 tackles, 2.5 sacks and three passes defensed.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR",
+     "abbreviation": "IR"
+    },
+    "type": "Knee",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2027-02-15"
+   }
+  },
+  {
+   "id": "654809",
+   "name": "Tez Johnson",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-23T02:29Z",
+   "shortComment": "Johnson carried the ball one time for seven yards, hauled in both of his targets for 16 yards and returned one punt for no gain. He also lost a fumble during Tampa Bay's loss to the Saints on Sunday.",
+   "longComment": "Johnson had a solid game offensively despite playing just 14 snaps, but has now lost a fumble in two consecutive games. The 2025 seventh-round pick has carried the ball six times for 18 yards and caught 18 passes for 324 yards, in addition to amassing 181 return yards across 14 outings this season.",
+   "details": null
+  },
+  {
+   "id": "654808",
+   "name": "Bauer Sharp",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-23T02:27Z",
+   "shortComment": "Sharp caught his only target for four yards during Sunday's 32-20 loss versus New Orleans. He also recorded one solo tackle in kickoff coverage.",
+   "longComment": "Sharp drew a target for his fifth straight game in Week 15, but his receiving total was his lowest since Week 11 against the Lions. He figures to move back into a rotational role behind Cade Otton and Payne Durham for a Week 16 matchup against the Falcons.",
+   "details": null
+  },
+  {
+   "id": "-2102355",
+   "name": "Justin Skule",
+   "pos": "OT",
+   "status": "Questionable",
+   "date": "2026-12-22T12:23Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Calf",
+    "location": "Leg",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-27"
+   }
+  },
+  {
+   "id": "654611",
+   "name": "Chase McLaughlin",
+   "pos": "PK",
+   "status": "Active",
+   "date": "2026-12-22T02:33Z",
+   "shortComment": "McLaughlin went 2-for-2 on field-goal tries and made both of his PATs during Sunday's 32-20 loss to the Saints.",
+   "longComment": "McLaughlin made a pair of field-goal attempts for the second time in three weeks, converting a 34-yarder in the second quarter before adding a 50-yard make in the fourth quarter. The 50-yarder was his first make from at least that distance since Week 6. McLaughlin now has gone 26-for-28 on field-goal tries, including 5-for-6 from 50-plus yards, while making 30 of 31 extra-point attempts over 14 contests this season.",
+   "details": null
+  },
+  {
+   "id": "654558",
+   "name": "Jalen McMillan",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-22T00:46Z",
+   "shortComment": "McMillan caught two of seven targets for 25 yards during the Buccaneers' 32-20 loss to the Saints on Sunday.",
+   "longComment": "McMillan registered a season high in targets Sunday, and although his 25 yards were low, they were still fourth most on the Buccaneers in a game that saw Baker Mayfield average only 4.9 YPA while throwing for 167 yards and two interceptions. McMillan's 39 offensive snaps were third most among Tampa Bay wide receivers, and he looks to be the team's WR3 behind Emeka Egbuka and rookie Ted Hurst, whereas Chris Godwin -- who played only 11 offensive snaps -- appears to have been squeezed out of the game plan. The Buccaneers will hit the road for Week 16 against the Falcons on Dec. 27.",
+   "details": null
+  },
+  {
+   "id": "654556",
+   "name": "Ted Hurst III",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-22T00:40Z",
+   "shortComment": "Hurst caught three of six targets for 29 yards during the Buccaneers' 32-20 loss to the Saints on Sunday.",
+   "longComment": "Hurst finished second and third on the Buccaneers in targets and receiving yards, respectively, in a game that saw Baker Mayfield complete 17 of 34 passes for only 167 yards (4.9 YPA) and two interceptions. Hurst has earned six targets or more in four of his last five outings, and he has a 19-243-4 line on 31 targets in that span. The rookie third-rounder appears to have established himself as Tampa Bay's WR2 behind Emeka Egbuka, as veteran Chris Godwin played only 11 offensive snaps during Sunday's defeat. The Buccaneers will hit the road for Week 16 against the Falcons on Dec. 27.",
+   "details": null
+  },
+  {
+   "id": "654552",
    "name": "Cade Otton",
    "pos": "TE",
    "status": "Active",
-   "date": "2026-10-19T03:31Z",
-   "shortComment": "Otton caught one of two targets for four yards in Sunday's 26-19 overtime loss to the Steelers.",
-   "longComment": "Otton ws targeted on just two of Jalon Daniels' 43 pass attempts, good for a lousy 4.7 percent share. The tight end has yet to catch a touchdown this season and has been held below 40 yards in five of six contests. He's a low-floor fantasy option at the position who is best left on waivers.",
+   "date": "2026-12-22T00:33Z",
+   "shortComment": "Otton brought in both of his targets for 32 yards during the Buccaneers' 32-20 loss to the Saints on Sunday.",
+   "longComment": "Coming off a season-high nine targets in Week 14 against the Ravens, Otton received only two passes from Baker Mayfield on Sunday. The tight end's first target didn't come until the 3:43 mark in the second quarter, and despite the lack of volume, he still finished second on the Buccaneers in receiving yards behind running back Josh Williams (35). Otton will bring a 44-434-1 receiving line through 14 games into Week 16 against the Falcons.",
    "details": null
   },
   {
-   "id": "643233",
-   "name": "Chris Godwin Jr.",
-   "pos": "WR",
+   "id": "-2101913",
+   "name": "Elijah Roberts",
+   "pos": "DE",
    "status": "Active",
-   "date": "2026-10-19T02:49Z",
-   "shortComment": "Godwin caught four of eight targets for 37 yards in Sunday's 26-19 overtime loss to the Steelers.",
-   "longComment": "For the fifth time in six games to begin the season, Godwin caught either three or four passes, and all six of his yardage totals have been between 25 and 46 yards. The veteran wideout also has yet to score a TD in 2026, and his lackluster production has come whether Baker Mayfield (thumb) or rookie Jalon Daniels has been under center. Godwin will try to find a way to break out in Week 7 against the Panthers.",
-   "details": null
-  },
-  {
-   "id": "643230",
-   "name": "Emeka Egbuka",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-19T02:43Z",
-   "shortComment": "Egbuka caught seven of 16 targets for 48 yards and a touchdown in Sunday's 26-19 overtime loss to the Steelers.",
-   "longComment": "It was the first time this season that Egbuka got double-digit targets, but the volume didn't turn into a whole lot of production aside from a two-yard TD in the second quarter. Egbuka still set a new season high in receptions, and he remains the first look for rookie quarterback Jalon Daniels while he fills in for Baker Mayfield (thumb). Egbuka will take a 28-240-2 line on 49 targets into a Week 7 clash with the Panthers.",
-   "details": null
-  },
-  {
-   "id": "643229",
-   "name": "Bucky Irving",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-19T02:38Z",
-   "shortComment": "Irving carried the ball 19 times for 46 yards and caught two of three targets for three yards in Sunday's 26-19 overtime loss to the Steelers.",
-   "longComment": "It's the first time this season Irving's failed to reach 50 scrimmage yards in a game, and his longest gain went for just 13 yards. The third-year back remains the top option in the Tampa Bay backfield, however, as Kenny Gainwell saw only three touches in Sunday's loss. Irving will look to bounce back in Week 7 against the Panthers.",
-   "details": null
-  },
-  {
-   "id": "643227",
-   "name": "Jalon Daniels",
-   "pos": "QB",
-   "status": "Active",
-   "date": "2026-10-19T02:33Z",
-   "shortComment": "Daniels completed 22 of 43 passes for 164 yards and one touchdown with two interceptions in Sunday's 26-19 overtime loss to the Steelers. He added 39 rushing yards on four carries.",
-   "longComment": "The rookie quarterback struggled in his third career start, but Daniels did connect with Emeka Egbuka on a two-yard score in the second quarter and had Tampa Bay in front 16-3 to begin the fourth. Once Aaron Rodgers began putting points on the board, though, Daniels buckled under the pressure and threw both his INTs. Baker Mayfield (thumb) has yet to return to practice, giving Daniels good odds of making his fourth straight start in Week 7 against the Panthers, but his 3:5 TD:INT since the veteran QB went down doesn't make him a very appealing fantasy option.",
-   "details": null
-  },
-  {
-   "id": "643218",
-   "name": "Kenny Gainwell",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-19T02:06Z",
-   "shortComment": "Gainwell rushed two times for 17 yards in Sunday's 26-19 overtime loss to the Steelers. He caught his only target for seven yards.",
-   "longComment": "Even with Sean Tucker (quadriceps) inactive, Gainwell didn't see any sort of increase in his offensive role, getting out-carried 19 to two by Bucky Irving, who also saw three targets. Gainwell has 122 total yards through six games and can be sent to waivers in 10- and 12-team redraft fantasy leagues.",
-   "details": null
-  },
-  {
-   "id": "643049",
-   "name": "Josiah Trotter",
-   "pos": "LB",
-   "status": "Active",
-   "date": "2026-10-18T16:28Z",
-   "shortComment": "Trotter (knee) is active against the Steelers on Sunday.",
-   "longComment": "Trotter popped up on Friday's injury report as a limited participant due to a knee injury, but the rookie second-rounder has been cleared to play Sunday after going through pregame warmups. He has 40 tackles (22 solo), including 1.0 sacks, and a pick-six through four regular-season games.",
-   "details": null
-  },
-  {
-   "id": "643046",
-   "name": "SirVocea Dennis",
-   "pos": "LB",
-   "status": "Active",
-   "date": "2026-10-18T16:25Z",
-   "shortComment": "Dennis (ankle/foot) is active for Sunday's game against the Steelers.",
-   "longComment": "Ankle and foot injuries prevented Dennis from playing against the Cowboys in Week 5. He drew the questionable tag for Week 6 after logging a full practice Friday, and the fourth-year linebacker has been given the green light to return for Sunday's contest.",
-   "details": null
-  },
-  {
-   "id": "643042",
-   "name": "Sean Tucker",
-   "pos": "RB",
-   "status": "Out",
-   "date": "2026-10-18T16:21Z",
-   "shortComment": "Tucker (quadriceps) is inactive for Sunday's game against the Steelers.",
-   "longComment": "Tucker ended Week 6 prep with consecutive limited sessions as he manages a quadriceps injury. The running back is not quite ready to return to the field and will not suit up for Sunday's game. Josh Williams has been elevated from the practice squad to serve as the Buccaneers' No. 3 running back behind Bucky Irving and Kenny Gainwell on Sunday.",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Quadriceps",
-    "location": "Leg",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "643035",
-   "name": "Benjamin Morrison",
-   "pos": "CB",
-   "status": "Out",
-   "date": "2026-10-18T16:11Z",
-   "shortComment": "Morrison (quadriceps) is inactive for Sunday's game against the Steelers.",
-   "longComment": "Morrison enterted the weekend doubtful to suit up for Sunday's game. The cornerback was limited throughout Week 6 prep with a quadriceps injury and will not be able to overcome the injury in time for Sunday's game. Kevin Knowles will likely start at outside cornerback against the Steelers.",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Quadriceps",
-    "location": "Leg",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045791",
-   "name": "Ayden Garnes",
-   "pos": "CB",
-   "status": "Active",
-   "date": "2026-10-18T16:07Z",
+   "date": "2026-12-21T17:44Z",
    "shortComment": "",
    "longComment": "",
    "details": null
   },
   {
-   "id": "-2045684",
-   "name": "Antoine Winfield Jr.",
-   "pos": "S",
-   "status": "Out",
-   "date": "2026-10-18T15:52Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Ribs",
-    "location": "Torso",
-    "detail": "Fracture",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045680",
-   "name": "Billy Schrauth",
-   "pos": "G",
-   "status": "Out",
-   "date": "2026-10-18T15:52Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045676",
-   "name": "Baker Mayfield",
-   "pos": "QB",
-   "status": "Out",
-   "date": "2026-10-18T15:52Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Thumb",
-    "location": "Arm",
-    "detail": "Dislocated",
-    "side": "Right",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045673",
-   "name": "Luke Haggard",
-   "pos": "G",
-   "status": "Out",
-   "date": "2026-10-18T15:52Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "-2045671",
-   "name": "DeMonte Capehart",
-   "pos": "DT",
-   "status": "Out",
-   "date": "2026-10-18T15:52Z",
-   "shortComment": "inactive",
-   "longComment": "inactive",
-   "details": {
-    "fantasyStatus": {
-     "description": "INACTIVE",
-     "abbreviation": "INACTIVE"
-    },
-    "type": "Coach's Decision",
-    "location": "Other",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "642943",
-   "name": "Josh Williams",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-18T02:04Z",
-   "shortComment": "The Bucs elevated Williams from the practice squad Saturday ahead of Sunday's game against the Steelers.",
-   "longComment": "With Sean Tucker (quadriceps) questionable, Williams will provide a depth option behind Bucky Irving and Kenny Gainwell if Tucker is unable to go. Williams is also an option to handle returner duties for Tampa Bay.",
-   "details": null
-  },
-  {
-   "id": "642942",
+   "id": "-2101914",
    "name": "Easton Stick",
    "pos": "QB",
    "status": "Active",
-   "date": "2026-10-18T02:02Z",
-   "shortComment": "The Bucs have elevated Stick from the practice squad ahead of Sunday's game against the Steelers.",
-   "longComment": "With Baker Mayfield (thumb) missing another game, Stick will again handle QB2 duties behind starter Jalon Daniels. Stick hasn't attempted a regular-season pass since the 2023 season while with the Chargers.",
+   "date": "2026-12-21T17:44Z",
+   "shortComment": "",
+   "longComment": "",
    "details": null
   },
   {
-   "id": "642804",
-   "name": "David Sills V",
-   "pos": "WR",
-   "status": "Injured Reserve",
-   "date": "2026-10-17T01:18Z",
-   "shortComment": "Sills (hamstring) is listed as questionable for Sunday's game against the Steelers.",
-   "longComment": "Sills' 21-day practice window opened Monday, but the wide receiver remains on injured reserve. The 30-year-old logged three consecutive full practices during Week 6 prep and should be set to suit up as long as the Buccaneers are comfortable utilizing a roster spot. If the team decides to hold Sills on IR, he will need to wait until at least Week 7 to make his 2026 debut.",
-   "details": {
-    "fantasyStatus": {
-     "description": "IR-R",
-     "abbreviation": "IR-R"
-    },
-    "type": "Hamstring",
-    "location": "Leg",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
-   }
-  },
-  {
-   "id": "642074",
-   "name": "Jacob Parrish",
-   "pos": "CB",
+   "id": "654484",
+   "name": "Josiah Trotter",
+   "pos": "LB",
    "status": "Active",
-   "date": "2026-10-12T00:15Z",
-   "shortComment": "Parrish recorded nine total tackles (eight solo) and four passes defensed during Thursday night's 24-16 win over the Cowboys.",
-   "longComment": "Parrish led the team in takedowns in the victory, notching at least five tackles for the third game in a row. The cornerback has now compiled 21 total tackles (19 solo) and seven passes defensed, including an interception, over four contests this season.",
+   "date": "2026-12-21T14:58Z",
+   "shortComment": "Trotter registered 14 tackles (two for loss) in Sunday's 32-20 loss to the Saints.",
+   "longComment": "Trotter has now reached double digits in the tackle column in seven of his first 13 NFL games, bringing his total up to 130 stops. The second-round pick out of Missouri has supplemented his gaudy tackle production with a pair of sacks and an interception, a fumble recovery and a touchdown. Following the retirement of Lavonte David in the offseason, the Buccaneers appear to have found his heir apparent in Trotter, who appears poised to be a mainstay in the Tampa Bay linebacking corps for years to come.",
    "details": null
   },
   {
-   "id": "642069",
+   "id": "654458",
+   "name": "Chris Godwin Jr.",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T04:17Z",
+   "shortComment": "Godwin failed to catch in his only target during Sunday's 32-20 loss to the Saints.",
+   "longComment": "Godwin made his return to action after missing one game with a shoulder injury. The wide receiver went without a catch for the first time since Week 8, snapping a streak of four straight multi-catch performances for the 30-year-old. Godwin hasn't score a touchdown yet this season, and he'll continue to be a hard-to-predict fantasy option in Week 16 versus the Falcons.",
+   "details": null
+  },
+  {
+   "id": "654432",
+   "name": "Josh Williams",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-21T02:43Z",
+   "shortComment": "Williams rushed twice for seven yards and brought in four of five targets for 35 yards in the Buccaneers' 32-20 loss to the Saints on Sunday. He also returned four kickoffs for 119 yards.",
+   "longComment": "With Bucky Irving (ankle/personal) and Kenny Gainwell (IR, shoulder) unavailable, Sean Tucker and Williams lined up as the top options for the ground attack. Williams had a nearly non-existent role as a runner while Tucker logged 21 carries, but the former recorded team-high catch and receiving yardage totals. Irving's future remains murky, and with the Buccaneers officially eliminated from playoff contention, it may well be Tucker and Williams the rest of the way when it comes to Tampa Bay's backfield.",
+   "details": null
+  },
+  {
+   "id": "654429",
+   "name": "Emeka Egbuka",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T02:37Z",
+   "shortComment": "Egbuka brought in two of three targets for 21 yards in the Buccaneers' 32-20 loss to the Saints on Sunday.",
+   "longComment": "Baker Mayfield threw for only 167 yards with a pair of interceptions and took three sacks, so the Buccaneers' air attack was underwhelming as a whole. Egbuka suffered some of the collateral damage, and his yardage totals have now dwindled relative to the previous game in three consecutive contests. The 2025 first-round pick will carry a disappointing 52-487-3 line on 84 targets into a Week 16 road matchup against the Falcons next Sunday.",
+   "details": null
+  },
+  {
+   "id": "654412",
+   "name": "Baker Mayfield",
+   "pos": "QB",
+   "status": "Active",
+   "date": "2026-12-21T02:04Z",
+   "shortComment": "Mayfield completed 17 of 34 passes for 167 yards with no touchdowns and two interceptions while adding four carries for 32 yards in the Buccaneers' 32-20 loss to the Saints on Sunday. He also lost a fumble.",
+   "longComment": "Mayfield's play was as ragged as his final line suggests, and his trio of turnovers played a direct role in the Buccaneers forsaking a 10-3 halftime lead and being outscored by a 22-7 margin in the third quarter. Both of the veteran signal-caller's picks came during the period and in Tampa Bay territory, leading to 10 total points for the Saints. Mayfield's fourth-quarter fumble didn't have the same end result due to a missed field goal on the part of New Orleans, but he couldn't avoid turning the ball over on downs on the Bucs' final possession. The Buccaneers are now officially eliminated from postseason contention, but Mayfield will look to finish the year on a positive note beginning with a Week 16 road matchup against the Falcons next Sunday.",
+   "details": null
+  },
+  {
+   "id": "654372",
+   "name": "Sean Tucker",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-21T00:13Z",
+   "shortComment": "Tucker rushed 21 times for 93 yards and two touchdowns and failed to bring in either of his two targets in the Buccaneers' 32-20 loss to the Saints on Sunday.",
+   "longComment": "Drawing the start for Bucky Irving (ankle/personal), Tucker acquitted himself quite well against a Saints team he'd also lit up for 192 scrimmage yards and three total TDs back in Week 6 of the 2024 season. This time around, the fourth-year pro went into the end zone on a pair of one-yard runs in the second and third quarters, leading to a very useful fantasy performance despite the lack of pass-game work. Irving's future remains in flux ahead of a Week 16 road matchup against the Falcons next Sunday, and with Tampa Bay now officially eliminated from postseason contention, the lead-back role may be Tucker's for the remaining three games.",
+   "details": null
+  },
+  {
+   "id": "654220",
    "name": "Alex Anzalone",
    "pos": "LB",
    "status": "Active",
-   "date": "2026-10-12T00:02Z",
-   "shortComment": "Anzalone recorded five total tackles (one solo) and an interception during Thursday night's 24-16 win over Dallas.",
-   "longComment": "Anzalone was able to secure at least five takedowns for the fourth time in five contests this year, but his biggest play of the game came in the fourth quarter. The linebacker was able to reel in a deflected pass from Cowboys quarterback Dak Prescott with 1:22 left in regulation, notching his first interception as a member of the Buccaneers. On the season, Anzalone has compiled 27 total tackles (nine solo), including 1.0 sacks, while also intercepting a pass over five contests.",
+   "date": "2026-12-20T17:15Z",
+   "shortComment": "Anzalone (ankle) is active for Sunday's game against the Saints, Scott Smith of the Buccaneers' official site reports.",
+   "longComment": "Anzalone missed the first two Week 15 prep sessions due to an ankle injury but jumped to full participation in Friday's practice. The linebacker is set to suit up alongside Josiah Trotter to anchor the Buccaneers' second level in an NFC South showdown against the Saints.",
    "details": null
   },
   {
-   "id": "641743",
-   "name": "Ted Hurst III",
-   "pos": "WR",
+   "id": "653944",
+   "name": "Tykee Smith",
+   "pos": "S",
    "status": "Active",
-   "date": "2026-10-10T17:27Z",
-   "shortComment": "Hurst did not record a target during the Buccaneers' 24-16 win over the Cowboys on Thursday.",
-   "longComment": "Hurst saw at least three targets in each of the first four games of the regular season, but he did not see a pass from Jalon Daniels during Thursday's game, and the former's 33 offensive snaps were a distant third among Bucs wideouts behind Emeka Egbuka (64) and Chris Godwin (63). Hurst will take an 8-128-1 receiving line (16 targets) into Tampa Bay's Week 6 home game against Pittsburgh, and for now, it looks like Daniels will remain as the starter while Baker Mayfield (thumb) continues to recover from his injury.",
+   "date": "2026-12-19T00:10Z",
+   "shortComment": "Smith (ankle) does not have an injury designation for Sunday's game against the Saints.",
+   "longComment": "Smith opened Week 15 prep with back-to-back limited practices while managing an ankle injury, but his full session Friday was enough for him to avoid an injury tag ahead of Sunday's NFC South contest. The third-year defensive back has accumulated 33 tackles (22 solo), three pass defenses (including one interception) and one forced fumble in four games since the Buccaneers' Week 10 bye.",
    "details": null
   },
   {
-   "id": "641733",
-   "name": "Tez Johnson",
-   "pos": "WR",
+   "id": "-2098862",
+   "name": "Anthony Nelson",
+   "pos": "LB",
    "status": "Active",
-   "date": "2026-10-10T04:43Z",
-   "shortComment": "Johnson caught his lone target for 64 yards during Thursday's 24-16 win over the Cowboys.",
-   "longComment": "Johnson took advantage of the Cowboys' lapse in the secondary, with the second-year wideout on the receiving end of a deep ball from Jalon Daniels that the former turned into a 64-yard catch that led to a one-yard touchdown run by Bucky Irving three plays later. It was Johnson's second catch of 40-plus yards this season and third since entering the league in 2025 as a seventh-round draft pick. It's hard to rely on consistent production from the Bucs' pass catchers while Daniels is under center instead of Baker Mayfield (thumb), though Johnson is capable of having occasional big plays.",
+   "date": "2026-12-17T22:07Z",
+   "shortComment": "",
+   "longComment": "",
    "details": null
   },
   {
-   "id": "641499",
-   "name": "Chase McLaughlin",
-   "pos": "PK",
+   "id": "652930",
+   "name": "Cody Mauch",
+   "pos": "G",
    "status": "Active",
-   "date": "2026-10-09T04:25Z",
-   "shortComment": "McLaughlin made his only field-goal attempt and all three extra-point tries Thursday in a 24-16 win against Dallas.",
-   "longComment": "McLaughlin made all three of his PAT tries before nailing a 41-yard field goal late in the third quarter. He could have had an additional chip-shot FG midway through the fourth, but the Buccaneers somewhat surprisingly tried (and failed) to get into the end zone on a fourth-and-goal play from the 1-yard line when a field goal would have given them a three-score lead. Regardless, McLaughlin looked fine after missing practice Tuesday with a right groin/hip issue, and he's now a perfect 10-for-10 on field-goal attempts this season.",
-   "details": null
-  },
-  {
-   "id": "641266",
-   "name": "Ko Kieft",
-   "pos": "TE",
-   "status": "Active",
-   "date": "2026-10-07T22:50Z",
-   "shortComment": "Kieft (elbow) does not carry an injury designation into Thursday's game against the Cowboys, Brianna Dix of the Buccaneers' official site reports.",
-   "longComment": "Kieft managed to fade an injury designation after practicing in full Wednesday, and the fifth-year pro has been cleared to return from a one-game absence due to an elbow injury. He's mostly contributed on special teams this season, but he will also provide depth at the tight end position behind Cade Otton and Payne Durham.",
+   "date": "2026-12-13T17:48Z",
+   "shortComment": "Mauch (knee/hamstring) is active for Sunday's game versus Baltimore, Scott Smith of the Buccaneers' official site reports.",
+   "longComment": "Mauch is officially active against the Ravens after dealing with knee and hamstring injuries in preparation for Week 14.",
    "details": null
   }
  ],
@@ -1172,7 +1173,7 @@
    "jersey": "10",
    "height": "6' 1\"",
    "weight": "219 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Active",
    "injuries": []
   },
@@ -1213,18 +1214,6 @@
    "injuries": []
   },
   {
-   "id": "4371733",
-   "name": "Kenny Gainwell",
-   "pos": "RB",
-   "posGroup": "offense",
-   "jersey": "1",
-   "height": "5' 9\"",
-   "weight": "200 lbs",
-   "age": 27,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "3116165",
    "name": "Chris Godwin Jr.",
    "pos": "WR",
@@ -1244,26 +1233,9 @@
    "jersey": "67",
    "height": "6' 5\"",
    "weight": "312 lbs",
-   "age": 27,
+   "age": 28,
    "status": "Active",
    "injuries": []
-  },
-  {
-   "id": "4686884",
-   "name": "Luke Haggard",
-   "pos": "G",
-   "posGroup": "offense",
-   "jersey": "72",
-   "height": "6' 7\"",
-   "weight": "305 lbs",
-   "age": 26,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:52Z"
-    }
-   ]
   },
   {
    "id": "5220680",
@@ -1287,19 +1259,12 @@
    "weight": "195 lbs",
    "age": 24,
    "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "5097554",
-   "name": "Kameron Johnson",
-   "pos": "WR",
-   "posGroup": "offense",
-   "jersey": "19",
-   "height": "5' 10\"",
-   "weight": "170 lbs",
-   "age": 24,
-   "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Doubtful",
+     "date": "2026-12-23T20:21Z"
+    }
+   ]
   },
   {
    "id": "4608810",
@@ -1310,6 +1275,18 @@
    "height": "5' 10\"",
    "weight": "165 lbs",
    "age": 24,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4427140",
+   "name": "Trevor Keegan",
+   "pos": "G",
+   "posGroup": "offense",
+   "jersey": "64",
+   "height": "6' 6\"",
+   "weight": "320 lbs",
+   "age": 26,
    "status": "Active",
    "injuries": []
   },
@@ -1347,12 +1324,19 @@
    "weight": "215 lbs",
    "age": 31,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:52Z"
-    }
-   ]
+   "injuries": []
+  },
+  {
+   "id": "4430834",
+   "name": "Jalen McMillan",
+   "pos": "WR",
+   "posGroup": "offense",
+   "jersey": "11",
+   "height": "6' 1\"",
+   "weight": "192 lbs",
+   "age": 25,
+   "status": "Active",
+   "injuries": []
   },
   {
    "id": "4243331",
@@ -1367,6 +1351,18 @@
    "injuries": []
   },
   {
+   "id": "4421446",
+   "name": "Craig Reynolds",
+   "pos": "RB",
+   "posGroup": "offense",
+   "jersey": "30",
+   "height": "5' 11\"",
+   "weight": "225 lbs",
+   "age": 30,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "4685549",
    "name": "Billy Schrauth",
    "pos": "G",
@@ -1376,12 +1372,7 @@
    "weight": "310 lbs",
    "age": 23,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:52Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4890373",
@@ -1403,9 +1394,14 @@
    "jersey": "77",
    "height": "6' 6\"",
    "weight": "315 lbs",
-   "age": 29,
+   "age": 30,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T12:23Z"
+    }
+   ]
   },
   {
    "id": "3120590",
@@ -1427,14 +1423,9 @@
    "jersey": "44",
    "height": "5' 10\"",
    "weight": "205 lbs",
-   "age": 24,
+   "age": 25,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T16:21Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "4568024",
@@ -1445,18 +1436,6 @@
    "height": "5' 9\"",
    "weight": "210 lbs",
    "age": 25,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4240589",
-   "name": "Tristan Wirfs",
-   "pos": "OT",
-   "posGroup": "offense",
-   "jersey": "78",
-   "height": "6' 5\"",
-   "weight": "320 lbs",
-   "age": 27,
    "status": "Active",
    "injuries": []
   },
@@ -1483,23 +1462,6 @@
    "age": 22,
    "status": "Active",
    "injuries": []
-  },
-  {
-   "id": "4429007",
-   "name": "DeMonte Capehart",
-   "pos": "DT",
-   "posGroup": "defense",
-   "jersey": "90",
-   "height": "6' 5\"",
-   "weight": "315 lbs",
-   "age": 24,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T15:52Z"
-    }
-   ]
   },
   {
    "id": "4429511",
@@ -1533,7 +1495,7 @@
    "jersey": "46",
    "height": "6' 1\"",
    "weight": "223 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Active",
    "injuries": []
   },
@@ -1610,23 +1572,6 @@
    "injuries": []
   },
   {
-   "id": "4816107",
-   "name": "Benjamin Morrison",
-   "pos": "CB",
-   "posGroup": "defense",
-   "jersey": "21",
-   "height": "6' 0\"",
-   "weight": "190 lbs",
-   "age": 22,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-18T16:11Z"
-    }
-   ]
-  },
-  {
    "id": "3051942",
    "name": "Al-Quadin Muhammad",
    "pos": "LB",
@@ -1671,6 +1616,18 @@
    "height": "5' 10\"",
    "weight": "198 lbs",
    "age": 22,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4837252",
+   "name": "Jack Pyburn",
+   "pos": "LB",
+   "posGroup": "defense",
+   "jersey": null,
+   "height": "6' 4\"",
+   "weight": "258 lbs",
+   "age": 23,
    "status": "Active",
    "injuries": []
   },
@@ -1771,18 +1728,6 @@
    "injuries": []
   },
   {
-   "id": "3134362",
-   "name": "Vita Vea",
-   "pos": "DT",
-   "posGroup": "defense",
-   "jersey": "50",
-   "height": "6' 4\"",
-   "weight": "347 lbs",
-   "age": 31,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "5085355",
    "name": "David Walker",
    "pos": "LB",
@@ -1806,8 +1751,8 @@
    "status": "Active",
    "injuries": [
     {
-     "status": "Out",
-     "date": "2026-10-18T15:52Z"
+     "status": "Questionable",
+     "date": "2026-12-23T20:48Z"
     }
    ]
   },
@@ -1848,72 +1793,101 @@
    "injuries": []
   },
   {
-   "id": "4248533",
-   "name": "Josh Hayes",
-   "pos": "CB",
+   "id": "4371733",
+   "name": "Kenny Gainwell",
+   "pos": "RB",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "32",
-   "height": "6' 0\"",
-   "weight": "190 lbs",
+   "jersey": "1",
+   "height": "5' 9\"",
+   "weight": "200 lbs",
    "age": 27,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-09-08T20:42Z"
+     "date": "2026-12-02T21:06Z"
     }
    ]
   },
   {
-   "id": "4427677",
-   "name": "Mohamed Kamara",
-   "pos": "LB",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "59",
-   "height": "6' 1\"",
-   "weight": "253 lbs",
-   "age": 27,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-09-01T03:50Z"
-    }
-   ]
-  },
-  {
-   "id": "4430834",
-   "name": "Jalen McMillan",
+   "id": "5097554",
+   "name": "Kameron Johnson",
    "pos": "WR",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "11",
-   "height": "6' 1\"",
-   "weight": "192 lbs",
+   "jersey": "19",
+   "height": "5' 10\"",
+   "weight": "170 lbs",
    "age": 24,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-09-30T14:34Z"
+     "date": "2026-12-23T19:39Z"
     }
    ]
   },
   {
-   "id": "3871102",
-   "name": "David Sills V",
-   "pos": "WR",
+   "id": "4816107",
+   "name": "Benjamin Morrison",
+   "pos": "CB",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "80",
-   "height": "6' 3\"",
-   "weight": "211 lbs",
-   "age": 30,
+   "jersey": "21",
+   "height": "6' 0\"",
+   "weight": "190 lbs",
+   "age": 22,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-10-17T01:18Z"
+     "date": "2026-11-29T00:07Z"
     }
    ]
+  },
+  {
+   "id": "3134362",
+   "name": "Vita Vea",
+   "pos": "DT",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "50",
+   "height": "6' 4\"",
+   "weight": "347 lbs",
+   "age": 31,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-12-23T16:54Z"
+    }
+   ]
+  },
+  {
+   "id": "4240589",
+   "name": "Tristan Wirfs",
+   "pos": "OT",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "78",
+   "height": "6' 5\"",
+   "weight": "320 lbs",
+   "age": 27,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-12-23T19:50Z"
+    }
+   ]
+  },
+  {
+   "id": "5150999",
+   "name": "David Blay Jr.",
+   "pos": "DT",
+   "posGroup": "practiceSquad",
+   "jersey": "97",
+   "height": "6' 2\"",
+   "weight": "292 lbs",
+   "age": 23,
+   "status": "Practice Squad",
+   "injuries": []
   },
   {
    "id": "4596545",
@@ -1940,6 +1914,30 @@
    "injuries": []
   },
   {
+   "id": "4686884",
+   "name": "Luke Haggard",
+   "pos": "G",
+   "posGroup": "practiceSquad",
+   "jersey": "72",
+   "height": "6' 7\"",
+   "weight": "305 lbs",
+   "age": 26,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4248533",
+   "name": "Josh Hayes",
+   "pos": "CB",
+   "posGroup": "practiceSquad",
+   "jersey": "32",
+   "height": "6' 0\"",
+   "weight": "190 lbs",
+   "age": 27,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
    "id": "5225091",
    "name": "Yasir Holmes",
    "pos": "LB",
@@ -1952,18 +1950,6 @@
    "injuries": []
   },
   {
-   "id": "4594338",
-   "name": "Brandon Johnson",
-   "pos": "CB",
-   "posGroup": "practiceSquad",
-   "jersey": null,
-   "height": "5' 10\"",
-   "weight": "185 lbs",
-   "age": 23,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
    "id": "4431184",
    "name": "Jayson Jones",
    "pos": "DT",
@@ -1971,7 +1957,7 @@
    "jersey": "93",
    "height": "6' 6\"",
    "weight": "340 lbs",
-   "age": 24,
+   "age": 25,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -2020,18 +2006,6 @@
    "height": "6' 10\"",
    "weight": "313 lbs",
    "age": 26,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
-   "id": "3722362",
-   "name": "Brett Rypien",
-   "pos": "QB",
-   "posGroup": "practiceSquad",
-   "jersey": "8",
-   "height": "6' 2\"",
-   "weight": "202 lbs",
-   "age": 30,
    "status": "Practice Squad",
    "injuries": []
   },

@@ -1,0 +1,2139 @@
+{
+ "source": "Franchise record book compiled from StatMuse, cross-checked against The Football Database (footballdb.com career/season leader tables) and nflverse stats_player_week (1999–2026, regular season, playoffs, single games and streaks); team streaks/records computed from FiveThirtyEight, Spreadspoke and nflverse game results and checked against Wikipedia season records. Each record is tagged verified_multi_source or single_source_statmuse.",
+ "last_updated_ct": "Dec 23, 2026 12:56 PM CT",
+ "franchise_note": "Unified AFL (1960–69) + NFL (1970–present). AFL stats are officially recognized by the NFL.",
+ "text_format": "Record text reformatted to 'Label: Player, value (season/date)' without changing any numbers. Original StatMuse sentence kept in 'statmuse_text'.",
+ "verification_summary": {
+  "total_records": 74,
+  "verified_multi_source": 57,
+  "single_source_statmuse": 17,
+  "upgraded_in_this_pass": 26,
+  "disagreements": 0
+ },
+ "disagreements": [],
+ "records": [
+  {
+   "section": "Passing",
+   "text": "Most passing yards, career: John Elway, 51,475",
+   "statmuse_text": "John Elway has the most career passing yards for the Broncos, with 51,475 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passing leaders (footballdb.com/teams/nfl/.../leaders/career-passing-yards)"
+   ],
+   "holders": [
+    "John Elway"
+   ],
+   "value": 51475,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "John Elway"
+     ],
+     "value": 51475.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, career: John Elway, 300",
+   "statmuse_text": "John Elway has the most career passing touchdowns for the Broncos, with 300 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-passing-touchdowns)"
+   ],
+   "holders": [
+    "John Elway"
+   ],
+   "value": 300,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "John Elway"
+     ],
+     "value": 300.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, season: Peyton Manning, 55 (2013)",
+   "statmuse_text": "Peyton Manning has the most passing touchdowns for the Broncos in a season, with 55 touchdowns in 2013.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-passing-touchdowns)"
+   ],
+   "holders": [
+    "Peyton Manning"
+   ],
+   "value": 55,
+   "season": [
+    "2013"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Peyton Manning"
+     ],
+     "value": 55.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, season: Peyton Manning, 5,477 (2013)",
+   "statmuse_text": "Peyton Manning has the most passing yards for the Broncos in a season, with 5,477 yards in 2013.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passing leaders (footballdb.com/teams/nfl/.../leaders/season-passing-yards)"
+   ],
+   "holders": [
+    "Peyton Manning"
+   ],
+   "value": 5477,
+   "season": [
+    "2013"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Peyton Manning"
+     ],
+     "value": 5477.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing touchdowns, game: Peyton Manning, 7 (2013-09-05, vs Ravens)",
+   "statmuse_text": "Peyton Manning has the most passing touchdowns for the Broncos in a game, with 7 touchdowns against the Ravens on September 5, 2013.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Peyton Manning"
+   ],
+   "value": 7,
+   "dates": [
+    "2013-09-05"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Peyton Manning"
+     ],
+     "value": 7.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passing yards, game: Jake Plummer, 499 (2004-10-31, vs Falcons)",
+   "statmuse_text": "Jake Plummer has the most passing yards for the Broncos in a game, with 499 yards against the Falcons on October 31, 2004.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Jake Plummer"
+   ],
+   "value": 499,
+   "dates": [
+    "2004-10-31"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Jake Plummer"
+     ],
+     "value": 499.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, season: Peyton Manning, 450 (2013)",
+   "statmuse_text": "Peyton Manning has the most completions for the Broncos in a season, with 450 completions in 2013.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season pass completions leaders (footballdb.com/teams/nfl/.../leaders/season-passing-completions)"
+   ],
+   "holders": [
+    "Peyton Manning"
+   ],
+   "value": 450,
+   "season": [
+    "2013"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Peyton Manning"
+     ],
+     "value": 450.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, career: John Elway, 4,123",
+   "statmuse_text": "John Elway has made the most career completions for the Broncos, with 4,123 completions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career pass completions leaders (footballdb.com/teams/nfl/.../leaders/career-passing-completions)"
+   ],
+   "holders": [
+    "John Elway"
+   ],
+   "value": 4123,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "John Elway"
+     ],
+     "value": 4123.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, career: John Elway, 7,250",
+   "statmuse_text": "John Elway has made the most career passing attempts for the Broncos, with 7,250 attempts.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career pass attempts leaders (footballdb.com/teams/nfl/.../leaders/career-passing-attempts)"
+   ],
+   "holders": [
+    "John Elway"
+   ],
+   "value": 7250,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "John Elway"
+     ],
+     "value": 7250.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass completions, game: Peyton Manning, 39 (2013-12-08, vs Titans)",
+   "statmuse_text": "Peyton Manning has the most completions for the Broncos in a game, with 39 completions against the Titans on December 8, 2013.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Peyton Manning"
+   ],
+   "value": 39,
+   "dates": [
+    "2013-12-08"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Peyton Manning"
+     ],
+     "value": 39.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, game: Peyton Manning and John Elway (tied), 59",
+   "statmuse_text": "Peyton Manning and John Elway are tied for the most passing attempts for the Broncos in a game, with 59 attempts.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Peyton Manning",
+    "John Elway"
+   ],
+   "value": 59,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Peyton Manning"
+     ],
+     "value": 59.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most pass attempts, season: Peyton Manning, 659 (2013)",
+   "statmuse_text": "Peyton Manning has made the most pass attempts for the Broncos in a season, with 659 attempts in 2013.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season pass attempts leaders (footballdb.com/teams/nfl/.../leaders/season-passing-attempts)"
+   ],
+   "holders": [
+    "Peyton Manning"
+   ],
+   "value": 659,
+   "season": [
+    "2013"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Peyton Manning"
+     ],
+     "value": 659.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, career: Terrell Davis, 7,607",
+   "statmuse_text": "Terrell Davis has the most career rushing yards for the Broncos, with 7,607 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-yards)"
+   ],
+   "holders": [
+    "Terrell Davis"
+   ],
+   "value": 7607,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Terrell Davis"
+     ],
+     "value": 7607.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passes intercepted, career: John Elway, 226",
+   "statmuse_text": "John Elway has the most career interceptions for the Broncos, with 226 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career passes intercepted leaders (footballdb.com/teams/nfl/.../leaders/career-passing-interceptions)"
+   ],
+   "holders": [
+    "John Elway"
+   ],
+   "value": 226,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "John Elway"
+     ],
+     "value": 226.0
+    }
+   ]
+  },
+  {
+   "section": "Passing",
+   "text": "Most passes intercepted, season: Frank Tripucka, 34 (1960)",
+   "statmuse_text": "Frank Tripucka has the most intercepted passes for the Broncos in a season, with 34 interceptions in 1960.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season passes intercepted leaders (footballdb.com/teams/nfl/.../leaders/season-passing-interceptions)"
+   ],
+   "holders": [
+    "Frank Tripucka"
+   ],
+   "value": 34,
+   "season": [
+    "1960"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Frank Tripucka"
+     ],
+     "value": 34.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Jake Plummer"
+     ],
+     "value_1999plus": 20.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, season: Terrell Davis, 2,008 (1998)",
+   "statmuse_text": "Terrell Davis has the most rushing yards for the Broncos in a season, with 2,008 yards in 1998.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-yards)"
+   ],
+   "holders": [
+    "Terrell Davis"
+   ],
+   "value": 2008,
+   "season": [
+    "1998"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Terrell Davis"
+     ],
+     "value": 2008.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, career: Terrell Davis, 60",
+   "statmuse_text": "Terrell Davis has scored the most career rushing touchdowns for the Broncos, with 60 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-touchdowns)"
+   ],
+   "holders": [
+    "Terrell Davis"
+   ],
+   "value": 60,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Terrell Davis"
+     ],
+     "value": 60.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing yards, game: Mike Anderson, 251 (2000-12-03, vs Saints)",
+   "statmuse_text": "Mike Anderson has the most rushing yards for the Broncos in a game, with 251 yards against the Saints on December 3, 2000.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Mike Anderson"
+   ],
+   "value": 251,
+   "dates": [
+    "2000-12-03"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Mike Anderson"
+     ],
+     "value": 251.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, season: Terrell Davis, 21 (1998)",
+   "statmuse_text": "Terrell Davis has scored the most rushing touchdowns for the Broncos in a season, with 21 touchdowns in 1998.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-touchdowns)"
+   ],
+   "holders": [
+    "Terrell Davis"
+   ],
+   "value": 21,
+   "season": [
+    "1998"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Terrell Davis"
+     ],
+     "value": 21.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Clinton Portis",
+      "Mike Anderson"
+     ],
+     "value_1999plus": 15.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing touchdowns, game: Clinton Portis, 5 (2003-12-07, vs Chiefs)",
+   "statmuse_text": "Clinton Portis has the most rushing touchdowns for the Broncos in a game, with 5 touchdowns against the Chiefs on December 7, 2003.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Clinton Portis"
+   ],
+   "value": 5,
+   "dates": [
+    "2003-12-07"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Clinton Portis"
+     ],
+     "value": 5.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, career: Terrell Davis, 1,655",
+   "statmuse_text": "Terrell Davis has the most career carries for the Broncos, with 1,655 carries.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career rushing attempts leaders (footballdb.com/teams/nfl/.../leaders/career-rushing-attempts)"
+   ],
+   "holders": [
+    "Terrell Davis"
+   ],
+   "value": 1655,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Terrell Davis"
+     ],
+     "value": 1655.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, season: Terrell Davis, 392 (1998)",
+   "statmuse_text": "Terrell Davis has the most rush attempts for the Broncos in a season, with 392 rush attempts in 1998.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season rushing attempts leaders (footballdb.com/teams/nfl/.../leaders/season-rushing-attempts)"
+   ],
+   "holders": [
+    "Terrell Davis"
+   ],
+   "value": 392,
+   "season": [
+    "1998"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Terrell Davis"
+     ],
+     "value": 392.0
+    }
+   ]
+  },
+  {
+   "section": "Rushing",
+   "text": "Most rushing attempts, game: Terrell Davis, 42 (1997-10-26, vs Bills)",
+   "statmuse_text": "Terrell Davis has the most carries for the Broncos in a game, with 42 rush attempts against the Bills on October 26, 1997.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Terrell Davis"
+   ],
+   "value": 42,
+   "dates": [
+    "1997-10-26"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Clinton Portis",
+      "Reuben Droughns"
+     ],
+     "value_1999plus": 38.0
+    },
+    {
+     "source": "FootballDB career highs",
+     "player": "Terrell Davis",
+     "result": "partial match (career high only; not counted as second source)",
+     "value": 42.0,
+     "text": "Terrell Davis rushed the ball a career-high 42 times during the Denver Broncos 23-20 win against the Buffalo Bills on October 26, 1997."
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Terrell Davis player page, career highs (footballdb.com/players/terrell-davis-daviste01)",
+     "player": "Terrell Davis",
+     "value": 42.0,
+     "text": "Terrell Davis rushed the ball a career-high 42 times during the Denver Broncos 23-20 win against the Buffalo Bills on October 26, 1997.",
+     "note": "Partial: confirms this player's career-high game equals the listed value; does not by itself establish the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, career: Rod Smith, 849",
+   "statmuse_text": "Rod Smith has the most career catches for the Broncos, with 849 receptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receptions leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-receptions)"
+   ],
+   "holders": [
+    "Rod Smith"
+   ],
+   "value": 849,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Rod Smith"
+     ],
+     "value": 849.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, season: Rod Smith, 113 (2001)",
+   "statmuse_text": "Rod Smith has the most catches for the Broncos in a season, with 113 catches in 2001.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receptions leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-receptions)"
+   ],
+   "holders": [
+    "Rod Smith"
+   ],
+   "value": 113,
+   "season": [
+    "2001"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Rod Smith"
+     ],
+     "value": 113.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, career: Rod Smith, 11,389",
+   "statmuse_text": "Rod Smith has the most career receiving yards for the Broncos, with 11,389.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receiving leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-yards)"
+   ],
+   "holders": [
+    "Rod Smith"
+   ],
+   "value": 11389,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Rod Smith"
+     ],
+     "value": 11389.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, season: Demaryius Thomas, 1,619 (2014)",
+   "statmuse_text": "Demaryius Thomas has the most receiving yards for the Broncos in a season, with 1,619 in 2014.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receiving leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-yards)"
+   ],
+   "holders": [
+    "Demaryius Thomas"
+   ],
+   "value": 1619,
+   "season": [
+    "2014"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Demaryius Thomas"
+     ],
+     "value": 1619.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receptions, game: Brandon Marshall, 21 (2009-12-13, vs Colts)",
+   "statmuse_text": "Brandon Marshall has made the most receptions for the Broncos in a game, with 21 receptions against the Colts on December 13, 2009.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Brandon Marshall"
+   ],
+   "value": 21,
+   "dates": [
+    "2009-12-13"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Brandon Marshall"
+     ],
+     "value": 21.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, career: Rod Smith, 68",
+   "statmuse_text": "Rod Smith has scored the most career receiving touchdowns for the Broncos, with 68 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career receiving touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-receiving-touchdowns)"
+   ],
+   "holders": [
+    "Rod Smith"
+   ],
+   "value": 68,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Rod Smith"
+     ],
+     "value": 68.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving yards, game: Demaryius Thomas, 226 (2014-10-05, vs Cardinals)",
+   "statmuse_text": "Demaryius Thomas has the most receiving yards for the Broncos in a game, with 226 against the Cardinals on October 5, 2014.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Demaryius Thomas"
+   ],
+   "value": 226,
+   "dates": [
+    "2014-10-05"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Demaryius Thomas"
+     ],
+     "value": 226.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, season: Demaryius Thomas and Anthony Miller (tied), 14",
+   "statmuse_text": "Demaryius Thomas and Anthony Miller are tied for the most receiving touchdowns for the Broncos in a season, with 14 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season receiving touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-receiving-touchdowns)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Demaryius Thomas",
+    "Anthony Miller"
+   ],
+   "value": 14,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Anthony Miller",
+      "Demaryius Thomas"
+     ],
+     "value": 14.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Demaryius Thomas"
+     ],
+     "value": 14.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most points scored, career: Jason Elam, 1,786",
+   "statmuse_text": "Jason Elam has put up the most career points for the Broncos, with 1,786 points.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career scoring (points) leaders (footballdb.com/teams/nfl/.../leaders/career-scoring-points)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Jason Elam"
+   ],
+   "value": 1786,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jason Elam"
+     ],
+     "value": 1786.0
+    }
+   ]
+  },
+  {
+   "section": "Receiving",
+   "text": "Most receiving touchdowns, game: Eric Decker, 4 (2013-12-01, vs Chiefs)",
+   "statmuse_text": "Eric Decker has the most receiving touchdowns for the Broncos in a game, with 4 touchdowns against the Chiefs on December 1, 2013.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Eric Decker"
+   ],
+   "value": 4,
+   "dates": [
+    "2013-12-01"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Eric Decker"
+     ],
+     "value": 4.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most total touchdowns, career: Rod Smith, 71",
+   "statmuse_text": "Rod Smith has scored the most career total touchdowns for the Broncos, with 71 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career total touchdowns leaders (footballdb.com/teams/nfl/.../leaders/career-scoring-touchdowns)"
+   ],
+   "holders": [
+    "Rod Smith"
+   ],
+   "value": 71,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Rod Smith"
+     ],
+     "value": 71.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Demaryius Thomas"
+     ],
+     "value_1999plus": 60.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most total touchdowns, season: Terrell Davis, 23 (1998)",
+   "statmuse_text": "Terrell Davis has gotten the most total touchdowns for the Broncos in a season, with 23 touchdowns in 1998.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season total touchdowns leaders (footballdb.com/teams/nfl/.../leaders/season-scoring-touchdowns)"
+   ],
+   "holders": [
+    "Terrell Davis"
+   ],
+   "value": 23,
+   "season": [
+    "1998"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Terrell Davis"
+     ],
+     "value": 23.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Clinton Portis"
+     ],
+     "value_1999plus": 17.0
+    }
+   ]
+  },
+  {
+   "section": "Kicking",
+   "text": "Most field goals made, career: Jason Elam, 395",
+   "statmuse_text": "Jason Elam has the most career field goals for the Broncos, with 395 field goals.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career field goals made leaders (footballdb.com/teams/nfl/.../leaders/career-fieldgoals-made)"
+   ],
+   "holders": [
+    "Jason Elam"
+   ],
+   "value": 395,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jason Elam"
+     ],
+     "value": 395.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Jason Elam"
+     ],
+     "value_1999plus": 238.0
+    }
+   ]
+  },
+  {
+   "section": "Scoring",
+   "text": "Most points scored, season: Matt Prater, 150 (2013)",
+   "statmuse_text": "Matt Prater has the most points for the Broncos in a season, with 150 points in 2013.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season scoring (points) leaders (footballdb.com/teams/nfl/.../leaders/season-scoring-points)"
+   ],
+   "holders": [
+    "Matt Prater"
+   ],
+   "value": 150,
+   "season": [
+    "2013"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Matt Prater"
+     ],
+     "value": 150.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, career (official since 1982): Von Miller, 110.5",
+   "statmuse_text": "Von Miller has the most career sacks for the Broncos, with 110.5 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career defensive sacks leaders (footballdb.com/teams/nfl/.../leaders/career-defense-sacks)",
+    "Computed from nflverse stats_player_week (regular-season career totals 1999–2026)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Von Miller"
+   ],
+   "value": 110.5,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Von Miller"
+     ],
+     "value": 110.5
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Von Miller"
+     ],
+     "value": 110.5
+    }
+   ]
+  },
+  {
+   "section": "Kicking",
+   "text": "Most field goals made, season: Wil Lutz and Jason Elam (tied), 31",
+   "statmuse_text": "Wil Lutz and Jason Elam are tied for the most field goals for the Broncos in a season, with 31 field goals.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season field goals made leaders (footballdb.com/teams/nfl/.../leaders/season-fieldgoals-made)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Wil Lutz",
+    "Jason Elam"
+   ],
+   "value": 31,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Jason Elam",
+      "Jason Elam",
+      "Wil Lutz"
+     ],
+     "value": 31.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Jason Elam",
+      "Wil Lutz"
+     ],
+     "value": 31.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, career: Steve Foley, 44",
+   "statmuse_text": "Steve Foley has the most career interceptions for the Broncos, with 44 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — career defensive interceptions leaders (footballdb.com/teams/nfl/.../leaders/career-defense-interceptions)",
+    "Pro-Football-Reference / Wikipedia search excerpt"
+   ],
+   "holders": [
+    "Steve Foley"
+   ],
+   "value": 44,
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Steve Foley"
+     ],
+     "value": 44.0
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+); career includes earlier seasons",
+     "leader_1999plus": [
+      "Champ Bailey"
+     ],
+     "value_1999plus": 34.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, season (official since 1982): Von Miller, 18.5 (2012)",
+   "statmuse_text": "Von Miller has the most sacks for the Broncos in a season, with 18.5 sacks in 2012.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "The Football Database — single-season defensive sacks leaders (footballdb.com/teams/nfl/.../leaders/season-defense-sacks)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Von Miller"
+   ],
+   "value": 18.5,
+   "season": [
+    "2012"
+   ],
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "match",
+     "leader": [
+      "Von Miller"
+     ],
+     "value": 18.5
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Von Miller"
+     ],
+     "value": 18.5
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most sacks, game (official since 1982): Elvis Dumervil, Simon Fletcher and Karl Mecklenburg (tied), 4",
+   "statmuse_text": "Elvis Dumervil, Simon Fletcher and Karl Mecklenburg are tied for the most sacks for the Broncos in a game, with 4 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Elvis Dumervil",
+    "Simon Fletcher",
+    "Karl Mecklenburg"
+   ],
+   "value": 4,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Elvis Dumervil"
+     ],
+     "value": 4.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, game: Deltha O'Neal, Willie Brown and Goose Gonsoulin (tied), 4",
+   "statmuse_text": "Deltha O'Neal, Willie Brown and Goose Gonsoulin are tied for the most interceptions for the Broncos in a game, with 4 interceptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season games 1999–2026)"
+   ],
+   "holders": [
+    "Deltha O'Neal",
+    "Willie Brown",
+    "Goose Gonsoulin"
+   ],
+   "value": 4,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Deltha O'Neal"
+     ],
+     "value": 4.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most interceptions, season: Goose Gonsoulin, 11 (1960) (rookie season)",
+   "statmuse_text": "Goose Gonsoulin has caught the most interceptions for the Broncos in his rookie season in 1960, with 11 interceptions.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Goose Gonsoulin"
+   ],
+   "value": 11,
+   "season": [
+    "1960"
+   ],
+   "cross_checks": [
+    {
+     "source": "FootballDB",
+     "result": "not confirmed",
+     "leader": [
+      "Austin Gonsoulin"
+     ],
+     "value": 11.0,
+     "statmuse_player_in_table": []
+    },
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "Champ Bailey"
+     ],
+     "value_1999plus": 10.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, season (official since 1994): Alex Singleton, 177 (2023)",
+   "statmuse_text": "Alex Singleton has the most combined tackles for the Broncos in a season, with 177 tackles in 2023.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Alex Singleton"
+   ],
+   "value": 177,
+   "season": [
+    "2023"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Alex Singleton"
+     ],
+     "value": 154.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, game (official since 1994): Alex Singleton, 21 (2022-10-17, vs Chargers)",
+   "statmuse_text": "Alex Singleton has the most combined tackles for the Broncos in a game, with 21 tackles against the Chargers on October 17, 2022.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Alex Singleton"
+   ],
+   "value": 21,
+   "dates": [
+    "2022-10-17"
+   ],
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "Alex Singleton",
+      "Danny Trevathan"
+     ],
+     "value": 19.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most combined tackles, career (official since 1994): D.J. Williams, 826",
+   "statmuse_text": "D.J. Williams has the most career combined tackles for the Broncos, with 826 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "D.J. Williams"
+   ],
+   "value": 826,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "D.J. Williams"
+     ],
+     "value": 730.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "D.J. Williams",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 826.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — D.J. Williams player page, regular-season stats (footballdb.com/players/dj-williams-willidj01)",
+     "player": "D.J. Williams",
+     "value": 826.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most solo tackles, career (official since 1994): D.J. Williams, 629",
+   "statmuse_text": "D.J. Williams has the most career tackles for the Broncos, with 629 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "D.J. Williams"
+   ],
+   "value": 629,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "D.J. Williams"
+     ],
+     "value": 533.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "D.J. Williams",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 629.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — D.J. Williams player page, regular-season stats (footballdb.com/players/dj-williams-willidj01)",
+     "player": "D.J. Williams",
+     "value": 629.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most forced fumbles, career (official since 1994): Von Miller, 25",
+   "statmuse_text": "Von Miller has the most career forced fumbles for the Broncos, with 25 forced fumbles.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular-season career totals 1999–2026)"
+   ],
+   "holders": [
+    "Von Miller"
+   ],
+   "value": 25,
+   "notes": [
+    "Forced fumbles became an official NFL statistic in 1994."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Von Miller"
+     ],
+     "value": 25.0
+    }
+   ]
+  },
+  {
+   "section": "Defense",
+   "text": "Most solo tackles, season (official since 1994): Alex Singleton and D.J. Williams (tied), 106",
+   "statmuse_text": "Alex Singleton and D.J. Williams are tied for the most tackles for the Broncos in a season, with 106 tackles.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Alex Singleton",
+    "D.J. Williams"
+   ],
+   "value": 106,
+   "notes": [
+    "Tackles became an official NFL box-score statistic in 1994; pre-1994 tackles are unofficial and excluded."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (tackle definitions differ between sources: nflverse solo+assists vs StatMuse combined)",
+     "leader": [
+      "D.J. Williams"
+     ],
+     "value": 93.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "D.J. Williams",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 106.0,
+     "season": "2007"
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — D.J. Williams player page, season stats (footballdb.com/players/dj-williams-willidj01)",
+     "player": "D.J. Williams",
+     "value": 106.0,
+     "note": "Partial: Player-page season total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing yards, playoffs: John Elway, 4,964",
+   "statmuse_text": "John Elway has the most career passing yards for the Broncos in the playoffs, with 4,964 yards.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "John Elway"
+   ],
+   "value": 4964,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Peyton Manning"
+     ],
+     "value_1999plus": 1950.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "John Elway",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 4964.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — John Elway player page, postseason stats (footballdb.com/players/john-elway-elwayjo01)",
+     "player": "John Elway",
+     "value": 4964.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Defense",
+   "text": "Most forced fumbles, season (official since 1994): Elvis Dumervil and Von Miller (tied), 6 (2012)",
+   "statmuse_text": "Elvis Dumervil and Von Miller are tied for the most forced fumbles for the Broncos in a season, with 6 forced fumbles in 2012.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (regular seasons 1999–2026)"
+   ],
+   "holders": [
+    "Elvis Dumervil",
+    "Von Miller"
+   ],
+   "value": 6,
+   "season": [
+    "2012"
+   ],
+   "notes": [
+    "Forced fumbles became an official NFL statistic in 1994."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Elvis Dumervil",
+      "Von Miller"
+     ],
+     "value": 6.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing yards, playoff game: Peyton Manning, 400 (2014-01-19, vs Patriots)",
+   "statmuse_text": "Peyton Manning has the most passing yards for the Broncos in a playoff game, with 400 yards in the 2013 AFC Championship game against the Patriots on January 19, 2014.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff games 1999–2026)"
+   ],
+   "holders": [
+    "Peyton Manning"
+   ],
+   "value": 400,
+   "dates": [
+    "2014-01-19"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Peyton Manning"
+     ],
+     "value": 400.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Passing",
+   "text": "Most passing touchdowns, playoffs: John Elway, 27",
+   "statmuse_text": "John Elway has the most career passing touchdowns for the Broncos in the playoffs, with 27 touchdowns.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "John Elway"
+   ],
+   "value": 27,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Peyton Manning"
+     ],
+     "value_1999plus": 11.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "John Elway",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 27.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — John Elway player page, postseason stats (footballdb.com/players/john-elway-elwayjo01)",
+     "player": "John Elway",
+     "value": 27.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing yards, playoffs: Terrell Davis, 1,140",
+   "statmuse_text": "Terrell Davis has the most career rushing yards for the Broncos in the playoffs, with 1,140 yards.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Wikipedia — Terrell Davis (franchise records list)"
+   ],
+   "holders": [
+    "Terrell Davis"
+   ],
+   "value": 1140,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "C.J. Anderson"
+     ],
+     "value_1999plus": 323.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Terrell Davis",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 1140.0
+    },
+    {
+     "source": "Wikipedia player article",
+     "player": "Terrell Davis",
+     "result": "match (franchise records list)",
+     "line": "Rush Yards: career (7,607), season (2,008 in 1998), playoffs (1,140), playoff season (581 in 1997), playoff game (199 on 1999-01-09 MIA)"
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Terrell Davis player page, postseason stats (footballdb.com/players/terrell-davis-daviste01)",
+     "player": "Terrell Davis",
+     "value": 1140.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "upgraded_by": "second-pass cross-check (FootballDB player pages / Wikipedia player articles)"
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing yards, playoff game: Terrell Davis, 199 (1999-01-09, vs Dolphins)",
+   "statmuse_text": "Terrell Davis has the most rushing yards for the Broncos in a playoff game, with 199 yards in the 1998 AFC divisional game against the Dolphins on January 9, 1999.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Terrell Davis"
+   ],
+   "value": 199,
+   "dates": [
+    "1999-01-09"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed (record likely set before 1999)",
+     "leader_1999plus": [
+      "C.J. Anderson"
+     ],
+     "value_1999plus": 90.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Rushing",
+   "text": "Most rushing touchdowns, playoffs: Terrell Davis, 12",
+   "statmuse_text": "Terrell Davis has scored the most career rushing touchdowns for the Broncos in the playoffs, with 12 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Wikipedia — Terrell Davis (franchise records list)"
+   ],
+   "holders": [
+    "Terrell Davis"
+   ],
+   "value": 12,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Mike Anderson"
+     ],
+     "value_1999plus": 3.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Terrell Davis",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 12.0
+    },
+    {
+     "source": "Wikipedia player article",
+     "player": "Terrell Davis",
+     "result": "match (franchise records list)",
+     "line": "Rushing TDs: career (60), season (21 in 1998), playoffs (12), playoff season (8 in 1997), playoff game (3 on 1998-01-25 NGNB)"
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Terrell Davis player page, postseason stats (footballdb.com/players/terrell-davis-daviste01)",
+     "player": "Terrell Davis",
+     "value": 12.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "upgraded_by": "second-pass cross-check (FootballDB player pages / Wikipedia player articles)"
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receptions, playoffs: Demaryius Thomas, 53",
+   "statmuse_text": "Demaryius Thomas has the most career catches for the Broncos in the playoffs, with 53 receptions.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Demaryius Thomas"
+   ],
+   "value": 53,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Demaryius Thomas"
+     ],
+     "value": 53.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving yards, playoff game: Demaryius Thomas, 204 (2012-01-08, vs Steelers)",
+   "statmuse_text": "Demaryius Thomas has the most receiving yards for the Broncos in a playoff game, with 204 in the 2011 AFC Wild Card game against the Steelers on January 8, 2012.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff games 1999–2026)"
+   ],
+   "holders": [
+    "Demaryius Thomas"
+   ],
+   "value": 204,
+   "dates": [
+    "2012-01-08"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Demaryius Thomas"
+     ],
+     "value": 204.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving touchdowns, playoffs: Demaryius Thomas and Rod Smith (tied), 6",
+   "statmuse_text": "Demaryius Thomas and Rod Smith are tied for the most career receiving touchdowns for the Broncos in the playoffs, with 6 touchdowns.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Demaryius Thomas",
+    "Rod Smith"
+   ],
+   "value": 6,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Demaryius Thomas"
+     ],
+     "value": 6.0
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Defense",
+   "text": "Most sacks, playoffs (official since 1982): Von Miller, 6.5",
+   "statmuse_text": "Von Miller has the most career sacks for the Broncos in the playoffs, with 6.5 sacks.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week (playoff career totals 1999–2026)"
+   ],
+   "holders": [
+    "Von Miller"
+   ],
+   "value": 6.5,
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "leader": [
+      "Von Miller"
+     ],
+     "value": 6.5
+    }
+   ]
+  },
+  {
+   "section": "Playoffs - Receiving",
+   "text": "Most receiving yards, playoffs: Rod Smith, 860",
+   "statmuse_text": "Rod Smith has the most career receiving yards for the Broncos in the playoffs, with 860.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Rod Smith"
+   ],
+   "value": 860,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Demaryius Thomas"
+     ],
+     "value_1999plus": 759.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Rod Smith",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 860.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Rod Smith",
+     "result": "stat not available on page (not tracked for this era)"
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Rod Smith player page, postseason stats (footballdb.com/players/rod-smith-smithro02)",
+     "player": "Rod Smith",
+     "value": 860.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Playoffs - Defense",
+   "text": "Most interceptions, playoffs: Darrien Gordon, 5",
+   "statmuse_text": "Darrien Gordon has the most career interceptions for the Broncos in the playoffs, with 5 interceptions.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Darrien Gordon"
+   ],
+   "value": 5,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "partial coverage only (1999+ playoffs); cannot confirm earlier playoff totals",
+     "leader_1999plus": [
+      "Quinton Carter"
+     ],
+     "value_1999plus": 2.0
+    },
+    {
+     "source": "FootballDB player page",
+     "player": "Darrien Gordon",
+     "result": "partial match (player total only; not counted as second source)",
+     "value": 5.0
+    }
+   ],
+   "partial_confirmations": [
+    {
+     "source": "The Football Database — Darrien Gordon player page, postseason stats (footballdb.com/players/darrien-gordon-gordoda01)",
+     "player": "Darrien Gordon",
+     "value": 5.0,
+     "note": "Partial: Player-page total equals the listed value; confirms this player's total, not the franchise-wide leader. Not counted as a second source."
+    }
+   ],
+   "partial_confirmation_note": "Partial confirmation only (player-page figures match this player's own total or career high); still single-source for the franchise-wide record."
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a passing touchdown: Peyton Manning, 44 consecutive games (2012-09-09 to 2014-11-30)",
+   "statmuse_text": "Peyton Manning has the longest streak of 1+ passing touchdowns since 1950 at 44 consecutive appearances from September 9, 2012 to November 30, 2014 within the selected span. The streak ended on December 7, 2014 vs Buffalo.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "Peyton Manning"
+   ],
+   "value": 44,
+   "dates": [
+    "2012-09-09",
+    "2014-11-30"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "Peyton Manning"
+     ],
+     "value": 44,
+     "span": {
+      "Peyton Manning": [
+       "2012-09-09",
+       "2014-11-30"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a rushing touchdown: Terrell Davis, 8 consecutive games (1998-09-27 to 1998-11-22)",
+   "statmuse_text": "Terrell Davis has the longest streak of 1+ rushing touchdowns since 1960 at 8 consecutive appearances from September 27, 1998 to November 22, 1998. The streak ended on November 29, 1998 at San Diego.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Terrell Davis"
+   ],
+   "value": 8,
+   "dates": [
+    "1998-09-27",
+    "1998-11-22"
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 6,
+     "reg_holders": [
+      "Tim Tebow"
+     ],
+     "incl_post_best": 6
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a sack (since 1982): Simon Fletcher, 10 consecutive games (1992-11-15 to 1993-09-20)",
+   "statmuse_text": "Simon Fletcher has the longest streak of 1+ sacks since 1982 at 10 consecutive appearances from November 15, 1992 to September 20, 1993. The streak ended on October 3, 1993 vs Indianapolis.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "Simon Fletcher"
+   ],
+   "value": 10,
+   "dates": [
+    "1992-11-15",
+    "1993-09-20"
+   ],
+   "notes": [
+    "Sacks became an official NFL statistic in 1982; pre-1982 sacks are unofficial and excluded from official NFL totals."
+   ],
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 6,
+     "reg_holders": [
+      "Elvis Dumervil",
+      "Nik Bonitto",
+      "Von Miller"
+     ],
+     "incl_post_best": 6
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with a receiving touchdown: 5 players, 6 consecutive games",
+   "statmuse_text": "5 players are tied for the longest streak of 1+ receiving touchdowns since 1960 at 6 consecutive appearances, including Lionel Taylor, Al Denson and Vance Johnson.",
+   "verification": "single_source_statmuse",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)"
+   ],
+   "holders": [
+    "5 players"
+   ],
+   "value": 6,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "not confirmed",
+     "reg_best": 6,
+     "reg_holders": [
+      "Wes Welker"
+     ],
+     "incl_post_best": 6
+    }
+   ]
+  },
+  {
+   "section": "Streaks",
+   "text": "Longest streak of consecutive games with an interception: Phil Nugent, Goldie Sellers and Champ Bailey (tied), 5 consecutive games",
+   "statmuse_text": "Phil Nugent, Goldie Sellers and Champ Bailey are tied for the longest streak of 1+ interceptions since 1960 at 5 consecutive appearances.",
+   "verification": "verified_multi_source",
+   "sources": [
+    "StatMuse (statmuse.com, queried Dec 23, 2026)",
+    "Computed from nflverse stats_player_week 1999–2026 (regular season; streak = consecutive appearances with 1+)"
+   ],
+   "holders": [
+    "Phil Nugent",
+    "Goldie Sellers",
+    "Champ Bailey"
+   ],
+   "value": 5,
+   "cross_checks": [
+    {
+     "source": "nflverse weekly",
+     "result": "match",
+     "scope": "regular season",
+     "leader": [
+      "Champ Bailey"
+     ],
+     "value": 5,
+     "span": {
+      "Champ Bailey": [
+       "2005-11-13",
+       "2005-12-11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season winning streak: 17 games (2012-10-15 to 2013-10-13)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season home winning streak (non-neutral): 24 games (1996-09-01 to 1998-12-27)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest playoff winning streak: 7 games (1997-12-27 to 1999-01-31)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Streaks",
+   "text": "Longest regular-season losing streak: 11 games (1963-11-03 to 1964-10-04)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Records",
+   "text": "Most points scored, season (regular season): 606 points (2013)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  },
+  {
+   "section": "Team Records",
+   "text": "Most regular-season wins, season: 14-2 (1998)",
+   "verification": "verified_multi_source",
+   "sources": [
+    "FiveThirtyEight nfl-elo-game (1920–1998)",
+    "nflverse games.csv (1999–2026)",
+    "Spreadspoke (cross-check of 1966–1998 scores)",
+    "Wikipedia List of seasons (cross-check of season W-L-T)"
+   ]
+  }
+ ]
+}

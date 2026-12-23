@@ -1,8 +1,8 @@
 {
  "meta": {
   "source": "ESPN public API (site.api.espn.com) \u2014 teams, depthcharts, roster, injuries",
-  "fetched_at_ct": "Oct 19, 2026 12:30 AM CT",
-  "fetched_at_utc": "2026-10-19T05:30:09.904108+00:00",
+  "fetched_at_ct": "Dec 23, 2026 04:19 PM CT",
+  "fetched_at_utc": "2026-12-23T22:19:13.034480+00:00",
   "season": "2026"
  },
  "depth": [
@@ -22,12 +22,30 @@
        "injuries": []
       },
       {
+       "id": "4430065",
+       "name": "Cedric Johnson",
+       "rank": null,
+       "pos": "LDE",
+       "jersey": "52",
+       "injuries": [
+        {
+         "status": "Out",
+         "date": "2026-12-23T01:29Z"
+        }
+       ]
+      },
+      {
        "id": "4710752",
        "name": "Cashius Howell",
        "rank": null,
        "pos": "LDE",
        "jersey": "55",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-11-04T01:35Z"
+        }
+       ]
       }
      ]
     },
@@ -110,14 +128,6 @@
        "pos": "RDE",
        "jersey": "94",
        "injuries": []
-      },
-      {
-       "id": "4430065",
-       "name": "Cedric Johnson",
-       "rank": null,
-       "pos": "RDE",
-       "jersey": "52",
-       "injuries": []
       }
      ]
     },
@@ -131,6 +141,14 @@
        "rank": null,
        "pos": "WLB",
        "jersey": "44",
+       "injuries": []
+      },
+      {
+       "id": "4427716",
+       "name": "Jack Kiser",
+       "rank": null,
+       "pos": "WLB",
+       "jersey": "45",
        "injuries": []
       }
      ]
@@ -162,22 +180,6 @@
      "name": "SLB",
      "athletes": [
       {
-       "id": "3051746",
-       "name": "Oren Burks",
-       "rank": null,
-       "pos": "SLB",
-       "jersey": "42",
-       "injuries": []
-      },
-      {
-       "id": "4427716",
-       "name": "Jack Kiser",
-       "rank": null,
-       "pos": "SLB",
-       "jersey": null,
-       "injuries": []
-      },
-      {
        "id": "4570546",
        "name": "Swayze Bozeman",
        "rank": null,
@@ -185,8 +187,21 @@
        "jersey": "47",
        "injuries": [
         {
+         "status": "Out",
+         "date": "2026-12-22T20:42Z"
+        }
+       ]
+      },
+      {
+       "id": "3051746",
+       "name": "Oren Burks",
+       "rank": null,
+       "pos": "SLB",
+       "jersey": "42",
+       "injuries": [
+        {
          "status": "Injured Reserve",
-         "date": "2026-10-12T21:04Z"
+         "date": "2026-12-20T01:48Z"
         }
        ]
       }
@@ -197,19 +212,19 @@
      "name": "LCB",
      "athletes": [
       {
+       "id": "4426422",
+       "name": "Dax Hill",
+       "rank": null,
+       "pos": "LCB",
+       "jersey": "23",
+       "injuries": []
+      },
+      {
        "id": "4726127",
        "name": "Tacario Davis",
        "rank": null,
        "pos": "LCB",
        "jersey": "20",
-       "injuries": []
-      },
-      {
-       "id": "4362502",
-       "name": "DJ Ivey",
-       "rank": null,
-       "pos": "LCB",
-       "jersey": "38",
        "injuries": []
       }
      ]
@@ -232,12 +247,7 @@
        "rank": null,
        "pos": "SS",
        "jersey": "29",
-       "injuries": [
-        {
-         "status": "Questionable",
-         "date": "2026-10-13T17:10Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -259,7 +269,12 @@
        "rank": null,
        "pos": "FS",
        "jersey": "37",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-22T23:44Z"
+        }
+       ]
       }
      ]
     },
@@ -274,6 +289,14 @@
        "pos": "RCB",
        "jersey": "0",
        "injuries": []
+      },
+      {
+       "id": "4362502",
+       "name": "DJ Ivey",
+       "rank": null,
+       "pos": "RCB",
+       "jersey": "38",
+       "injuries": []
       }
      ]
     },
@@ -282,19 +305,19 @@
      "name": "NB",
      "athletes": [
       {
-       "id": "4426422",
-       "name": "Dax Hill",
-       "rank": null,
-       "pos": "NB",
-       "jersey": "23",
-       "injuries": []
-      },
-      {
        "id": "4365319",
        "name": "Josh Newton",
        "rank": null,
        "pos": "NB",
        "jersey": "28",
+       "injuries": []
+      },
+      {
+       "id": "3125356",
+       "name": "Jalen Davis",
+       "rank": null,
+       "pos": "NB",
+       "jersey": "35",
        "injuries": []
       },
       {
@@ -307,19 +330,6 @@
         {
          "status": "Injured Reserve",
          "date": "2026-08-31T22:51Z"
-        }
-       ]
-      },
-      {
-       "id": "3125356",
-       "name": "Jalen Davis",
-       "rank": null,
-       "pos": "NB",
-       "jersey": "35",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-09-29T23:16Z"
         }
        ]
       }
@@ -412,7 +422,12 @@
        "rank": null,
        "pos": "KR",
        "jersey": "34",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T00:18Z"
+        }
+       ]
       }
      ]
     },
@@ -448,12 +463,17 @@
        "injuries": []
       },
       {
-       "id": "4384852",
-       "name": "Dohnte Meyers",
+       "id": "5092508",
+       "name": "Colbie Young",
        "rank": null,
        "pos": "WR1",
-       "jersey": "81",
-       "injuries": []
+       "jersey": "86",
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T01:05Z"
+        }
+       ]
       }
      ]
     },
@@ -470,11 +490,11 @@
        "injuries": []
       },
       {
-       "id": "4690070",
-       "name": "Mitchell Tinsley",
+       "id": "4384852",
+       "name": "Dohnte Meyers",
        "rank": null,
        "pos": "WR2",
-       "jersey": "82",
+       "jersey": "81",
        "injuries": []
       }
      ]
@@ -484,30 +504,20 @@
      "name": "WR3",
      "athletes": [
       {
-       "id": "5092508",
-       "name": "Colbie Young",
-       "rank": null,
-       "pos": "WR3",
-       "jersey": "86",
-       "injuries": [
-        {
-         "status": "Questionable",
-         "date": "2026-10-13T17:10Z"
-        }
-       ]
-      },
-      {
        "id": "4368003",
        "name": "Andrei Iosivas",
        "rank": null,
        "pos": "WR3",
        "jersey": "80",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-09-26T20:26Z"
-        }
-       ]
+       "injuries": []
+      },
+      {
+       "id": "4690070",
+       "name": "Mitchell Tinsley",
+       "rank": null,
+       "pos": "WR3",
+       "jersey": "82",
+       "injuries": []
       }
      ]
     },
@@ -554,17 +564,20 @@
        "injuries": []
       },
       {
+       "id": "4879478",
+       "name": "Jacob Bayer",
+       "rank": null,
+       "pos": "LG",
+       "jersey": "69",
+       "injuries": []
+      },
+      {
        "id": "4689117",
        "name": "Brian Parker II",
        "rank": null,
        "pos": "LG",
        "jersey": "62",
-       "injuries": [
-        {
-         "status": "Injured Reserve",
-         "date": "2026-09-08T20:42Z"
-        }
-       ]
+       "injuries": []
       }
      ]
     },
@@ -581,19 +594,19 @@
        "injuries": []
       },
       {
-       "id": "4879478",
-       "name": "Jacob Bayer",
-       "rank": null,
-       "pos": "C",
-       "jersey": "69",
-       "injuries": []
-      },
-      {
        "id": "4870866",
        "name": "Connor Lew",
        "rank": null,
        "pos": "C",
        "jersey": "65",
+       "injuries": []
+      },
+      {
+       "id": "4879478",
+       "name": "Jacob Bayer",
+       "rank": null,
+       "pos": "C",
+       "jersey": "69",
        "injuries": []
       }
      ]
@@ -608,6 +621,14 @@
        "rank": null,
        "pos": "RG",
        "jersey": "66",
+       "injuries": []
+      },
+      {
+       "id": "4429010",
+       "name": "Jalen Rivers",
+       "rank": null,
+       "pos": "RG",
+       "jersey": "74",
        "injuries": []
       },
       {
@@ -633,11 +654,11 @@
        "injuries": []
       },
       {
-       "id": "4429000",
-       "name": "Myles Hinton",
+       "id": "4362769",
+       "name": "Javon Foster",
        "rank": null,
        "pos": "RT",
-       "jersey": "77",
+       "jersey": "73",
        "injuries": []
       }
      ]
@@ -652,7 +673,12 @@
        "rank": null,
        "pos": "QB",
        "jersey": "9",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T21:59Z"
+        }
+       ]
       },
       {
        "id": "11252",
@@ -685,20 +711,33 @@
        "injuries": []
       },
       {
-       "id": "4427834",
-       "name": "Erick All Jr.",
-       "rank": null,
-       "pos": "TE",
-       "jersey": "83",
-       "injuries": []
-      },
-      {
        "id": "5085189",
        "name": "Jack Endries",
        "rank": null,
        "pos": "TE",
        "jersey": "84",
        "injuries": []
+      },
+      {
+       "id": "4700712",
+       "name": "Cam Grandy",
+       "rank": null,
+       "pos": "TE",
+       "jersey": "85",
+       "injuries": []
+      },
+      {
+       "id": "4427834",
+       "name": "Erick All Jr.",
+       "rank": null,
+       "pos": "TE",
+       "jersey": "83",
+       "injuries": [
+        {
+         "status": "Injured Reserve",
+         "date": "2026-10-28T19:05Z"
+        }
+       ]
       },
       {
        "id": "3050481",
@@ -708,8 +747,8 @@
        "jersey": "87",
        "injuries": [
         {
-         "status": "Out",
-         "date": "2026-10-13T15:52Z"
+         "status": "Injured Reserve",
+         "date": "2026-10-19T23:18Z"
         }
        ]
       }
@@ -725,7 +764,12 @@
        "rank": null,
        "pos": "RB",
        "jersey": "30",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T22:00Z"
+        }
+       ]
       },
       {
        "id": "3116389",
@@ -733,7 +777,12 @@
        "rank": null,
        "pos": "RB",
        "jersey": "34",
-       "injuries": []
+       "injuries": [
+        {
+         "status": "Questionable",
+         "date": "2026-12-23T00:18Z"
+        }
+       ]
       },
       {
        "id": "4429299",
@@ -750,309 +799,331 @@
  ],
  "injuries": [
   {
-   "id": "642390",
-   "name": "Dohnte Meyers",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-14T02:47Z",
-   "shortComment": "Meyers brought in both of his targets for 12 yards during the Bengals' 31-24 win over the Dolphins on Sunday.",
-   "longComment": "Meyers entered Sunday on the heels of a huge performance on both offense and special teams during the Bengals' Week 4 loss to the Jaguars, when top pass catchers Ja'Marr Chase and Tee Higgins sustained injuries. Chase and Higgins were both cleared to play against Miami and didn't face any restrictions in their respective snap counts, so Meyers reverted to a rotational role and was on the field for only 19 of Cincinnati's 65 offensive snaps (29.2 percent). The Bengals will enjoy their Week 6 bye before hitting the road for Week 7 against the Ravens on Sunday, Oct. 25.",
-   "details": null
-  },
-  {
-   "id": "-2039410",
-   "name": "Colbie Young",
-   "pos": "WR",
+   "id": "654907",
+   "name": "Chase Brown",
+   "pos": "RB",
    "status": "Questionable",
-   "date": "2026-10-13T17:10Z",
-   "shortComment": "questionable",
-   "longComment": "questionable",
+   "date": "2026-12-23T22:00Z",
+   "shortComment": "Brown (ankle) was deemed a limited participant on Wednesday's injury report, Ben Baby of ESPN.com reports.",
+   "longComment": "Brown was listed as a limited participant in Tuesday's walkthrough, and the running back's ability to maintain that level of activity a day later supports previously noted optimism regarding his Week 16 status. Paul Dehner Jr. of The Athletic relayed earlier Wednesday that Brown said \"I have a good shot at playing\" Saturday against the Colts, adding \"I'm progressing pretty well and I feel really good. I feel confident on it.\" In any case, Thursday's final injury report will reveal the official game statuses' of both Brown and fellow RB Samaje Perine (hip), who was also limited Wednesday.",
    "details": {
     "fantasyStatus": {
      "description": "QUESTIONABLE",
      "abbreviation": "QUESTIONABLE"
     },
-    "type": "Knee",
+    "type": "Ankle",
     "location": "Leg",
-    "detail": "Not Specified",
-    "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "detail": "Sprain",
+    "side": "Left",
+    "returnDate": "2026-12-26"
    }
   },
   {
-   "id": "-2039338",
-   "name": "Kyle Dugger",
-   "pos": "S",
+   "id": "654906",
+   "name": "Joe Burrow",
+   "pos": "QB",
    "status": "Questionable",
-   "date": "2026-10-13T17:10Z",
-   "shortComment": "questionable",
-   "longComment": "questionable",
+   "date": "2026-12-23T21:59Z",
+   "shortComment": "The Bengals listed Burrow (ribs) as a limited participant in Wednesday's practice, Ben Baby of ESPN.com reports.",
+   "longComment": "Head coach Zac Taylor said that Burrow is expected to remain a limited participant in practice throughout the week while he contends with general soreness in his ribs, but all signs point to the quarterback playing Saturday versus the Colts. Cincinnati could elect to list Burrow as questionable leading up to the game, but even in that scenario, it would be surprising if he was ultimately inactive for that contest while the 9-5 Bengals are in a tight battle with the 8-5-1 Steelers and 8-6 Browns atop the AFC North standings.",
    "details": {
     "fantasyStatus": {
      "description": "QUESTIONABLE",
      "abbreviation": "QUESTIONABLE"
     },
-    "type": "Quadriceps",
-    "location": "Leg",
-    "detail": "Not Specified",
+    "type": "Ribs",
+    "location": "Torso",
+    "detail": "Soreness",
     "side": "Not Specified",
-    "returnDate": "2026-10-25"
+    "returnDate": "2026-12-26"
    }
   },
   {
-   "id": "642305",
-   "name": "Tanner Hudson",
-   "pos": "TE",
+   "id": "654779",
+   "name": "Cedric Johnson",
+   "pos": "DE",
    "status": "Out",
-   "date": "2026-10-13T15:52Z",
-   "shortComment": "Hudson's agent revealed Tuesday that the tight end sustained a torn pectoral in Sunday's 31-24 win over the Dolphins and is expected to miss the rest of the season, Charlie Clifford of WLWT News 5 Cincinnati reports.",
-   "longComment": "Hudson will presumably need surgery to address the pec tear and is likely to be placed on injured reserve in the coming days. Though he didn't win a spot on the Bengals' initial 53-man roster coming out of the preseason, Hudson was elevated from the practice squad for two of the team's firs three games before getting signed to the roster Sept. 29. Over his four appearances with Cincinnati, the reserve tight end tallied seven catches for 33 yards and a touchdown on seven targets.",
+   "date": "2026-12-23T01:29Z",
+   "shortComment": "Johnson (shoulder) has been ruled out for Sunday's game against the Colts, Paul Dehner Jr. of The Athletic reports.",
+   "longComment": "The third-year edge rusher is considered week-to-week. Johnson has appeared in all 14 games this season, producing 21 tackles (10 solo), including 2.0 sacks, and one pass breakup on just 22 percent of the defensive snaps and 279 snaps on special teams.",
    "details": {
     "fantasyStatus": {
      "description": "OUT",
      "abbreviation": "OUT"
     },
-    "type": "Pectoral",
-    "location": "Torso",
-    "detail": "Strain",
+    "type": "Shoulder",
+    "location": "Arm",
+    "detail": "Not Specified",
     "side": "Not Specified",
-    "returnDate": "2027-02-15"
+    "returnDate": "2026-12-31"
    }
   },
   {
-   "id": "642219",
-   "name": "Swayze Bozeman",
-   "pos": "LB",
-   "status": "Injured Reserve",
-   "date": "2026-10-12T21:04Z",
-   "shortComment": "The Bengals placed Bozeman on injured reserve Monday due to a fractured forearm, Ben Baby of ESPN.com reports.",
-   "longComment": "The third-year linebacker out of Southern Miss sustained the injury during Sunday's 31-24 win over the Dolphins, and he'll now be sidelined for at least four weeks after landing on IR. Bozeman had suited up in four of the Bengals' first five contests of the season, seeing most of his action on special teams while tallying four tackles.",
+   "id": "654764",
+   "name": "Colbie Young",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-23T01:05Z",
+   "shortComment": "Young (ribs) was a limited participant at practice Tuesday, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
+   "longComment": "Young was targeted for the fifth consecutive game in Sunday's loss at Carolina, but it appears he may have picked up a rib injury along the way as well. He'll have two more opportunities to manage a full practice during the week ahead of Saturday's matchup at Indianapolis.",
    "details": {
     "fantasyStatus": {
-     "description": "IR",
-     "abbreviation": "IR"
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
     },
-    "type": "Forearm",
-    "location": "Arm",
-    "detail": "Fracture",
-    "side": "Right",
-    "returnDate": "2026-11-23"
+    "type": "Ribs",
+    "location": "Torso",
+    "returnDate": "2026-12-26"
    }
   },
   {
-   "id": "-2038010",
-   "name": "Myles Hinton",
-   "pos": "OT",
-   "status": "Active",
-   "date": "2026-10-12T18:58Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "-2038011",
-   "name": "Jack Endries",
-   "pos": "TE",
-   "status": "Active",
-   "date": "2026-10-12T18:58Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "-2038012",
-   "name": "Connor Lew",
-   "pos": "C",
-   "status": "Active",
-   "date": "2026-10-12T18:58Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "-2038013",
-   "name": "Landon Robinson",
-   "pos": "DT",
-   "status": "Active",
-   "date": "2026-10-12T18:58Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "642166",
-   "name": "Evan McPherson",
-   "pos": "PK",
-   "status": "Active",
-   "date": "2026-10-12T14:59Z",
-   "shortComment": "McPherson made his lone field-goal attempt and all four of his extra-point tries during the Bengals' 31-24 win over the Dolphins on Sunday.",
-   "longComment": "McPherson was mostly limited to point-after tries thanks to four touchdown passes by Joe Burrow, but the former connected on a 26-yard chip shot late in the fourth quarter to extend Cincinnati's lead to 31-18. McPherson has attempted only one field goal in each of his last two games, but his scoring floor remains elevated on a week-to-week basis so long as the Bengals' offense under Burrow continues to move the ball down field. Cincinnati is on a bye for Week 6 before welcoming in Baltimore for Week 7 on Sunday, Oct. 25.",
-   "details": null
-  },
-  {
-   "id": "642090",
-   "name": "Samaje Perine",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-12T00:39Z",
-   "shortComment": "Perine rushed 14 times for 68 yards while catching both of his targets for 10 yards and a touchdown during Sunday's 31-24 win over Miami.",
-   "longComment": "Perine surprisingly logged one more carry than starting running back Chase Brown (13) in the contest. Additionally, although he saw two fewer targets than Brown, Perine was able to reach paydirt in the second quarter, reeling in a six-yard touchdown pass from Joe Burrow. Perine remains a highly valuable insurance policy for fantasy managers with Brown on their roster. Through five games, the 31-year-old has rushed 27 times for 110 yards while reeling in seven of 10 targets for 61 yards and a score.",
-   "details": null
-  },
-  {
-   "id": "642068",
-   "name": "Mike Gesicki",
-   "pos": "TE",
-   "status": "Active",
-   "date": "2026-10-11T23:58Z",
-   "shortComment": "Gesicki brought in one of two targets for a four-yard touchdown in the Bengals' 31-24 win over the Dolphins on Sunday.",
-   "longComment": "Gesicki looked like he might be on his way to a big day against one of his former squads when he capped off the Bengals' lightning-fast opening possession with his scoring grab. However, the veteran tight end was a non-factor the rest of the way, posting his second-lowest totals over the first five games across all three categories of his receiving line. Gesicki's week-to-week production can certainly be difficult to trust, but he remains a trusted target of a prolific quarterback in what is still a pass-centric offense.",
-   "details": null
-  },
-  {
-   "id": "642023",
-   "name": "Tee Higgins",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-11T22:11Z",
-   "shortComment": "Higgins brought in two of four targets for 22 yards in the Bengals' 31-24 win over the Dolphins on Sunday.",
-   "longComment": "Higgins was able to work through groin and neck injuries to suit up Sunday, but the veteran field-stretching receiver wasn't called on to do much on an afternoon when Joe Burrow threw for a season-low 192 yards. Nevertheless, Higgins seemingly made it through the game unscathed -- albeit with season-low totals across the board -- and he'll now have a Week 6 bye to further recover before a Week 7 road matchup against the Ravens on Sunday, Oct. 25.",
-   "details": null
-  },
-  {
-   "id": "642020",
-   "name": "Chase Brown",
-   "pos": "RB",
-   "status": "Active",
-   "date": "2026-10-11T22:07Z",
-   "shortComment": "Brown rushed 13 times for 39 yards and brought in three of four targets for 21 yards in the Bengals' 31-24 win over the Dolphins on Sunday. He also lost a fumble.",
-   "longComment": "As his final numbers corroborate, Brown found efficiency on the ground elusive against a surprisingly game Dolphins defense. The versatile back made a serviceable impact as a complementary option in the passing game, although his lost fumble came after a three-yard reception just past the midway point of the second quarter. Brown also saw Samaje Perine get some significant second-half run and ultimately outpace him by one rush attempt, but the former should remain the lead option in the ground attack coming out of a Week 6 bye in a Week 7 road matchup against the Ravens on Sunday, Oct. 25.",
-   "details": null
-  },
-  {
-   "id": "642018",
-   "name": "Joe Burrow",
-   "pos": "QB",
-   "status": "Active",
-   "date": "2026-10-11T21:58Z",
-   "shortComment": "Burrow completed 23 of 32 passes for 190 yards with four touchdowns and no interceptions and rushed four times for 10 yards in the Bengals' 31-24 win over the Dolphins on Sunday.",
-   "longComment": "Burrow averaged only 5.9 yards per attempt and finished with a season-low passing yardage total, but he offset the modest numbers by throwing a season-high number of touchdown passes. The prolific signal-caller benefited from having both Ja'Marr Chase and Tee Higgins available after each carried questionable designations into Sunday, and he connected with Mike Gesicki (four yards), Samaje Perine (six yards), Tanner Hudson (two yards) and Ja'Marr Chase (45 yards) for his quartet of scoring tosses. Burrow spread the ball around to nine different targets overall, and he'll take an 11:3 TD:INT into a Week 7 road matchup against the Ravens on Sunday, Oct. 25, following a Week 6 bye.",
-   "details": null
-  },
-  {
-   "id": "642007",
-   "name": "Ja'Marr Chase",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-11T21:08Z",
-   "shortComment": "Chase brought in six of 10 targets for 77 yards and a touchdown in the Bengals' 31-24 win over the Dolphins on Sunday.",
-   "longComment": "Chase was ultimately able to clear concussion protocol just before Sunday's game after exiting the Week 4 loss to the Jaguars with the head injury, and he finished as the Bengals' leader in all of receptions, receiving yards and targets against Miami. The star receiver capped off his productive day with a stellar one-handed, contested 45-yard touchdown grab in the waning moments of the third quarter. Chase is up to a 27-289-4 receiving line on the season despite having missed more than a half against Jacksonville, and he'll next tangle with the division-rival Ravens' veteran secondary in a Week 7 road matchup on Sunday, Oct. 25 following a Week 6 bye.",
-   "details": null
-  },
-  {
-   "id": "641907",
-   "name": "Bryan Cook",
-   "pos": "S",
-   "status": "Active",
-   "date": "2026-10-11T16:47Z",
-   "shortComment": "Cook (ankle) is active for Sunday's game against Miami.",
-   "longComment": "Cook didn't play in Week 4 against Jacksonville but will return Sunday versus Miami, likely resulting in fewer defensive snaps for PJ Jules.",
-   "details": null
-  },
-  {
-   "id": "-2033612",
-   "name": "B.J. Hill",
-   "pos": "DT",
-   "status": "Active",
-   "date": "2026-10-09T20:32Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "-2033613",
-   "name": "Dalton Risner",
-   "pos": "G",
-   "status": "Active",
-   "date": "2026-10-09T20:32Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "-2033614",
-   "name": "Dexter Lawrence II",
-   "pos": "DT",
-   "status": "Active",
-   "date": "2026-10-09T20:32Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "-2032387",
-   "name": "Barrett Carter",
-   "pos": "LB",
-   "status": "Active",
-   "date": "2026-10-08T20:41Z",
-   "shortComment": "",
-   "longComment": "",
-   "details": null
-  },
-  {
-   "id": "-2032388",
+   "id": "654760",
    "name": "Jordan Battle",
    "pos": "S",
    "status": "Active",
-   "date": "2026-10-08T20:41Z",
+   "date": "2026-12-23T01:00Z",
+   "shortComment": "Battle (neck) was a full participant at practice Tuesday, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
+   "longComment": "Battle exited Sunday's loss at Carolina with a neck injury, but it doesn't look like it will have any impact on his availability in Week 16. He projects to start at safety next to Bryan Cook on Saturday at Indianapolis.",
+   "details": null
+  },
+  {
+   "id": "654736",
+   "name": "Samaje Perine",
+   "pos": "RB",
+   "status": "Questionable",
+   "date": "2026-12-23T00:18Z",
+   "shortComment": "Perine (hip) was listed as a limited participant for Tuesday's practice walkthrough, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
+   "longComment": "Perine has been managing the issue since last week, and though he was originally deemed questionable to play against Carolina on Sunday, he was ultimately able to suit up. The veteran running back logged his usual workload (30 percent offensive snap share and some work on special teams) versus the Panthers, so unless he has aggravated the injury, Perine seems likely to play this Saturday against Indianapolis. No. 1 tailback Chase Brown is dealing with an ankle injury and isn't guaranteed to play in Week 16, and Perine would likely be due for an upgraded role if he's active and Brown is not.",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Hip",
+    "location": "Leg",
+    "returnDate": "2026-12-26"
+   }
+  },
+  {
+   "id": "-2102710",
+   "name": "PJ Jules",
+   "pos": "S",
+   "status": "Questionable",
+   "date": "2026-12-22T23:44Z",
+   "shortComment": "questionable",
+   "longComment": "questionable",
+   "details": {
+    "fantasyStatus": {
+     "description": "QUESTIONABLE",
+     "abbreviation": "QUESTIONABLE"
+    },
+    "type": "Ankle",
+    "location": "Leg",
+    "returnDate": "2026-12-26"
+   }
+  },
+  {
+   "id": "654697",
+   "name": "Swayze Bozeman",
+   "pos": "LB",
+   "status": "Out",
+   "date": "2026-12-22T20:42Z",
+   "shortComment": "Head coach Zac Taylor said Tuesday that Bozeman (neck) won't play in Week 16, Paul Dehner Jr. of The Athletic reports.",
+   "longComment": "Bozeman is week-to-week after leaving Week 15 with a neck injury. With Oren Burks currently dealing with a groin injury on injured reserve, the Bengals could be missing multiple pieces at linebacker Saturday versus the Colts. Bozeman has 23 tackles (seven solo) and one pass deflection in nine games this season.",
+   "details": {
+    "fantasyStatus": {
+     "description": "OUT",
+     "abbreviation": "OUT"
+    },
+    "type": "Neck",
+    "location": "Head",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-31"
+   }
+  },
+  {
+   "id": "654615",
+   "name": "Evan McPherson",
+   "pos": "PK",
+   "status": "Active",
+   "date": "2026-12-22T02:42Z",
+   "shortComment": "McPherson went 2-for-2 on field-goal tries and made both of his extra-point attempts during Sunday's 45-20 loss to the Panthers.",
+   "longComment": "McPherson converted a pair of field-goal attempts from 43 and 41 yards in the second quarter, and he now has made at least two field-goal tries in eight contests this year. The kicker will have a good chance to remain heavily involved in Week 16 against the Colts.",
+   "details": null
+  },
+  {
+   "id": "654613",
+   "name": "Tahj Brooks",
+   "pos": "RB",
+   "status": "Active",
+   "date": "2026-12-22T02:40Z",
+   "shortComment": "Brooks turned two carries into three yards, returned six kickoffs for 165 yards and tallied one assisted tackle on special teams during the Bengals' 45-20 loss to the Panthers on Sunday.",
+   "longComment": "Brooks saw most of his on-field impact on special teams, with his 165 kickoff return yards being his most of the season. His six offensive snaps were a distant third among Bengals running backs, but that may change with Chase Brown's status up in the air due to a sprained ankle. If Brown is inhibited or sidelined Saturday at Indianapolis, Samaje Perine likely will lead Cincinnati's backfield, but Brooks would be in line for a bigger workload.",
+   "details": null
+  },
+  {
+   "id": "654610",
+   "name": "Dohnte Meyers",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-22T02:33Z",
+   "shortComment": "Meyers caught one of two passes for 11 yards, returned one kickoff for 12 yards and had one punt return for 10 yards during Cincinnati's 45-20 loss to Carolina on Sunday.",
+   "longComment": "Meyers played a total of 27 snaps during Sunday's defeat, and his 17 snaps on offense were fifth most among Bengals wide receivers. Most of his on-field impact has come as a returner, and that's unlikely to change unless an opportunity opens up ahead of him on the wideout depth chart. The Bengals will be on the road for their Week 16 game against the Colts on Saturday.",
+   "details": null
+  },
+  {
+   "id": "654606",
+   "name": "Andrei Iosivas",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-22T02:25Z",
+   "shortComment": "Iosivas caught one of two passes for 12 yards during the Bengals' 45-20 loss to the Panthers on Sunday.",
+   "longComment": "As has been the case for most of the season, it was the duo of Ja'Marr Chase (9-121-1 on 16 targets) and Tee Higgins (6-96-1 on eight targets) who took on most of Joe Burrow's passes during Sunday's blowout loss. Iosivas' 24 offensive snaps were a distant third among Bengals wide receivers behind Chase (56) and Higgins (50), and over his last four outings, Iosivas has caught six of 11 targets for 108 yards. Cincinnati will hit the road for Week 16 against Indianapolis on Saturday.",
+   "details": null
+  },
+  {
+   "id": "-2101683",
+   "name": "Mitchell Tinsley",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-21T17:10Z",
    "shortComment": "",
    "longComment": "",
    "details": null
   },
   {
-   "id": "641152",
-   "name": "Demetrius Knight Jr.",
-   "pos": "LB",
+   "id": "-2101684",
+   "name": "Jacob Bayer",
+   "pos": "C",
    "status": "Active",
-   "date": "2026-10-07T02:23Z",
-   "shortComment": "Knight finished Sunday's 22-17 loss to the Jaguars with six tackles (three solo).",
-   "longComment": "Linebacker Barrett Carter led the Bengals with 11 total tackles Sunday, with Knight finishing as the team's runner-up in that category. Knight's 45 defensive snaps (73.8 percent) were his fewest of the season after the second-year pro played at least 89.5 percent of the Bengals' defensive snaps in each of his first three games. He's up to 34 tackles (14 solo) and a scoop-and-score on the year.",
+   "date": "2026-12-21T17:10Z",
+   "shortComment": "",
+   "longComment": "",
    "details": null
   },
   {
-   "id": "641025",
-   "name": "Mitchell Tinsley",
-   "pos": "WR",
-   "status": "Active",
-   "date": "2026-10-06T02:52Z",
-   "shortComment": "Tinsley caught three of his seven targets for 49 yards in the Bengals' 22-17 loss to the Jaguars on Sunday.",
-   "longComment": "Tinsley's seven targets were fourth most among Bengals pass catchers behind Tee Higgins' (groin) 16, Chase Brown's 11 and Dohnte Meyers' nine. Tinsley stepped up after Ja'Marr Chase exited the contest with a concussion. Tinsley signed with the active roster Sept. 29 and likely will remain on it while the team deals with extensive injuries to the wide receiver corps.",
-   "details": null
-  },
-  {
-   "id": "-2023709",
-   "name": "DJ Turner II",
+   "id": "-2101685",
+   "name": "Jalen Davis",
    "pos": "CB",
    "status": "Active",
-   "date": "2026-10-02T20:17Z",
+   "date": "2026-12-21T17:10Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2101686",
+   "name": "Brian Parker II",
+   "pos": "OT",
+   "status": "Active",
+   "date": "2026-12-21T17:10Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "-2101687",
+   "name": "Landon Robinson",
+   "pos": "DT",
+   "status": "Active",
+   "date": "2026-12-21T17:10Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "654461",
+   "name": "Mike Gesicki",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-21T04:30Z",
+   "shortComment": "Gesicki didn't catch his only target during Sunday's 45-20 loss to the Panthers.",
+   "longComment": "Gesicki went without a catch for the first time since Week 2, but he has now reeled in  one or zero passes four times in the team's last six contests. The tight end has combined to catch four of eight targets for 62 yards over the team's last four games, and he'll continue to be a hard fantasy option to trust in Week 16 against the Colts.",
+   "details": null
+  },
+  {
+   "id": "654361",
+   "name": "Tee Higgins",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-20T23:56Z",
+   "shortComment": "Higgins brought in six of eight targets for 96 yards and a touchdown in the Bengals' 45-20 loss to the Panthers on Sunday.",
+   "longComment": "Higgins finished as the runner-up in receptions, receiving yards and targets on the afternoon for the Bengals, also contributing his eighth touchdown catch of the season via a 42-yard grab that answered an early Panthers score. Higgins has at least 90 receiving yards on six occasions this season and is now officially over the 1,000-yard mark (1,009) for the first time since 2022 heading into a Week 16 road matchup against the Colts on Saturday afternoon.",
+   "details": null
+  },
+  {
+   "id": "654357",
+   "name": "Ja'Marr Chase",
+   "pos": "WR",
+   "status": "Active",
+   "date": "2026-12-20T23:51Z",
+   "shortComment": "Chase brought in nine of 16 targets for 121 yards and a touchdown in the Bengals' 45-20 loss to the Panthers on Sunday.",
+   "longComment": "Chase led the Bengals in all of receptions, receiving yards and targets in the alarmingly lopsided loss, and he added his eighth touchdown catch of the campaign on a 28-yard grab with just under eight minutes remaining. While Chase's totals were certainly helpful from a fantasy perspective, the entire Bengals offense was mostly flat in a real-world sense, and even the star wide receiver's score came with the game well out of reach. Chase will look to keep up the same caliber of production in a winning effort when Cincinnati pays a visit to the Colts on Saturday afternoon in Week 16.",
+   "details": null
+  },
+  {
+   "id": "654135",
+   "name": "Oren Burks",
+   "pos": "LB",
+   "status": "Injured Reserve",
+   "date": "2026-12-20T01:48Z",
+   "shortComment": "Burks (groin) was not activated from injured reserve and has been ruled out for Sunday's game against the Panthers.",
+   "longComment": "Burks was designated to return from IR on Wednesday, and he drew the questionable tag after logging three consecutive full practices. However, he's not quite ready to return to action and will end up missing a fifth consecutive game due to a groin injury. Burks' next chance to play is Week 16 against the Colts on Boxing Day.",
+   "details": {
+    "fantasyStatus": {
+     "description": "IR-R",
+     "abbreviation": "IR-R"
+    },
+    "type": "Groin",
+    "location": "Groin",
+    "detail": "Not Specified",
+    "side": "Not Specified",
+    "returnDate": "2026-12-26"
+   }
+  },
+  {
+   "id": "-2099566",
+   "name": "B.J. Hill",
+   "pos": "DT",
+   "status": "Active",
+   "date": "2026-12-18T19:40Z",
+   "shortComment": "",
+   "longComment": "",
+   "details": null
+  },
+  {
+   "id": "653480",
+   "name": "Drew Sample",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-16T02:45Z",
+   "shortComment": "Sample didn't garner a target during Sunday's 30-20 win over the Chiefs.",
+   "longComment": "Sample went without a catch for the first time since Week 9, but he did lead all tight ends with 48 offensive snaps in the victory. Both Mike Gesicki and Jack Endries played just 23 offensive snaps in the contest, but regardless of workload, Sample will remain an unattractive fantasy option in Week 15 versus Carolina.",
+   "details": null
+  },
+  {
+   "id": "653470",
+   "name": "Jack Endries",
+   "pos": "TE",
+   "status": "Active",
+   "date": "2026-12-16T02:20Z",
+   "shortComment": "Endries caught both of his targets for 14 yards during Sunday's 30-20 win over the Chiefs.",
+   "longComment": "Endries reeled in multiple passes for the third time in the last four games, but he hasn't reached the end zone since Week 8. The 22-year-old finished tied for second at tight end in offensive snaps with Mike Gesicki (23), behind only Drew Sample (48) in the contest. Endries doesn't see a high enough volume of targets to be relevant from a fantasy perspective, but the rookie does appear to be developing a pretty strong rapport with quarterback Joe Burrow.",
+   "details": null
+  },
+  {
+   "id": "-2096008",
+   "name": "Connor Lew",
+   "pos": "C",
+   "status": "Active",
+   "date": "2026-12-14T16:30Z",
    "shortComment": "",
    "longComment": "",
    "details": null
   }
  ],
  "roster": [
-  {
-   "id": "4427834",
-   "name": "Erick All Jr.",
-   "pos": "TE",
-   "posGroup": "offense",
-   "jersey": "83",
-   "height": "6' 5\"",
-   "weight": "255 lbs",
-   "age": 26,
-   "status": "Active",
-   "injuries": []
-  },
   {
    "id": "4879478",
    "name": "Jacob Bayer",
@@ -1061,7 +1132,7 @@
    "jersey": "69",
    "height": "6' 3\"",
    "weight": "310 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Active",
    "injuries": []
   },
@@ -1087,7 +1158,12 @@
    "weight": "210 lbs",
    "age": 26,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-23T22:00Z"
+    }
+   ]
   },
   {
    "id": "3116370",
@@ -1109,9 +1185,14 @@
    "jersey": "9",
    "height": "6' 4\"",
    "weight": "215 lbs",
-   "age": 29,
+   "age": 30,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-23T21:59Z"
+    }
+   ]
   },
   {
    "id": "4362628",
@@ -1122,6 +1203,18 @@
    "height": "6' 0\"",
    "weight": "205 lbs",
    "age": 26,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "4259592",
+   "name": "Sean Clifford",
+   "pos": "QB",
+   "posGroup": "offense",
+   "jersey": "4",
+   "height": "6' 2\"",
+   "weight": "212 lbs",
+   "age": 28,
    "status": "Active",
    "injuries": []
   },
@@ -1186,6 +1279,18 @@
    "injuries": []
   },
   {
+   "id": "4700712",
+   "name": "Cam Grandy",
+   "pos": "TE",
+   "posGroup": "offense",
+   "jersey": "85",
+   "height": "6' 5\"",
+   "weight": "253 lbs",
+   "age": 27,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "4239993",
    "name": "Tee Higgins",
    "pos": "WR",
@@ -1198,43 +1303,14 @@
    "injuries": []
   },
   {
-   "id": "4429000",
-   "name": "Myles Hinton",
-   "pos": "OT",
+   "id": "4368003",
+   "name": "Andrei Iosivas",
+   "pos": "WR",
    "posGroup": "offense",
-   "jersey": "77",
-   "height": "6' 6\"",
-   "weight": "323 lbs",
-   "age": 24,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "3050481",
-   "name": "Tanner Hudson",
-   "pos": "TE",
-   "posGroup": "offense",
-   "jersey": "87",
-   "height": "6' 5\"",
-   "weight": "241 lbs",
-   "age": 31,
-   "status": "Active",
-   "injuries": [
-    {
-     "status": "Out",
-     "date": "2026-10-13T15:52Z"
-    }
-   ]
-  },
-  {
-   "id": "11394",
-   "name": "Josh Johnson",
-   "pos": "QB",
-   "posGroup": "offense",
-   "jersey": "11",
+   "jersey": "80",
    "height": "6' 3\"",
-   "weight": "219 lbs",
-   "age": 40,
+   "weight": "210 lbs",
+   "age": 27,
    "status": "Active",
    "injuries": []
   },
@@ -1287,6 +1363,18 @@
    "injuries": []
   },
   {
+   "id": "4689117",
+   "name": "Brian Parker II",
+   "pos": "OT",
+   "posGroup": "offense",
+   "jersey": "62",
+   "height": "6' 5\"",
+   "weight": "310 lbs",
+   "age": 22,
+   "status": "Active",
+   "injuries": []
+  },
+  {
    "id": "3116389",
    "name": "Samaje Perine",
    "pos": "RB",
@@ -1296,7 +1384,12 @@
    "weight": "240 lbs",
    "age": 31,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-23T00:18Z"
+    }
+   ]
   },
   {
    "id": "3125082",
@@ -1359,7 +1452,7 @@
    "injuries": [
     {
      "status": "Questionable",
-     "date": "2026-10-13T17:10Z"
+     "date": "2026-12-23T01:05Z"
     }
    ]
   },
@@ -1383,21 +1476,26 @@
    "jersey": "27",
    "height": "6' 1\"",
    "weight": "215 lbs",
-   "age": 25,
+   "age": 26,
    "status": "Active",
    "injuries": []
   },
   {
-   "id": "3051746",
-   "name": "Oren Burks",
+   "id": "4570546",
+   "name": "Swayze Bozeman",
    "pos": "LB",
    "posGroup": "defense",
-   "jersey": "42",
-   "height": "6' 3\"",
-   "weight": "233 lbs",
-   "age": 31,
+   "jersey": "47",
+   "height": "6' 2\"",
+   "weight": "225 lbs",
+   "age": 28,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Out",
+     "date": "2026-12-22T20:42Z"
+    }
+   ]
   },
   {
    "id": "4431519",
@@ -1407,7 +1505,7 @@
    "jersey": "49",
    "height": "6' 0\"",
    "weight": "231 lbs",
-   "age": 23,
+   "age": 24,
    "status": "Active",
    "injuries": []
   },
@@ -1420,6 +1518,18 @@
    "height": "6' 1\"",
    "weight": "210 lbs",
    "age": 27,
+   "status": "Active",
+   "injuries": []
+  },
+  {
+   "id": "3125356",
+   "name": "Jalen Davis",
+   "pos": "CB",
+   "posGroup": "defense",
+   "jersey": "35",
+   "height": "5' 10\"",
+   "weight": "186 lbs",
+   "age": 30,
    "status": "Active",
    "injuries": []
   },
@@ -1445,12 +1555,7 @@
    "weight": "216 lbs",
    "age": 30,
    "status": "Active",
-   "injuries": [
-    {
-     "status": "Questionable",
-     "date": "2026-10-13T17:10Z"
-    }
-   ]
+   "injuries": []
   },
   {
    "id": "3917797",
@@ -1489,18 +1594,6 @@
    "injuries": []
   },
   {
-   "id": "4710752",
-   "name": "Cashius Howell",
-   "pos": "DE",
-   "posGroup": "defense",
-   "jersey": "55",
-   "height": "6' 3\"",
-   "weight": "255 lbs",
-   "age": 23,
-   "status": "Active",
-   "injuries": []
-  },
-  {
    "id": "4362502",
    "name": "DJ Ivey",
    "pos": "CB",
@@ -1534,7 +1627,12 @@
    "weight": "264 lbs",
    "age": 24,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Out",
+     "date": "2026-12-23T01:29Z"
+    }
+   ]
   },
   {
    "id": "4429946",
@@ -1546,14 +1644,19 @@
    "weight": "203 lbs",
    "age": 25,
    "status": "Active",
-   "injuries": []
+   "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-22T23:44Z"
+    }
+   ]
   },
   {
    "id": "4427716",
    "name": "Jack Kiser",
    "pos": "LB",
    "posGroup": "defense",
-   "jersey": null,
+   "jersey": "45",
    "height": "6' 2\"",
    "weight": "231 lbs",
    "age": 26,
@@ -1580,7 +1683,7 @@
    "jersey": "97",
    "height": "6' 5\"",
    "weight": "350 lbs",
-   "age": 28,
+   "age": 29,
    "status": "Active",
    "injuries": []
   },
@@ -1604,7 +1707,7 @@
    "jersey": "53",
    "height": "6' 4\"",
    "weight": "265 lbs",
-   "age": 27,
+   "age": 28,
    "status": "Active",
    "injuries": []
   },
@@ -1664,7 +1767,7 @@
    "jersey": "94",
    "height": "6' 5\"",
    "weight": "267 lbs",
-   "age": 22,
+   "age": 23,
    "status": "Active",
    "injuries": []
   },
@@ -1676,19 +1779,7 @@
    "jersey": "0",
    "height": "5' 11\"",
    "weight": "185 lbs",
-   "age": 25,
-   "status": "Active",
-   "injuries": []
-  },
-  {
-   "id": "4240071",
-   "name": "Russ Yeast",
-   "pos": "S",
-   "posGroup": "defense",
-   "jersey": "22",
-   "height": "5' 10\"",
-   "weight": "195 lbs",
-   "age": 27,
+   "age": 26,
    "status": "Active",
    "injuries": []
   },
@@ -1724,75 +1815,75 @@
    "jersey": "46",
    "height": "6' 2\"",
    "weight": "240 lbs",
-   "age": 25,
+   "age": 26,
    "status": "Active",
    "injuries": []
   },
   {
-   "id": "4570546",
-   "name": "Swayze Bozeman",
+   "id": "4427834",
+   "name": "Erick All Jr.",
+   "pos": "TE",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "83",
+   "height": "6' 5\"",
+   "weight": "255 lbs",
+   "age": 26,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-10-28T19:05Z"
+    }
+   ]
+  },
+  {
+   "id": "3051746",
+   "name": "Oren Burks",
    "pos": "LB",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "47",
-   "height": "6' 2\"",
-   "weight": "225 lbs",
-   "age": 27,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-10-12T21:04Z"
-    }
-   ]
-  },
-  {
-   "id": "3125356",
-   "name": "Jalen Davis",
-   "pos": "CB",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "35",
-   "height": "5' 10\"",
-   "weight": "186 lbs",
-   "age": 30,
-   "status": "Day-To-Day",
-   "injuries": [
-    {
-     "status": "Injured Reserve",
-     "date": "2026-09-29T23:16Z"
-    }
-   ]
-  },
-  {
-   "id": "4368003",
-   "name": "Andrei Iosivas",
-   "pos": "WR",
-   "posGroup": "injuredReserveOrOut",
-   "jersey": "80",
+   "jersey": "42",
    "height": "6' 3\"",
-   "weight": "210 lbs",
-   "age": 27,
+   "weight": "233 lbs",
+   "age": 31,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-09-26T20:26Z"
+     "date": "2026-12-20T01:48Z"
     }
    ]
   },
   {
-   "id": "4689117",
-   "name": "Brian Parker II",
-   "pos": "OT",
+   "id": "4710752",
+   "name": "Cashius Howell",
+   "pos": "DE",
    "posGroup": "injuredReserveOrOut",
-   "jersey": "62",
-   "height": "6' 5\"",
-   "weight": "310 lbs",
-   "age": 22,
+   "jersey": "55",
+   "height": "6' 3\"",
+   "weight": "255 lbs",
+   "age": 23,
    "status": "Day-To-Day",
    "injuries": [
     {
      "status": "Injured Reserve",
-     "date": "2026-09-08T20:42Z"
+     "date": "2026-11-04T01:35Z"
+    }
+   ]
+  },
+  {
+   "id": "3050481",
+   "name": "Tanner Hudson",
+   "pos": "TE",
+   "posGroup": "injuredReserveOrOut",
+   "jersey": "87",
+   "height": "6' 5\"",
+   "weight": "241 lbs",
+   "age": 32,
+   "status": "Day-To-Day",
+   "injuries": [
+    {
+     "status": "Injured Reserve",
+     "date": "2026-10-19T23:18Z"
     }
    ]
   },
@@ -1850,18 +1941,6 @@
    "injuries": []
   },
   {
-   "id": "4259592",
-   "name": "Sean Clifford",
-   "pos": "QB",
-   "posGroup": "practiceSquad",
-   "jersey": "4",
-   "height": "6' 2\"",
-   "weight": "212 lbs",
-   "age": 28,
-   "status": "Practice Squad",
-   "injuries": []
-  },
-  {
    "id": "4426992",
    "name": "Howard Cross III",
    "pos": "DT",
@@ -1881,19 +1960,31 @@
    "jersey": "51",
    "height": "6' 5\"",
    "weight": "280 lbs",
-   "age": 25,
+   "age": 26,
    "status": "Practice Squad",
    "injuries": []
   },
   {
-   "id": "4429636",
-   "name": "Blake Freeland",
+   "id": "4429000",
+   "name": "Myles Hinton",
    "pos": "OT",
    "posGroup": "practiceSquad",
+   "jersey": "77",
+   "height": "6' 6\"",
+   "weight": "323 lbs",
+   "age": 24,
+   "status": "Practice Squad",
+   "injuries": []
+  },
+  {
+   "id": "4361437",
+   "name": "Emany Johnson",
+   "pos": "LB",
+   "posGroup": "practiceSquad",
    "jersey": null,
-   "height": "6' 7\"",
-   "weight": "302 lbs",
-   "age": 25,
+   "height": "6' 2\"",
+   "weight": "218 lbs",
+   "age": 26,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -1922,14 +2013,14 @@
    "injuries": []
   },
   {
-   "id": "4597253",
-   "name": "Isaiah Nwokobia",
-   "pos": "S",
+   "id": "4687509",
+   "name": "Caden Prieskorn",
+   "pos": "TE",
    "posGroup": "practiceSquad",
-   "jersey": "41",
-   "height": "6' 1\"",
-   "weight": "206 lbs",
-   "age": 23,
+   "jersey": null,
+   "height": "6' 5\"",
+   "weight": "255 lbs",
+   "age": 27,
    "status": "Practice Squad",
    "injuries": []
   },
@@ -1958,14 +2049,14 @@
    "injuries": []
   },
   {
-   "id": "4570738",
-   "name": "Ke'Shawn Williams",
-   "pos": "WR",
+   "id": "4240071",
+   "name": "Russ Yeast",
+   "pos": "S",
    "posGroup": "practiceSquad",
-   "jersey": "12",
-   "height": "5' 9\"",
-   "weight": "189 lbs",
-   "age": 24,
+   "jersey": "22",
+   "height": "5' 10\"",
+   "weight": "195 lbs",
+   "age": 27,
    "status": "Practice Squad",
    "injuries": []
   }

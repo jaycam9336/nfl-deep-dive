@@ -1,0 +1,91 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coverage & verification — NFL Deep Dive</title>
+<link rel="stylesheet" href="preview.css">
+<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;background:#0a1628;color:#fff;margin:0}
+.tc{background:#132c4d;border-radius:14px;margin:10px 12px;padding:12px 14px}
+.tc summary{display:flex;align-items:center;gap:10px;min-height:52px;cursor:pointer;font-weight:900;font-size:18px;list-style:none}
+.tc summary::-webkit-details-marker{display:none}
+.tc summary img{width:40px;height:40px;object-fit:contain;background:#fff;border-radius:50%}
+.tc summary .dots{margin-left:auto;display:flex;gap:4px}.dot{width:12px;height:12px;border-radius:50%;display:inline-block}
+.dot.multi{background:#2faa55}.dot.partial{background:#3b8fc4}.dot.single{background:#d9a400}.dot.missing{background:#c0392b}
+.crow{display:flex;gap:10px;align-items:flex-start;border-top:1px solid #2a4a73;padding:10px 0}
+.crow .lbl{flex:0 0 38%;font-weight:800}.crow .val{flex:1}.crow .val .small{display:block;margin-top:3px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:8px 12px}
+.sum{background:#132c4d;border-radius:12px;padding:12px}.sum b{font-size:24px;display:block}
+</style></head>
+<body data-page="coverage">
+<div class="card"><h2>What data is verified?</h2>
+<p class="small">This page only restates the verification labels already stored with each team's data. It does not add or change any stat. Tap a team to see each data area.</p>
+<div class="legend"><span class="pill multi">Multi-source checked</span><span class="pill partial">Partly checked</span><span class="pill single">Single source</span><span class="pill missing">Missing / pending</span></div></div>
+<div class="grid2" id="sums"></div>
+<div class="chips" id="flt"><button data-f="all" class="on">All teams</button><button data-f="norec">Missing records list</button><button data-f="sale">Has verified sale price</button><button data-f="nosale">No verified sale price</button></div>
+<div style="padding:0 12px"><input id="q" type="search" placeholder="Filter teams…" aria-label="Filter teams"></div>
+<div id="list"></div>
+<div class="src" id="src"></div>
+<script src="preview.js"></script>
+<script>
+const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;');
+let C=null, T={}, filter='all';
+flt.querySelectorAll('button').forEach(b=>b.onclick=()=>{filter=b.dataset.f;flt.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));render();});
+q.oninput=render;
+function areas(c){
+  const A=[];
+  A.push(['Depth chart & roster','single','Single source (ESPN). '+c.depth.n+' depth-chart spots, '+c.roster+' roster players.']);
+  A.push(['Injuries & availability','single','Single source / unverified (ESPN only). '+c.injuries.n+' players currently not Active.']);
+  const d=c.draft; let ds='single', dt='Single source (nflverse, from Pro-Football-Reference).';
+  if(d.r1_total){ const full=d.r1_matched>=d.r1_total && !d.disagree; ds=full?'partial':'partial'; dt='Round 1 cross-checked vs Wikipedia: '+d.r1_matched+' of '+d.r1_total+' matched'+(d.disagree?', '+d.disagree+' disagreements':'')+'. Rounds 2+ single source.'; }
+  A.push(['Draft history',d.n?ds:'missing',d.n? d.n+' picks, '+d.min+'–'+d.max+'. '+dt+' Drafts before '+d.min+' not in dataset.' : 'No draft data.']);
+  const sr=c.staged_records;
+  if(!c.records.n && sr && sr.n){ const vs=sr.summary||{}; const st=(vs.verified_multi_source&&vs.verified_multi_source===vs.total_records)?'multi':'partial';
+    A.push(['Franchise records', st, 'Record book: '+sr.n+' records, '+(vs.verified_multi_source??'?')+' multi-source verified, '+(vs.single_source_statmuse??'?')+' single-source, '+(vs.disagreements??0)+' disagreements. Updated '+(sr.updated||'')+'. ']);
+    A.push(['Playoff records', sr.playoff_n?'partial':'missing', sr.playoff_n? sr.playoff_n+' playoff records, each tagged in the Playoffs tab.' : 'No playoff records.']);
+  } else {
+  A.push(['Franchise records', c.records.n?'single':'missing', c.records.n? c.records.n+' records from Wikipedia list (cites Pro-Football-Reference); single source pending full cross-check.' : 'No Wikipedia team-records list — records PENDING. Computed leaders 1999–2025 shown instead (single-source computed, not all-time).']);
+  A.push(['Playoff records', c.playoff_records?'single':'missing', c.playoff_records? c.playoff_records+' playoff records (Wikipedia list), single source.' : 'No playoff records list — pending.']);
+  }
+  const w=c.h2h.wl||{}; let hs='single', ht='Computed from nflverse games (1999+), '+c.h2h.n+' opponents, '+c.playoff_games+' playoff games.';
+  if(w.seasons_compared){ if(w.matches===w.seasons_compared){hs='multi'; ht+=' Season W-L cross-checked vs Wikipedia: '+w.matches+' of '+w.seasons_compared+' seasons match.';} else {hs='partial'; ht+=' Season W-L vs Wikipedia: '+w.matches+' of '+w.seasons_compared+' match.';} }
+  A.push(['Vs other teams / seasons',hs,ht]);
+  const s=c.seasons; A.push(['History (season table)','single', s.n+' seasons from Wikipedia.'+(s.missing&&s.missing.length?' Missing years in parse: '+s.missing.join(', ')+' (pending, not filled in).':'')]);
+  const k=c.college; if(k){ const st=k.draft_espn_nflverse_exact_match>=k.depth_players?'multi':'partial';
+    A.push(['College',st,'College name + draft: ESPN vs nflverse, '+k.draft_espn_nflverse_exact_match+' of '+k.depth_players+' exact draft matches. College season stats: single source (ESPN), '+k.with_college_season_stats+' of '+k.depth_players+' players have stat lines.']); }
+  else A.push(['College','missing','College profiles pending.']);
+  const o=c.origins; let os, ot;
+  if(o.sales){ os=o.sales_2src===o.sales?'multi':'partial'; ot=o.tx+' transactions listed; '+o.sales+' sale/purchase'+(o.sales>1?'s':'')+', '+o.sales_2src+' of them multi-source verified.'; }
+  else if(o.tx){ os='partial'; ot=o.tx+' transaction'+(o.tx>1?'s':'')+' listed (fees/succession/relocation), no verified sale price in this build.'; }
+  else { os='missing'; ot='No verified sale price in this build — pending research, not invented.'; }
+  A.push(['Origins & ownership',os,ot]);
+  if(c.staged_origins) A.push(['Ownership timeline','partial', c.staged_origins.timeline+' ownership periods listed in the owner-by-owner timeline. Updated '+(c.staged_origins.updated||'')+'.']);
+  const sg=c.staged||{};
+  if(sg.draft && sg.draft.added_1976_1979_count){ const dd=sg.draft; A.push(['Draft history before 1980', dd.added_multi_source===dd.added_1976_1979_count?'multi':'partial', 'Full draft list on the Draft tab goes back to the franchise’s first draft (as early as 1936). Verification counts below cover the 1976–1979 picks: '+dd.added_1976_1979_count+' picks, '+dd.added_multi_source+' multi-source, '+dd.added_single_source+' single-source. Updated '+(dd.last_updated_ct||'')+'.']); }
+  if(sg.games_pre1999 && sg.games_pre1999.total){ const gg=sg.games_pre1999, v=gg.verification_counts||{}; const multi=v.verified_multi_source_538_spreadspoke||0; const st=multi===gg.total?'multi':'partial';
+    A.push(['Game history before 1999', st, gg.total+' games, '+(gg.coverage||[]).join('–')+'. '+Object.entries(v).map(([k,n])=>k.replace(/_/g,' ')+': '+n).join(' • ')+(gg.wiki&&gg.wiki.compared?'. Season W-L vs Wikipedia: '+gg.wiki.matched+' of '+gg.wiki.compared+' match.':'')]); }
+  else if(sg.files && sg.files.includes('staged_games_pre1999.json')) A.push(['Game history before 1999','missing','No pre-1999 games for this team in the staged file.']);
+  return A;
+}
+function render(){
+  const f=q.value.toLowerCase(); let n=0, html='';
+  Object.keys(C.teams).map(a=>[a,C.teams[a]]).sort((x,y)=>x[1].name.localeCompare(y[1].name)).forEach(([a,c])=>{
+    if(f && !c.name.toLowerCase().includes(f) && !a.toLowerCase().includes(f)) return;
+    if(filter==='norec' && (c.records.n || (c.staged_records&&c.staged_records.n))) return;
+    if(filter==='sale' && !c.origins.sales) return;
+    if(filter==='nosale' && c.origins.sales) return;
+    n++; const A=areas(c), t=T[a]||{};
+    html+='<details class="tc"'+(location.hash==='#'+a?' open':'')+' id="'+a+'"><summary>'+(t.logo?'<img src="'+t.logo+'" alt="">':'')+esc(c.name)+'<span class="dots">'+A.map(x=>'<span class="dot '+x[1]+'" title="'+esc(x[0])+'"></span>').join('')+'</span></summary>'
+      +A.map(x=>'<div class="crow"><div class="lbl">'+esc(x[0])+'</div><div class="val"><span class="pill '+x[1]+'">'+({multi:'Multi-source checked',partial:'Partly checked',single:'Single source',missing:'Missing / pending'}[x[1]])+'</span><span class="small">'+esc(x[2])+'</span></div></div>').join('')
+      +'<div class="row2" style="margin-top:8px"><a class="btn alt" href="team.html?abbr='+a+'&id='+(t.id||'')+'&name='+encodeURIComponent(c.name)+'">Open '+esc(t.short||a)+' hub →</a></div>'
+      +'<p class="small">Team data last updated: '+esc(c.updated||'unknown')+'</p></details>';
+  });
+  list.innerHTML=html||'<div class="card">No teams match.</div>';
+}
+Promise.all([fetch('data/preview/coverage.json').then(r=>r.json()), fetch('data/preview/search_index.json').then(r=>r.json())]).then(([c,s])=>{
+  C=c; T=Object.fromEntries(s.teams.map(t=>[t.abbr,t]));
+  const all=Object.values(c.teams), N=all.length;
+  const norec=all.filter(x=>!x.records.n && !(x.staged_records&&x.staged_records.n)).length; const stgrec=all.filter(x=>!x.records.n && x.staged_records&&x.staged_records.n).length, sale=all.filter(x=>x.origins.sales).length, sale2=all.filter(x=>x.origins.sales_2src).length;
+  const wl=all.filter(x=>x.h2h.wl&&x.h2h.wl.seasons_compared&&x.h2h.wl.matches===x.h2h.wl.seasons_compared).length;
+  sums.innerHTML='<div class="sum"><b>'+N+'</b>team hubs</div><div class="sum"><b>'+(N-norec)+' / '+N+'</b>have a franchise records list</div><div class="sum"><b>'+wl+' / '+N+'</b>season W-L fully matches Wikipedia</div><div class="sum"><b>'+sale+'</b>teams with a sale price listed ('+sale2+' with a multi-source verified sale)</div>';
+  src.innerHTML='Built from each team\'s crosscheck.json, records.json, playoff_records.json, draft.json, history.json, college.json and origins.json already in the app. Coverage summary built '+esc(c.built_ct)+' (Central).'+(c.staged_picked_up&&c.staged_picked_up.length?' Includes updates from: '+c.staged_picked_up.length+' files.':' No staged record/ownership updates picked up yet.');
+  const h=location.hash.slice(1).toUpperCase(); const el=h&&document.getElementById(h); if(el){ el.open=true; el.scrollIntoView({block:'start'}); }
+  render();
+}).catch(e=>{list.innerHTML='<div class="card">Could not load coverage: '+esc(e.message)+'</div>';});
+</script></body></html>
