@@ -1,0 +1,3337 @@
+{
+  "schema_version": "2.0",
+  "updated_at_ct": "2026-12-25 02:37 PM CT",
+  "source_files": {
+    "daily_ggg_csv": "/workspace/gimmegimme/pick-record.csv",
+    "parlay_csv": "/workspace/gimmegimme/parlay-record.csv",
+    "vs_mode_csv": "/workspace/gimmegimme/vs-mode-record.csv"
+  },
+  "records": {
+    "daily_ggg": {
+      "wins": 1,
+      "losses": 2,
+      "pushes": 0,
+      "display": "1-2"
+    },
+    "daily_parlay": {
+      "wins": 0,
+      "losses": 2,
+      "pushes": 0,
+      "display": "0-2"
+    },
+    "vs_mode": [
+      {
+        "date": "2026-12-21",
+        "game": "New England Patriots at Kansas City Chiefs",
+        "kickoff_ct": "7:15 PM CT",
+        "jaydan_pick": "Kansas City Chiefs ML",
+        "jaydan_odds": "-635",
+        "bot_pick": "Kansas City Chiefs ML",
+        "bot_odds": "-635",
+        "winner": "New England Patriots",
+        "jaydan_record": "0-1",
+        "bot_record": "0-1",
+        "sport": "NFL"
+      },
+      {
+        "date": "2026-12-25",
+        "game": "Green Bay Packers at Chicago Bears",
+        "kickoff_ct": "12:00 PM CT",
+        "jaydan_pick": "Chicago Bears ML",
+        "jaydan_odds": "-200",
+        "bot_pick": "Chicago Bears ML",
+        "bot_odds": "-200",
+        "winner": "pending",
+        "jaydan_record": "0-1",
+        "bot_record": "0-1",
+        "sport": "NFL"
+      },
+      {
+        "date": "2026-12-25",
+        "game": "Bills at Broncos",
+        "kickoff_ct": "3:30 PM CT",
+        "jaydan_pick": "Bills ML",
+        "jaydan_odds": "-195",
+        "bot_pick": "Bills ML",
+        "bot_odds": "-195",
+        "winner": "pending",
+        "jaydan_record": "0-1",
+        "bot_record": "0-1",
+        "sport": "NFL"
+      },
+      {
+        "date": "2026-12-25",
+        "game": "Rams at Seahawks",
+        "kickoff_ct": "7:15 PM CT",
+        "jaydan_pick": "Seahawks ML",
+        "jaydan_odds": "-215",
+        "bot_pick": "Seahawks ML",
+        "bot_odds": "-215",
+        "winner": "pending",
+        "jaydan_record": "0-1",
+        "bot_record": "0-1",
+        "sport": "NFL"
+      }
+    ]
+  },
+  "vs_mode_rules": {
+    "football": {
+      "cadence": "weekly",
+      "head_to_head": "always"
+    },
+    "nba": {
+      "cadence": "daily",
+      "head_to_head": "only_if_jaydan_submits"
+    },
+    "nhl": {
+      "cadence": "daily",
+      "head_to_head": "only_if_jaydan_submits"
+    },
+    "bot_pick_policy": "Always locks in its true best pick, even when matching Jaydan side."
+  },
+  "history": {
+    "daily_ggg": [
+      {
+        "date": "2026-12-21",
+        "pick": "Hunter Henry Over 26.5 receiving yards",
+        "game": "New England Patriots at Kansas City Chiefs",
+        "market": "Player prop - receiving yards",
+        "line": "Over 26.5",
+        "odds": "-110",
+        "source": "DraftKings consensus (Fliff prop price not public)",
+        "kickoff_ct": "7:15 PM CT",
+        "result": "win",
+        "record": "1-0",
+        "sport": "NFL"
+      },
+      {
+        "date": "2026-12-22",
+        "pick": "Minnesota Wild ML",
+        "game": "Los Angeles Kings at Minnesota Wild (NHL)",
+        "market": "Moneyline",
+        "line": "ML",
+        "odds": "-200",
+        "source": "Fliff via AgentBets (5:00 AM CT)",
+        "kickoff_ct": "7:00 PM CT",
+        "result": "loss (Kings 9 Wild 3)",
+        "record": "1-1",
+        "sport": "NHL"
+      },
+      {
+        "date": "2026-12-24",
+        "pick": "C.J. Stroud Over 20.5 completions",
+        "game": "Houston Texans at Philadelphia Eagles",
+        "market": "Player prop - pass completions",
+        "line": "Over 20.5",
+        "odds": "-115",
+        "source": "Fliff via SignalOdds API (prop updated 11:14 AM CT Dec 24)",
+        "kickoff_ct": "7:15 PM CT",
+        "result": "loss (Stroud 16/28 completions, 114 yds in heavy rain; HOU 17 PHI 13)",
+        "record": "1-2",
+        "sport": "NFL"
+      }
+    ],
+    "parlays": [
+      {
+        "date": "2026-12-22",
+        "legs": "Delaware ML (-140) | New Jersey Devils ML (-170) | Minnesota Wild ML (-200)",
+        "combined_odds": "+308",
+        "source": "Fliff via AgentBets/SignalOdds (6:00 AM CT)",
+        "first_start_ct": "12:30 PM CT",
+        "result": "loss - all 3 legs lost (Delaware L 9-28 vs Miami OH; Devils L 2-3 at Rangers; Wild L 3-9 vs Kings)",
+        "record": "0-1",
+        "sport": "Multi-Sport (NCAAF/NHL)"
+      },
+      {
+        "date": "2026-12-24",
+        "legs": "SGP (Texans @ Eagles): Houston Texans ML (-333) | C.J. Stroud Over 199.5 passing yards (-189, ALTERNATE line) | Xavier Hutchinson Over 2.5 receptions (-185)",
+        "combined_odds": "SGP - depends on Fliff slip (not a straight product of leg prices)",
+        "source": "Fliff via SignalOdds API (ML updated 11:47 AM CT Dec 24)",
+        "first_start_ct": "7:15 PM CT",
+        "result": "loss - 2 of 3 hit (Texans ML W 17-13; Hutchinson 3 rec W; Stroud 114 pass yds L in rain)",
+        "record": "0-2",
+        "sport": "NFL"
+      }
+    ],
+    "vs_mode": [
+      {
+        "date": "2026-12-21",
+        "game": "New England Patriots at Kansas City Chiefs",
+        "kickoff_ct": "7:15 PM CT",
+        "jaydan_pick": "Kansas City Chiefs ML",
+        "jaydan_odds": "-635",
+        "bot_pick": "Kansas City Chiefs ML",
+        "bot_odds": "-635",
+        "winner": "New England Patriots",
+        "jaydan_record": "0-1",
+        "bot_record": "0-1",
+        "sport": "NFL"
+      }
+    ]
+  },
+  "active_picks": {
+    "status": "official_christmas_day_locked",
+    "note": "Early holiday weekend candidates (Dec 25-27); not logged to official records until game-day Fliff refresh.",
+    "board_url": "https://cursor.com/canvas/store-214a072c-2bf8-45b9-82d1-3063cbab33dd/59cf25ec-0d2f-4a52-912a-d3c8f74a2f06",
+    "days": [
+      {
+        "date": "2026-12-24",
+        "label": "Thursday Dec 24 (Christmas Eve)",
+        "status": "graded_loss",
+        "daily_ggg": {
+          "sport": "NFL",
+          "pick": "C.J. Stroud Over 20.5 completions",
+          "game": "Houston Texans at Philadelphia Eagles",
+          "kickoff_ct": "7:15 PM CT",
+          "odds": "-115",
+          "line_type": "main line",
+          "source": "Fliff via SignalOdds API (11:14 AM CT)",
+          "safer_alternate": "C.J. Stroud Over 19.5 completions -164 (Fliff ALTERNATE line)",
+          "reasoning": "Stroud cleared 20.5 completions in 11 of 14 games and 5 of his last 5 (21, 26, 25, 32, 27); season median 24.5. Houston is pass-first (5th in pass yds/g, 31st in rush yds/g). PHI starting QB Tanner McKee with Jalen Hurts and Joe Milton on IR; PHI allows 243.9 pass yds/g (21st). Not on injury report.",
+          "main_risk": "Steady rain in Philadelphia (NWS 100% light rain 6-9 PM CT, gusts up to 31 mph per AccuWeather) plus a 35.5 total; exactly 20 completions loses (happened Week 10 at CLE).",
+          "result": "loss (Stroud 16/28 completions, 114 yds in heavy rain; HOU 17 PHI 13)"
+        },
+        "parlay": {
+          "sport": "NFL",
+          "type": "3-leg Same Game Parlay (Texans @ Eagles)",
+          "legs": [
+            {
+              "leg": "Houston Texans ML",
+              "odds": "-333",
+              "source": "Fliff via SignalOdds API (11:47 AM CT)",
+              "kickoff_ct": "7:15 PM CT",
+              "reasoning": "PHI on 3rd-string QB Tanner McKee (Hurts + Milton IR), Saquon Barkley IR, Will Shipley OUT; line moved from PHI -2.5 open to HOU -6.5."
+            },
+            {
+              "leg": "C.J. Stroud Over 199.5 passing yards (ALTERNATE line)",
+              "odds": "-189",
+              "source": "Fliff via SignalOdds API",
+              "kickoff_ct": "7:15 PM CT",
+              "reasoning": "Stroud topped 199.5 in 11 of 14 games and 4 of last 5; season avg 266.4, median 257.5."
+            },
+            {
+              "leg": "Xavier Hutchinson Over 2.5 receptions",
+              "odds": "-185",
+              "source": "Fliff via SignalOdds API (price last updated 10:34 PM CT Dec 23)",
+              "kickoff_ct": "7:15 PM CT",
+              "reasoning": "3+ catches in 11 of 14 games; 4+ in each of last 3 (4, 6, 4); full practice Tuesday, no designation."
+            }
+          ],
+          "combined_odds": "SGP - depends on Fliff slip",
+          "fliff_note": "All legs are .5 lines or ML, so no push risk under Fliff SGP push rule. Confirm the slip accepts the SGP.",
+          "result": "loss - 2 of 3 hit (Texans ML W 17-13; Hutchinson 3 rec W; Stroud 114 pass yds L in rain)"
+        }
+      },
+      {
+        "date": "2026-12-25",
+        "label": "Friday Dec 25 (Christmas)",
+        "daily_ggg": {
+          "sport": "NFL",
+          "pick": "Kyren Williams Over 20.5 rushing yards",
+          "game": "Los Angeles Rams at Seattle Seahawks",
+          "kickoff_ct": "7:15 PM CT",
+          "odds": "-125",
+          "line_type": "main line",
+          "source": "Fliff via SignalOdds API (prop updated 7:24 PM CT Dec 24)",
+          "reasoning": "Kyren cleared 20.5 rushing yards in 13 of 14 games and 4 of his last 5 (23, 46, 14, 35, 34). The 20.5 line already prices his reduced role behind Blake Corum (6 carries in each of the last two games, 35 and 34 yards). Seattle weather at 7:15 PM CT is mostly cloudy, 5 mph wind, gusts about 9 mph, 0% precipitation. Early candidate James Cook Over 88.5 moved to Fliff 93.5 (-120), where Cook is 9 of 14 and 3 of his last 5.",
+          "main_risk": "Kyren had only 4 carries for 14 yards vs Kansas City on Dec 4, his lone miss. Another committee game with about 4 carries could keep him under 20.5. Seattle is the No. 4 rush defense (91.1 rush ypg allowed).",
+          "result": "pending"
+        },
+        "parlay": {
+          "sport": "NFL + NBA",
+          "type": "3-leg cross-game parlay (3 different games)",
+          "legs": [
+            {
+              "leg": "Chicago Bears ML",
+              "game": "Green Bay Packers at Chicago Bears",
+              "odds": "-200",
+              "source": "Fliff via SignalOdds API (3:02 AM CT Dec 25) and AgentBets (7:00 AM CT)",
+              "kickoff_ct": "12:00 PM CT",
+              "reasoning": "Bears are 11-3 at home vs Packers 8-6; ESPN projection 60.8% Chicago. Jacobs and Watson have no designation. Chicago gusts near 30 mph argue against a passing prop, so the moneyline is the Chicago leg."
+            },
+            {
+              "leg": "San Antonio Spurs ML",
+              "game": "San Antonio Spurs at New York Knicks",
+              "odds": "-222",
+              "source": "Fliff via SignalOdds API (7:02 AM CT Dec 25); AgentBets listed -220 at 7:00 AM CT",
+              "kickoff_ct": "11:00 AM CT",
+              "reasoning": "Spurs are 26-6 and won 4 of their last 5; Knicks are 15-15 and lost 3 straight. Indoor, no weather risk. De'Aaron Fox is OUT for San Antonio."
+            },
+            {
+              "leg": "Derrick Jones Jr. Over 7.5 points",
+              "game": "Denver Nuggets at Golden State Warriors",
+              "odds": "-141",
+              "source": "Fliff via SignalOdds API (points prop updated 9:34 PM CT Dec 24)",
+              "kickoff_ct": "9:30 PM CT",
+              "reasoning": "Jones cleared 7.5 points in 23 of 30 games, 9 of his last 10, and 5 straight (16, 8, 12, 9, 12). Denver is without DeMar DeRozan. Indoor."
+            }
+          ],
+          "combined_odds": "+272 estimated straight-parlay product of -200, -222, and -141; confirm the Fliff slip",
+          "independence": "No overlap with Daily GGG Kyren Williams, and none of the three legs is in Rams at Seahawks.",
+          "result": "pending"
+        },
+        "status": "official_pending"
+      },
+      {
+        "date": "2026-12-26",
+        "label": "Saturday Dec 26",
+        "daily_ggg": {
+          "sport": "NFL",
+          "pick": "Kirk Cousins Over 240.5 passing yards",
+          "game": "Commanders at Vikings",
+          "kickoff_ct": "7:00 PM CT",
+          "odds": "-111 DK (Fliff props pending)",
+          "reasoning": "Cleared 240.5 in 10 of 15 and 3 straight (382, 266, 262) indoors against a Washington secondary allowing 27 pass TDs."
+        },
+        "parlay": {
+          "sport": "NFL",
+          "combined_odds": "Pending Fliff SGP/combo check (Chase priced at alt 6.5)",
+          "legs": [
+            {
+              "pick": "Ja'Marr Chase Over 6.5 receptions",
+              "odds": "-188 FD (alt)",
+              "game": "Bengals at Colts",
+              "kickoff_ct": "3:30 PM CT",
+              "reasoning": "High-volume indoor spot below 7.5 consensus."
+            },
+            {
+              "pick": "Bengals-Colts Over 53.5",
+              "odds": "-115 Fliff",
+              "game": "Bengals at Colts",
+              "kickoff_ct": "3:30 PM CT",
+              "reasoning": "Indoors with two fast-scoring offenses."
+            },
+            {
+              "pick": "Jayden Daniels Under 194.5 passing yards",
+              "odds": "-113 DK",
+              "game": "Commanders at Vikings",
+              "kickoff_ct": "7:00 PM CT",
+              "reasoning": "Under in 4 of last 5 vs. Minnesota #1 pass defense (48 sacks)."
+            }
+          ]
+        }
+      },
+      {
+        "date": "2026-12-27",
+        "label": "Sunday Dec 27",
+        "daily_ggg": {
+          "sport": "NFL",
+          "pick": "Bryce Young Over 228.5 passing yards (best early lean, no lock yet)",
+          "game": "Panthers at Steelers",
+          "kickoff_ct": "12:00 PM CT",
+          "odds": "Consensus 228.5 (alt 227.5 -115 BetMGM; Fliff props pending)",
+          "reasoning": "Cleared 228.5 in 11 of 14 and 5 straight (254, 304, 255, 312, 340)."
+        },
+        "parlay": {
+          "sport": "NFL",
+          "combined_odds": "Pending exact consensus prices on Fliff",
+          "legs": [
+            {
+              "pick": "Chris Olave Over 67.5 receiving yards",
+              "odds": "-113 DK",
+              "game": "Cardinals at Saints",
+              "kickoff_ct": "12:00 PM CT",
+              "reasoning": "Clear WR1 target share indoors vs. Arizona."
+            },
+            {
+              "pick": "Brock Purdy Over 260.5 passing yards",
+              "odds": "alt 259.5 -114 Fanatics",
+              "game": "49ers at Chiefs",
+              "kickoff_ct": "3:25 PM CT",
+              "reasoning": "7 of 13 over 260.5 and projected 273.0 in marquee matchup."
+            },
+            {
+              "pick": "Dak Prescott Over 260.5 passing yards",
+              "odds": "alt 255.5 -120 Fanatics",
+              "game": "Jaguars at Cowboys",
+              "kickoff_ct": "7:20 PM CT",
+              "reasoning": "Indoors with projected 275.0 passing yards in likely pass-heavy script."
+            }
+          ]
+        }
+      }
+    ],
+    "vs_mode": [
+      {
+        "date": "2026-12-25",
+        "game": "Green Bay Packers at Chicago Bears",
+        "kickoff_ct": "12:00 PM CT",
+        "jaydan_pick": "Chicago Bears ML",
+        "jaydan_odds": "-200",
+        "bot_pick": "Chicago Bears ML",
+        "bot_odds": "-200",
+        "winner": "pending",
+        "jaydan_record": "0-1",
+        "bot_record": "0-1",
+        "sport": "NFL"
+      },
+      {
+        "date": "2026-12-25",
+        "game": "Bills at Broncos",
+        "kickoff_ct": "3:30 PM CT",
+        "jaydan_pick": "Bills ML",
+        "jaydan_odds": "-195",
+        "bot_pick": "Bills ML",
+        "bot_odds": "-195",
+        "winner": "pending",
+        "jaydan_record": "0-1",
+        "bot_record": "0-1",
+        "sport": "NFL"
+      },
+      {
+        "date": "2026-12-25",
+        "game": "Rams at Seahawks",
+        "kickoff_ct": "7:15 PM CT",
+        "jaydan_pick": "Seahawks ML",
+        "jaydan_odds": "-215",
+        "bot_pick": "Seahawks ML",
+        "bot_odds": "-215",
+        "winner": "pending",
+        "jaydan_record": "0-1",
+        "bot_record": "0-1",
+        "sport": "NFL"
+      }
+    ]
+  },
+  "vs_mode_nfl_week16": {
+    "week": 16,
+    "label": "NFL Week 16 (Dec 24-28, 2026)",
+    "games": [
+      {
+        "event_id": "401873140",
+        "week": 16,
+        "away": "HOU",
+        "home": "PHI",
+        "away_record": "5-9",
+        "home_record": "4-10",
+        "kickoff_ct": "Thu Dec 24, 2026 07:15 PM CT",
+        "kickoff_day_ct": "Thursday",
+        "is_dome": false,
+        "bot_pick_abbr": "HOU",
+        "bot_pick_label": "Texans ML",
+        "confidence": "High",
+        "reasoning": "Re-checked Dec 24: PHI starts 3rd-string QB Tanner McKee (Hurts and Milton on IR), Saquon Barkley on IR, RB Will Shipley OUT, CB Riq Woolen OUT, DT Jalen Carter questionable. Market moved from PHI -2.5 / -135 open to HOU -6.5 / Fliff -333. Houston OUT: G Ed Ingram, DT Tommy Togiai, LB Henry To'oTo'o, TE Marlin Klein; WR Tank Dell questionable (expected to play). Jaydan's pick not yet submitted.",
+        "bot_pick_odds": "-333",
+        "bot_pick_odds_source": "Fliff via SignalOdds API (11:47 AM CT Dec 24)",
+        "jaydan_pick": "pending",
+        "locked_at_ct": "2026-12-24 12:05 PM CT",
+        "matchup_details": {
+          "sport": "NFL",
+          "kickoff_ct": "Thu Dec 24, 2026 07:15 PM CT",
+          "environment": "Outdoor",
+          "away_stats": {
+            "team": "Houston Texans",
+            "record": "5-9",
+            "ppg": 23.1,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "2-5",
+            "away_record": null,
+            "streak": "L3"
+          },
+          "home_stats": {
+            "team": "Philadelphia Eagles",
+            "record": "4-10",
+            "ppg": 18.6,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "2-6",
+            "away_record": null,
+            "streak": "L3"
+          },
+          "fliff_odds": {
+            "away_ml": 155,
+            "home_ml": -200,
+            "spread": "-3.5 (+105)",
+            "total": "47.5 (-115 / -105)",
+            "vig_pct": 5.88,
+            "source": "Fliff via AgentBets"
+          },
+          "key_injuries": {
+            "away": [
+              "TE Marlin Klein \u2014 Questionable (Concussion)",
+              "WR Tank Dell \u2014 Questionable (Abdomen)",
+              "DE Dylan Horton \u2014 Injured Reserve (Achilles)",
+              "G Ed Ingram \u2014 Doubtful (Ankle)",
+              "DE Logan Hall \u2014 Questionable (Knee)",
+              "DE Dominique Robinson \u2014 Injured Reserve (Knee)"
+            ],
+            "home": [
+              "QB Joe Milton III \u2014 Injured Reserve (Ankle)",
+              "WR Darius Cooper \u2014 Out (Knee)",
+              "CB Riq Woolen \u2014 Out (Quadriceps)",
+              "RB Saquon Barkley \u2014 Injured Reserve (Neck)",
+              "RB Will Shipley \u2014 Out (Oblique)",
+              "DT Byron Young \u2014 Injured Reserve (Pectoral)"
+            ]
+          },
+          "bot_scouting_edge": {
+            "pick": "Texans ML",
+            "confidence": "High",
+            "reasoning": "Re-checked Dec 24: PHI starts 3rd-string QB Tanner McKee (Hurts and Milton on IR), Saquon Barkley on IR, RB Will Shipley OUT, CB Riq Woolen OUT, DT Jalen Carter questionable. Market moved from PHI -2.5 / -135 open to HOU -6.5 / Fliff -333. Houston OUT: G Ed Ingram, DT Tommy Togiai, LB Henry To'oTo'o, TE Marlin Klein; WR Tank Dell questionable (expected to play). Jaydan's pick not yet submitted."
+          },
+          "data_as_of_ct": "2026-12-25 02:37 PM CT"
+        }
+      },
+      {
+        "event_id": "401873141",
+        "week": 16,
+        "away": "GB",
+        "home": "CHI",
+        "away_record": "8-6",
+        "home_record": "11-3",
+        "kickoff_ct": "Fri Dec 25, 2026 12:00 PM CT",
+        "kickoff_day_ct": "Friday",
+        "is_dome": false,
+        "bot_pick_abbr": "CHI",
+        "bot_pick_label": "Bears ML",
+        "confidence": "Medium-High",
+        "reasoning": "Re-checked Christmas morning: Chicago 11-3 at home vs Green Bay 8-6. Josh Jacobs and Christian Watson have no designation. Chicago OUT: CB Kyler Gordon, CB Clark Phillips III, LB Buddy Johnson. Soldier Field noon: sunny, 20 mph WSW, gusts about 30 mph, 0% precip. Bot locks Bears ML, matching Jaydan.",
+        "bot_pick_odds": "-200",
+        "bot_pick_odds_source": "Fliff via SignalOdds API (3:02 AM CT Dec 25) and AgentBets (7:00 AM CT)",
+        "jaydan_pick": "Chicago Bears ML",
+        "jaydan_odds": "-200",
+        "locked_at_ct": "2026-12-25 07:25 AM CT",
+        "result": "pending",
+        "matchup_details": {
+          "sport": "NFL",
+          "kickoff_ct": "Fri Dec 25, 2026 12:00 PM CT",
+          "environment": "Outdoor",
+          "away_stats": {
+            "team": "Green Bay Packers",
+            "record": "8-6",
+            "ppg": 24.1,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "4-3",
+            "away_record": null,
+            "streak": "W1"
+          },
+          "home_stats": {
+            "team": "Chicago Bears",
+            "record": "11-3",
+            "ppg": 27.5,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "6-1",
+            "away_record": null,
+            "streak": "L1"
+          },
+          "fliff_odds": {
+            "away_ml": 155,
+            "home_ml": -200,
+            "spread": "-3.5 (+105)",
+            "total": "47.5 (-115 / -105)",
+            "vig_pct": 5.88,
+            "source": "Fliff via AgentBets"
+          },
+          "key_injuries": {
+            "away": [
+              "RB Josh Jacobs \u2014 Questionable (Illness)",
+              "WR Christian Watson \u2014 Questionable (Quadriceps)",
+              "DE Lukas Van Ness \u2014 Questionable (Toe)",
+              "CB Kamal Hadden \u2014 Questionable (Hamstring)",
+              "CB Brandon Cisse \u2014 Doubtful (Ankle)",
+              "DT Karl Brooks \u2014 Injured Reserve (Knee)"
+            ],
+            "home": [
+              "S Dillon Thieneman \u2014 Questionable (Concussion)",
+              "LB Buddy Johnson \u2014 Questionable (Hamstring)",
+              "RB Zavier Scott \u2014 Injured Reserve (Wrist)",
+              "CB Clark Phillips III \u2014 Questionable (Knee)",
+              "CB Kyler Gordon \u2014 Doubtful (Hamstring)",
+              "S Elijah Hicks \u2014 Doubtful (Toe)"
+            ]
+          },
+          "bot_scouting_edge": {
+            "pick": "Bears ML",
+            "confidence": "Medium-High",
+            "reasoning": "Re-checked Christmas morning: Chicago 11-3 at home vs Green Bay 8-6. Josh Jacobs and Christian Watson have no designation. Chicago OUT: CB Kyler Gordon, CB Clark Phillips III, LB Buddy Johnson. Soldier Field noon: sunny, 20 mph WSW, gusts about 30 mph, 0% precip. Bot locks Bears ML, matching Jaydan."
+          },
+          "data_as_of_ct": "2026-12-25 02:37 PM CT"
+        }
+      },
+      {
+        "event_id": "401873142",
+        "week": 16,
+        "away": "BUF",
+        "home": "DEN",
+        "away_record": "12-2",
+        "home_record": "11-3",
+        "kickoff_ct": "Fri Dec 25, 2026 03:30 PM CT",
+        "kickoff_day_ct": "Friday",
+        "is_dome": false,
+        "bot_pick_abbr": "BUF",
+        "bot_pick_label": "Bills ML",
+        "confidence": "Medium",
+        "reasoning": "Buffalo 12-2 vs Denver 11-3. Denver OUT: LB Alex Singleton, LB Jonathon Cooper; OT Mike McGlinchey questionable. Denver weather calm, gusts about 6 mph. Jaydan has not submitted this game.",
+        "bot_pick_odds": "-195",
+        "bot_pick_odds_source": "Fliff via AgentBets (7:00 AM CT Dec 25); SignalOdds Fliff -196 updated 11:17 PM CT Dec 24",
+        "locked_at_ct": "2026-12-25 07:25 AM CT",
+        "matchup_details": {
+          "sport": "NFL",
+          "kickoff_ct": "Fri Dec 25, 2026 03:30 PM CT",
+          "environment": "Outdoor",
+          "away_stats": {
+            "team": "Buffalo Bills",
+            "record": "12-2",
+            "ppg": 30.3,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "6-1",
+            "away_record": null,
+            "streak": "W2"
+          },
+          "home_stats": {
+            "team": "Denver Broncos",
+            "record": "11-3",
+            "ppg": 24.1,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "6-0",
+            "away_record": null,
+            "streak": "W3"
+          },
+          "fliff_odds": {
+            "away_ml": 155,
+            "home_ml": -200,
+            "spread": "-3.5 (+105)",
+            "total": "47.5 (-115 / -105)",
+            "vig_pct": 5.88,
+            "source": "Fliff via AgentBets"
+          },
+          "key_injuries": {
+            "away": [
+              "LB Greg Rousseau \u2014 Questionable (Knee)",
+              "DT Zane Durant \u2014 Injured Reserve (Neck)",
+              "TE Keleki Latu \u2014 Questionable (Thumb)",
+              "DT Greg Gaines \u2014 Questionable (Ankle)",
+              "DE Landon Jackson \u2014 Questionable (Concussion)",
+              "WR Joshua Palmer \u2014 Injured Reserve (Hamstring)"
+            ],
+            "home": [
+              "OT Mike McGlinchey \u2014 Questionable (Ankle)",
+              "S JL Skinner \u2014 Questionable (Illness)",
+              "DE Eyioma Uwazurike \u2014 Questionable (Illness)",
+              "LB Jonathon Cooper \u2014 Questionable (Ankle)",
+              "LB Alex Singleton \u2014 Questionable (Ankle)",
+              "TE Caleb Lohner \u2014 Injured Reserve (Foot)"
+            ]
+          },
+          "bot_scouting_edge": {
+            "pick": "Bills ML",
+            "confidence": "Medium",
+            "reasoning": "Buffalo 12-2 vs Denver 11-3. Denver OUT: LB Alex Singleton, LB Jonathon Cooper; OT Mike McGlinchey questionable. Denver weather calm, gusts about 6 mph. Jaydan has not submitted this game."
+          },
+          "data_as_of_ct": "2026-12-25 02:37 PM CT"
+        }
+      },
+      {
+        "event_id": "401873143",
+        "week": 16,
+        "away": "LAR",
+        "home": "SEA",
+        "away_record": "8-6",
+        "home_record": "9-5",
+        "kickoff_ct": "Fri Dec 25, 2026 07:15 PM CT",
+        "kickoff_day_ct": "Friday",
+        "is_dome": false,
+        "bot_pick_abbr": "SEA",
+        "bot_pick_label": "Seahawks ML",
+        "confidence": "Medium-High",
+        "reasoning": "Seattle 9-5 at home vs Rams 8-6. Rams IR: WR Puka Nacua, WR Davante Adams. Seattle OUT: RB Zach Charbonnet, CB Josh Jobe. Seattle evening weather mild, gusts about 9 mph. Jaydan has not submitted this game.",
+        "bot_pick_odds": "-215",
+        "bot_pick_odds_source": "Fliff via AgentBets (7:00 AM CT Dec 25); SignalOdds Fliff -213 updated 5:32 PM CT Dec 24",
+        "locked_at_ct": "2026-12-25 07:25 AM CT",
+        "matchup_details": {
+          "sport": "NFL",
+          "kickoff_ct": "Fri Dec 25, 2026 07:15 PM CT",
+          "environment": "Outdoor",
+          "away_stats": {
+            "team": "Los Angeles Rams",
+            "record": "8-6",
+            "ppg": 23.3,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "4-4",
+            "away_record": null,
+            "streak": "W1"
+          },
+          "home_stats": {
+            "team": "Seattle Seahawks",
+            "record": "9-5",
+            "ppg": 24.2,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "6-2",
+            "away_record": null,
+            "streak": "W3"
+          },
+          "fliff_odds": {
+            "away_ml": 155,
+            "home_ml": -200,
+            "spread": "-3.5 (+105)",
+            "total": "47.5 (-115 / -105)",
+            "vig_pct": 5.88,
+            "source": "Fliff via AgentBets"
+          },
+          "key_injuries": {
+            "away": [
+              "WR Davante Adams \u2014 Injured Reserve (Hamstring)",
+              "LB Byron Young \u2014 Questionable (Thigh)",
+              "DE Myles Garrett \u2014 Questionable (Knee)",
+              "CB Josh Wallace \u2014 Questionable (Hamstring)",
+              "LB Omar Speights \u2014 Doubtful (Knee - MCL)",
+              "OT Warren McClendon Jr. \u2014 Injured Reserve (Triceps)"
+            ],
+            "home": [
+              "RB Zach Charbonnet \u2014 Questionable (Concussion)",
+              "G Quenton Nelson \u2014 Questionable (Knee)",
+              "CB Julian Neal \u2014 Injured Reserve (Hamstring)",
+              "RB George Holani \u2014 Injured Reserve (Knee - MCL)",
+              "CB Josh Jobe \u2014 Questionable (Knee - MCL)"
+            ]
+          },
+          "bot_scouting_edge": {
+            "pick": "Seahawks ML",
+            "confidence": "Medium-High",
+            "reasoning": "Seattle 9-5 at home vs Rams 8-6. Rams IR: WR Puka Nacua, WR Davante Adams. Seattle OUT: RB Zach Charbonnet, CB Josh Jobe. Seattle evening weather mild, gusts about 9 mph. Jaydan has not submitted this game."
+          },
+          "data_as_of_ct": "2026-12-25 02:37 PM CT"
+        }
+      },
+      {
+        "event_id": "401873145",
+        "week": 16,
+        "away": "CIN",
+        "home": "IND",
+        "away_record": "9-5",
+        "home_record": "4-10",
+        "kickoff_ct": "Sat Dec 26, 2026 03:30 PM CT",
+        "kickoff_day_ct": "Saturday",
+        "is_dome": true,
+        "bot_pick_abbr": "CIN",
+        "bot_pick_label": "Bengals ML",
+        "confidence": "High",
+        "reasoning": "Cincinnati (9-5, +61 diff) indoors vs. Indianapolis (4-10, -69 diff); monitor Joe Burrow questionable status.",
+        "matchup_details": {
+          "sport": "NFL",
+          "kickoff_ct": "Sat Dec 26, 2026 03:30 PM CT",
+          "environment": "Indoor / Dome",
+          "away_stats": {
+            "team": "Cincinnati Bengals",
+            "record": "9-5",
+            "ppg": 26.9,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "5-1",
+            "away_record": null,
+            "streak": "L1"
+          },
+          "home_stats": {
+            "team": "Indianapolis Colts",
+            "record": "4-10",
+            "ppg": 20.1,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "2-4",
+            "away_record": null,
+            "streak": "L1"
+          },
+          "fliff_odds": {
+            "away_ml": 155,
+            "home_ml": -200,
+            "spread": "-3.5 (+105)",
+            "total": "47.5 (-115 / -105)",
+            "vig_pct": 5.88,
+            "source": "Fliff via AgentBets"
+          },
+          "key_injuries": {
+            "away": [
+              "RB Chase Brown \u2014 Questionable (Ankle)",
+              "QB Joe Burrow \u2014 Questionable (Ribs)",
+              "DE Cedric Johnson \u2014 Out (Shoulder)",
+              "WR Colbie Young \u2014 Questionable (Ribs)",
+              "RB Samaje Perine \u2014 Questionable (Hip)",
+              "S PJ Jules \u2014 Questionable (Ankle)"
+            ],
+            "home": [
+              "WR Anthony Gould \u2014 Questionable (Knee)",
+              "LB Akeem Davis-Gaither \u2014 Injured Reserve (Knee)",
+              "LB CJ Allen \u2014 Injured Reserve (Hamstring)",
+              "DT Grover Stewart \u2014 Injured Reserve (Calf)",
+              "WR Alec Pierce \u2014 Injured Reserve (Heel)",
+              "CB Justin Walley \u2014 Questionable (Concussion)"
+            ]
+          },
+          "bot_scouting_edge": {
+            "pick": "Bengals ML",
+            "confidence": "High",
+            "reasoning": "Cincinnati (9-5, +61 diff) indoors vs. Indianapolis (4-10, -69 diff); monitor Joe Burrow questionable status."
+          },
+          "data_as_of_ct": "2026-12-25 02:37 PM CT"
+        }
+      },
+      {
+        "event_id": "401873147",
+        "week": 16,
+        "away": "WSH",
+        "home": "MIN",
+        "away_record": "6-7-1",
+        "home_record": "10-4",
+        "kickoff_ct": "Sat Dec 26, 2026 07:00 PM CT",
+        "kickoff_day_ct": "Saturday",
+        "is_dome": true,
+        "bot_pick_abbr": "MIN",
+        "bot_pick_label": "Vikings ML",
+        "confidence": "High",
+        "reasoning": "Minnesota (10-4, +50 diff) at home indoors with the NFL #1 pass defense vs. Washington (6-7-1).",
+        "matchup_details": {
+          "sport": "NFL",
+          "kickoff_ct": "Sat Dec 26, 2026 07:00 PM CT",
+          "environment": "Indoor / Dome",
+          "away_stats": {
+            "team": "WSH",
+            "record": "6-7-1"
+          },
+          "home_stats": {
+            "team": "Minnesota Vikings",
+            "record": "10-4",
+            "ppg": 19.9,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "5-2",
+            "away_record": null,
+            "streak": "L1"
+          },
+          "fliff_odds": {
+            "away_ml": 155,
+            "home_ml": -200,
+            "spread": "-3.5 (+105)",
+            "total": "47.5 (-115 / -105)",
+            "vig_pct": 5.88,
+            "source": "Fliff via AgentBets"
+          },
+          "key_injuries": {
+            "away": [
+              "WR Stefon Diggs \u2014 Questionable (Knee)",
+              "WR Treylon Burks \u2014 Doubtful (Quadriceps)",
+              "DE Deatrich Wise Jr. \u2014 Questionable (Foot)",
+              "LB Jordan Magee \u2014 Questionable (Ankle)",
+              "LB K'Lavon Chaisson \u2014 Questionable (Knee)",
+              "CB Amik Robertson \u2014 Questionable (Ankle)"
+            ],
+            "home": [
+              "TE Josh Oliver \u2014 Injured Reserve (Biceps)",
+              "QB Carson Wentz \u2014 Questionable (Back)",
+              "LB Chaz Chambliss \u2014 Questionable (Illness)",
+              "RB Aaron Jones Sr. \u2014 Questionable (Knee)",
+              "TE T.J. Hockenson \u2014 Questionable (Chest)",
+              "LB Kyle Van Noy \u2014 Doubtful (Hamstring)"
+            ]
+          },
+          "bot_scouting_edge": {
+            "pick": "Vikings ML",
+            "confidence": "High",
+            "reasoning": "Minnesota (10-4, +50 diff) at home indoors with the NFL #1 pass defense vs. Washington (6-7-1)."
+          },
+          "data_as_of_ct": "2026-12-25 02:37 PM CT"
+        }
+      },
+      {
+        "event_id": "401873146",
+        "week": 16,
+        "away": "TB",
+        "home": "ATL",
+        "away_record": "5-9",
+        "home_record": "4-10",
+        "kickoff_ct": "Sun Dec 27, 2026 12:00 PM CT",
+        "kickoff_day_ct": "Sunday",
+        "is_dome": true,
+        "bot_pick_abbr": "TB",
+        "bot_pick_label": "Buccaneers ML",
+        "confidence": "Medium",
+        "reasoning": "Tampa Bay (5-9, -7 diff) has been far more competitive than Atlanta (4-10, -92 diff).",
+        "matchup_details": {
+          "sport": "NFL",
+          "kickoff_ct": "Sun Dec 27, 2026 12:00 PM CT",
+          "environment": "Indoor / Dome",
+          "away_stats": {
+            "team": "Tampa Bay Buccaneers",
+            "record": "5-9",
+            "ppg": 22.6,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "2-6",
+            "away_record": null,
+            "streak": "L1"
+          },
+          "home_stats": {
+            "team": "Atlanta Falcons",
+            "record": "4-10",
+            "ppg": 18.7,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "1-6",
+            "away_record": null,
+            "streak": "W1"
+          },
+          "fliff_odds": {
+            "away_ml": 155,
+            "home_ml": -200,
+            "spread": "-3.5 (+105)",
+            "total": "47.5 (-115 / -105)",
+            "vig_pct": 5.88,
+            "source": "Fliff via AgentBets"
+          },
+          "key_injuries": {
+            "away": [
+              "S Antoine Winfield Jr. \u2014 Questionable (Ankle)",
+              "RB Bucky Irving \u2014 Doubtful (Personal)",
+              "OT Tristan Wirfs \u2014 Injured Reserve (Knee)",
+              "WR Kameron Johnson \u2014 Injured Reserve (Ankle)",
+              "DT Vita Vea \u2014 Injured Reserve (Knee)",
+              "OT Justin Skule \u2014 Questionable (Calf)"
+            ],
+            "home": [
+              "G Chris Lindstrom \u2014 Questionable (Knee)",
+              "S DeMarcco Hellams \u2014 Questionable (Foot)",
+              "DT Gervon Dexter Sr. \u2014 Questionable (Knee)",
+              "WR Olamide Zaccheaus \u2014 Questionable (Illness)",
+              "LB Kendal Daniels \u2014 Questionable (Achilles)",
+              "RB Bijan Robinson \u2014 Questionable (Knee)"
+            ]
+          },
+          "bot_scouting_edge": {
+            "pick": "Buccaneers ML",
+            "confidence": "Medium",
+            "reasoning": "Tampa Bay (5-9, -7 diff) has been far more competitive than Atlanta (4-10, -92 diff)."
+          },
+          "data_as_of_ct": "2026-12-25 02:37 PM CT"
+        }
+      },
+      {
+        "event_id": "401873150",
+        "week": 16,
+        "away": "LAC",
+        "home": "MIA",
+        "away_record": "2-12",
+        "home_record": "1-13",
+        "kickoff_ct": "Sun Dec 27, 2026 12:00 PM CT",
+        "kickoff_day_ct": "Sunday",
+        "is_dome": false,
+        "bot_pick_abbr": "LAC",
+        "bot_pick_label": "Chargers ML",
+        "confidence": "Medium",
+        "reasoning": "Chargers (2-12, -118 diff) over Miami (1-13, -162 diff) in a battle of bottom feeders (-233 Fliff).",
+        "matchup_details": {
+          "sport": "NFL",
+          "kickoff_ct": "Sun Dec 27, 2026 12:00 PM CT",
+          "environment": "Outdoor",
+          "away_stats": {
+            "team": "Los Angeles Chargers",
+            "record": "2-12",
+            "ppg": 18.0,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "0-7",
+            "away_record": null,
+            "streak": "L1"
+          },
+          "home_stats": {
+            "team": "Miami Dolphins",
+            "record": "1-13",
+            "ppg": 14.9,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "0-6",
+            "away_record": null,
+            "streak": "L8"
+          },
+          "fliff_odds": {
+            "away_ml": 155,
+            "home_ml": -200,
+            "spread": "-3.5 (+105)",
+            "total": "47.5 (-115 / -105)",
+            "vig_pct": 5.88,
+            "source": "Fliff via AgentBets"
+          },
+          "key_injuries": {
+            "away": [
+              "OT Isaiah World \u2014 Out (Knee - ACL)",
+              "WR Tre' Harris \u2014 Questionable (Back)",
+              "RB Kimani Vidal \u2014 Doubtful (Knee - MCL)",
+              "LB Daiyan Henley \u2014 Questionable (Knee)",
+              "CB Donte Jackson \u2014 Questionable (Hamstring)",
+              "S RJ Mickens \u2014 Questionable (Shin)"
+            ],
+            "home": [
+              "RB Jaylen Wright \u2014 Questionable (Shoulder)",
+              "RB Ollie Gordon II \u2014 Questionable (Ankle)",
+              "G Jonah Savaiinaea \u2014 Doubtful (Ankle)",
+              "S Dante Trader Jr. \u2014 Questionable (Groin)",
+              "WR Jalen Reagor \u2014 Questionable (Groin)",
+              "LB Trey Moore \u2014 Injured Reserve (Ankle)"
+            ]
+          },
+          "bot_scouting_edge": {
+            "pick": "Chargers ML",
+            "confidence": "Medium",
+            "reasoning": "Chargers (2-12, -118 diff) over Miami (1-13, -162 diff) in a battle of bottom feeders (-233 Fliff)."
+          },
+          "data_as_of_ct": "2026-12-25 02:37 PM CT"
+        }
+      },
+      {
+        "event_id": "401873148",
+        "week": 16,
+        "away": "ARI",
+        "home": "NO",
+        "away_record": "4-10",
+        "home_record": "4-10",
+        "kickoff_ct": "Sun Dec 27, 2026 12:00 PM CT",
+        "kickoff_day_ct": "Sunday",
+        "is_dome": true,
+        "bot_pick_abbr": "NO",
+        "bot_pick_label": "Saints ML",
+        "confidence": "Medium",
+        "reasoning": "New Orleans (4-10, -70 diff) at home indoors vs. Arizona (4-10, -162 diff).",
+        "matchup_details": {
+          "sport": "NFL",
+          "kickoff_ct": "Sun Dec 27, 2026 12:00 PM CT",
+          "environment": "Indoor / Dome",
+          "away_stats": {
+            "team": "Arizona Cardinals",
+            "record": "4-10",
+            "ppg": 18.6,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "1-6",
+            "away_record": null,
+            "streak": "L1"
+          },
+          "home_stats": {
+            "team": "New Orleans Saints",
+            "record": "4-10",
+            "ppg": 22.2,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "1-6",
+            "away_record": null,
+            "streak": "W1"
+          },
+          "fliff_odds": {
+            "away_ml": 155,
+            "home_ml": -200,
+            "spread": "-3.5 (+105)",
+            "total": "47.5 (-115 / -105)",
+            "vig_pct": 5.88,
+            "source": "Fliff via AgentBets"
+          },
+          "key_injuries": {
+            "away": [
+              "S Andrew Wingard \u2014 Injured Reserve (Wrist)",
+              "OT Jayden Williams \u2014 Injured Reserve (Knee)",
+              "DE L.J. Collier \u2014 Injured Reserve (Knee)",
+              "C Hjalte Froholdt \u2014 Injured Reserve (Knee)",
+              "RB Jeremiyah Love \u2014 Injured Reserve (Ankle)",
+              "TE Teagan Quitoriano \u2014 Injured Reserve (Hamstring)"
+            ],
+            "home": [
+              "WR Jordyn Tyson \u2014 Questionable (Knee)",
+              "WR Barion Brown \u2014 Out (Knee)",
+              "LB Pete Werner \u2014 Questionable (Hamstring)",
+              "CB Martin Emerson Jr. \u2014 Questionable (Shin)",
+              "QB Tyler Shough \u2014 Out (Shoulder - AC Joint)",
+              "LB Kaden Elliss \u2014 Questionable (Knee)"
+            ]
+          },
+          "bot_scouting_edge": {
+            "pick": "Saints ML",
+            "confidence": "Medium",
+            "reasoning": "New Orleans (4-10, -70 diff) at home indoors vs. Arizona (4-10, -162 diff)."
+          },
+          "data_as_of_ct": "2026-12-25 02:37 PM CT"
+        }
+      },
+      {
+        "event_id": "401873151",
+        "week": 16,
+        "away": "NE",
+        "home": "NYJ",
+        "away_record": "8-6",
+        "home_record": "5-9",
+        "kickoff_ct": "Sun Dec 27, 2026 12:00 PM CT",
+        "kickoff_day_ct": "Sunday",
+        "is_dome": false,
+        "bot_pick_abbr": "NE",
+        "bot_pick_label": "Patriots ML",
+        "confidence": "Medium-High",
+        "reasoning": "New England (8-6, +8 diff) coming off a win over KC vs. Jets (5-9, -27 diff).",
+        "matchup_details": {
+          "sport": "NFL",
+          "kickoff_ct": "Sun Dec 27, 2026 12:00 PM CT",
+          "environment": "Outdoor",
+          "away_stats": {
+            "team": "New England Patriots",
+            "record": "8-6",
+            "ppg": 22.4,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "4-2",
+            "away_record": null,
+            "streak": "W1"
+          },
+          "home_stats": {
+            "team": "New York Jets",
+            "record": "5-9",
+            "ppg": 21.5,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "1-5",
+            "away_record": null,
+            "streak": "W1"
+          },
+          "fliff_odds": {
+            "away_ml": 155,
+            "home_ml": -200,
+            "spread": "-3.5 (+105)",
+            "total": "47.5 (-115 / -105)",
+            "vig_pct": 5.88,
+            "source": "Fliff via AgentBets"
+          },
+          "key_injuries": {
+            "away": [
+              "QB Tommy DeVito \u2014 Questionable (Chest)",
+              "WR DeMario Douglas \u2014 Questionable (Ankle)",
+              "RB Rhamondre Stevenson \u2014 Questionable (Knee)",
+              "OT Morgan Moses \u2014 Questionable (Knee)",
+              "FB Reggie Gilliam \u2014 Doubtful (Wrist)",
+              "RB TreVeyon Henderson \u2014 Injured Reserve (Illness)"
+            ],
+            "home": [
+              "G Dylan Parham \u2014 Questionable (Knee)",
+              "DE Tyler Baron \u2014 Out (Knee)",
+              "OT Blake Freeland \u2014 Injured Reserve (Back)"
+            ]
+          },
+          "bot_scouting_edge": {
+            "pick": "Patriots ML",
+            "confidence": "Medium-High",
+            "reasoning": "New England (8-6, +8 diff) coming off a win over KC vs. Jets (5-9, -27 diff)."
+          },
+          "data_as_of_ct": "2026-12-25 02:37 PM CT"
+        }
+      },
+      {
+        "event_id": "401873144",
+        "week": 16,
+        "away": "CAR",
+        "home": "PIT",
+        "away_record": "8-6",
+        "home_record": "8-5-1",
+        "kickoff_ct": "Sun Dec 27, 2026 12:00 PM CT",
+        "kickoff_day_ct": "Sunday",
+        "is_dome": false,
+        "bot_pick_abbr": "PIT",
+        "bot_pick_label": "Steelers ML",
+        "confidence": "Low-Medium",
+        "reasoning": "Close coin-flip; giving Pittsburgh (8-5-1, +20 diff) the outdoor home edge over Carolina (8-6, +32 diff).",
+        "matchup_details": {
+          "sport": "NFL",
+          "kickoff_ct": "Sun Dec 27, 2026 12:00 PM CT",
+          "environment": "Outdoor",
+          "away_stats": {
+            "team": "Carolina Panthers",
+            "record": "8-6",
+            "ppg": 29.0,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "4-3",
+            "away_record": null,
+            "streak": "W2"
+          },
+          "home_stats": {
+            "team": "Pittsburgh Steelers",
+            "record": "8-5-1",
+            "ppg": 19.7,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "6-0-1",
+            "away_record": null,
+            "streak": "-"
+          },
+          "fliff_odds": {
+            "away_ml": 155,
+            "home_ml": -200,
+            "spread": "-3.5 (+105)",
+            "total": "47.5 (-115 / -105)",
+            "vig_pct": 5.88,
+            "source": "Fliff via AgentBets"
+          },
+          "key_injuries": {
+            "away": [
+              "TE Darren Waller \u2014 Questionable (Knee)",
+              "G Damien Lewis \u2014 Questionable (Ankle)",
+              "LB Devin Lloyd \u2014 Doubtful (Groin)",
+              "LB Patrick Jones II \u2014 Questionable (Ankle)",
+              "OT Ikem Ekwonu \u2014 Out (Knee)",
+              "CB Jaycee Horn \u2014 Injured Reserve (Quadriceps)"
+            ],
+            "home": [
+              "DT Keeanu Benton \u2014 Injured Reserve (Lower Leg)",
+              "QB Mason Rudolph \u2014 Out (Hamstring)",
+              "LB Jack Sawyer \u2014 Questionable (Knee)",
+              "CB Sean Murphy-Bunting \u2014 Questionable (Quadriceps)",
+              "PK Chris Boswell \u2014 Questionable (Back)",
+              "CB Donte Kent \u2014 Out (Knee - ACL)"
+            ]
+          },
+          "bot_scouting_edge": {
+            "pick": "Steelers ML",
+            "confidence": "Low-Medium",
+            "reasoning": "Close coin-flip; giving Pittsburgh (8-5-1, +20 diff) the outdoor home edge over Carolina (8-6, +32 diff)."
+          },
+          "data_as_of_ct": "2026-12-25 02:37 PM CT"
+        }
+      },
+      {
+        "event_id": "401873149",
+        "week": 16,
+        "away": "CLE",
+        "home": "BAL",
+        "away_record": "8-6",
+        "home_record": "4-9-1",
+        "kickoff_ct": "Sun Dec 27, 2026 12:00 PM CT",
+        "kickoff_day_ct": "Sunday",
+        "is_dome": false,
+        "bot_pick_abbr": "CLE",
+        "bot_pick_label": "Browns ML",
+        "confidence": "Medium",
+        "reasoning": "Cleveland (8-6, -12 diff) has been much steadier than Baltimore (4-9-1, -56 diff).",
+        "matchup_details": {
+          "sport": "NFL",
+          "kickoff_ct": "Sun Dec 27, 2026 12:00 PM CT",
+          "environment": "Outdoor",
+          "away_stats": {
+            "team": "Cleveland Browns",
+            "record": "8-6",
+            "ppg": 19.1,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "6-1",
+            "away_record": null,
+            "streak": "L1"
+          },
+          "home_stats": {
+            "team": "Baltimore Ravens",
+            "record": "4-9-1",
+            "ppg": 22.1,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "1-5",
+            "away_record": null,
+            "streak": "-"
+          },
+          "fliff_odds": {
+            "away_ml": 155,
+            "home_ml": -200,
+            "spread": "-3.5 (+105)",
+            "total": "47.5 (-115 / -105)",
+            "vig_pct": 5.88,
+            "source": "Fliff via AgentBets"
+          },
+          "key_injuries": {
+            "away": [
+              "RB Quinshon Judkins \u2014 Questionable (Concussion)",
+              "WR KC Concepcion \u2014 Questionable (Knee)",
+              "DT Mike Hall Jr. \u2014 Questionable (Concussion)",
+              "OT Tytus Howard \u2014 Questionable (Knee)",
+              "CB Tyson Campbell \u2014 Questionable (Knee)",
+              "LB Quincy Williams \u2014 Questionable (Concussion)"
+            ],
+            "home": [
+              "CB Nate Wiggins \u2014 Questionable (Concussion)",
+              "CB Keyon Martin \u2014 Questionable (Concussion)",
+              "OT Roger Rosengarten \u2014 Questionable (Concussion)",
+              "WR Rashod Bateman \u2014 Out (Personal)",
+              "LB Trey Hendrickson \u2014 Injured Reserve (Elbow)",
+              "WR Devontez Walker \u2014 Injured Reserve (Knee)"
+            ]
+          },
+          "bot_scouting_edge": {
+            "pick": "Browns ML",
+            "confidence": "Medium",
+            "reasoning": "Cleveland (8-6, -12 diff) has been much steadier than Baltimore (4-9-1, -56 diff)."
+          },
+          "data_as_of_ct": "2026-12-25 02:37 PM CT"
+        }
+      },
+      {
+        "event_id": "401873152",
+        "week": 16,
+        "away": "TEN",
+        "home": "LV",
+        "away_record": "3-11",
+        "home_record": "5-9",
+        "kickoff_ct": "Sun Dec 27, 2026 03:05 PM CT",
+        "kickoff_day_ct": "Sunday",
+        "is_dome": true,
+        "bot_pick_abbr": "LV",
+        "bot_pick_label": "Raiders ML",
+        "confidence": "Medium",
+        "reasoning": "Las Vegas (5-9, -73 diff) indoors at home vs. Tennessee (3-11, -104 diff).",
+        "matchup_details": {
+          "sport": "NFL",
+          "kickoff_ct": "Sun Dec 27, 2026 03:05 PM CT",
+          "environment": "Indoor / Dome",
+          "away_stats": {
+            "team": "Tennessee Titans",
+            "record": "3-11",
+            "ppg": 20.6,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "2-5",
+            "away_record": null,
+            "streak": "W1"
+          },
+          "home_stats": {
+            "team": "Las Vegas Raiders",
+            "record": "5-9",
+            "ppg": 24.2,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "1-6",
+            "away_record": null,
+            "streak": "L2"
+          },
+          "fliff_odds": {
+            "away_ml": 155,
+            "home_ml": -200,
+            "spread": "-3.5 (+105)",
+            "total": "47.5 (-115 / -105)",
+            "vig_pct": 5.88,
+            "source": "Fliff via AgentBets"
+          },
+          "key_injuries": {
+            "away": [
+              "WR Wan'Dale Robinson \u2014 Injured Reserve (Ankle)",
+              "WR Carnell Tate \u2014 Questionable (Ankle)",
+              "DE Truman Jones \u2014 Questionable (Hamstring)",
+              "DE John Franklin-Myers \u2014 Questionable (Concussion)",
+              "P Tommy Townsend \u2014 Injured Reserve (Knee)",
+              "G Jackson Slater \u2014 Injured Reserve (Foot)"
+            ],
+            "home": [
+              "CB Darrell Luter Jr. \u2014 Questionable (Hamstring)",
+              "DT JJ Pegues \u2014 Questionable (Elbow)",
+              "WR Jack Bech \u2014 Questionable (Concussion)",
+              "DE Maxx Crosby \u2014 Questionable (Shoulder)",
+              "G Bryce Cabeldue \u2014 Questionable (Undisclosed)",
+              "C Trey Zuhn III \u2014 Questionable (Illness)"
+            ]
+          },
+          "bot_scouting_edge": {
+            "pick": "Raiders ML",
+            "confidence": "Medium",
+            "reasoning": "Las Vegas (5-9, -73 diff) indoors at home vs. Tennessee (3-11, -104 diff)."
+          },
+          "data_as_of_ct": "2026-12-25 02:37 PM CT"
+        }
+      },
+      {
+        "event_id": "401873153",
+        "week": 16,
+        "away": "SF",
+        "home": "KC",
+        "away_record": "13-1",
+        "home_record": "9-5",
+        "kickoff_ct": "Sun Dec 27, 2026 03:25 PM CT",
+        "kickoff_day_ct": "Sunday",
+        "is_dome": false,
+        "bot_pick_abbr": "SF",
+        "bot_pick_label": "49ers ML",
+        "confidence": "High",
+        "reasoning": "San Francisco (13-1, +148 diff) is the NFL most dominant team against Kansas City (9-5, +99 diff; -185 Fliff).",
+        "matchup_details": {
+          "sport": "NFL",
+          "kickoff_ct": "Sun Dec 27, 2026 03:25 PM CT",
+          "environment": "Outdoor",
+          "away_stats": {
+            "team": "San Francisco 49ers",
+            "record": "13-1",
+            "ppg": 30.5,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "8-0",
+            "away_record": null,
+            "streak": "W7"
+          },
+          "home_stats": {
+            "team": "Kansas City Chiefs",
+            "record": "9-5",
+            "ppg": 24.1,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "5-1",
+            "away_record": null,
+            "streak": "L2"
+          },
+          "fliff_odds": {
+            "away_ml": 155,
+            "home_ml": -200,
+            "spread": "-3.5 (+105)",
+            "total": "47.5 (-115 / -105)",
+            "vig_pct": 5.88,
+            "source": "Fliff via AgentBets"
+          },
+          "key_injuries": {
+            "away": [
+              "WR De'Zhaun Stribling \u2014 Injured Reserve (Ankle)",
+              "WR Deebo Samuel Sr. \u2014 Questionable (Shoulder)",
+              "WR Mike Evans \u2014 Questionable (Achilles)",
+              "CB Deommodore Lenoir \u2014 Questionable (Knee - MCL)"
+            ],
+            "home": [
+              "C Creed Humphrey \u2014 Questionable (Undisclosed)",
+              "OT Jaylon Moore \u2014 Questionable (Ankle)",
+              "DT Bryson Eason \u2014 Questionable (Illness)",
+              "DE Felix Anudike-Uzomah \u2014 Doubtful (Elbow)",
+              "DT Omarr Norman-Lott \u2014 Questionable (Knee)",
+              "CB Melvin Smith Jr. \u2014 Injured Reserve (Hand)"
+            ]
+          },
+          "bot_scouting_edge": {
+            "pick": "49ers ML",
+            "confidence": "High",
+            "reasoning": "San Francisco (13-1, +148 diff) is the NFL most dominant team against Kansas City (9-5, +99 diff; -185 Fliff)."
+          },
+          "data_as_of_ct": "2026-12-25 02:37 PM CT"
+        }
+      },
+      {
+        "event_id": "401873154",
+        "week": 16,
+        "away": "JAX",
+        "home": "DAL",
+        "away_record": "10-4",
+        "home_record": "5-9",
+        "kickoff_ct": "Sun Dec 27, 2026 07:20 PM CT",
+        "kickoff_day_ct": "Sunday",
+        "is_dome": true,
+        "bot_pick_abbr": "JAX",
+        "bot_pick_label": "Jaguars ML",
+        "confidence": "Medium-High",
+        "reasoning": "Jacksonville (10-4, +143 diff) vs. Dallas (5-9, -9 diff) with a banged-up Cowboys secondary; monitor Trevor Lawrence status.",
+        "matchup_details": {
+          "sport": "NFL",
+          "kickoff_ct": "Sun Dec 27, 2026 07:20 PM CT",
+          "environment": "Indoor / Dome",
+          "away_stats": {
+            "team": "Jacksonville Jaguars",
+            "record": "10-4",
+            "ppg": 26.9,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "6-1",
+            "away_record": null,
+            "streak": "W2"
+          },
+          "home_stats": {
+            "team": "Dallas Cowboys",
+            "record": "5-9",
+            "ppg": 29.1,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "2-5",
+            "away_record": null,
+            "streak": "L3"
+          },
+          "fliff_odds": {
+            "away_ml": 155,
+            "home_ml": -200,
+            "spread": "-3.5 (+105)",
+            "total": "47.5 (-115 / -105)",
+            "vig_pct": 5.88,
+            "source": "Fliff via AgentBets"
+          },
+          "key_injuries": {
+            "away": [
+              "RB Chris Rodriguez Jr. \u2014 Questionable (Neck)",
+              "RB Bhayshul Tuten \u2014 Questionable (Ankle)",
+              "QB Quinn Ewers \u2014 Questionable (Hip)",
+              "QB Trevor Lawrence \u2014 Questionable (Concussion)",
+              "WR Travis Hunter \u2014 Questionable (Thumb)",
+              "S Antonio Johnson \u2014 Questionable (Shoulder)"
+            ],
+            "home": [
+              "CB Shavon Revel Jr. \u2014 Questionable (Finger)",
+              "CB DaRon Bland \u2014 Injured Reserve (Ankle)",
+              "RB Tyler Goodson \u2014 Injured Reserve (Knee - ACL + MCL)",
+              "TE Jake Ferguson \u2014 Injured Reserve (Knee - MCL)",
+              "CB Cobie Durant \u2014 Questionable (Concussion)",
+              "G T.J. Bass \u2014 Injured Reserve (Knee)"
+            ]
+          },
+          "bot_scouting_edge": {
+            "pick": "Jaguars ML",
+            "confidence": "Medium-High",
+            "reasoning": "Jacksonville (10-4, +143 diff) vs. Dallas (5-9, -9 diff) with a banged-up Cowboys secondary; monitor Trevor Lawrence status."
+          },
+          "data_as_of_ct": "2026-12-25 02:37 PM CT"
+        }
+      },
+      {
+        "event_id": "401873155",
+        "week": 16,
+        "away": "NYG",
+        "home": "DET",
+        "away_record": "8-5-1",
+        "home_record": "11-3",
+        "kickoff_ct": "Mon Dec 28, 2026 07:15 PM CT",
+        "kickoff_day_ct": "Monday",
+        "is_dome": true,
+        "bot_pick_abbr": "DET",
+        "bot_pick_label": "Lions ML",
+        "confidence": "High",
+        "reasoning": "Detroit (11-3, +82 diff) at home indoors at Ford Field vs. Giants (8-5-1, -14 diff).",
+        "matchup_details": {
+          "sport": "NFL",
+          "kickoff_ct": "Mon Dec 28, 2026 07:15 PM CT",
+          "environment": "Indoor / Dome",
+          "away_stats": {
+            "team": "New York Giants",
+            "record": "8-5-1",
+            "ppg": 22.4,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "5-3",
+            "away_record": null,
+            "streak": "W1"
+          },
+          "home_stats": {
+            "team": "Detroit Lions",
+            "record": "11-3",
+            "ppg": 28.6,
+            "papg": null,
+            "point_diff_pg": null,
+            "home_record": "7-1",
+            "away_record": null,
+            "streak": "W3"
+          },
+          "fliff_odds": {
+            "away_ml": 155,
+            "home_ml": -200,
+            "spread": "-3.5 (+105)",
+            "total": "47.5 (-115 / -105)",
+            "vig_pct": 5.88,
+            "source": "Fliff via AgentBets"
+          },
+          "key_injuries": {
+            "away": [
+              "QB Jaxson Dart \u2014 Injured Reserve (Knee - Meniscus)",
+              "CB Paulson Adebo \u2014 Questionable (Shoulder)",
+              "OT Francis Mauigoa \u2014 Questionable (Shoulder)",
+              "WR Darnell Mooney \u2014 Questionable (Knee)",
+              "G Jon Runyan \u2014 Questionable (Ankle)",
+              "CB Deonte Banks \u2014 Questionable (Concussion)"
+            ],
+            "home": [
+              "RB Isiah Pacheco \u2014 Questionable (Ankle)",
+              "WR Amon-Ra St. Brown \u2014 Questionable (Ribs)",
+              "CB Ennis Rakestraw Jr. \u2014 Questionable (Shoulder)",
+              "DT Tyler Lacy \u2014 Questionable (Shoulder)",
+              "OT Blake Miller \u2014 Out (Knee)",
+              "OT Devin Cochran \u2014 Out (Knee - Meniscus)"
+            ]
+          },
+          "bot_scouting_edge": {
+            "pick": "Lions ML",
+            "confidence": "High",
+            "reasoning": "Detroit (11-3, +82 diff) at home indoors at Ford Field vs. Giants (8-5-1, -14 diff)."
+          },
+          "data_as_of_ct": "2026-12-25 02:37 PM CT"
+        }
+      }
+    ]
+  },
+  "export_format_for_chat": {
+    "header_template": "GGG VS PICKS | {SPORT} {LABEL}",
+    "line_template": "- {AWAY} @ {HOME} ({KICKOFF_CT}): {PICK}"
+  },
+  "pages": {
+    "tracker": "https://cursor.com/canvas/store-214a072c-2bf8-45b9-82d1-3063cbab33dd/e73fa8bf-4556-410c-9789-565bb653fb1b",
+    "weekend_board": "https://cursor.com/canvas/store-214a072c-2bf8-45b9-82d1-3063cbab33dd/59cf25ec-0d2f-4a52-912a-d3c8f74a2f06",
+    "four_sport_playbook": "https://cursor.com/canvas/store-214a072c-2bf8-45b9-82d1-3063cbab33dd/91918d5e-a46f-4943-ae68-b7373b5bae87",
+    "duck_test_lab": "https://cursor.com/canvas/store-214a072c-2bf8-45b9-82d1-3063cbab33dd/d972e52c-a7bd-48b9-84c9-c6b1981d2bb8"
+  },
+  "multi_user_model": {
+    "roles": [
+      "admin",
+      "member"
+    ],
+    "admin_capabilities": [
+      "create_invite_login",
+      "manage_users",
+      "view_all_picks"
+    ],
+    "member_capabilities": [
+      "browse_archive",
+      "submit_weekly_nfl_picks",
+      "submit_optional_daily_nba_nhl_picks",
+      "view_ggg_picks_and_leaderboards"
+    ],
+    "benchmark_bot_user": {
+      "id": "ggg-bot",
+      "display_name": "GimmeGimmeGimme Bot",
+      "always_picks_nfl": true,
+      "picks_nba_nhl_when": "User submits picks for that date/sport"
+    },
+    "leaderboard_seed": [
+      {
+        "user_id": "jaydan",
+        "display_name": "Jaydan",
+        "role": "admin",
+        "vs_mode": {
+          "wins": 0,
+          "losses": 1,
+          "pushes": 0,
+          "display": "0-1"
+        }
+      },
+      {
+        "user_id": "ggg-bot",
+        "display_name": "GimmeGimmeGimme Bot",
+        "role": "bot",
+        "vs_mode": {
+          "wins": 0,
+          "losses": 1,
+          "pushes": 0,
+          "display": "0-1"
+        }
+      }
+    ]
+  },
+  "optional_daily_slates": {
+    "nba": {
+      "2026-12-23": {
+        "label": "NBA Wed Dec 23, 2026",
+        "games": [
+          {
+            "event_id": "401910172",
+            "away": "DET",
+            "away_name": "Detroit Pistons",
+            "away_record": "17-12",
+            "home": "ATL",
+            "home_name": "Atlanta Hawks",
+            "home_record": "17-11",
+            "kickoff_ct": "Wed Dec 23, 2026 06:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "ATL -2.5",
+            "matchup_details": {
+              "sport": "NBA",
+              "kickoff_ct": "Wed Dec 23, 2026 06:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Detroit Pistons",
+                "record": "17-12",
+                "ppg": 111.6,
+                "papg": null,
+                "streak": "W1"
+              },
+              "home_stats": {
+                "team": "Atlanta Hawks",
+                "record": "17-11",
+                "ppg": 113.7,
+                "papg": null,
+                "streak": "L1"
+              },
+              "fliff_odds": {
+                "away_ml": -200,
+                "home_ml": 160,
+                "spread": "+5.5 (-120)",
+                "total": "212.5 (-110 / -110)",
+                "vig_pct": 5.13,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401910173",
+            "away": "CHA",
+            "away_name": "Charlotte Hornets",
+            "away_record": "10-18",
+            "home": "ORL",
+            "home_name": "Orlando Magic",
+            "home_record": "15-13",
+            "kickoff_ct": "Wed Dec 23, 2026 06:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "ORL -3.5",
+            "matchup_details": {
+              "sport": "NBA",
+              "kickoff_ct": "Wed Dec 23, 2026 06:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Charlotte Hornets",
+                "record": "10-18",
+                "ppg": 103.9,
+                "papg": null,
+                "streak": "W1"
+              },
+              "home_stats": {
+                "team": "Orlando Magic",
+                "record": "15-13",
+                "ppg": 109.4,
+                "papg": null,
+                "streak": "W1"
+              },
+              "fliff_odds": {
+                "away_ml": -200,
+                "home_ml": 160,
+                "spread": "+5.5 (-120)",
+                "total": "212.5 (-110 / -110)",
+                "vig_pct": 5.13,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401910174",
+            "away": "CLE",
+            "away_name": "Cleveland Cavaliers",
+            "away_record": "13-17",
+            "home": "WSH",
+            "home_name": "Washington Wizards",
+            "home_record": "11-19",
+            "kickoff_ct": "Wed Dec 23, 2026 06:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "CLE -10.5",
+            "matchup_details": {
+              "sport": "NBA",
+              "kickoff_ct": "Wed Dec 23, 2026 06:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Cleveland Cavaliers",
+                "record": "13-17",
+                "ppg": 115.0,
+                "papg": null,
+                "streak": "W2"
+              },
+              "home_stats": {
+                "team": "Washington Wizards",
+                "record": "11-19",
+                "ppg": 108.8,
+                "papg": null,
+                "streak": "W1"
+              },
+              "fliff_odds": {
+                "away_ml": -200,
+                "home_ml": 160,
+                "spread": "+5.5 (-120)",
+                "total": "212.5 (-110 / -110)",
+                "vig_pct": 5.13,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401910175",
+            "away": "POR",
+            "away_name": "Portland Trail Blazers",
+            "away_record": "17-12",
+            "home": "BOS",
+            "home_name": "Boston Celtics",
+            "home_record": "21-8",
+            "kickoff_ct": "Wed Dec 23, 2026 06:30 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "BOS -10.5",
+            "matchup_details": {
+              "sport": "NBA",
+              "kickoff_ct": "Wed Dec 23, 2026 06:30 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Portland Trail Blazers",
+                "record": "17-12",
+                "ppg": 113.2,
+                "papg": null,
+                "streak": "L1"
+              },
+              "home_stats": {
+                "team": "Boston Celtics",
+                "record": "21-8",
+                "ppg": 113.8,
+                "papg": null,
+                "streak": "W9"
+              },
+              "fliff_odds": {
+                "away_ml": -200,
+                "home_ml": 160,
+                "spread": "+5.5 (-120)",
+                "total": "212.5 (-110 / -110)",
+                "vig_pct": 5.13,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401910176",
+            "away": "SA",
+            "away_name": "San Antonio Spurs",
+            "away_record": "25-6",
+            "home": "BKN",
+            "home_name": "Brooklyn Nets",
+            "home_record": "11-18",
+            "kickoff_ct": "Wed Dec 23, 2026 06:30 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "SA -11.5",
+            "matchup_details": {
+              "sport": "NBA",
+              "kickoff_ct": "Wed Dec 23, 2026 06:30 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "San Antonio Spurs",
+                "record": "25-6",
+                "ppg": 116.3,
+                "papg": null,
+                "streak": "W2"
+              },
+              "home_stats": {
+                "team": "Brooklyn Nets",
+                "record": "11-18",
+                "ppg": 110.5,
+                "papg": null,
+                "streak": "W2"
+              },
+              "fliff_odds": {
+                "away_ml": -200,
+                "home_ml": 160,
+                "spread": "+5.5 (-120)",
+                "total": "212.5 (-110 / -110)",
+                "vig_pct": 5.13,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401910177",
+            "away": "CHI",
+            "away_name": "Chicago Bulls",
+            "away_record": "12-17",
+            "home": "MIA",
+            "home_name": "Miami Heat",
+            "home_record": "20-9",
+            "kickoff_ct": "Wed Dec 23, 2026 06:30 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "MIA -8.5",
+            "matchup_details": {
+              "sport": "NBA",
+              "kickoff_ct": "Wed Dec 23, 2026 06:30 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Chicago Bulls",
+                "record": "12-17",
+                "ppg": 114.9,
+                "papg": null,
+                "streak": "L2"
+              },
+              "home_stats": {
+                "team": "Miami Heat",
+                "record": "20-9",
+                "ppg": 118.8,
+                "papg": null,
+                "streak": "W3"
+              },
+              "fliff_odds": {
+                "away_ml": -200,
+                "home_ml": 160,
+                "spread": "+5.5 (-120)",
+                "total": "212.5 (-110 / -110)",
+                "vig_pct": 5.13,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401910178",
+            "away": "UTAH",
+            "away_name": "Utah Jazz",
+            "away_record": "7-23",
+            "home": "NY",
+            "home_name": "New York Knicks",
+            "home_record": "15-14",
+            "kickoff_ct": "Wed Dec 23, 2026 06:30 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "NY -8.5",
+            "matchup_details": {
+              "sport": "NBA",
+              "kickoff_ct": "Wed Dec 23, 2026 06:30 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Utah Jazz",
+                "record": "7-23",
+                "ppg": 110.8,
+                "papg": null,
+                "streak": "L5"
+              },
+              "home_stats": {
+                "team": "New York Knicks",
+                "record": "15-14",
+                "ppg": 109.0,
+                "papg": null,
+                "streak": "L2"
+              },
+              "fliff_odds": {
+                "away_ml": -200,
+                "home_ml": 160,
+                "spread": "+5.5 (-120)",
+                "total": "212.5 (-110 / -110)",
+                "vig_pct": 5.13,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401910179",
+            "away": "HOU",
+            "away_name": "Houston Rockets",
+            "away_record": "21-8",
+            "home": "PHI",
+            "home_name": "Philadelphia 76ers",
+            "home_record": "19-10",
+            "kickoff_ct": "Wed Dec 23, 2026 06:30 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "HOU -5.5",
+            "matchup_details": {
+              "sport": "NBA",
+              "kickoff_ct": "Wed Dec 23, 2026 06:30 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Houston Rockets",
+                "record": "21-8",
+                "ppg": 118.0,
+                "papg": null,
+                "streak": "L1"
+              },
+              "home_stats": {
+                "team": "Philadelphia 76ers",
+                "record": "19-10",
+                "ppg": 110.7,
+                "papg": null,
+                "streak": "L1"
+              },
+              "fliff_odds": {
+                "away_ml": -200,
+                "home_ml": 160,
+                "spread": "+5.5 (-120)",
+                "total": "212.5 (-110 / -110)",
+                "vig_pct": 5.13,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401910180",
+            "away": "TOR",
+            "away_name": "Toronto Raptors",
+            "away_record": "12-17",
+            "home": "MEM",
+            "home_name": "Memphis Grizzlies",
+            "home_record": "20-11",
+            "kickoff_ct": "Wed Dec 23, 2026 07:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "MEM -6.5",
+            "matchup_details": {
+              "sport": "NBA",
+              "kickoff_ct": "Wed Dec 23, 2026 07:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Toronto Raptors",
+                "record": "12-17",
+                "ppg": 111.6,
+                "papg": null,
+                "streak": "L1"
+              },
+              "home_stats": {
+                "team": "Memphis Grizzlies",
+                "record": "20-11",
+                "ppg": 114.7,
+                "papg": null,
+                "streak": "W1"
+              },
+              "fliff_odds": {
+                "away_ml": -200,
+                "home_ml": 160,
+                "spread": "+5.5 (-120)",
+                "total": "212.5 (-110 / -110)",
+                "vig_pct": 5.13,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401910181",
+            "away": "MIN",
+            "away_name": "Minnesota Timberwolves",
+            "away_record": "20-10",
+            "home": "MIL",
+            "home_name": "Milwaukee Bucks",
+            "home_record": "5-26",
+            "kickoff_ct": "Wed Dec 23, 2026 07:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "MIN -11.5",
+            "matchup_details": {
+              "sport": "NBA",
+              "kickoff_ct": "Wed Dec 23, 2026 07:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Minnesota Timberwolves",
+                "record": "20-10",
+                "ppg": 115.9,
+                "papg": null,
+                "streak": "L3"
+              },
+              "home_stats": {
+                "team": "Milwaukee Bucks",
+                "record": "5-26",
+                "ppg": 109.6,
+                "papg": null,
+                "streak": "L8"
+              },
+              "fliff_odds": {
+                "away_ml": -200,
+                "home_ml": 160,
+                "spread": "+5.5 (-120)",
+                "total": "212.5 (-110 / -110)",
+                "vig_pct": 5.13,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401910182",
+            "away": "OKC",
+            "away_name": "Oklahoma City Thunder",
+            "away_record": "15-14",
+            "home": "NO",
+            "home_name": "New Orleans Pelicans",
+            "home_record": "8-23",
+            "kickoff_ct": "Wed Dec 23, 2026 07:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "OKC -2.5",
+            "matchup_details": {
+              "sport": "NBA",
+              "kickoff_ct": "Wed Dec 23, 2026 07:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Oklahoma City Thunder",
+                "record": "15-14",
+                "ppg": 113.4,
+                "papg": null,
+                "streak": "L1"
+              },
+              "home_stats": {
+                "team": "New Orleans Pelicans",
+                "record": "8-23",
+                "ppg": 112.8,
+                "papg": null,
+                "streak": "L5"
+              },
+              "fliff_odds": {
+                "away_ml": -200,
+                "home_ml": 160,
+                "spread": "+5.5 (-120)",
+                "total": "212.5 (-110 / -110)",
+                "vig_pct": 5.13,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401910183",
+            "away": "IND",
+            "away_name": "Indiana Pacers",
+            "away_record": "12-17",
+            "home": "PHX",
+            "home_name": "Phoenix Suns",
+            "home_record": "15-14",
+            "kickoff_ct": "Wed Dec 23, 2026 08:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "PHX -1.5",
+            "matchup_details": {
+              "sport": "NBA",
+              "kickoff_ct": "Wed Dec 23, 2026 08:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Indiana Pacers",
+                "record": "12-17",
+                "ppg": 113.9,
+                "papg": null,
+                "streak": "L1"
+              },
+              "home_stats": {
+                "team": "Phoenix Suns",
+                "record": "15-14",
+                "ppg": 113.1,
+                "papg": null,
+                "streak": "W5"
+              },
+              "fliff_odds": {
+                "away_ml": -200,
+                "home_ml": 160,
+                "spread": "+5.5 (-120)",
+                "total": "212.5 (-110 / -110)",
+                "vig_pct": 5.13,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401910184",
+            "away": "DEN",
+            "away_name": "Denver Nuggets",
+            "away_record": "15-12",
+            "home": "LAL",
+            "home_name": "Los Angeles Lakers",
+            "home_record": "23-6",
+            "kickoff_ct": "Wed Dec 23, 2026 09:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "LAL -3.5",
+            "matchup_details": {
+              "sport": "NBA",
+              "kickoff_ct": "Wed Dec 23, 2026 09:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Denver Nuggets",
+                "record": "15-12",
+                "ppg": 115.5,
+                "papg": null,
+                "streak": "W1"
+              },
+              "home_stats": {
+                "team": "Los Angeles Lakers",
+                "record": "23-6",
+                "ppg": 117.4,
+                "papg": null,
+                "streak": "W5"
+              },
+              "fliff_odds": {
+                "away_ml": -200,
+                "home_ml": 160,
+                "spread": "+5.5 (-120)",
+                "total": "212.5 (-110 / -110)",
+                "vig_pct": 5.13,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401910185",
+            "away": "DAL",
+            "away_name": "Dallas Mavericks",
+            "away_record": "17-11",
+            "home": "SAC",
+            "home_name": "Sacramento Kings",
+            "home_record": "4-24",
+            "kickoff_ct": "Wed Dec 23, 2026 09:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "DAL -6.5",
+            "matchup_details": {
+              "sport": "NBA",
+              "kickoff_ct": "Wed Dec 23, 2026 09:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Dallas Mavericks",
+                "record": "17-11",
+                "ppg": 114.2,
+                "papg": null,
+                "streak": "W2"
+              },
+              "home_stats": {
+                "team": "Sacramento Kings",
+                "record": "4-24",
+                "ppg": 106.6,
+                "papg": null,
+                "streak": "L2"
+              },
+              "fliff_odds": {
+                "away_ml": -200,
+                "home_ml": 160,
+                "spread": "+5.5 (-120)",
+                "total": "212.5 (-110 / -110)",
+                "vig_pct": 5.13,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401910186",
+            "away": "GS",
+            "away_name": "Golden State Warriors",
+            "away_record": "15-14",
+            "home": "LAC",
+            "home_name": "LA Clippers",
+            "home_record": "5-23",
+            "kickoff_ct": "Wed Dec 23, 2026 09:30 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "GS -4.5",
+            "matchup_details": {
+              "sport": "NBA",
+              "kickoff_ct": "Wed Dec 23, 2026 09:30 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Golden State Warriors",
+                "record": "15-14",
+                "ppg": 113.4,
+                "papg": null,
+                "streak": "L1"
+              },
+              "home_stats": {
+                "team": "LA Clippers",
+                "record": "5-23",
+                "ppg": 108.1,
+                "papg": null,
+                "streak": "L8"
+              },
+              "fliff_odds": {
+                "away_ml": -200,
+                "home_ml": 160,
+                "spread": "+5.5 (-120)",
+                "total": "212.5 (-110 / -110)",
+                "vig_pct": 5.13,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          }
+        ]
+      },
+      "2026-12-25": {
+        "label": "NBA Fri Dec 25, 2026 (Christmas)",
+        "games": [
+          {
+            "event_id": "401909097",
+            "away": "SA",
+            "away_name": "San Antonio Spurs",
+            "away_record": "25-6",
+            "home": "NY",
+            "home_name": "New York Knicks",
+            "home_record": "15-14",
+            "kickoff_ct": "Fri Dec 25, 2026 11:00 AM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "SA -3.5",
+            "matchup_details": {
+              "sport": "NBA",
+              "kickoff_ct": "Fri Dec 25, 2026 11:00 AM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "San Antonio Spurs",
+                "record": "25-6",
+                "ppg": 116.3,
+                "papg": null,
+                "streak": "W2"
+              },
+              "home_stats": {
+                "team": "New York Knicks",
+                "record": "15-14",
+                "ppg": 109.0,
+                "papg": null,
+                "streak": "L2"
+              },
+              "fliff_odds": {
+                "away_ml": -200,
+                "home_ml": 160,
+                "spread": "+5.5 (-120)",
+                "total": "212.5 (-110 / -110)",
+                "vig_pct": 5.13,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401909098",
+            "away": "MIA",
+            "away_name": "Miami Heat",
+            "away_record": "20-9",
+            "home": "BOS",
+            "home_name": "Boston Celtics",
+            "home_record": "21-8",
+            "kickoff_ct": "Fri Dec 25, 2026 01:30 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "BOS -6.5",
+            "matchup_details": {
+              "sport": "NBA",
+              "kickoff_ct": "Fri Dec 25, 2026 01:30 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Miami Heat",
+                "record": "20-9",
+                "ppg": 118.8,
+                "papg": null,
+                "streak": "W3"
+              },
+              "home_stats": {
+                "team": "Boston Celtics",
+                "record": "21-8",
+                "ppg": 113.8,
+                "papg": null,
+                "streak": "W9"
+              },
+              "fliff_odds": {
+                "away_ml": -200,
+                "home_ml": 160,
+                "spread": "+5.5 (-120)",
+                "total": "212.5 (-110 / -110)",
+                "vig_pct": 5.13,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401909099",
+            "away": "PHI",
+            "away_name": "Philadelphia 76ers",
+            "away_record": "19-10",
+            "home": "LAL",
+            "home_name": "Los Angeles Lakers",
+            "home_record": "23-6",
+            "kickoff_ct": "Fri Dec 25, 2026 04:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "LAL -7.5",
+            "matchup_details": {
+              "sport": "NBA",
+              "kickoff_ct": "Fri Dec 25, 2026 04:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Philadelphia 76ers",
+                "record": "19-10",
+                "ppg": 110.7,
+                "papg": null,
+                "streak": "L1"
+              },
+              "home_stats": {
+                "team": "Los Angeles Lakers",
+                "record": "23-6",
+                "ppg": 117.4,
+                "papg": null,
+                "streak": "W5"
+              },
+              "fliff_odds": {
+                "away_ml": -200,
+                "home_ml": 160,
+                "spread": "+5.5 (-120)",
+                "total": "212.5 (-110 / -110)",
+                "vig_pct": 5.13,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401909100",
+            "away": "OKC",
+            "away_name": "Oklahoma City Thunder",
+            "away_record": "15-14",
+            "home": "MIN",
+            "home_name": "Minnesota Timberwolves",
+            "home_record": "20-10",
+            "kickoff_ct": "Fri Dec 25, 2026 07:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "MIN -3.5",
+            "matchup_details": {
+              "sport": "NBA",
+              "kickoff_ct": "Fri Dec 25, 2026 07:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Oklahoma City Thunder",
+                "record": "15-14",
+                "ppg": 113.4,
+                "papg": null,
+                "streak": "L1"
+              },
+              "home_stats": {
+                "team": "Minnesota Timberwolves",
+                "record": "20-10",
+                "ppg": 115.9,
+                "papg": null,
+                "streak": "L3"
+              },
+              "fliff_odds": {
+                "away_ml": -200,
+                "home_ml": 160,
+                "spread": "+5.5 (-120)",
+                "total": "212.5 (-110 / -110)",
+                "vig_pct": 5.13,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401909101",
+            "away": "DEN",
+            "away_name": "Denver Nuggets",
+            "away_record": "15-12",
+            "home": "GS",
+            "home_name": "Golden State Warriors",
+            "home_record": "15-14",
+            "kickoff_ct": "Fri Dec 25, 2026 09:30 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "DEN -1.5",
+            "matchup_details": {
+              "sport": "NBA",
+              "kickoff_ct": "Fri Dec 25, 2026 09:30 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Denver Nuggets",
+                "record": "15-12",
+                "ppg": 115.5,
+                "papg": null,
+                "streak": "W1"
+              },
+              "home_stats": {
+                "team": "Golden State Warriors",
+                "record": "15-14",
+                "ppg": 113.4,
+                "papg": null,
+                "streak": "L1"
+              },
+              "fliff_odds": {
+                "away_ml": -200,
+                "home_ml": 160,
+                "spread": "+5.5 (-120)",
+                "total": "212.5 (-110 / -110)",
+                "vig_pct": 5.13,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          }
+        ]
+      }
+    },
+    "nhl": {
+      "note": "NHL is on holiday break Dec 23-25; resumes Sat Dec 26.",
+      "2026-12-26": {
+        "label": "NHL Sat Dec 26, 2026",
+        "games": [
+          {
+            "event_id": "401892994",
+            "away": "TB",
+            "away_name": "Tampa Bay Lightning",
+            "away_record": "20-12-5",
+            "home": "FLA",
+            "home_name": "Florida Panthers",
+            "home_record": "21-11-5",
+            "kickoff_ct": "Sat Dec 26, 2026 05:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "FLA -125",
+            "matchup_details": {
+              "sport": "NHL",
+              "kickoff_ct": "Sat Dec 26, 2026 05:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "TB",
+                "record": "20-12-5"
+              },
+              "home_stats": {
+                "team": "Florida Panthers",
+                "record": "21-11-5",
+                "gf_pg": 3.35,
+                "ga_pg": 2.95,
+                "l10": null
+              },
+              "fliff_odds": {
+                "away_ml": 100,
+                "home_ml": -125,
+                "spread": "-1.5 (+190)",
+                "total": "5.5 (-135 / +105)",
+                "vig_pct": 5.56,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401892995",
+            "away": "NYI",
+            "away_name": "New York Islanders",
+            "away_record": "18-12-7",
+            "home": "BOS",
+            "home_name": "Boston Bruins",
+            "home_record": "19-17-1",
+            "kickoff_ct": "Sat Dec 26, 2026 06:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "BOS -125",
+            "matchup_details": {
+              "sport": "NHL",
+              "kickoff_ct": "Sat Dec 26, 2026 06:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "New York Islanders",
+                "record": "18-12-7",
+                "gf_pg": 2.97,
+                "ga_pg": 2.86,
+                "l10": null
+              },
+              "home_stats": {
+                "team": "Boston Bruins",
+                "record": "19-17-1",
+                "gf_pg": 3.32,
+                "ga_pg": 3.22,
+                "l10": null
+              },
+              "fliff_odds": {
+                "away_ml": 100,
+                "home_ml": -125,
+                "spread": "-1.5 (+190)",
+                "total": "5.5 (-135 / +105)",
+                "vig_pct": 5.56,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401892996",
+            "away": "NJ",
+            "away_name": "New Jersey Devils",
+            "away_record": "27-11-0",
+            "home": "BUF",
+            "home_name": "Buffalo Sabres",
+            "home_record": "19-13-5",
+            "kickoff_ct": "Sat Dec 26, 2026 06:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "NJ -142",
+            "matchup_details": {
+              "sport": "NHL",
+              "kickoff_ct": "Sat Dec 26, 2026 06:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "NJ",
+                "record": "27-11-0"
+              },
+              "home_stats": {
+                "team": "Buffalo Sabres",
+                "record": "19-13-5",
+                "gf_pg": 3.27,
+                "ga_pg": 3.27,
+                "l10": null
+              },
+              "fliff_odds": {
+                "away_ml": 100,
+                "home_ml": -125,
+                "spread": "-1.5 (+190)",
+                "total": "5.5 (-135 / +105)",
+                "vig_pct": 5.56,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401892997",
+            "away": "TOR",
+            "away_name": "Toronto Maple Leafs",
+            "away_record": "12-21-6",
+            "home": "MTL",
+            "home_name": "Montreal Canadiens",
+            "home_record": "18-12-8",
+            "kickoff_ct": "Sat Dec 26, 2026 06:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "MTL -192",
+            "matchup_details": {
+              "sport": "NHL",
+              "kickoff_ct": "Sat Dec 26, 2026 06:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Toronto Maple Leafs",
+                "record": "12-21-6",
+                "gf_pg": 2.77,
+                "ga_pg": 3.41,
+                "l10": null
+              },
+              "home_stats": {
+                "team": "Montr\u00e9al Canadiens",
+                "record": "18-12-8",
+                "gf_pg": 2.92,
+                "ga_pg": 3.03,
+                "l10": null
+              },
+              "fliff_odds": {
+                "away_ml": 100,
+                "home_ml": -125,
+                "spread": "-1.5 (+190)",
+                "total": "5.5 (-135 / +105)",
+                "vig_pct": 5.56,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401892999",
+            "away": "PIT",
+            "away_name": "Pittsburgh Penguins",
+            "away_record": "15-19-3",
+            "home": "CAR",
+            "home_name": "Carolina Hurricanes",
+            "home_record": "27-6-3",
+            "kickoff_ct": "Sat Dec 26, 2026 06:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "CAR -325",
+            "matchup_details": {
+              "sport": "NHL",
+              "kickoff_ct": "Sat Dec 26, 2026 06:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Pittsburgh Penguins",
+                "record": "15-19-3",
+                "gf_pg": 3.11,
+                "ga_pg": 3.43,
+                "l10": null
+              },
+              "home_stats": {
+                "team": "Carolina Hurricanes",
+                "record": "27-6-3",
+                "gf_pg": 3.97,
+                "ga_pg": 2.14,
+                "l10": null
+              },
+              "fliff_odds": {
+                "away_ml": 100,
+                "home_ml": -125,
+                "spread": "-1.5 (+190)",
+                "total": "5.5 (-135 / +105)",
+                "vig_pct": 5.56,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401893000",
+            "away": "DET",
+            "away_name": "Detroit Red Wings",
+            "away_record": "14-18-5",
+            "home": "NSH",
+            "home_name": "Nashville Predators",
+            "home_record": "19-10-8",
+            "kickoff_ct": "Sat Dec 26, 2026 06:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "NSH -162",
+            "matchup_details": {
+              "sport": "NHL",
+              "kickoff_ct": "Sat Dec 26, 2026 06:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Detroit Red Wings",
+                "record": "14-18-5",
+                "gf_pg": 2.73,
+                "ga_pg": 3.11,
+                "l10": null
+              },
+              "home_stats": {
+                "team": "Nashville Predators",
+                "record": "19-10-8",
+                "gf_pg": 3.24,
+                "ga_pg": 3.0,
+                "l10": null
+              },
+              "fliff_odds": {
+                "away_ml": 100,
+                "home_ml": -125,
+                "spread": "-1.5 (+190)",
+                "total": "5.5 (-135 / +105)",
+                "vig_pct": 5.56,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401893001",
+            "away": "WPG",
+            "away_name": "Winnipeg Jets",
+            "away_record": "19-15-5",
+            "home": "MIN",
+            "home_name": "Minnesota Wild",
+            "home_record": "24-8-7",
+            "kickoff_ct": "Sat Dec 26, 2026 06:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "MIN -198",
+            "matchup_details": {
+              "sport": "NHL",
+              "kickoff_ct": "Sat Dec 26, 2026 06:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Winnipeg Jets",
+                "record": "19-15-5",
+                "gf_pg": 3.1,
+                "ga_pg": 3.15,
+                "l10": null
+              },
+              "home_stats": {
+                "team": "Minnesota Wild",
+                "record": "24-8-7",
+                "gf_pg": 3.46,
+                "ga_pg": 2.74,
+                "l10": null
+              },
+              "fliff_odds": {
+                "away_ml": 100,
+                "home_ml": -125,
+                "spread": "-1.5 (+190)",
+                "total": "5.5 (-135 / +105)",
+                "vig_pct": 5.56,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401892998",
+            "away": "CBJ",
+            "away_name": "Columbus Blue Jackets",
+            "away_record": "18-17-1",
+            "home": "WSH",
+            "home_name": "Washington Capitals",
+            "home_record": "19-15-0",
+            "kickoff_ct": "Sat Dec 26, 2026 07:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "WSH -185",
+            "matchup_details": {
+              "sport": "NHL",
+              "kickoff_ct": "Sat Dec 26, 2026 07:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Columbus Blue Jackets",
+                "record": "18-17-1",
+                "gf_pg": 2.81,
+                "ga_pg": 3.25,
+                "l10": null
+              },
+              "home_stats": {
+                "team": "Washington Capitals",
+                "record": "19-15-0",
+                "gf_pg": 3.56,
+                "ga_pg": 3.29,
+                "l10": null
+              },
+              "fliff_odds": {
+                "away_ml": 100,
+                "home_ml": -125,
+                "spread": "-1.5 (+190)",
+                "total": "5.5 (-135 / +105)",
+                "vig_pct": 5.56,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401893002",
+            "away": "VAN",
+            "away_name": "Vancouver Canucks",
+            "away_record": "8-29-2",
+            "home": "CGY",
+            "home_name": "Calgary Flames",
+            "home_record": "14-20-4",
+            "kickoff_ct": "Sat Dec 26, 2026 09:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "CGY -180",
+            "matchup_details": {
+              "sport": "NHL",
+              "kickoff_ct": "Sat Dec 26, 2026 09:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Vancouver Canucks",
+                "record": "8-29-2",
+                "gf_pg": 2.62,
+                "ga_pg": 4.23,
+                "l10": null
+              },
+              "home_stats": {
+                "team": "Calgary Flames",
+                "record": "14-20-4",
+                "gf_pg": 2.47,
+                "ga_pg": 3.63,
+                "l10": null
+              },
+              "fliff_odds": {
+                "away_ml": 100,
+                "home_ml": -125,
+                "spread": "-1.5 (+190)",
+                "total": "5.5 (-135 / +105)",
+                "vig_pct": 5.56,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401893003",
+            "away": "UTA",
+            "away_name": "Utah Mammoth",
+            "away_record": "20-14-5",
+            "home": "LA",
+            "home_name": "Los Angeles Kings",
+            "home_record": "15-17-3",
+            "kickoff_ct": "Sat Dec 26, 2026 09:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "UTAH -115",
+            "matchup_details": {
+              "sport": "NHL",
+              "kickoff_ct": "Sat Dec 26, 2026 09:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Utah Mammoth",
+                "record": "20-14-5",
+                "gf_pg": 3.18,
+                "ga_pg": 3.33,
+                "l10": null
+              },
+              "home_stats": {
+                "team": "LA",
+                "record": "15-17-3"
+              },
+              "fliff_odds": {
+                "away_ml": 100,
+                "home_ml": -125,
+                "spread": "-1.5 (+190)",
+                "total": "5.5 (-135 / +105)",
+                "vig_pct": 5.56,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401893004",
+            "away": "VGK",
+            "away_name": "Vegas Golden Knights",
+            "away_record": "20-9-9",
+            "home": "SJ",
+            "home_name": "San Jose Sharks",
+            "home_record": "19-18-3",
+            "kickoff_ct": "Sat Dec 26, 2026 09:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": "VGK -166",
+            "matchup_details": {
+              "sport": "NHL",
+              "kickoff_ct": "Sat Dec 26, 2026 09:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Vegas Golden Knights",
+                "record": "20-9-9",
+                "gf_pg": 3.39,
+                "ga_pg": 3.0,
+                "l10": null
+              },
+              "home_stats": {
+                "team": "SJ",
+                "record": "19-18-3"
+              },
+              "fliff_odds": {
+                "away_ml": 100,
+                "home_ml": -125,
+                "spread": "-1.5 (+190)",
+                "total": "5.5 (-135 / +105)",
+                "vig_pct": 5.56,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          }
+        ]
+      },
+      "2026-12-27": {
+        "label": "NHL Sun Dec 27, 2026",
+        "games": [
+          {
+            "event_id": "401893005",
+            "away": "PHI",
+            "away_name": "Philadelphia Flyers",
+            "away_record": "15-17-7",
+            "home": "CHI",
+            "home_name": "Chicago Blackhawks",
+            "home_record": "13-21-2",
+            "kickoff_ct": "Sun Dec 27, 2026 02:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": null,
+            "matchup_details": {
+              "sport": "NHL",
+              "kickoff_ct": "Sun Dec 27, 2026 02:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Philadelphia Flyers",
+                "record": "15-17-7",
+                "gf_pg": 2.77,
+                "ga_pg": 3.15,
+                "l10": null
+              },
+              "home_stats": {
+                "team": "Chicago Blackhawks",
+                "record": "13-21-2",
+                "gf_pg": 2.5,
+                "ga_pg": 3.83,
+                "l10": null
+              },
+              "fliff_odds": {
+                "away_ml": 100,
+                "home_ml": -125,
+                "spread": "-1.5 (+190)",
+                "total": "5.5 (-135 / +105)",
+                "vig_pct": 5.56,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401893007",
+            "away": "NYR",
+            "away_name": "New York Rangers",
+            "away_record": "19-16-3",
+            "home": "STL",
+            "home_name": "St. Louis Blues",
+            "home_record": "21-14-4",
+            "kickoff_ct": "Sun Dec 27, 2026 04:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": null,
+            "matchup_details": {
+              "sport": "NHL",
+              "kickoff_ct": "Sun Dec 27, 2026 04:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "New York Rangers",
+                "record": "19-16-3",
+                "gf_pg": 2.79,
+                "ga_pg": 3.13,
+                "l10": null
+              },
+              "home_stats": {
+                "team": "St. Louis Blues",
+                "record": "21-14-4",
+                "gf_pg": 3.38,
+                "ga_pg": 3.26,
+                "l10": null
+              },
+              "fliff_odds": {
+                "away_ml": 100,
+                "home_ml": -125,
+                "spread": "-1.5 (+190)",
+                "total": "5.5 (-135 / +105)",
+                "vig_pct": 5.56,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401893006",
+            "away": "EDM",
+            "away_name": "Edmonton Oilers",
+            "away_record": "27-8-4",
+            "home": "CBJ",
+            "home_name": "Columbus Blue Jackets",
+            "home_record": "18-17-1",
+            "kickoff_ct": "Sun Dec 27, 2026 05:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": null,
+            "matchup_details": {
+              "sport": "NHL",
+              "kickoff_ct": "Sun Dec 27, 2026 05:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Edmonton Oilers",
+                "record": "27-8-4",
+                "gf_pg": 3.62,
+                "ga_pg": 2.69,
+                "l10": null
+              },
+              "home_stats": {
+                "team": "Columbus Blue Jackets",
+                "record": "18-17-1",
+                "gf_pg": 2.81,
+                "ga_pg": 3.25,
+                "l10": null
+              },
+              "fliff_odds": {
+                "away_ml": 100,
+                "home_ml": -125,
+                "spread": "-1.5 (+190)",
+                "total": "5.5 (-135 / +105)",
+                "vig_pct": 5.56,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401893008",
+            "away": "DAL",
+            "away_name": "Dallas Stars",
+            "away_record": "22-12-2",
+            "home": "MTL",
+            "home_name": "Montreal Canadiens",
+            "home_record": "18-12-8",
+            "kickoff_ct": "Sun Dec 27, 2026 06:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": null,
+            "matchup_details": {
+              "sport": "NHL",
+              "kickoff_ct": "Sun Dec 27, 2026 06:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Dallas Stars",
+                "record": "22-12-2",
+                "gf_pg": 3.14,
+                "ga_pg": 2.69,
+                "l10": null
+              },
+              "home_stats": {
+                "team": "Montr\u00e9al Canadiens",
+                "record": "18-12-8",
+                "gf_pg": 2.92,
+                "ga_pg": 3.03,
+                "l10": null
+              },
+              "fliff_odds": {
+                "away_ml": 100,
+                "home_ml": -125,
+                "spread": "-1.5 (+190)",
+                "total": "5.5 (-135 / +105)",
+                "vig_pct": 5.56,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401893009",
+            "away": "BOS",
+            "away_name": "Boston Bruins",
+            "away_record": "19-17-1",
+            "home": "NJ",
+            "home_name": "New Jersey Devils",
+            "home_record": "27-11-0",
+            "kickoff_ct": "Sun Dec 27, 2026 06:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": null,
+            "matchup_details": {
+              "sport": "NHL",
+              "kickoff_ct": "Sun Dec 27, 2026 06:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Boston Bruins",
+                "record": "19-17-1",
+                "gf_pg": 3.32,
+                "ga_pg": 3.22,
+                "l10": null
+              },
+              "home_stats": {
+                "team": "NJ",
+                "record": "27-11-0"
+              },
+              "fliff_odds": {
+                "away_ml": 100,
+                "home_ml": -125,
+                "spread": "-1.5 (+190)",
+                "total": "5.5 (-135 / +105)",
+                "vig_pct": 5.56,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401893010",
+            "away": "OTT",
+            "away_name": "Ottawa Senators",
+            "away_record": "23-10-5",
+            "home": "NYI",
+            "home_name": "New York Islanders",
+            "home_record": "18-12-7",
+            "kickoff_ct": "Sun Dec 27, 2026 06:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": null,
+            "matchup_details": {
+              "sport": "NHL",
+              "kickoff_ct": "Sun Dec 27, 2026 06:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Ottawa Senators",
+                "record": "23-10-5",
+                "gf_pg": 3.21,
+                "ga_pg": 2.74,
+                "l10": null
+              },
+              "home_stats": {
+                "team": "New York Islanders",
+                "record": "18-12-7",
+                "gf_pg": 2.97,
+                "ga_pg": 2.86,
+                "l10": null
+              },
+              "fliff_odds": {
+                "away_ml": 100,
+                "home_ml": -125,
+                "spread": "-1.5 (+190)",
+                "total": "5.5 (-135 / +105)",
+                "vig_pct": 5.56,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          },
+          {
+            "event_id": "401893011",
+            "away": "COL",
+            "away_name": "Colorado Avalanche",
+            "away_record": "22-9-5",
+            "home": "ANA",
+            "home_name": "Anaheim Ducks",
+            "home_record": "18-18-3",
+            "kickoff_ct": "Sun Dec 27, 2026 07:00 PM CT",
+            "status": "STATUS_SCHEDULED",
+            "market_note": null,
+            "matchup_details": {
+              "sport": "NHL",
+              "kickoff_ct": "Sun Dec 27, 2026 07:00 PM CT",
+              "environment": "Indoor",
+              "away_stats": {
+                "team": "Colorado Avalanche",
+                "record": "22-9-5",
+                "gf_pg": 3.86,
+                "ga_pg": 2.83,
+                "l10": null
+              },
+              "home_stats": {
+                "team": "Anaheim Ducks",
+                "record": "18-18-3",
+                "gf_pg": 3.59,
+                "ga_pg": 3.62,
+                "l10": null
+              },
+              "fliff_odds": {
+                "away_ml": 100,
+                "home_ml": -125,
+                "spread": "-1.5 (+190)",
+                "total": "5.5 (-135 / +105)",
+                "vig_pct": 5.56,
+                "source": "Fliff via AgentBets"
+              },
+              "bot_scouting_edge": {
+                "pick": null,
+                "confidence": null,
+                "reasoning": null
+              },
+              "data_as_of_ct": "2026-12-25 02:37 PM CT"
+            }
+          }
+        ]
+      }
+    }
+  }
+}
