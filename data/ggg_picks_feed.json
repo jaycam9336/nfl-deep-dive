@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at_ct": "2026-12-25 02:37 PM CT",
+  "updated_at_ct": "2026-12-28 07:52 AM CT",
   "source_files": {
     "daily_ggg_csv": "/workspace/gimmegimme/pick-record.csv",
     "parlay_csv": "/workspace/gimmegimme/parlay-record.csv",
@@ -9,15 +9,15 @@
   "records": {
     "daily_ggg": {
       "wins": 1,
+      "losses": 3,
+      "pushes": 0,
+      "display": "1-3"
+    },
+    "daily_parlay": {
+      "wins": 1,
       "losses": 2,
       "pushes": 0,
       "display": "1-2"
-    },
-    "daily_parlay": {
-      "wins": 0,
-      "losses": 2,
-      "pushes": 0,
-      "display": "0-2"
     },
     "vs_mode": [
       {
@@ -41,9 +41,9 @@
         "jaydan_odds": "-200",
         "bot_pick": "Chicago Bears ML",
         "bot_odds": "-200",
-        "winner": "pending",
-        "jaydan_record": "0-1",
-        "bot_record": "0-1",
+        "winner": "Chicago Bears",
+        "jaydan_record": "1-1",
+        "bot_record": "1-1",
         "sport": "NFL"
       },
       {
@@ -54,9 +54,9 @@
         "jaydan_odds": "-195",
         "bot_pick": "Bills ML",
         "bot_odds": "-195",
-        "winner": "pending",
-        "jaydan_record": "0-1",
-        "bot_record": "0-1",
+        "winner": "Buffalo Bills",
+        "jaydan_record": "2-1",
+        "bot_record": "2-1",
         "sport": "NFL"
       },
       {
@@ -67,9 +67,9 @@
         "jaydan_odds": "-215",
         "bot_pick": "Seahawks ML",
         "bot_odds": "-215",
-        "winner": "pending",
-        "jaydan_record": "0-1",
-        "bot_record": "0-1",
+        "winner": "Seattle Seahawks",
+        "jaydan_record": "3-1",
+        "bot_record": "3-1",
         "sport": "NFL"
       }
     ]
@@ -129,6 +129,30 @@
         "result": "loss (Stroud 16/28 completions, 114 yds in heavy rain; HOU 17 PHI 13)",
         "record": "1-2",
         "sport": "NFL"
+      },
+      {
+        "date": "2026-12-25",
+        "pick": "Kyren Williams Over 20.5 rushing yards",
+        "game": "Los Angeles Rams at Seattle Seahawks",
+        "market": "Player prop - rushing yards",
+        "line": "Over 20.5",
+        "odds": "-125",
+        "source": "Fliff via SignalOdds API (prop updated 7:24 PM CT Dec 24)",
+        "kickoff_ct": "7:15 PM CT",
+        "result": "loss (Kyren 4 carries, 14 rush yds; Blake Corum 13 carries, 56 yds, 1 TD; SEA 20 LAR 13)",
+        "record": "1-3"
+      },
+      {
+        "date": "2026-12-28",
+        "pick": "Boston Celtics ML",
+        "game": "Cleveland Cavaliers at Boston Celtics (NBA)",
+        "market": "Moneyline",
+        "line": "ML",
+        "odds": "-417",
+        "source": "Fliff via SignalOdds API (updated 3:17 AM CT Dec 28); AgentBets listed -420 at 7:00 AM CT",
+        "kickoff_ct": "7:00 PM CT",
+        "result": "pending",
+        "record": "1-3"
       }
     ],
     "parlays": [
@@ -151,6 +175,24 @@
         "result": "loss - 2 of 3 hit (Texans ML W 17-13; Hutchinson 3 rec W; Stroud 114 pass yds L in rain)",
         "record": "0-2",
         "sport": "NFL"
+      },
+      {
+        "date": "2026-12-25",
+        "legs": "Chicago Bears ML (-200) | San Antonio Spurs ML (-222) | Derrick Jones Jr. Over 7.5 points (-141)",
+        "combined_odds": "+272 estimated straight-parlay product of the three Fliff prices (confirm slip)",
+        "source": "Fliff via SignalOdds API (Bears ML 3:02 AM CT; Spurs ML 7:02 AM CT; DJJ points 9:34 PM CT Dec 24) / AgentBets Bears ML -200 at 7:00 AM CT",
+        "first_start_ct": "11:00 AM CT",
+        "result": "win - all 3 legs hit (Spurs W 93-91 at Knicks; Bears W 21-19 vs Packers; Derrick Jones Jr. 10 pts in 33 min, DEN 116 GS 108)",
+        "record": "1-2"
+      },
+      {
+        "date": "2026-12-28",
+        "legs": "Phoenix Suns ML (-370) | Denver Nuggets ML (-222) | Detroit Lions ML (-345)",
+        "combined_odds": "+138 estimated straight-parlay product of -370, -222, and -345 (confirm slip)",
+        "source": "Fliff via SignalOdds API (Suns 7:02 AM CT; Nuggets 7:17 AM CT; Lions 10:47 PM CT Dec 27) / AgentBets 7:00 AM CT: Suns -375, Nuggets -225, Lions -350",
+        "first_start_ct": "7:15 PM CT",
+        "result": "pending",
+        "record": "1-2"
       }
     ],
     "vs_mode": [
@@ -166,6 +208,42 @@
         "jaydan_record": "0-1",
         "bot_record": "0-1",
         "sport": "NFL"
+      },
+      {
+        "date": "2026-12-25",
+        "game": "Green Bay Packers at Chicago Bears",
+        "kickoff_ct": "12:00 PM CT",
+        "jaydan_pick": "Chicago Bears ML",
+        "jaydan_odds": "-200",
+        "bot_pick": "Chicago Bears ML",
+        "bot_odds": "-200",
+        "winner": "Chicago Bears",
+        "jaydan_record": "1-1",
+        "bot_record": "1-1"
+      },
+      {
+        "date": "2026-12-25",
+        "game": "Bills at Broncos",
+        "kickoff_ct": "3:30 PM CT",
+        "jaydan_pick": "Bills ML",
+        "jaydan_odds": "-195",
+        "bot_pick": "Bills ML",
+        "bot_odds": "-195",
+        "winner": "Buffalo Bills",
+        "jaydan_record": "2-1",
+        "bot_record": "2-1"
+      },
+      {
+        "date": "2026-12-25",
+        "game": "Rams at Seahawks",
+        "kickoff_ct": "7:15 PM CT",
+        "jaydan_pick": "Seahawks ML",
+        "jaydan_odds": "-215",
+        "bot_pick": "Seahawks ML",
+        "bot_odds": "-215",
+        "winner": "Seattle Seahawks",
+        "jaydan_record": "3-1",
+        "bot_record": "3-1"
       }
     ]
   },
@@ -235,7 +313,7 @@
           "source": "Fliff via SignalOdds API (prop updated 7:24 PM CT Dec 24)",
           "reasoning": "Kyren cleared 20.5 rushing yards in 13 of 14 games and 4 of his last 5 (23, 46, 14, 35, 34). The 20.5 line already prices his reduced role behind Blake Corum (6 carries in each of the last two games, 35 and 34 yards). Seattle weather at 7:15 PM CT is mostly cloudy, 5 mph wind, gusts about 9 mph, 0% precipitation. Early candidate James Cook Over 88.5 moved to Fliff 93.5 (-120), where Cook is 9 of 14 and 3 of his last 5.",
           "main_risk": "Kyren had only 4 carries for 14 yards vs Kansas City on Dec 4, his lone miss. Another committee game with about 4 carries could keep him under 20.5. Seattle is the No. 4 rush defense (91.1 rush ypg allowed).",
-          "result": "pending"
+          "result": "loss (Kyren 4 carries, 14 rush yds; Blake Corum 13 carries, 56 yds, 1 TD; SEA 20 LAR 13)"
         },
         "parlay": {
           "sport": "NFL + NBA",
@@ -268,9 +346,10 @@
           ],
           "combined_odds": "+272 estimated straight-parlay product of -200, -222, and -141; confirm the Fliff slip",
           "independence": "No overlap with Daily GGG Kyren Williams, and none of the three legs is in Rams at Seahawks.",
-          "result": "pending"
+          "result": "win - all 3 legs hit (Spurs W 93-91 at Knicks; Bears W 21-19 vs Packers; Derrick Jones Jr. 10 pts in 33 min, DEN 116 GS 108)"
         },
-        "status": "official_pending"
+        "status": "graded",
+        "post_mortem": "Kyren Williams finished with 4 carries for 14 yards while Blake Corum led the backfield with 13 carries for 56 yards and a TD. The pregame write-up had already named this exact bust path (his lone miss was 4 carries for 14 yards vs KC on Dec 4), and Kyren had no more than 6 carries in each of his previous three games (4, 6, 6) as Corum took over the lead role. The Rams ran only 18 times and had the ball for 23:31, and Kyren was used as a receiver instead (6 catches, 9 targets, 32 yards). The duck was visible and got overridden."
       },
       {
         "date": "2026-12-26",
@@ -309,7 +388,8 @@
               "reasoning": "Under in 4 of last 5 vs. Minnesota #1 pass defense (48 sacks)."
             }
           ]
-        }
+        },
+        "status": "early_candidate_not_logged_to_official_record"
       },
       {
         "date": "2026-12-27",
@@ -348,6 +428,60 @@
               "reasoning": "Indoors with projected 275.0 passing yards in likely pass-heavy script."
             }
           ]
+        },
+        "status": "early_candidate_not_logged_to_official_record"
+      },
+      {
+        "date": "2026-12-28",
+        "label": "Monday Dec 28",
+        "status": "official_pending",
+        "daily_ggg": {
+          "sport": "NBA",
+          "pick": "Boston Celtics ML",
+          "game": "Cleveland Cavaliers at Boston Celtics",
+          "kickoff_ct": "7:00 PM CT",
+          "odds": "-417",
+          "line_type": "moneyline",
+          "source": "Fliff via SignalOdds API (3:17 AM CT Dec 28); AgentBets -420 at 7:00 AM CT",
+          "reasoning": "Boston is 23-8 and 13-2 at home, on an 11-game win streak, and rested since beating Miami 131-85 on Dec 25. Cleveland is 15-17 and 5-9 on the road, on the second night of a back-to-back after hosting Washington Sunday, and is without Jaylon Tyson (ankle). No Boston injury is listed on ESPN. Indoor.",
+          "main_risk": "The price is very short, and several recent Boston wins were close (107-104 vs POR, 118-115 vs DET, 119-114 vs WSH). Cleveland has won 4 straight. No player prop on today's Fliff board had a lock-level hit rate, so the moneyline is the strongest play.",
+          "result": "pending"
+        },
+        "parlay": {
+          "sport": "NBA + NFL",
+          "type": "3-leg cross-game parlay (3 different games)",
+          "legs": [
+            {
+              "leg": "Phoenix Suns ML",
+              "game": "Golden State Warriors at Phoenix Suns",
+              "odds": "-370",
+              "source": "Fliff via SignalOdds API (7:02 AM CT); AgentBets -375 at 7:00 AM CT",
+              "kickoff_ct": "8:00 PM CT",
+              "reasoning": "Golden State is on the second night of a back-to-back and without Stephen Curry (hyperextended right knee), Draymond Green, Al Horford (rest), and De'Anthony Melton (knee). Phoenix is rested since Saturday. Indoor.",
+              "main_risk": "Phoenix is 15-16, 7-9 at home, has lost 2 straight, and is without Dillon Brooks (knee)."
+            },
+            {
+              "leg": "Denver Nuggets ML",
+              "game": "Minnesota Timberwolves at Denver Nuggets",
+              "odds": "-222",
+              "source": "Fliff via SignalOdds API (7:17 AM CT); AgentBets -225 at 7:00 AM CT",
+              "kickoff_ct": "9:30 PM CT",
+              "reasoning": "Minnesota is without Anthony Edwards (knee), Donte DiVincenzo, and several rotation players, and is on the second night of a back-to-back. Denver has won 4 straight behind Jokic. Altitude home court.",
+              "main_risk": "Denver is also on a back-to-back and without Rui Hachimura (illness), Spencer Jones, Trevon Brazile, and DeMar DeRozan. Minnesota is 21-12 and 11-4 on the road."
+            },
+            {
+              "leg": "Detroit Lions ML",
+              "game": "New York Giants at Detroit Lions",
+              "odds": "-345",
+              "source": "Fliff via SignalOdds API (10:47 PM CT Dec 27); AgentBets -350 at 7:00 AM CT",
+              "kickoff_ct": "7:15 PM CT",
+              "reasoning": "Detroit is 11-3 and 7-1 at home, indoors at Ford Field, and has won 3 straight. The Giants start J.J. McCarthy and are without CB Deonte Banks, CB Paulson Adebo, WR Darnell Mooney, and G Jon Runyan.",
+              "main_risk": "Detroit's offensive line is banged up (Penei Sewell on IR, Giovanni Manu and Blake Miller out) and Amon-Ra St. Brown (broken rib) is questionable. The Giants are 8-5-1."
+            }
+          ],
+          "combined_odds": "+138 estimated straight-parlay product of -370, -222, and -345; confirm the Fliff slip",
+          "independence": "No overlap with the Daily GGG (Celtics ML); none of the three legs is in Cavaliers at Celtics.",
+          "result": "pending"
         }
       }
     ],
@@ -360,9 +494,9 @@
         "jaydan_odds": "-200",
         "bot_pick": "Chicago Bears ML",
         "bot_odds": "-200",
-        "winner": "pending",
-        "jaydan_record": "0-1",
-        "bot_record": "0-1",
+        "winner": "Chicago Bears",
+        "jaydan_record": "1-1",
+        "bot_record": "1-1",
         "sport": "NFL"
       },
       {
@@ -373,9 +507,9 @@
         "jaydan_odds": "-195",
         "bot_pick": "Bills ML",
         "bot_odds": "-195",
-        "winner": "pending",
-        "jaydan_record": "0-1",
-        "bot_record": "0-1",
+        "winner": "Buffalo Bills",
+        "jaydan_record": "2-1",
+        "bot_record": "2-1",
         "sport": "NFL"
       },
       {
@@ -386,9 +520,9 @@
         "jaydan_odds": "-215",
         "bot_pick": "Seahawks ML",
         "bot_odds": "-215",
-        "winner": "pending",
-        "jaydan_record": "0-1",
-        "bot_record": "0-1",
+        "winner": "Seattle Seahawks",
+        "jaydan_record": "3-1",
+        "bot_record": "3-1",
         "sport": "NFL"
       }
     ]
@@ -449,20 +583,20 @@
           },
           "key_injuries": {
             "away": [
-              "TE Marlin Klein \u2014 Questionable (Concussion)",
-              "WR Tank Dell \u2014 Questionable (Abdomen)",
-              "DE Dylan Horton \u2014 Injured Reserve (Achilles)",
-              "G Ed Ingram \u2014 Doubtful (Ankle)",
-              "DE Logan Hall \u2014 Questionable (Knee)",
-              "DE Dominique Robinson \u2014 Injured Reserve (Knee)"
+              "TE Marlin Klein — Questionable (Concussion)",
+              "WR Tank Dell — Questionable (Abdomen)",
+              "DE Dylan Horton — Injured Reserve (Achilles)",
+              "G Ed Ingram — Doubtful (Ankle)",
+              "DE Logan Hall — Questionable (Knee)",
+              "DE Dominique Robinson — Injured Reserve (Knee)"
             ],
             "home": [
-              "QB Joe Milton III \u2014 Injured Reserve (Ankle)",
-              "WR Darius Cooper \u2014 Out (Knee)",
-              "CB Riq Woolen \u2014 Out (Quadriceps)",
-              "RB Saquon Barkley \u2014 Injured Reserve (Neck)",
-              "RB Will Shipley \u2014 Out (Oblique)",
-              "DT Byron Young \u2014 Injured Reserve (Pectoral)"
+              "QB Joe Milton III — Injured Reserve (Ankle)",
+              "WR Darius Cooper — Out (Knee)",
+              "CB Riq Woolen — Out (Quadriceps)",
+              "RB Saquon Barkley — Injured Reserve (Neck)",
+              "RB Will Shipley — Out (Oblique)",
+              "DT Byron Young — Injured Reserve (Pectoral)"
             ]
           },
           "bot_scouting_edge": {
@@ -527,20 +661,20 @@
           },
           "key_injuries": {
             "away": [
-              "RB Josh Jacobs \u2014 Questionable (Illness)",
-              "WR Christian Watson \u2014 Questionable (Quadriceps)",
-              "DE Lukas Van Ness \u2014 Questionable (Toe)",
-              "CB Kamal Hadden \u2014 Questionable (Hamstring)",
-              "CB Brandon Cisse \u2014 Doubtful (Ankle)",
-              "DT Karl Brooks \u2014 Injured Reserve (Knee)"
+              "RB Josh Jacobs — Questionable (Illness)",
+              "WR Christian Watson — Questionable (Quadriceps)",
+              "DE Lukas Van Ness — Questionable (Toe)",
+              "CB Kamal Hadden — Questionable (Hamstring)",
+              "CB Brandon Cisse — Doubtful (Ankle)",
+              "DT Karl Brooks — Injured Reserve (Knee)"
             ],
             "home": [
-              "S Dillon Thieneman \u2014 Questionable (Concussion)",
-              "LB Buddy Johnson \u2014 Questionable (Hamstring)",
-              "RB Zavier Scott \u2014 Injured Reserve (Wrist)",
-              "CB Clark Phillips III \u2014 Questionable (Knee)",
-              "CB Kyler Gordon \u2014 Doubtful (Hamstring)",
-              "S Elijah Hicks \u2014 Doubtful (Toe)"
+              "S Dillon Thieneman — Questionable (Concussion)",
+              "LB Buddy Johnson — Questionable (Hamstring)",
+              "RB Zavier Scott — Injured Reserve (Wrist)",
+              "CB Clark Phillips III — Questionable (Knee)",
+              "CB Kyler Gordon — Doubtful (Hamstring)",
+              "S Elijah Hicks — Doubtful (Toe)"
             ]
           },
           "bot_scouting_edge": {
@@ -602,20 +736,20 @@
           },
           "key_injuries": {
             "away": [
-              "LB Greg Rousseau \u2014 Questionable (Knee)",
-              "DT Zane Durant \u2014 Injured Reserve (Neck)",
-              "TE Keleki Latu \u2014 Questionable (Thumb)",
-              "DT Greg Gaines \u2014 Questionable (Ankle)",
-              "DE Landon Jackson \u2014 Questionable (Concussion)",
-              "WR Joshua Palmer \u2014 Injured Reserve (Hamstring)"
+              "LB Greg Rousseau — Questionable (Knee)",
+              "DT Zane Durant — Injured Reserve (Neck)",
+              "TE Keleki Latu — Questionable (Thumb)",
+              "DT Greg Gaines — Questionable (Ankle)",
+              "DE Landon Jackson — Questionable (Concussion)",
+              "WR Joshua Palmer — Injured Reserve (Hamstring)"
             ],
             "home": [
-              "OT Mike McGlinchey \u2014 Questionable (Ankle)",
-              "S JL Skinner \u2014 Questionable (Illness)",
-              "DE Eyioma Uwazurike \u2014 Questionable (Illness)",
-              "LB Jonathon Cooper \u2014 Questionable (Ankle)",
-              "LB Alex Singleton \u2014 Questionable (Ankle)",
-              "TE Caleb Lohner \u2014 Injured Reserve (Foot)"
+              "OT Mike McGlinchey — Questionable (Ankle)",
+              "S JL Skinner — Questionable (Illness)",
+              "DE Eyioma Uwazurike — Questionable (Illness)",
+              "LB Jonathon Cooper — Questionable (Ankle)",
+              "LB Alex Singleton — Questionable (Ankle)",
+              "TE Caleb Lohner — Injured Reserve (Foot)"
             ]
           },
           "bot_scouting_edge": {
@@ -677,19 +811,19 @@
           },
           "key_injuries": {
             "away": [
-              "WR Davante Adams \u2014 Injured Reserve (Hamstring)",
-              "LB Byron Young \u2014 Questionable (Thigh)",
-              "DE Myles Garrett \u2014 Questionable (Knee)",
-              "CB Josh Wallace \u2014 Questionable (Hamstring)",
-              "LB Omar Speights \u2014 Doubtful (Knee - MCL)",
-              "OT Warren McClendon Jr. \u2014 Injured Reserve (Triceps)"
+              "WR Davante Adams — Injured Reserve (Hamstring)",
+              "LB Byron Young — Questionable (Thigh)",
+              "DE Myles Garrett — Questionable (Knee)",
+              "CB Josh Wallace — Questionable (Hamstring)",
+              "LB Omar Speights — Doubtful (Knee - MCL)",
+              "OT Warren McClendon Jr. — Injured Reserve (Triceps)"
             ],
             "home": [
-              "RB Zach Charbonnet \u2014 Questionable (Concussion)",
-              "G Quenton Nelson \u2014 Questionable (Knee)",
-              "CB Julian Neal \u2014 Injured Reserve (Hamstring)",
-              "RB George Holani \u2014 Injured Reserve (Knee - MCL)",
-              "CB Josh Jobe \u2014 Questionable (Knee - MCL)"
+              "RB Zach Charbonnet — Questionable (Concussion)",
+              "G Quenton Nelson — Questionable (Knee)",
+              "CB Julian Neal — Injured Reserve (Hamstring)",
+              "RB George Holani — Injured Reserve (Knee - MCL)",
+              "CB Josh Jobe — Questionable (Knee - MCL)"
             ]
           },
           "bot_scouting_edge": {
@@ -748,20 +882,20 @@
           },
           "key_injuries": {
             "away": [
-              "RB Chase Brown \u2014 Questionable (Ankle)",
-              "QB Joe Burrow \u2014 Questionable (Ribs)",
-              "DE Cedric Johnson \u2014 Out (Shoulder)",
-              "WR Colbie Young \u2014 Questionable (Ribs)",
-              "RB Samaje Perine \u2014 Questionable (Hip)",
-              "S PJ Jules \u2014 Questionable (Ankle)"
+              "RB Chase Brown — Questionable (Ankle)",
+              "QB Joe Burrow — Questionable (Ribs)",
+              "DE Cedric Johnson — Out (Shoulder)",
+              "WR Colbie Young — Questionable (Ribs)",
+              "RB Samaje Perine — Questionable (Hip)",
+              "S PJ Jules — Questionable (Ankle)"
             ],
             "home": [
-              "WR Anthony Gould \u2014 Questionable (Knee)",
-              "LB Akeem Davis-Gaither \u2014 Injured Reserve (Knee)",
-              "LB CJ Allen \u2014 Injured Reserve (Hamstring)",
-              "DT Grover Stewart \u2014 Injured Reserve (Calf)",
-              "WR Alec Pierce \u2014 Injured Reserve (Heel)",
-              "CB Justin Walley \u2014 Questionable (Concussion)"
+              "WR Anthony Gould — Questionable (Knee)",
+              "LB Akeem Davis-Gaither — Injured Reserve (Knee)",
+              "LB CJ Allen — Injured Reserve (Hamstring)",
+              "DT Grover Stewart — Injured Reserve (Calf)",
+              "WR Alec Pierce — Injured Reserve (Heel)",
+              "CB Justin Walley — Questionable (Concussion)"
             ]
           },
           "bot_scouting_edge": {
@@ -814,20 +948,20 @@
           },
           "key_injuries": {
             "away": [
-              "WR Stefon Diggs \u2014 Questionable (Knee)",
-              "WR Treylon Burks \u2014 Doubtful (Quadriceps)",
-              "DE Deatrich Wise Jr. \u2014 Questionable (Foot)",
-              "LB Jordan Magee \u2014 Questionable (Ankle)",
-              "LB K'Lavon Chaisson \u2014 Questionable (Knee)",
-              "CB Amik Robertson \u2014 Questionable (Ankle)"
+              "WR Stefon Diggs — Questionable (Knee)",
+              "WR Treylon Burks — Doubtful (Quadriceps)",
+              "DE Deatrich Wise Jr. — Questionable (Foot)",
+              "LB Jordan Magee — Questionable (Ankle)",
+              "LB K'Lavon Chaisson — Questionable (Knee)",
+              "CB Amik Robertson — Questionable (Ankle)"
             ],
             "home": [
-              "TE Josh Oliver \u2014 Injured Reserve (Biceps)",
-              "QB Carson Wentz \u2014 Questionable (Back)",
-              "LB Chaz Chambliss \u2014 Questionable (Illness)",
-              "RB Aaron Jones Sr. \u2014 Questionable (Knee)",
-              "TE T.J. Hockenson \u2014 Questionable (Chest)",
-              "LB Kyle Van Noy \u2014 Doubtful (Hamstring)"
+              "TE Josh Oliver — Injured Reserve (Biceps)",
+              "QB Carson Wentz — Questionable (Back)",
+              "LB Chaz Chambliss — Questionable (Illness)",
+              "RB Aaron Jones Sr. — Questionable (Knee)",
+              "TE T.J. Hockenson — Questionable (Chest)",
+              "LB Kyle Van Noy — Doubtful (Hamstring)"
             ]
           },
           "bot_scouting_edge": {
@@ -886,20 +1020,20 @@
           },
           "key_injuries": {
             "away": [
-              "S Antoine Winfield Jr. \u2014 Questionable (Ankle)",
-              "RB Bucky Irving \u2014 Doubtful (Personal)",
-              "OT Tristan Wirfs \u2014 Injured Reserve (Knee)",
-              "WR Kameron Johnson \u2014 Injured Reserve (Ankle)",
-              "DT Vita Vea \u2014 Injured Reserve (Knee)",
-              "OT Justin Skule \u2014 Questionable (Calf)"
+              "S Antoine Winfield Jr. — Questionable (Ankle)",
+              "RB Bucky Irving — Doubtful (Personal)",
+              "OT Tristan Wirfs — Injured Reserve (Knee)",
+              "WR Kameron Johnson — Injured Reserve (Ankle)",
+              "DT Vita Vea — Injured Reserve (Knee)",
+              "OT Justin Skule — Questionable (Calf)"
             ],
             "home": [
-              "G Chris Lindstrom \u2014 Questionable (Knee)",
-              "S DeMarcco Hellams \u2014 Questionable (Foot)",
-              "DT Gervon Dexter Sr. \u2014 Questionable (Knee)",
-              "WR Olamide Zaccheaus \u2014 Questionable (Illness)",
-              "LB Kendal Daniels \u2014 Questionable (Achilles)",
-              "RB Bijan Robinson \u2014 Questionable (Knee)"
+              "G Chris Lindstrom — Questionable (Knee)",
+              "S DeMarcco Hellams — Questionable (Foot)",
+              "DT Gervon Dexter Sr. — Questionable (Knee)",
+              "WR Olamide Zaccheaus — Questionable (Illness)",
+              "LB Kendal Daniels — Questionable (Achilles)",
+              "RB Bijan Robinson — Questionable (Knee)"
             ]
           },
           "bot_scouting_edge": {
@@ -958,20 +1092,20 @@
           },
           "key_injuries": {
             "away": [
-              "OT Isaiah World \u2014 Out (Knee - ACL)",
-              "WR Tre' Harris \u2014 Questionable (Back)",
-              "RB Kimani Vidal \u2014 Doubtful (Knee - MCL)",
-              "LB Daiyan Henley \u2014 Questionable (Knee)",
-              "CB Donte Jackson \u2014 Questionable (Hamstring)",
-              "S RJ Mickens \u2014 Questionable (Shin)"
+              "OT Isaiah World — Out (Knee - ACL)",
+              "WR Tre' Harris — Questionable (Back)",
+              "RB Kimani Vidal — Doubtful (Knee - MCL)",
+              "LB Daiyan Henley — Questionable (Knee)",
+              "CB Donte Jackson — Questionable (Hamstring)",
+              "S RJ Mickens — Questionable (Shin)"
             ],
             "home": [
-              "RB Jaylen Wright \u2014 Questionable (Shoulder)",
-              "RB Ollie Gordon II \u2014 Questionable (Ankle)",
-              "G Jonah Savaiinaea \u2014 Doubtful (Ankle)",
-              "S Dante Trader Jr. \u2014 Questionable (Groin)",
-              "WR Jalen Reagor \u2014 Questionable (Groin)",
-              "LB Trey Moore \u2014 Injured Reserve (Ankle)"
+              "RB Jaylen Wright — Questionable (Shoulder)",
+              "RB Ollie Gordon II — Questionable (Ankle)",
+              "G Jonah Savaiinaea — Doubtful (Ankle)",
+              "S Dante Trader Jr. — Questionable (Groin)",
+              "WR Jalen Reagor — Questionable (Groin)",
+              "LB Trey Moore — Injured Reserve (Ankle)"
             ]
           },
           "bot_scouting_edge": {
@@ -1030,20 +1164,20 @@
           },
           "key_injuries": {
             "away": [
-              "S Andrew Wingard \u2014 Injured Reserve (Wrist)",
-              "OT Jayden Williams \u2014 Injured Reserve (Knee)",
-              "DE L.J. Collier \u2014 Injured Reserve (Knee)",
-              "C Hjalte Froholdt \u2014 Injured Reserve (Knee)",
-              "RB Jeremiyah Love \u2014 Injured Reserve (Ankle)",
-              "TE Teagan Quitoriano \u2014 Injured Reserve (Hamstring)"
+              "S Andrew Wingard — Injured Reserve (Wrist)",
+              "OT Jayden Williams — Injured Reserve (Knee)",
+              "DE L.J. Collier — Injured Reserve (Knee)",
+              "C Hjalte Froholdt — Injured Reserve (Knee)",
+              "RB Jeremiyah Love — Injured Reserve (Ankle)",
+              "TE Teagan Quitoriano — Injured Reserve (Hamstring)"
             ],
             "home": [
-              "WR Jordyn Tyson \u2014 Questionable (Knee)",
-              "WR Barion Brown \u2014 Out (Knee)",
-              "LB Pete Werner \u2014 Questionable (Hamstring)",
-              "CB Martin Emerson Jr. \u2014 Questionable (Shin)",
-              "QB Tyler Shough \u2014 Out (Shoulder - AC Joint)",
-              "LB Kaden Elliss \u2014 Questionable (Knee)"
+              "WR Jordyn Tyson — Questionable (Knee)",
+              "WR Barion Brown — Out (Knee)",
+              "LB Pete Werner — Questionable (Hamstring)",
+              "CB Martin Emerson Jr. — Questionable (Shin)",
+              "QB Tyler Shough — Out (Shoulder - AC Joint)",
+              "LB Kaden Elliss — Questionable (Knee)"
             ]
           },
           "bot_scouting_edge": {
@@ -1102,17 +1236,17 @@
           },
           "key_injuries": {
             "away": [
-              "QB Tommy DeVito \u2014 Questionable (Chest)",
-              "WR DeMario Douglas \u2014 Questionable (Ankle)",
-              "RB Rhamondre Stevenson \u2014 Questionable (Knee)",
-              "OT Morgan Moses \u2014 Questionable (Knee)",
-              "FB Reggie Gilliam \u2014 Doubtful (Wrist)",
-              "RB TreVeyon Henderson \u2014 Injured Reserve (Illness)"
+              "QB Tommy DeVito — Questionable (Chest)",
+              "WR DeMario Douglas — Questionable (Ankle)",
+              "RB Rhamondre Stevenson — Questionable (Knee)",
+              "OT Morgan Moses — Questionable (Knee)",
+              "FB Reggie Gilliam — Doubtful (Wrist)",
+              "RB TreVeyon Henderson — Injured Reserve (Illness)"
             ],
             "home": [
-              "G Dylan Parham \u2014 Questionable (Knee)",
-              "DE Tyler Baron \u2014 Out (Knee)",
-              "OT Blake Freeland \u2014 Injured Reserve (Back)"
+              "G Dylan Parham — Questionable (Knee)",
+              "DE Tyler Baron — Out (Knee)",
+              "OT Blake Freeland — Injured Reserve (Back)"
             ]
           },
           "bot_scouting_edge": {
@@ -1171,20 +1305,20 @@
           },
           "key_injuries": {
             "away": [
-              "TE Darren Waller \u2014 Questionable (Knee)",
-              "G Damien Lewis \u2014 Questionable (Ankle)",
-              "LB Devin Lloyd \u2014 Doubtful (Groin)",
-              "LB Patrick Jones II \u2014 Questionable (Ankle)",
-              "OT Ikem Ekwonu \u2014 Out (Knee)",
-              "CB Jaycee Horn \u2014 Injured Reserve (Quadriceps)"
+              "TE Darren Waller — Questionable (Knee)",
+              "G Damien Lewis — Questionable (Ankle)",
+              "LB Devin Lloyd — Doubtful (Groin)",
+              "LB Patrick Jones II — Questionable (Ankle)",
+              "OT Ikem Ekwonu — Out (Knee)",
+              "CB Jaycee Horn — Injured Reserve (Quadriceps)"
             ],
             "home": [
-              "DT Keeanu Benton \u2014 Injured Reserve (Lower Leg)",
-              "QB Mason Rudolph \u2014 Out (Hamstring)",
-              "LB Jack Sawyer \u2014 Questionable (Knee)",
-              "CB Sean Murphy-Bunting \u2014 Questionable (Quadriceps)",
-              "PK Chris Boswell \u2014 Questionable (Back)",
-              "CB Donte Kent \u2014 Out (Knee - ACL)"
+              "DT Keeanu Benton — Injured Reserve (Lower Leg)",
+              "QB Mason Rudolph — Out (Hamstring)",
+              "LB Jack Sawyer — Questionable (Knee)",
+              "CB Sean Murphy-Bunting — Questionable (Quadriceps)",
+              "PK Chris Boswell — Questionable (Back)",
+              "CB Donte Kent — Out (Knee - ACL)"
             ]
           },
           "bot_scouting_edge": {
@@ -1243,20 +1377,20 @@
           },
           "key_injuries": {
             "away": [
-              "RB Quinshon Judkins \u2014 Questionable (Concussion)",
-              "WR KC Concepcion \u2014 Questionable (Knee)",
-              "DT Mike Hall Jr. \u2014 Questionable (Concussion)",
-              "OT Tytus Howard \u2014 Questionable (Knee)",
-              "CB Tyson Campbell \u2014 Questionable (Knee)",
-              "LB Quincy Williams \u2014 Questionable (Concussion)"
+              "RB Quinshon Judkins — Questionable (Concussion)",
+              "WR KC Concepcion — Questionable (Knee)",
+              "DT Mike Hall Jr. — Questionable (Concussion)",
+              "OT Tytus Howard — Questionable (Knee)",
+              "CB Tyson Campbell — Questionable (Knee)",
+              "LB Quincy Williams — Questionable (Concussion)"
             ],
             "home": [
-              "CB Nate Wiggins \u2014 Questionable (Concussion)",
-              "CB Keyon Martin \u2014 Questionable (Concussion)",
-              "OT Roger Rosengarten \u2014 Questionable (Concussion)",
-              "WR Rashod Bateman \u2014 Out (Personal)",
-              "LB Trey Hendrickson \u2014 Injured Reserve (Elbow)",
-              "WR Devontez Walker \u2014 Injured Reserve (Knee)"
+              "CB Nate Wiggins — Questionable (Concussion)",
+              "CB Keyon Martin — Questionable (Concussion)",
+              "OT Roger Rosengarten — Questionable (Concussion)",
+              "WR Rashod Bateman — Out (Personal)",
+              "LB Trey Hendrickson — Injured Reserve (Elbow)",
+              "WR Devontez Walker — Injured Reserve (Knee)"
             ]
           },
           "bot_scouting_edge": {
@@ -1315,20 +1449,20 @@
           },
           "key_injuries": {
             "away": [
-              "WR Wan'Dale Robinson \u2014 Injured Reserve (Ankle)",
-              "WR Carnell Tate \u2014 Questionable (Ankle)",
-              "DE Truman Jones \u2014 Questionable (Hamstring)",
-              "DE John Franklin-Myers \u2014 Questionable (Concussion)",
-              "P Tommy Townsend \u2014 Injured Reserve (Knee)",
-              "G Jackson Slater \u2014 Injured Reserve (Foot)"
+              "WR Wan'Dale Robinson — Injured Reserve (Ankle)",
+              "WR Carnell Tate — Questionable (Ankle)",
+              "DE Truman Jones — Questionable (Hamstring)",
+              "DE John Franklin-Myers — Questionable (Concussion)",
+              "P Tommy Townsend — Injured Reserve (Knee)",
+              "G Jackson Slater — Injured Reserve (Foot)"
             ],
             "home": [
-              "CB Darrell Luter Jr. \u2014 Questionable (Hamstring)",
-              "DT JJ Pegues \u2014 Questionable (Elbow)",
-              "WR Jack Bech \u2014 Questionable (Concussion)",
-              "DE Maxx Crosby \u2014 Questionable (Shoulder)",
-              "G Bryce Cabeldue \u2014 Questionable (Undisclosed)",
-              "C Trey Zuhn III \u2014 Questionable (Illness)"
+              "CB Darrell Luter Jr. — Questionable (Hamstring)",
+              "DT JJ Pegues — Questionable (Elbow)",
+              "WR Jack Bech — Questionable (Concussion)",
+              "DE Maxx Crosby — Questionable (Shoulder)",
+              "G Bryce Cabeldue — Questionable (Undisclosed)",
+              "C Trey Zuhn III — Questionable (Illness)"
             ]
           },
           "bot_scouting_edge": {
@@ -1387,18 +1521,18 @@
           },
           "key_injuries": {
             "away": [
-              "WR De'Zhaun Stribling \u2014 Injured Reserve (Ankle)",
-              "WR Deebo Samuel Sr. \u2014 Questionable (Shoulder)",
-              "WR Mike Evans \u2014 Questionable (Achilles)",
-              "CB Deommodore Lenoir \u2014 Questionable (Knee - MCL)"
+              "WR De'Zhaun Stribling — Injured Reserve (Ankle)",
+              "WR Deebo Samuel Sr. — Questionable (Shoulder)",
+              "WR Mike Evans — Questionable (Achilles)",
+              "CB Deommodore Lenoir — Questionable (Knee - MCL)"
             ],
             "home": [
-              "C Creed Humphrey \u2014 Questionable (Undisclosed)",
-              "OT Jaylon Moore \u2014 Questionable (Ankle)",
-              "DT Bryson Eason \u2014 Questionable (Illness)",
-              "DE Felix Anudike-Uzomah \u2014 Doubtful (Elbow)",
-              "DT Omarr Norman-Lott \u2014 Questionable (Knee)",
-              "CB Melvin Smith Jr. \u2014 Injured Reserve (Hand)"
+              "C Creed Humphrey — Questionable (Undisclosed)",
+              "OT Jaylon Moore — Questionable (Ankle)",
+              "DT Bryson Eason — Questionable (Illness)",
+              "DE Felix Anudike-Uzomah — Doubtful (Elbow)",
+              "DT Omarr Norman-Lott — Questionable (Knee)",
+              "CB Melvin Smith Jr. — Injured Reserve (Hand)"
             ]
           },
           "bot_scouting_edge": {
@@ -1457,20 +1591,20 @@
           },
           "key_injuries": {
             "away": [
-              "RB Chris Rodriguez Jr. \u2014 Questionable (Neck)",
-              "RB Bhayshul Tuten \u2014 Questionable (Ankle)",
-              "QB Quinn Ewers \u2014 Questionable (Hip)",
-              "QB Trevor Lawrence \u2014 Questionable (Concussion)",
-              "WR Travis Hunter \u2014 Questionable (Thumb)",
-              "S Antonio Johnson \u2014 Questionable (Shoulder)"
+              "RB Chris Rodriguez Jr. — Questionable (Neck)",
+              "RB Bhayshul Tuten — Questionable (Ankle)",
+              "QB Quinn Ewers — Questionable (Hip)",
+              "QB Trevor Lawrence — Questionable (Concussion)",
+              "WR Travis Hunter — Questionable (Thumb)",
+              "S Antonio Johnson — Questionable (Shoulder)"
             ],
             "home": [
-              "CB Shavon Revel Jr. \u2014 Questionable (Finger)",
-              "CB DaRon Bland \u2014 Injured Reserve (Ankle)",
-              "RB Tyler Goodson \u2014 Injured Reserve (Knee - ACL + MCL)",
-              "TE Jake Ferguson \u2014 Injured Reserve (Knee - MCL)",
-              "CB Cobie Durant \u2014 Questionable (Concussion)",
-              "G T.J. Bass \u2014 Injured Reserve (Knee)"
+              "CB Shavon Revel Jr. — Questionable (Finger)",
+              "CB DaRon Bland — Injured Reserve (Ankle)",
+              "RB Tyler Goodson — Injured Reserve (Knee - ACL + MCL)",
+              "TE Jake Ferguson — Injured Reserve (Knee - MCL)",
+              "CB Cobie Durant — Questionable (Concussion)",
+              "G T.J. Bass — Injured Reserve (Knee)"
             ]
           },
           "bot_scouting_edge": {
@@ -1529,20 +1663,20 @@
           },
           "key_injuries": {
             "away": [
-              "QB Jaxson Dart \u2014 Injured Reserve (Knee - Meniscus)",
-              "CB Paulson Adebo \u2014 Questionable (Shoulder)",
-              "OT Francis Mauigoa \u2014 Questionable (Shoulder)",
-              "WR Darnell Mooney \u2014 Questionable (Knee)",
-              "G Jon Runyan \u2014 Questionable (Ankle)",
-              "CB Deonte Banks \u2014 Questionable (Concussion)"
+              "QB Jaxson Dart — Injured Reserve (Knee - Meniscus)",
+              "CB Paulson Adebo — Questionable (Shoulder)",
+              "OT Francis Mauigoa — Questionable (Shoulder)",
+              "WR Darnell Mooney — Questionable (Knee)",
+              "G Jon Runyan — Questionable (Ankle)",
+              "CB Deonte Banks — Questionable (Concussion)"
             ],
             "home": [
-              "RB Isiah Pacheco \u2014 Questionable (Ankle)",
-              "WR Amon-Ra St. Brown \u2014 Questionable (Ribs)",
-              "CB Ennis Rakestraw Jr. \u2014 Questionable (Shoulder)",
-              "DT Tyler Lacy \u2014 Questionable (Shoulder)",
-              "OT Blake Miller \u2014 Out (Knee)",
-              "OT Devin Cochran \u2014 Out (Knee - Meniscus)"
+              "RB Isiah Pacheco — Questionable (Ankle)",
+              "WR Amon-Ra St. Brown — Questionable (Ribs)",
+              "CB Ennis Rakestraw Jr. — Questionable (Shoulder)",
+              "DT Tyler Lacy — Questionable (Shoulder)",
+              "OT Blake Miller — Out (Knee)",
+              "OT Devin Cochran — Out (Knee - Meniscus)"
             ]
           },
           "bot_scouting_edge": {
@@ -2682,7 +2816,7 @@
                 "l10": null
               },
               "home_stats": {
-                "team": "Montr\u00e9al Canadiens",
+                "team": "Montréal Canadiens",
                 "record": "18-12-8",
                 "gf_pg": 2.92,
                 "ga_pg": 3.03,
@@ -3176,7 +3310,7 @@
                 "l10": null
               },
               "home_stats": {
-                "team": "Montr\u00e9al Canadiens",
+                "team": "Montréal Canadiens",
                 "record": "18-12-8",
                 "gf_pg": 2.92,
                 "ga_pg": 3.03,
